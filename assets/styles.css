@@ -5236,3 +5236,36 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 .pdp-editorial-description details[open] summary:after{content:"−"}
 .pdp-editorial-description p{font-size:15px;line-height:1.65;color:#555;margin:14px 0 0}
 @media(min-width:800px){.pdp-editorial-gallery .pdp-media{height:560px}.pdp-editorial-body{padding-top:24px}.pdp-editorial-thumbs{justify-content:center}}
+
+
+/* Match every catalog product card to the white sneaker-card treatment */
+.grid .card,
+.rail .card{
+  box-sizing:border-box;
+  min-width:0;
+  padding:12px;
+  border:1px solid #e8e8e8;
+  border-radius:20px;
+  background:#fff!important;
+  overflow:hidden;
+}
+.grid .card-link,
+.rail .card-link{gap:7px;background:#fff}
+.grid .card-art,
+.rail .card-art{
+  width:100%;
+  aspect-ratio:1/1!important;
+  border-radius:12px!important;
+  background:#fff!important;
+  overflow:hidden;
+}
+.grid .card-art img,
+.rail .card-art img{width:100%;height:100%;object-fit:contain!important;background:#fff}
+.grid .card-art svg,
+.rail .card-art svg{width:92%;height:92%}
+.grid .card-price,
+.rail .card-price{color:#111!important}
+.grid .card-name,
+.rail .card-name{color:#111!important}
+.grid .card-days,
+.rail .card-days{color:#777}
