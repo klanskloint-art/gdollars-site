@@ -5513,3 +5513,31 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
  .prof .plink{padding:14px 12px!important;gap:9px!important}
  .prof .plink-t{font-size:14px!important}
 }
+
+
+/* Desktop catalogue: slimmer filters column, more room for footwear cards */
+@media (min-width: 901px){
+  .srch-grid{
+    grid-template-columns:190px minmax(0,1fr)!important;
+    gap:18px!important;
+    align-items:start!important;
+  }
+  .srch-side{
+    width:100%!important;
+    min-width:0!important;
+    padding-right:12px!important;
+  }
+  .srch-main{
+    min-width:0!important;
+    width:100%!important;
+    margin-left:0!important;
+  }
+  .srch-cards{
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    column-gap:clamp(16px,1.8vw,26px)!important;
+    row-gap:28px!important;
+  }
+}
+@media (min-width:1200px){
+  .srch-grid{grid-template-columns:178px minmax(0,1fr)!important;gap:16px!important}
+}
