@@ -6631,3 +6631,54 @@ body.is-home .hdr{
 .hdr .nav a[data-nav="sale"],
 .drawer-list a[href="#sale"],
 .drawer-list a[data-sort="new"]{display:none!important}
+
+
+/* Match desktop product card dimensions across clothing, accessories, favourites and cart */
+@media (min-width:1000px){
+  .page.srch{
+    width:calc(100% - 64px)!important;
+    max-width:1500px!important;
+    margin-inline:auto!important;
+  }
+  .page.srch .srch-grid{grid-template-columns:190px minmax(0,1fr)!important;gap:22px!important}
+  .page.srch .srch-side{width:190px!important;min-width:190px!important}
+  .page.srch .srch-main{min-width:0!important;width:100%!important}
+  .page.srch .srch-cards,
+  .page .fav-grid{
+    display:grid!important;width:100%!important;max-width:none!important;margin:0!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:26px 20px!important;
+  }
+  .page.srch .srch-cards>.card,.page .fav-grid>.card{width:100%!important;min-width:0!important;max-width:none!important}
+  .page.srch .srch-cards .card-art-wrap,.page .fav-grid .card-art-wrap{
+    width:100%!important;aspect-ratio:1/1!important;min-height:220px!important;overflow:hidden!important;
+  }
+  .page.srch .srch-cards .card-art-wrap img,.page .fav-grid .card-art-wrap img{
+    width:90%!important;height:90%!important;max-width:90%!important;object-fit:contain!important;object-position:center!important;
+  }
+  .page.srch .srch-cards .card-name,.page .fav-grid .card-name{font-size:14px!important;line-height:1.35!important}
+  .page.srch .srch-cards .card-price,.page .fav-grid .card-price{font-size:15px!important}
+
+  /* Cart items use the same 4-up image-card rhythm while keeping quantity/remove controls */
+  .cart2 .cart-grid{grid-template-columns:minmax(0,1fr) 340px!important;gap:28px!important}
+  .cart2 .cl-list{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important;align-content:start!important}
+  .cart2 .cl-head{grid-column:1/-1!important;margin-bottom:0!important}
+  .cart2 .cl{
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto auto!important;
+    grid-template-areas:"l l l" "m m x" "q q t"!important;
+    gap:9px!important;align-items:center!important;
+    padding:12px!important;border:1px solid #e7e7e7!important;border-radius:16px!important;
+    min-width:0!important;background:#fff!important;
+  }
+  .cart2 .cl-left{grid-area:l!important;width:100%!important;position:relative!important}
+  .cart2 .cl-left>a{display:grid!important;width:100%!important}
+  .cart2 .cl-art{width:100%!important;height:auto!important;aspect-ratio:1/1!important;border-radius:10px!important}
+  .cart2 .cl-meta{grid-area:m!important;min-width:0!important}
+  .cart2 .cl-name{font-size:13px!important}
+  .cart2 .cl-size{font-size:12px!important}
+  .cart2 .cl-qty{grid-area:q!important;gap:6px!important}
+  .cart2 .cl-qty button{width:30px!important;height:30px!important}
+  .cart2 .cl-qty span{font-size:14px!important}
+  .cart2 .cl-x{grid-area:x!important;justify-self:end!important}
+  .cart2 .cl-total{grid-area:t!important;justify-self:end!important;font-size:14px!important}
+}
