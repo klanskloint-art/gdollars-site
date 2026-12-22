@@ -323,7 +323,7 @@
     const sp = p.price && CFG.split && CFG.split.parts > 1 ? Math.ceil(p.price / CFG.split.parts / 100) * 100 : 0;
     return `<div class="card">
       <a class="card-link" href="#p-${esc(p.id)}">
-        <div class="card-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}</div>
+        <div class="card-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}${favBtn(p)}</div>
         ${flag ? `<span class="card-label">${flag}</span>` : ""}
         <span class="card-brand">${esc(p.brand)}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
@@ -332,7 +332,6 @@
         ${sp ? `<span class="card-split"><span class="split-chip">${money(sp)} × ${CFG.split.parts}</span><span class="split-word">${t("split_word")}</span></span>` : ""}
         <span class="card-days">${ICON_GEM}${t("days_short", { days: CFG.deliveryDays })}</span>
       </a>
-      ${favBtn(p)}
     </div>`;
   }
 
