@@ -3303,3 +3303,43 @@ body { background:#fff; color:#111; letter-spacing:-.012em; }
   .grid { gap:28px 12px; }
   .pont-hero { padding-block:42px 30px; }
 }
+
+
+/* G&Dllars — vivid premium accents */
+:root {
+  --bg:#fff;
+  --surface:#fff;
+  --surface-2:#f4f5f7;
+  --art-bg:#f1f2f4;
+  --ink:#101114;
+  --muted:#626875;
+  --line:#e4e6eb;
+  --green:#151515;
+  --green-ink:#fff;
+  --tag:#d7ff00;
+  --tag-ink:#101114;
+  --danger:#e52d45;
+  --hdr:#fff;
+  --hdr-ink:#101114;
+}
+.logo-tag { background:#d7ff00; color:#101114; }
+.cartbtn,.btn-primary,.pdp-info .btn-primary {
+  background:#d7ff00 !important;
+  color:#101114 !important;
+  border-color:#d7ff00 !important;
+}
+.cart-count { background:#ff4d8d; color:#fff; border-color:#fff; }
+.nav a[aria-current="page"] { border-bottom-color:#d7ff00; }
+.nav a:hover { color:#111; }
+.eyebrow { color:#ff4d8d; }
+.badge,.sale-badge,.tag { background:#ff4d8d !important; color:#fff !important; }
+.demo { background:#f0ff9c; color:#252b0a; }
+.pont-hero { background:linear-gradient(135deg,#f2ffb8 0%,#ffe3f0 52%,#e3f3ff 100%); }
+.pont-hero-cta,.pont-all { background:#111; color:#fff; }
+.pont-quick button:hover,.chip[aria-pressed="true"] { background:#d7ff00; color:#111; }
+.band { background:#151515; color:#fff; }
+.band .btn-tag { background:#d7ff00; color:#111; }
+.search:focus-within { outline:2px solid #d7ff00; }
+:focus-visible { outline-color:#ff4d8d; }
+.btn-primary:hover,.pdp-info .btn-primary:hover { background:#c4eb00 !important; }
+.sale,.sale-badge { background:#ff4d8d !important; color:#fff !important; }
