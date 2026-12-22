@@ -98,7 +98,7 @@
     })
     .filter(p => {
       if (p.noPrice && p.price === null) { p.price = 0; return true; }   // real Poizon item, price asked live on its page
-      if (p.price === null) console.warn("[G&Dllars] Hidden product (unknown category or missing dewuCny):", p.id);
+      if (p.price === null) console.warn("[AVENUE SHOP] Hidden product (unknown category or missing dewuCny):", p.id);
       return p.price !== null;
     })
     .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (src.trim().startsWith("https://") || src.trim().startsWith("http://"))));
