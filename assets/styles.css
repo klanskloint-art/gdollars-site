@@ -5541,3 +5541,18 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 @media (min-width:1200px){
   .srch-grid{grid-template-columns:178px minmax(0,1fr)!important;gap:16px!important}
 }
+
+
+/* Desktop only: make product photos visually narrower without shrinking cards or changing mobile layout */
+@media (min-width: 761px){
+  .ab-new-rail .card-art img,
+  .ab-category .card-art img{
+    width:78%!important;
+    height:100%!important;
+    max-width:78%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    object-fit:contain!important;
+    object-position:center!important;
+  }
+}
