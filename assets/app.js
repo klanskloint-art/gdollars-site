@@ -558,32 +558,35 @@
   }
   document.addEventListener("input", e => { if (e.target && e.target.id === "sovQ") drawSearch(); });
   document.addEventListener("submit", e => { if (e.target && e.target.id === "sovForm") { e.preventDefault(); doSearch($("#sovQ").value); } });
-  let galleryTouchStartX = null;
-  let galleryTouchActive = false;
-  document.addEventListener("touchstart", e => {
-    const mediaBox = e.target.closest && e.target.closest(".pdp-media");
-    if (!mediaBox || !e.touches || !e.touches.length) return;
-    galleryTouchStartX = e.touches[0].clientX;
-    galleryTouchActive = true;
+  let galleryPointerStartX = null;
+  let galleryPointerStartY = null;
+  let galleryPointerActive = false;
+  document.addEventListener("pointerdown", e => {
+    if (!e.target.closest || !e.target.closest(".pdp-media")) return;
+    galleryPointerStartX = e.clientX;
+    galleryPointerStartY = e.clientY;
+    galleryPointerActive = true;
   }, { passive: true });
-  document.addEventListener("touchend", e => {
-    if (!galleryTouchActive || galleryTouchStartX === null || !e.changedTouches || !e.changedTouches.length) return;
-    const dx = e.changedTouches[0].clientX - galleryTouchStartX;
-    galleryTouchStartX = null;
-    galleryTouchActive = false;
-    if (Math.abs(dx) < 30) return;
+  document.addEventListener("pointerup", e => {
+    if (!galleryPointerActive || galleryPointerStartX === null) return;
+    const dx = e.clientX - galleryPointerStartX;
+    const dy = e.clientY - galleryPointerStartY;
+    galleryPointerStartX = galleryPointerStartY = null;
+    galleryPointerActive = false;
+    if (Math.abs(dx) < 28 || Math.abs(dx) < Math.abs(dy) * 1.15) return;
     const p = byId[location.hash.split("/").pop()];
     const img = $(".pdp-media img");
     if (!p || !img || p.images.length < 2) return;
-    const current = Math.max(0, p.images.findIndex(src => src === img.dataset.orig));
+    let current = p.images.findIndex(src => src === img.dataset.orig);
+    if (current < 0) current = 0;
     const next = (current + (dx < 0 ? 1 : -1) + p.images.length) % p.images.length;
     img.dataset.orig = p.images[next];
     img.src = imgUrl(p.images[next], 900);
     $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
   }, { passive: true });
-  document.addEventListener("touchcancel", () => {
-    galleryTouchStartX = null;
-    galleryTouchActive = false;
+  document.addEventListener("pointercancel", () => {
+    galleryPointerStartX = galleryPointerStartY = null;
+    galleryPointerActive = false;
   }, { passive: true });
 
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeSearch(); });
