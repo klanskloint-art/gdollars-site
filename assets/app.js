@@ -855,7 +855,7 @@
         if (!Array.isArray(p.images) || !p.images.length || homeCategory(p) !== cat) return false;
         if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
         return true;
-      }).slice(0, 8);
+      }).slice(0, 20);
       if (!items.length) return "";
       const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
       return `<section class="ab-category ab-category-${cat}">
@@ -863,7 +863,7 @@
         <div class="ab-category-grid">${items.map(card).join("")}</div>
       </section>`;
     }).join("");
-    const newItems = (fresh.length ? fresh : pool).filter(p => Array.isArray(p.images) && p.images.length).slice(0, 4);
+    const newItems = (fresh.length ? fresh : pool).filter(p => Array.isArray(p.images) && p.images.length).slice(0, 12);
     const newSection = newItems.length ? `<section class="ab-new-rail"><div class="ab-category-head"><div><h2>${L("Новинки","New arrivals")}</h2><p>${L("Из коллекций лучших брендов","From the latest brand collections")}</p></div></div><div class="ab-category-grid">${newItems.map(card).join("")}</div></section>` : "";
     const html = newSection + categorySections;
 
