@@ -6100,3 +6100,61 @@ body.is-sale .hdr{
     height:38px!important;
   }
 }
+
+
+/* Desktop final color pass: remove black header, use vivid green branding and links */
+@media (min-width:1000px){
+  .hdr{
+    background:#fff!important;
+    color:#00B83F!important;
+    border-bottom:0!important;
+    box-shadow:none!important;
+  }
+  .hdr .hdr-row{
+    background:#fff!important;
+    padding-top:18px!important;
+    padding-bottom:10px!important;
+  }
+  .hdr .logo-word,
+  .hdr .logo,
+  .hdr .hdr-links a,
+  .hdr .nav a,
+  .hdr .menubtn,
+  .hdr .cartbtn,
+  .hdr .profbtn,
+  .hdr .hdr-row button{
+    color:#00B83F!important;
+    -webkit-text-fill-color:#00B83F!important;
+  }
+  .hdr .menubtn svg,
+  .hdr .cartbtn svg,
+  .hdr .profbtn svg,
+  .hdr .hdr-row button svg{
+    stroke:#00B83F!important;
+  }
+  .hdr .cart-count{
+    background:#00B83F!important;
+    color:#fff!important;
+    border-color:#00B83F!important;
+  }
+  .hdr .hdr-row>.search{
+    margin-top:6px!important;
+    width:min(430px,calc(100% - 32px))!important;
+    max-width:430px!important;
+    background:#18C943!important;
+    border:0!important;
+    box-shadow:none!important;
+  }
+  .hdr .hdr-row>.search input,
+  .hdr .hdr-row>.search input[type="search"]{
+    background:#fff!important;
+    color:#171717!important;
+  }
+  .hdr .hdr-row>.search input::placeholder{color:#888!important}
+  .hdr .hdr-row>.search button{
+    color:#171717!important;
+    background:#fff!important;
+  }
+  .hdr .hdr-row>.search button svg{stroke:#171717!important}
+  .hdr .hdr-row .logo-tag{background:#00B83F!important;color:#fff!important}
+}
