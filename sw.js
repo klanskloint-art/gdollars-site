@@ -1,5 +1,5 @@
 // G&Dllars service worker: makes the site installable and opens fast. Network first, cache as fallback.
-const CACHE = "gd-v1";
+const CACHE = "gd-v2";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
