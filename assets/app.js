@@ -561,20 +561,9 @@
   let galleryPointerStartX = null;
   let galleryPointerStartY = null;
   let galleryPointerActive = false;
-  document.addEventListener("pointerdown", e => {
-    if (!e.target.closest || !e.target.closest(".pdp-media")) return;
-    galleryPointerStartX = e.clientX;
-    galleryPointerStartY = e.clientY;
-    galleryPointerActive = true;
-  }, { passive: true });
-  document.addEventListener("pointerup", e => {
-    if (!galleryPointerActive || galleryPointerStartX === null) return;
-    const dx = e.clientX - galleryPointerStartX;
-    const dy = e.clientY - galleryPointerStartY;
-    galleryPointerStartX = galleryPointerStartY = null;
-    galleryPointerActive = false;
-    if (Math.abs(dx) < 28 || Math.abs(dx) < Math.abs(dy) * 1.15) return;
-    const p = byId[location.hash.split("/").pop()];
+  function moveProductGallery(dx, dy) {
+    if (Math.abs(dx) < 24 || Math.abs(dx) < Math.abs(dy) * 1.05) return;
+    const p = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
     const img = $(".pdp-media img");
     if (!p || !img || p.images.length < 2) return;
     let current = p.images.findIndex(src => src === img.dataset.orig);
@@ -583,6 +572,18 @@
     img.dataset.orig = p.images[next];
     img.src = imgUrl(p.images[next], 900);
     $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+  }
+  document.addEventListener("pointerdown", e => {
+    if (!e.target.closest || !e.target.closest(".pdp-media")) return;
+    galleryPointerStartX = e.clientX;
+    galleryPointerStartY = e.clientY;
+    galleryPointerActive = true;
+  }, { passive: true });
+  document.addEventListener("pointerup", e => {
+    if (!galleryPointerActive || galleryPointerStartX === null) return;
+    moveProductGallery(e.clientX - galleryPointerStartX, e.clientY - galleryPointerStartY);
+    galleryPointerStartX = galleryPointerStartY = null;
+    galleryPointerActive = false;
   }, { passive: true });
   document.addEventListener("pointercancel", () => {
     galleryPointerStartX = galleryPointerStartY = null;
