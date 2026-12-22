@@ -3154,3 +3154,28 @@ body { font-family:Inter,Arial,sans-serif; color:#171717; background:#fff; }
   .slide { border-radius:4px; }
   .pdp { gap:22px; }
 }
+
+
+/* Homepage hero inspired by Pont's warm editorial landing page */
+.pont-hero { background:linear-gradient(180deg,#fffdf8 0%,#fff0cc 100%); padding:48px 0 30px; overflow:hidden; }
+.pont-hero-inner { max-width:1680px; margin:auto; padding:0 clamp(18px,4vw,64px); text-align:center; }
+.pont-kicker { margin:0 0 18px; color:#777; font-size:clamp(14px,1.5vw,19px); font-weight:600; }
+.pont-hero h1 { margin:0 auto; max-width:900px; font:900 clamp(36px,6.4vw,76px)/.99 Inter,Arial,sans-serif; letter-spacing:-.065em; }
+.pont-sub { max-width:650px; margin:18px auto 0; color:#777; font-size:clamp(15px,1.8vw,21px); line-height:1.45; }
+.pont-hero-cta { display:inline-flex; align-items:center; gap:14px; margin-top:24px; padding:14px 22px; border-radius:999px; background:#fff; color:#171717; text-decoration:none; font-weight:700; box-shadow:0 2px 12px rgba(0,0,0,.05); }
+.pont-hero-cta span { font-size:20px; }
+.pont-hero-cats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; max-width:980px; margin:40px auto 0; }
+.pont-hero-cat { min-width:0; display:grid; gap:12px; color:#171717; text-decoration:none; text-align:left; font-size:clamp(15px,1.7vw,21px); }
+.pont-hero-img { height:clamp(130px,20vw,230px); background:transparent; display:grid; place-items:center; overflow:hidden; }
+.pont-hero-img img { width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; }
+.promo { display:none !important; }
+.gswitch { padding-top:24px; }
+.hsec-head h2 { font-weight:800; }
+@media(max-width:650px) {
+ .pont-hero { padding:38px 0 22px; }
+ .pont-hero h1 { font-size:clamp(36px,10vw,52px); }
+ .pont-sub { margin-top:14px; }
+ .pont-hero-cats { gap:10px; margin-top:30px; }
+ .pont-hero-img { height:112px; }
+ .pont-hero-cat { font-size:14px; gap:6px; }
+}
