@@ -4562,3 +4562,36 @@ body,#app,.page,.wrap{background:#fff!important;color:#111!important}
  .ab-category-grid{gap:14px!important}
  .ab-category-grid .card{flex-basis:66vw!important;width:66vw!important}
 }
+
+/* AVENUE SHOP — landscape product photography and compact copy */
+.ab-category-grid .card-art-wrap,
+.ab-new-rail .card-art-wrap{
+ aspect-ratio:4/3!important;
+ height:auto!important;
+ overflow:hidden!important;
+ background:#f2f2f2!important;
+}
+.ab-category-grid .card-art-wrap img,
+.ab-new-rail .card-art-wrap img{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+}
+.ab-category-grid .card-brand,.ab-new-rail .card-brand{
+ font-size:9px!important;line-height:1.2!important;margin-top:6px!important;
+}
+.ab-category-grid .card-name,.ab-new-rail .card-name{
+ font-size:10px!important;line-height:1.2!important;max-height:2.4em!important;
+}
+.ab-category-grid .card-price,.ab-new-rail .card-price{
+ font-size:11px!important;line-height:1.2!important;
+}
+.ab-category-grid .card-days,.ab-new-rail .card-days{
+ font-size:9px!important;line-height:1.2!important;
+}
+@media(max-width:760px){
+ .ab-category-grid .card-art-wrap,.ab-new-rail .card-art-wrap{aspect-ratio:4/3!important}
+ .ab-category-grid .card-brand,.ab-new-rail .card-brand{font-size:9px!important}
+ .ab-category-grid .card-name,.ab-new-rail .card-name{font-size:10px!important;line-height:1.2!important}
+ .ab-category-grid .card-price,.ab-new-rail .card-price{font-size:11px!important}
+}
+.pdp-media{aspect-ratio:4/3!important;min-height:0!important;height:auto!important;max-height:none!important}
+@media(max-width:760px){.pdp-media{aspect-ratio:4/3!important;min-height:0!important;height:auto!important}}
