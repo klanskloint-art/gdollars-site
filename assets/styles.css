@@ -4801,3 +4801,52 @@ html,body,#app{background:#fff!important;color:#111!important}
  .ab-category-grid .fav{top:7px!important;right:7px!important;transform:scale(.82)!important;transform-origin:top right!important}
  #app{padding-bottom:76px!important}
 }
+
+
+/* G&Dllars storefront layout fix: category sections stack full-width; products stay grouped by category */
+.ab-new-rail{
+  display:block!important;
+  width:100%!important;
+  max-width:1600px!important;
+  margin:0 auto!important;
+}
+.ab-new-rail>.ab-category-head{display:flex!important;width:100%!important}
+.ab-new-rail>.ab-category-grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  grid-auto-columns:auto!important;
+  grid-template-rows:none!important;
+  width:100%!important;
+  overflow:visible!important;
+}
+.ab-category{
+  display:block!important;
+  width:100%!important;
+  max-width:1600px!important;
+  margin:0 auto!important;
+}
+.ab-category-grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  grid-auto-columns:auto!important;
+  grid-template-rows:none!important;
+  width:100%!important;
+  overflow:visible!important;
+}
+@media(max-width:760px){
+  .ab-new-rail{display:block!important;padding:24px 16px 4px!important}
+  .ab-new-rail>.ab-category-grid,
+  .ab-category-grid{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+    grid-auto-columns:auto!important;
+    grid-template-rows:none!important;
+    gap:14px 12px!important;
+    overflow:visible!important;
+    width:100%!important;
+  }
+  .ab-new-rail>.ab-category-head{display:block!important}
+}
