@@ -1963,9 +1963,9 @@
           <button type="button" data-action="dec" data-i="${i}" aria-label="${t("less")}" ${l.qty <= 1 ? "disabled" : ""}>−</button>
           <span>${l.qty}</span>
           <button type="button" data-action="inc" data-i="${i}" aria-label="${t("more_qty")}">+</button>
+          <strong class="cl-total">${money(priceAt(p, l.size) * l.qty)}</strong>
         </div>
         <button type="button" class="cl-x" data-action="remove" data-i="${i}" aria-label="${t("remove")}">${X}</button>
-        <strong class="cl-total">${money(priceAt(p, l.size) * l.qty)}</strong>
       </div>`;
     }).join("");
     const box = `<aside class="cbox">
