@@ -5583,3 +5583,17 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
     object-fit:contain!important;
   }
 }
+
+
+/* Desktop-only: slightly slimmer product photos */
+@media (min-width: 761px){
+  .ab-category-grid .card-art img,
+  .ab-new-rail .card-art img{
+    width:70%!important;
+    max-width:70%!important;
+    height:100%!important;
+    object-fit:contain!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
