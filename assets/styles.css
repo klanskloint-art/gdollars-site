@@ -5456,3 +5456,60 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 @media(max-width:390px){
   .hdr .logo-word{font-size:23px!important;letter-spacing:-.35px!important;transform:scaleX(1.02)}
 }
+
+
+/* Modern AVENUE GLOBAL account page */
+.prof .prof-lead{
+  margin:10px 0 22px!important;
+  color:#777!important;
+  font-size:15px!important;
+  line-height:1.55!important;
+}
+.prof .pcard{
+  border:0!important;
+  border-radius:24px!important;
+  padding:22px!important;
+  background:linear-gradient(135deg,#171717 0%,#292526 100%)!important;
+  color:#fff!important;
+  box-shadow:0 12px 30px rgba(35,20,24,.12)!important;
+  overflow:hidden!important;
+}
+.prof .pcard-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important}
+.prof .pcard-top h2{color:#fff!important;font-size:19px!important;font-weight:750!important}
+.prof .pcard .pedit{
+  border:1px solid rgba(255,255,255,.5)!important;
+  border-radius:999px!important;
+  background:transparent!important;
+  color:#fff!important;
+  padding:10px 15px!important;
+}
+.prof .pwho{align-items:center!important;gap:16px!important;margin:22px 0!important}
+.prof .pav{width:68px!important;height:68px!important;flex:0 0 68px!important;border-radius:50%!important;background:#B7F500!important;color:#171717!important;font-size:30px!important;font-weight:800!important}
+.prof .pwho-t b{color:#fff!important;font-size:19px!important}
+.prof .pwho-t span{color:#f4dfe6!important;font-size:13px!important}
+.prof .prows{
+  display:grid!important;grid-template-columns:1fr 1fr!important;gap:0!important;
+  border:1px solid rgba(255,255,255,.2)!important;border-radius:17px!important;
+  background:rgba(255,255,255,.07)!important;padding:5px 14px!important;
+}
+.prof .prows>div{display:flex!important;flex-direction:column!important;gap:7px!important;padding:14px 9px!important;border:0!important}
+.prof .prows>div+div{border-left:1px solid rgba(255,255,255,.18)!important}
+.prof .prows dt{color:#e4dfe0!important;font-size:13px!important}
+.prof .prows dd{color:#fff!important;font-size:15px!important;font-weight:700!important;overflow-wrap:anywhere!important}
+.prof .prof-h2{font-size:23px!important;font-weight:800!important;margin:30px 0 15px!important;letter-spacing:-.4px!important}
+.prof .plinks{display:flex!important;flex-direction:column!important;gap:11px!important}
+.prof .plink{
+  display:grid!important;grid-template-columns:42px minmax(0,1fr) 22px!important;align-items:center!important;
+  gap:12px!important;padding:17px 15px!important;border:1px solid #eee!important;border-radius:18px!important;
+  background:#fff!important;box-shadow:0 5px 16px rgba(30,20,20,.035)!important;
+}
+.prof .plink:first-child{background:#FCECF1!important;border-color:#FCECF1!important}
+.prof .plink-ico{width:40px!important;height:40px!important;border-radius:13px!important;display:flex!important;align-items:center!important;justify-content:center!important;background:rgba(214,180,106,.14)!important}
+.prof .plink-t{font-size:16px!important;font-weight:700!important;line-height:1.25!important;color:#171717!important}
+.prof .plink-go{color:#8b7540!important}
+@media(max-width:390px){
+ .prof .pcard{padding:17px!important}
+ .prof .pwho-t b{font-size:16px!important}
+ .prof .plink{padding:14px 12px!important;gap:9px!important}
+ .prof .plink-t{font-size:14px!important}
+}
