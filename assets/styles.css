@@ -3667,3 +3667,53 @@ body { letter-spacing:.005em; }
 @media (prefers-reduced-motion:no-preference) {
   .card,.pont-cat-tile { transition:transform .22s ease,box-shadow .22s ease; }
 }
+
+
+/* Refined classic polish: editorial spacing, quiet borders, consistent controls */
+:root { --bg:#f6f4ef; --surface:#fffefa; --surface-2:#efede7; --ink:#25241f; --muted:#777268; --line:#e2ded4; --green:#343c34; --green-ink:#fffefa; --tag:#e8e0d1; --tag-ink:#343128; --shadow:rgba(35,32,25,.08); }
+body { letter-spacing:.005em; }
+#app { min-height:100vh; }
+.hdr { box-shadow:0 2px 12px rgba(35,32,25,.025); }
+.hdr-row { align-items:center; }
+.logo { letter-spacing:-.055em; }
+.logo-tag { font-style:italic; }
+.search { min-height:46px; transition:border-color .2s,box-shadow .2s; }
+.search:focus-within { box-shadow:0 0 0 3px rgba(52,60,52,.08); }
+.nav a { transition:color .18s,border-color .18s; }
+.nav a:hover { border-bottom-color:var(--line); }
+.page-head { margin-bottom:22px; }
+.page-head p { max-width:58ch; line-height:1.55; }
+.pont-listing { padding-bottom:64px; }
+.pont-toolbar { gap:12px; }
+.pont-filter,.pont-quick button,.chip,.srch-dept { transition:background .18s,border-color .18s,color .18s,transform .18s; }
+.chip:hover,.pont-legacy-chips .chip:hover { border-color:#aaa397; }
+.pont-legacy-chips .chip[aria-current="page"] { box-shadow:0 2px 5px rgba(35,32,25,.08); }
+.pont-category-rail { margin-block:18px 24px; }
+.pont-cat-tile { overflow:hidden; border:1px solid var(--line); box-shadow:0 3px 12px rgba(35,32,25,.035); transition:transform .2s,box-shadow .2s; }
+.pont-cat-tile:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(35,32,25,.08); }
+.pont-cat-tile b { padding:12px 13px 14px; }
+.pont-rec-head { align-items:end; gap:16px; }
+.pont-rec-head h2 { margin-bottom:5px; }
+.pont-all,.pill-more { font-size:12px; letter-spacing:.05em; text-transform:uppercase; padding-bottom:5px; }
+.product-card,.pont-card,.card { background:var(--surface); border:1px solid rgba(222,219,210,.75); box-shadow:0 2px 9px rgba(35,32,25,.025); transition:box-shadow .2s,transform .2s; }
+.product-card:hover,.pont-card:hover,.card:hover { box-shadow:0 8px 22px rgba(35,32,25,.08); }
+.product-card img,.pont-card img { background:#f0eee8; }
+button:active,.btn:active { transform:translateY(1px); }
+.btn-primary:hover { background:#4a554a; filter:none; }
+.btn-ghost { background:var(--surface); }
+input,select,textarea { border-color:var(--line) !important; background-color:var(--surface); }
+:focus-visible { outline:2px solid #6c766a; outline-offset:3px; }
+.empty { border:1px dashed #d5d0c5; background:rgba(255,254,250,.7); padding:28px; }
+@media (min-width:1000px) { .wrap { max-width:1360px; } .hdr-row { gap:34px; } .nav { gap:34px; } }
+@media (max-width:640px) {
+ .page-head { margin-bottom:17px; }
+ .pont-listing { padding-top:19px; padding-bottom:42px; }
+ .pont-rec-head { align-items:start; }
+ .pont-rec-head h2 { max-width:17ch; }
+ .pont-category-rail { margin-block:13px 19px; }
+ .pont-legacy-chips { overflow-x:auto; flex-wrap:nowrap; scrollbar-width:none; }
+ .pont-legacy-chips::-webkit-scrollbar { display:none; }
+ .pont-legacy-chips .chip { flex:0 0 auto; }
+ .empty { padding:20px; }
+}
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; } }
