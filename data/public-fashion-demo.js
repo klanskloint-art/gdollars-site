@@ -66,7 +66,7 @@
       id: p.id,
       brand: p.brand,
       name: p.name,
-      category: "dresses",
+      category: p.category,
       gender: "women",
       basePrice: p.price,
       currency: p.currency,
