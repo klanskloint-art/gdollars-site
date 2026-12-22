@@ -6158,3 +6158,16 @@ body.is-sale .hdr{
   .hdr .hdr-row>.search button svg{stroke:#171717!important}
   .hdr .hdr-row .logo-tag{background:#00B83F!important;color:#fff!important}
 }
+
+
+/* AVENUE GLOBAL wordmark: white lettering on a vivid green label */
+@media (min-width:1000px){
+  .hdr .logo-word{
+    color:#fff!important;
+    -webkit-text-fill-color:#fff!important;
+    background:#00B83F!important;
+    padding:5px 10px!important;
+    border-radius:4px!important;
+    display:inline-block!important;
+  }
+}
