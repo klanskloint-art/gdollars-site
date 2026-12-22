@@ -796,15 +796,24 @@
       ? `<div class="dots">${slides.map((_, i) => `<button type="button" class="dot" data-action="slide" data-i="${i}" aria-label="${t("slide_n", { n: i + 1 })}" aria-current="${i === 0}"></button>`).join("")}</div>`
       : "";
 
-    const categoryOrder = ["shoes", "pants", "tshirts", "hoodies", "jackets", "coats", "shorts", "backpacks", "bags", "watches", "caps", "beanies", "eyewear", "belts", "luggage", "accessories", "socks", "underwear", "bras"];
+    const homeCategory = p => {
+      const n = (p.name || "").toLowerCase();
+      if (/backpack|rucksack|рюкзак/.test(n)) return "backpacks";
+      if (/sneaker|trainer|running shoe|shoe|boot|sandal|slipper|кроссов|кед|ботин|обув|сандал/.test(n) || p.category === "shoes") return "shoes";
+      if (/puffer|down jacket|windbreaker|bomber|track jacket|jacket|куртк|ветровк|пуховик|бомбер/.test(n)) return "jackets";
+      if (/trench|overcoat|wool coat|parka|coat|пальто|парка/.test(n)) return "coats";
+      if (/jeans|trousers|pants|jogger|sweatpants|cargo pant|leggings|брюк|джинс|штаны/.test(n)) return "pants";
+      if (/shorts|шорт/.test(n)) return "shorts";
+      if (/hoodie|sweatshirt|pullover|толстов|худи|свитшот/.test(n)) return "hoodies";
+      if (/t-shirt|tee shirt|tee$|polo|футболк|поло/.test(n)) return "tshirts";
+      if (/sock|носк/.test(n)) return "socks";
+      if (/underwear|briefs|boxer|бель/.test(n)) return "underwear";
+      if (p.category === "bags") return "bags";
+      return p.category;
+    };
+    const categoryOrder = ["shoes", "jackets", "coats", "pants", "tshirts", "hoodies", "shorts", "backpacks", "bags", "socks", "underwear", "watches", "caps", "beanies", "eyewear", "belts", "luggage", "accessories"];
     const categorySections = categoryOrder.map(cat => {
-      const items = pool.filter(p => {
-        if (!Array.isArray(p.images) || !p.images.length) return false;
-        const isBackpack = p.category === "bags" && /backpack|rucksack|рюкзак/i.test(p.name || "");
-        if (cat === "backpacks") return isBackpack;
-        if (cat === "bags") return p.category === "bags" && !isBackpack;
-        return p.category === cat;
-      }).slice(0, 12);
+      const items = pool.filter(p => Array.isArray(p.images) && p.images.length && homeCategory(p) === cat).slice(0, 12);
       if (!items.length) return "";
       const title = cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
       return `<section class="ab-category ab-category-${cat}">
