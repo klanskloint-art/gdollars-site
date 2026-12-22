@@ -3807,3 +3807,91 @@ input,select,textarea { border-color:var(--line) !important; background-color:va
   .grid .card-name,.rail .card-name { font-size:11px !important; }
   .grid .card-price,.rail .card-price { font-size:13px !important; }
 }
+
+
+/* Product card shape — compact premium catalogue tiles */
+.grid .card,.rail .card,.pont-rec-rail .card {
+  border:1px solid #e9e6df !important;
+  border-radius:14px !important;
+  overflow:hidden !important;
+  background:#fffefa !important;
+  box-shadow:0 2px 8px rgba(31,29,24,.035) !important;
+}
+.grid .card-link,.rail .card-link {
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  text-decoration:none;
+}
+.grid .card-art-wrap,.rail .card-art-wrap {
+  margin:0 !important;
+  border-radius:0 !important;
+  overflow:hidden !important;
+  background:#f2f0eb !important;
+}
+.grid .card-art,.rail .card-art {
+  aspect-ratio:1 / 1 !important;
+  background:#f2f0eb !important;
+}
+.grid .card-art img,.rail .card-art img,
+.grid .card-art-wrap img,.rail .card-art-wrap img {
+  object-fit:contain !important;
+  padding:5px !important;
+}
+.grid .card-info,.rail .card-info {
+  padding:10px 11px 12px !important;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  background:#fffefa !important;
+}
+.grid .card-brand,.rail .card-brand {
+  font-size:9px !important;
+  line-height:1.25 !important;
+  letter-spacing:.11em !important;
+  text-transform:uppercase;
+  color:#858075 !important;
+}
+.grid .card-name,.rail .card-name {
+  font-size:12px !important;
+  line-height:1.35 !important;
+  font-weight:500 !important;
+  color:#292820 !important;
+  min-height:2.7em;
+}
+.grid .card-price,.rail .card-price {
+  font-size:14px !important;
+  line-height:1.2 !important;
+  font-weight:650 !important;
+  color:#25241f !important;
+  margin-top:5px !important;
+}
+.grid .card .fav,.rail .card .fav {
+  top:8px !important;
+  left:auto !important;
+  right:8px !important;
+  width:29px !important;
+  height:29px !important;
+  border-radius:50% !important;
+  background:rgba(255,254,250,.94) !important;
+  box-shadow:0 2px 7px rgba(0,0,0,.08) !important;
+}
+.grid .card .flag,.rail .card .flag {
+  top:8px !important;
+  left:8px !important;
+  right:auto !important;
+  border-radius:5px !important;
+  padding:4px 7px !important;
+  font-size:9px !important;
+}
+.grid .card:hover,.rail .card:hover {
+  transform:translateY(-2px);
+  border-color:#d6d0c4 !important;
+  box-shadow:0 8px 18px rgba(31,29,24,.09) !important;
+}
+@media(max-width:760px) {
+  .grid .card,.rail .card,.pont-rec-rail .card { border-radius:11px !important; }
+  .grid .card-info,.rail .card-info { padding:8px 8px 10px !important; }
+  .grid .card-name,.rail .card-name { font-size:11px !important; }
+  .grid .card-price,.rail .card-price { font-size:12px !important; }
+}
