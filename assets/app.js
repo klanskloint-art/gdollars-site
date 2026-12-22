@@ -1481,7 +1481,7 @@
         ${inAcc
           ? `<a class="chip" href="#catalog-acc" ${f.cat === "acc" ? 'aria-current="page"' : ""}>${t("all")}</a>
              ${ACC.filter(c => PRODUCTS.some(p => p.category === c)).map(c => `<a class="chip" href="#catalog-${c}" ${f.cat === c ? 'aria-current="page"' : ""}>${catName(c)}</a>`).join("")}`
-          : `<a class="chip" href="#catalog" ${f.cat === "all" ? 'aria-current="page"' : ""}>${t("all")}</a>
+          : `<a class="chip" href="${CATS.includes(f.cat) ? "#catalog-" + f.cat : "#catalog"}" ${f.cat === "all" ? 'aria-current="page"' : ""}>${t("all")}</a>
              ${CATS.filter(WEAR).map(c => `<a class="chip" href="#catalog-${c}" ${f.cat === c ? 'aria-current="page"' : ""}>${catName(c)}</a>`).join("")}
              <a class="chip chip-dept" href="#catalog-acc">${t("dept_acc")} ›</a>`}
       </nav>
