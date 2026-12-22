@@ -66,6 +66,29 @@ def scalar(value):
         return value.get("name") or value.get("@value") or ""
     return value if isinstance(value, (str, int, float)) else ""
 
+def category_for(obj, name):
+    raw = str(scalar(obj.get("category"))).lower()
+    text = (raw + " " + name.lower())
+    rules = [
+        ("shoes", r"shoe|sneaker|boot|sandal|кроссов|ботин|обув|кед"),
+        ("hoodies", r"hoodie|sweatshirt|худи|толстов"),
+        ("tshirts", r"t-shirt|tee|футбол"),
+        ("jackets", r"jacket|куртк|ветров"),
+        ("coats", r"coat|пальто"),
+        ("pants", r"pants|trouser|джинс|брюк"),
+        ("shorts", r"shorts|шорт"),
+        ("bags", r"bag|backpack|сумк|рюкзак"),
+        ("caps", r"cap|hat|кепк|панам"),
+        ("watches", r"watch|час"),
+        ("eyewear", r"glass|sunglass|очки"),
+        ("socks", r"sock|носк"),
+        ("belts", r"belt|ремень"),
+    ]
+    for category, pattern in rules:
+        if re.search(pattern, text):
+            return category
+    return "accessories"
+
 def parse_product(obj, page_url):
     offers = obj.get("offers") or {}
     if isinstance(offers, list):
@@ -88,13 +111,14 @@ def parse_product(obj, page_url):
     return {
         "id": "pont-" + ident[:70],
         "source": "pont",
+        "category": category_for(obj, name),
         "brand": brand or "Unknown",
         "name": name,
         "article": sku,
         "basePrice": price,
         "currency": "UZS",
         "images": list(dict.fromkeys(images))[:12],
-        "sizes": [],
+        "sizes": [str(x) for x in (obj.get("size") if isinstance(obj.get("size"), list) else [])],
         "description": str(scalar(obj.get("description")))[:1500],
         "sourceUrl": page_url
     }
