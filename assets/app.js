@@ -797,6 +797,15 @@
       : "";
 
     const newest = (fresh.length ? fresh : pool).filter(p => Array.isArray(p.images) && p.images.length).slice(0, 18);
+    const categoryOrder = ["tshirts", "shoes", "hoodies", "jackets", "pants", "shorts", "coats", "bags", "watches", "accessories"];
+    const categorySections = categoryOrder.map(cat => {
+      const items = pool.filter(p => p.category === cat && Array.isArray(p.images) && p.images.length).slice(0, 8);
+      if (!items.length) return "";
+      return `<section class="ab-category">
+        <div class="ab-category-head"><h2>${esc(catName(cat))}</h2><a href="#catalog-${cat}">${L("Смотреть все", "View all")} <span>→</span></a></div>
+        <div class="ab-category-grid">${items.map(card).join("")}</div>
+      </section>`;
+    }).join("");
     const html = `
       <section class="ab-new">
         <div class="ab-new-head">
@@ -804,7 +813,8 @@
           <p>${L("Из коллекций лучших брендов", "From the collections of the best brands")}</p>
         </div>
         <div class="ab-new-rail">${newest.map(card).join("")}</div>
-      </section>`;
+      </section>
+      ${categorySections}`;
 
     return {
       html,
