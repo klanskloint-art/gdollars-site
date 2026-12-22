@@ -5283,3 +5283,30 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 .grid .card-name,.rail .card-name{font-size:14px!important;line-height:1.25!important;height:2.5em!important}
 .grid .card-days,.rail .card-days{font-size:12px!important}
 @media(min-width:640px){.grid .card-price,.rail .card-price{font-size:18px!important}.grid .card-name,.rail .card-name{font-size:14px!important}}
+
+
+/* Final mobile header visibility: blush background, readable controls */
+.hdr, body .hdr, body.is-sale .hdr{
+  background:#F8DDE5!important;
+  color:#21191C!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.hdr .hdr-row{background:transparent!important}
+.hdr .logo{display:flex!important;align-items:center!important;gap:0!important}
+.hdr .logo-word{display:inline!important;visibility:visible!important;color:#F2B51C!important;font-weight:800!important}
+.hdr .logo-mark{display:none!important}
+.hdr .hdr-row>button,
+.hdr .hdr-row>.menu-btn,
+.hdr .hdr-row button,
+.hdr .cartbtn,
+.hdr .profbtn{color:#21191C!important;opacity:1!important;visibility:visible!important}
+.hdr .hdr-row button svg,
+.hdr .cartbtn svg,
+.hdr .profbtn svg{stroke:#21191C!important;opacity:1!important;visibility:visible!important}
+.hdr .cartbtn{display:grid!important;background:transparent!important}
+.hdr .cart-count{background:#F2B51C!important;color:#21191C!important;border-color:#F8DDE5!important}
+.hdr .search{background:#fff!important;border:1px solid #E7C4CF!important}
+.hdr .search input{color:#21191C!important;background:transparent!important}
+.hdr .search button{color:#21191C!important}
+.hdr .search button svg{stroke:#21191C!important}
