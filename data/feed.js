@@ -3,8 +3,8 @@ window.GD_FEED = [
   {
     "id": "pont-910017029",
     "source": "pont",
-    "category": "accessories",
-    "brand": "Unknown",
+    "category": "shoes",
+    "brand": "Salomon",
     "name": "Salomon XT-Whisper Void Aurora Green, размер 36, Черный",
     "article": "910017029",
     "basePrice": 2872120.0,
@@ -12,7 +12,7 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250714/ed4c1e62ee81472498bdbea6370f1b01.jpg"
     ],
-    "sizes": [],
+    "sizes": ["36"],
     "description": "Salomon XT-Whisper Void Aurora Green",
     "sourceUrl": "https://pont.uz/product/26060126"
   }
