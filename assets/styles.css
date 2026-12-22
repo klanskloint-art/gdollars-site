@@ -6189,3 +6189,33 @@ body.is-sale .hdr{
   right:auto!important;
   z-index:4!important;
 }
+
+
+/* FIX: the favourite control is a sibling of the product link, never part of the NEW badge */
+.card{position:relative!important}
+.card > button.fav{
+  position:absolute!important;
+  inset:10px 10px auto auto!important;
+  left:auto!important;
+  right:10px!important;
+  top:10px!important;
+  z-index:20!important;
+  display:grid!important;
+  place-items:center!important;
+  width:34px!important;
+  height:34px!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:50%!important;
+  background:rgba(255,255,255,.96)!important;
+  color:#111!important;
+  box-shadow:0 1px 5px rgba(0,0,0,.12)!important;
+}
+.card > a.card-link .card-art-wrap{position:relative!important}
+.card > a.card-link .card-art-wrap > .flag{
+  position:absolute!important;
+  inset:10px auto auto 10px!important;
+  right:auto!important;
+  left:10px!important;
+  z-index:4!important;
+}
