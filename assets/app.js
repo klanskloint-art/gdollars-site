@@ -3561,6 +3561,13 @@
     } else if (action === "prefilter") {
       if (el.dataset.sort) f.sort = el.dataset.sort;
       if (el.dataset.g) f.gender = el.dataset.g;
+      const target = el.getAttribute("href");
+      if (target && /^#catalog(?:-[a-z-]+)?$/.test(target)) {
+        e.preventDefault();
+        Object.assign(f, { brand: "all", color: "all", size: "all", price: "all", tier: "all", q: "" });
+        state.keepFilters = false;
+        navigate(target.slice(1));
+      }
     } else if (action === "fav") {
       const id = el.dataset.id;
       state.favs = isFav(id) ? state.favs.filter(x => x !== id) : state.favs.concat(id);
