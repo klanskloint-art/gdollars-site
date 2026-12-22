@@ -4654,3 +4654,47 @@ body,#app,.page,.wrap{background:#fff!important;color:#111!important}
  .ab-category-grid .card-art,.ab-new-rail .card-art{height:100%!important}
  .pdp-media{aspect-ratio:4/5!important}
 }
+
+/* AVENUE SHOP reference finish: black masthead, white product canvas */
+.hdr,.hdr-row,.site-header,.header-inner{
+ background:#050505!important;
+ color:#fff!important;
+ border-color:#050505!important;
+}
+.hdr a,.hdr button,.hdr .hdr-links a,.hdr .menubtn,.hdr .cartbtn,.hdr .profbtn{
+ color:#fff!important;
+}
+.logo-word{color:#075bff!important}
+.hdr .search,.hdr-row>.search{
+ background:#202020!important;
+ border:0!important;
+ color:#fff!important;
+}
+.hdr .search input,.hdr-row>.search input{color:#fff!important}
+.hdr .search input::placeholder,.hdr-row>.search input::placeholder{color:#c5c5c5!important}
+body,.page,.wrap,.ab-new,.ab-category{background:#fff!important;color:#111!important}
+.ab-new-rail .card,.ab-category-grid .card{background:#fff!important;color:#111!important}
+.ab-new-rail .card-art-wrap,.ab-category-grid .card-art-wrap{
+ background:#fff!important;
+ border-radius:12px!important;
+ overflow:hidden!important;
+}
+.ab-new-rail .card-art img,.ab-category-grid .card-art img{
+ object-fit:contain!important;
+ object-position:center 58%!important;
+ padding:0 5px 18px!important;
+ box-sizing:border-box!important;
+}
+.ab-new-rail .card-brand,.ab-category-grid .card-brand,
+.ab-new-rail .card-name,.ab-category-grid .card-name,
+.ab-new-rail .card-price,.ab-category-grid .card-price{
+ color:#111!important;
+}
+.ab-new-rail .card-days,.ab-category-grid .card-days{color:#777!important}
+@media(max-width:760px){
+ .hdr,.hdr-row{background:#050505!important}
+ .ab-new-rail .card-art-wrap,.ab-category-grid .card-art-wrap{background:#fff!important}
+ .ab-new-rail .card-art img,.ab-category-grid .card-art img{
+  object-fit:contain!important;object-position:center 58%!important;padding-bottom:20px!important;
+ }
+}
