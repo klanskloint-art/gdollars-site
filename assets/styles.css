@@ -3390,3 +3390,33 @@ body { background:#fff; color:#10110f; }
  .pont-hero { background:linear-gradient(150deg,#f3ffdc,#fff 70%); }
  .cartbtn { box-shadow:0 4px 14px rgba(186,255,0,.25); }
 }
+
+/* Mobile interaction and premium spacious product layout */
+html { -webkit-tap-highlight-color: transparent; }
+button,a,[role="button"],input,select { touch-action: manipulation; }
+button:not(:disabled),a { cursor:pointer; }
+button:disabled { opacity:.48; cursor:not-allowed; }
+#app,main,.page,.wrap { min-width:0; }
+.br-grid2 { gap:22px !important; }
+.br-card,.brand-card { min-height:220px; }
+.card { border:1px solid #e8eae4; border-radius:22px; overflow:hidden; background:#fff; box-shadow:0 3px 16px rgba(20,25,15,.035); }
+.card-art-wrap { aspect-ratio: 1 / 1.08; background:linear-gradient(145deg,#f7f9f4,#edf2e7); overflow:hidden; }
+.card-art-wrap img { width:100%; height:100%; object-fit:contain; padding:12px; transition:transform .28s ease; }
+.card:hover .card-art-wrap img { transform:scale(1.035); }
+.card-brand { font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:#777; padding:15px 16px 0; }
+.card-name { display:block; font-size:15px; line-height:1.35; font-weight:600; padding:5px 16px 0; min-height:45px; }
+.card-price { display:block; font-size:17px; font-weight:800; padding:9px 16px 0; }
+.card-days { display:block; padding:9px 16px 16px; color:#74786e; font-size:12px; }
+.fav { z-index:2; }
+@media(max-width:760px) {
+ .br-grid2 { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:14px !important; }
+ .br-card,.brand-card { min-height:178px; }
+ .card { border-radius:18px; }
+ .card-name { font-size:14px; padding-inline:12px; }
+ .card-brand,.card-price,.card-days { padding-inline:12px; }
+ .card-art-wrap { aspect-ratio: .92 / 1; }
+ .card-art-wrap img { padding:8px; }
+ .grid,.product-grid,.cards-grid { column-gap:14px !important; row-gap:22px !important; }
+ .br-search2 input { min-width:0; }
+ .br-letters2 { overflow-x:auto; overscroll-behavior-x:contain; }
+}
