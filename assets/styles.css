@@ -5834,3 +5834,18 @@ body.is-sale .hdr{
   }
   .hdr .profbtn svg{width:30px!important;height:30px!important;stroke-width:1.7!important}
 }
+
+
+/* Header cleanup: visible white menu icon; profile stays only in bottom navigation */
+.hdr .menubtn{
+  color:#fff!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+.hdr .menubtn svg{
+  stroke:#fff!important;
+  color:#fff!important;
+}
+.hdr .hdr-tools>.profbtn{
+  display:none!important;
+}
