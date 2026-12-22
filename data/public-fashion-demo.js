@@ -61,5 +61,20 @@
     source: "SceneSKU demo",
     products: products,
     demoOnly: true
-  };
+  };  window.GD_PRODUCTS = (window.GD_PRODUCTS || []).concat(
+    products.map(p => ({
+      id: p.id,
+      brand: p.brand,
+      name: p.name,
+      category: "dresses",
+      gender: "women",
+      basePrice: p.price,
+      currency: p.currency,
+      sizes: ["S", "M", "L"],
+      images: [p.image],
+      description: p.description,
+      tags: ["demo"],
+      demo: true
+    }))
+  );
 })();
