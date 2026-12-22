@@ -243,11 +243,15 @@ def main():
         except Exception as exc:
             print("Skipped", url, exc)
         time.sleep(DELAY)
-    merged = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
+    previous_by_id = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
+    full_sync = os.getenv("PONT_FULL_SYNC", "0").lower() in {"1", "true", "yes"}
+    merged = {} if full_sync else dict(previous_by_id)
     for item in rows:
-        prior = merged.get(item["id"], {})
+        prior = previous_by_id.get(item["id"], {})
         if not item.get("sizes") and prior.get("sizes"):
             item["sizes"] = prior["sizes"]
+        if item.get("brand") in {"", "Unknown"} and prior.get("brand") not in {"", "Unknown", None}:
+            item["brand"] = prior["brand"]
         merged[item["id"]] = {**prior, **item}
     final_rows = list(merged.values())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
