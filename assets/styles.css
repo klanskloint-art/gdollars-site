@@ -5680,3 +5680,29 @@ body.is-sale .hdr{
 .hdr .search input::placeholder{color:#777!important}
 .hdr .search button{color:#111!important}
 .hdr .search button svg{stroke:#111!important}
+
+
+/* Desktop product detail: keep the main image within a balanced gallery width */
+@media (min-width: 800px){
+  .pdp-editorial-gallery{
+    width:min(100%,760px)!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  .pdp-editorial-gallery .pdp-media{
+    width:100%!important;
+    height:460px!important;
+    min-height:0!important;
+    margin:0 auto!important;
+  }
+  .pdp-editorial-gallery .pdp-media img{
+    width:76%!important;
+    max-width:76%!important;
+    height:100%!important;
+    object-fit:contain!important;
+    margin:0 auto!important;
+  }
+  .pdp-editorial-thumbs{
+    justify-content:center!important;
+  }
+}
