@@ -6082,3 +6082,21 @@ body.is-sale .hdr{
   }
   .hdr .hdr-row>.search button svg{stroke:#171717!important}
 }
+
+
+/* Desktop search and green surround: shorter, centered between the header sections */
+@media (min-width:1000px){
+  .hdr .hdr-row>.search{
+    width:min(430px,calc(100% - 32px))!important;
+    max-width:430px!important;
+    margin:0 auto!important;
+    height:46px!important;
+    padding:4px 6px!important;
+    background:#35B84A!important;
+    border-radius:999px!important;
+  }
+  .hdr .hdr-row>.search input,
+  .hdr .hdr-row>.search input[type="search"]{
+    height:38px!important;
+  }
+}
