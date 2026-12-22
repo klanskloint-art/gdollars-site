@@ -526,6 +526,12 @@
     $$(".sov-tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.g === sovGender)));
     const v = inp.value.trim().toLowerCase();
     $("#sovClear").hidden = !v;
+    const searchMatch = p => {
+      const raw = (p.brand + " " + p.name + " " + (p.category || "")).toLowerCase();
+      const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "очки": "glasses eyewear" };
+      const tokens = v.split(/\\s+/).filter(Boolean);
+      return tokens.every(token => raw.includes(token) || (aliases[token] && aliases[token].split(" ").some(a => raw.includes(a))));
+    };
     const CLOCK = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>`;
     const ARROW = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>`;
     const head = (title, extra) => `<div class="sov-h"><h2>${title}</h2>${extra || ""}</div>`;
@@ -543,7 +549,7 @@
     }
     const fits = () => true;
     const brands = BRANDS.filter(b => b.name.toLowerCase().includes(v)).slice(0, 2);
-    const prods = PRODUCTS.filter(p => fits(p) && (p.brand + " " + p.name).toLowerCase().includes(v)).slice(0, 4);
+    const prods = PRODUCTS.filter(p => fits(p) && searchMatch(p)).slice(0, 8);
     body.innerHTML =
       (brands.length ? head(t("nav_brands")) + `<div class="sov-list">${brands.map(b => `<button type="button" class="sov-item" data-action="brand" data-brand="${esc(b.name)}" data-g="all">${mark(b.name)}<span class="sov-txt"><b>${esc(b.name)}</b><small>${plural(b.count, "items")}</small></span><span class="sov-go">${ARROW}</span></button>`).join("")}</div>` : "") +
       (prods.length ? head(t("sov_items")) + `<div class="sov-list">${prods.map(p => `<a class="sov-item" href="#p-${esc(p.id)}">${media(p, "sov-thumb")}<span class="sov-txt"><b>${esc(p.brand)} ${esc(p.name)}</b><small>${money(p.price)}</small></span><span class="sov-go">${ARROW}</span></a>`).join("")}</div>` : "") +
@@ -1533,6 +1539,11 @@
   function filtered() {
     const f = state.filters;
     const q = f.q.toLowerCase();
+    const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "очки": "glasses eyewear" };
+    const matchesQuery = p => {
+      const raw = (p.brand + " " + p.name + " " + (p.category || "")).toLowerCase();
+      return q.split(/\\s+/).filter(Boolean).every(token => raw.includes(token) || (aliases[token] && aliases[token].split(" ").some(a => raw.includes(a))));
+    };
     const list = PRODUCTS.filter(p =>
       (q || (f.cat === "all" ? WEAR(p.category) : f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
       (!q || f.cat === "all" || (f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
@@ -1542,7 +1553,7 @@
       (f.size === "all" || p.sizes.includes(f.size)) &&
       (f.price === "all" || (p.price >= PRICE_BANDS[f.price][0] && p.price < PRICE_BANDS[f.price][1])) &&
       (f.tier === "all" || (f.tier === "premium") === PREMIUM.has(p.brand)) &&
-      (!q || (p.brand + " " + p.name).toLowerCase().includes(q)));
+      (!q || matchesQuery(p)));
     const lacks = (p, tag) => (p.tags.includes(tag) ? 0 : 1);
     const sorters = {
       popular: (a, b) => lacks(a, "hit") - lacks(b, "hit") || a.order - b.order,
