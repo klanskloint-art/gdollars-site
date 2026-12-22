@@ -5332,3 +5332,11 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 .rail .card .card-price{font-size:15.5px!important;line-height:1.2!important;margin:3px 0!important}
 .grid .card .card-days,
 .rail .card .card-days{font-size:11.5px!important;line-height:1.2!important;margin-top:2px!important}
+
+
+/* Product gallery: swipe between photos with three compact pagination dots */
+.pdp-editorial-thumbs{display:none!important}
+.pdp-gallery-dots{display:flex;justify-content:center;align-items:center;gap:9px;padding:13px 0 4px}
+.pdp-gallery-dots .pdp-dot{width:7px;height:7px;min-width:7px;padding:0;border:0;border-radius:50%;background:#D8D8D8;cursor:pointer}
+.pdp-gallery-dots .pdp-dot[aria-pressed=true]{background:#B89452;transform:scale(1.25)}
+.pdp-editorial-gallery .pdp-media{touch-action:pan-y;user-select:none}
