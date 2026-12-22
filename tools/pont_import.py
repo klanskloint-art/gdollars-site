@@ -23,7 +23,9 @@ from xml.etree import ElementTree as ET
 BASE = "https://pont.uz"
 OUT = "data/feed.js"
 UA = "GDollars-PublicCatalogImporter/1.0"
-DELAY = float(os.getenv("PONT_DELAY", "2.0"))
+DELAY = float(os.getenv("PONT_DELAY", "0.35"))
+BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "250")))
+BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
 
 def fetch(url):
@@ -159,7 +161,9 @@ def main():
         parsed = urlparse(url)
         if parsed.netloc == host and "/product/" in parsed.path and rp.can_fetch(UA, url):
             product_urls.append(url)
-    print("Permitted product URLs found:", len(product_urls))
+    total_urls = len(product_urls)
+    product_urls = product_urls[BATCH_OFFSET:BATCH_OFFSET + BATCH_SIZE]
+    print(f"Permitted product URLs found: {total_urls}; processing batch {BATCH_OFFSET + 1}-{BATCH_OFFSET + len(product_urls)}")
     rows, seen_ids = [], set()
     for index, url in enumerate(product_urls, 1):
         try:
@@ -188,7 +192,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write("// Generated from permitted public PONT product pages. Review before publishing.\n")
         handle.write("window.GD_FEED = " + json.dumps(rows, ensure_ascii=False, indent=2) + ";\n")
-    print("Exported", len(rows), "products to", OUT)
+    print(f"Exported {len(rows)} products to {OUT}; scanned {len(product_urls)} pages from offset {BATCH_OFFSET} of {total_urls}.")
 
 if __name__ == "__main__":
     main()
