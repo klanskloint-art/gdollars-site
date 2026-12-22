@@ -1669,47 +1669,42 @@
     if (!p) return viewNotFound();
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
-    const thumbs = p.images.length > 1
-      ? `<div class="thumbs">${p.images.map((src, i) => `<button type="button" class="thumb" data-action="thumb" data-src="${esc(imgUrl(src, 900))}" aria-pressed="${i === 0}" aria-label="${t("photo", { n: i + 1 })}"><img src="${esc(imgUrl(src, 140))}" alt="" loading="lazy" decoding="async" data-orig="${esc(src)}" data-pid="${esc(p.id)}" referrerpolicy="no-referrer"></button>`).join("")}</div>`
+    const gallery = p.images.length > 1
+      ? `<div class="pdp-editorial-thumbs">${p.images.map((src, i) => `<button type="button" class="thumb" data-action="thumb" data-src="${esc(imgUrl(src, 900))}" aria-pressed="${i === 0}" aria-label="${t("photo", { n: i + 1 })}"><img src="${esc(imgUrl(src, 220))}" alt="" loading="lazy" decoding="async" data-orig="${esc(src)}" data-pid="${esc(p.id)}" referrerpolicy="no-referrer"></button>`).join("")}</div>`
       : "";
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
-    const html = `<section class="wrap page pdp-page">
+    const priceText = p.price ? money(priceAt(p, sel)) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
+    const html = `<section class="wrap page pdp-page pdp-editorial">
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
-      <div class="pdp pdp-clean">
-        <div class="pdp-gallery">${media(p, "pdp-media", true)}${thumbs}</div>
-        <div class="pdp-info pdp-clean-info">
-          <h1 class="pdp-title"><mark>${esc(p.brand)} ${esc(p.name)}</mark></h1>
-          <div class="psz" role="group" aria-label="${t("size")}">
-            <div class="psz-bar">
-              <span class="psz-eu">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span>
-              <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
-                ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true" title="${state.lang === "ru" ? "Нет в наличии" : "Sold out"}"><s>${esc(sizeLabel(z))}</s></button>`
-                : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
-              ${p.sizes.length > 4 ? `<button type="button" class="psz-more" id="pszMore" aria-label="${state.lang === "ru" ? "Все размеры" : "All sizes"}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>` : ""}
-            </div>
+      <div class="pdp-editorial-gallery">
+        ${media(p, "pdp-media", true)}
+        ${gallery}
+      </div>
+      <div class="pdp-editorial-body">
+        <div class="pdp-editorial-heading">
+          <div class="pdp-editorial-brand">${esc(p.brand)}</div>
+          <h1 class="pdp-title">${esc(p.name)}</h1>
+        </div>
+        <div class="pdp-editorial-price" id="pdpPrice">${priceText}</div>
+        <div class="pdp-editorial-size">
+          <div class="pdp-editorial-label">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")} <span>${sel ? esc(sizeLabel(sel)) : ""}</span></div>
+          <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
+            ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
+            : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
+        </div>
+        <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
+        <div class="pdp-editorial-buy">
+          <label for="pdpQty">${state.lang === "ru" ? "Количество" : "Quantity"}</label>
+          <div class="pdp-qty">
+            <button type="button" data-action="qty-down" aria-label="−">−</button>
+            <input id="pdpQty" type="number" min="1" max="99" value="1" inputmode="numeric">
+            <button type="button" data-action="qty-up" aria-label="+">+</button>
           </div>
-          <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
-          <div class="pdp-clean-order">
-            <span class="pbox-price" id="pdpPrice">${p.price ? money(priceAt(p, sel)) : (state.lang === "ru" ? "Цена уточняется" : "Price on request")}</span>
-            <label class="pdp-qty-label" for="pdpQty">${state.lang === "ru" ? "Количество" : "Quantity"}</label>
-            <div class="pdp-qty">
-              <button type="button" data-action="qty-down" aria-label="${state.lang === "ru" ? "Уменьшить количество" : "Decrease quantity"}">−</button>
-              <input id="pdpQty" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="${state.lang === "ru" ? "Количество" : "Quantity"}">
-              <button type="button" data-action="qty-up" aria-label="${state.lang === "ru" ? "Увеличить количество" : "Increase quantity"}">+</button>
-            </div>
-            <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button>
-          </div>
-          <div class="acc acc-caps pdp-clean-accordions">
-            <details open>
-              <summary>${t("pd_desc")}</summary>
-              <p>${esc(describe(p))}</p>
-            </details>
-            <details>
-              <summary>${t("pd_care_caps")}</summary>
-              <p>${t("composition_note")}</p>
-              <p>${t("care_" + careKey)}</p>
-            </details>
-          </div>
+          <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button>
+        </div>
+        <div class="pdp-editorial-description">
+          <details open><summary>${t("pd_desc")}</summary><p>${esc(describe(p))}</p></details>
+          <details><summary>${t("pd_care_caps")}</summary><p>${t("composition_note")}</p><p>${t("care_" + careKey)}</p></details>
         </div>
       </div>
     </section>`;
