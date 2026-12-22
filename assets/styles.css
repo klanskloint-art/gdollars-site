@@ -4297,3 +4297,31 @@ input,select,textarea{border-radius:0!important}
  .btile-name{font-size:14px!important;margin-top:10px!important}
  .hsec{margin:34px 0!important}
 }
+
+/* BREND AVENUE — Farfetch-inspired clean mobile storefront */
+@media(max-width:760px){
+ .hdr{border:0!important}
+ .hdr-row{display:grid!important;grid-template-columns:1fr auto!important;grid-template-rows:auto auto!important;gap:12px!important;padding:22px 20px 18px!important;min-height:0!important}
+ .menubtn,.profbtn,.hdr-links,.nav{display:none!important}
+ .logo{grid-column:1!important;grid-row:1!important;justify-self:start!important}
+ .logo-word{font-family:Inter,Arial,sans-serif!important;font-size:clamp(28px,8vw,39px)!important;letter-spacing:-1.8px!important;font-weight:800!important}
+ .hdr-tools{display:contents!important}
+ .cartbtn{grid-column:2!important;grid-row:1!important;width:42px!important;height:42px!important}
+ .hdr-row>.search{grid-column:1/-1!important;grid-row:2!important;order:initial!important;width:100%!important;margin:12px 0 0!important;height:52px!important;min-height:52px!important;background:#f5f5f5!important;border:0!important;border-radius:0!important}
+ .brand-search-title{display:none!important}
+ .ab-new{padding:28px 0 110px!important}
+ .ab-new-head{padding:0 20px 24px!important}
+ .ab-new-head h1{font-size:30px!important;font-weight:400!important;letter-spacing:-1px!important;margin:0 0 8px!important}
+ .ab-new-head p{font-size:16px!important;color:#555!important;margin:0!important}
+ .ab-new-rail{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:34px 14px!important;padding:0 16px!important}
+ .ab-new-rail .card{min-width:0!important;width:100%!important}
+ .ab-new-rail .card-art-wrap{aspect-ratio:3/4!important;background:#f5f5f5!important}
+ .ab-new-rail .card-art{object-fit:contain!important}
+ .ab-new-rail .card-info{padding-top:12px!important}
+ .ab-new-rail .card-brand{font-size:14px!important;text-transform:none!important;letter-spacing:0!important;color:#777!important}
+ .ab-new-rail .card-name{font-size:15px!important;line-height:1.35!important;font-weight:500!important}
+ .ab-new-rail .card-price{font-size:17px!important}
+ .ab-new-rail .card-days{font-size:13px!important}
+ .ab-new-rail .fav{top:12px!important;right:12px!important}
+ .tabbar{display:grid!important;grid-template-columns:repeat(4,1fr)!important;position:fixed!important;bottom:0!important;left:0!important;right:0!important;z-index:90!important;background:#fff!important;border-top:1px solid #eee!important;padding:8px 4px max(8px,env(safe-area-inset-bottom))!important}
+}
