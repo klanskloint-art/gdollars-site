@@ -5392,3 +5392,36 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 .pdp-gallery-prev{left:10px!important}
 .pdp-gallery-next{right:10px!important}
 .pdp-gallery-arrow:active{transform:scale(.94)}
+
+
+/* Clean mobile search: remove the inner input/button strokes, preserve blush header */
+@media(max-width:700px){
+  .hdr .search{
+    background:#fff!important;
+    border:0!important;
+    outline:0!important;
+    box-shadow:0 1px 5px rgba(70,35,45,.08)!important;
+    border-radius:28px!important;
+    overflow:hidden!important;
+  }
+  .hdr .search input,
+  .hdr .search input[type="search"]{
+    border:0!important;
+    outline:0!important;
+    box-shadow:none!important;
+    background:transparent!important;
+    -webkit-appearance:none!important;
+    appearance:none!important;
+  }
+  .hdr .search button{
+    border:0!important;
+    outline:0!important;
+    box-shadow:none!important;
+    background:transparent!important;
+  }
+  .hdr .logo-word{
+    font-size:22px!important;
+    letter-spacing:-.45px!important;
+    white-space:nowrap!important;
+  }
+}
