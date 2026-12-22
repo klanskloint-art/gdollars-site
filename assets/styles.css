@@ -5310,3 +5310,25 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 .hdr .search input{color:#21191C!important;background:transparent!important}
 .hdr .search button{color:#21191C!important}
 .hdr .search button svg{stroke:#21191C!important}
+
+
+/* Slightly more compact text area below product photos; image dimensions unchanged */
+.grid .card .card-info,
+.rail .card .card-info,
+.grid .card .card-meta,
+.rail .card .card-meta{padding-top:5px!important;gap:3px!important}
+.grid .card .card-name,
+.rail .card .card-name{
+  font-size:13.5px!important;
+  line-height:1.2!important;
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  overflow:hidden!important;
+  min-height:0!important;
+  height:2.4em!important;
+}
+.grid .card .card-price,
+.rail .card .card-price{font-size:15.5px!important;line-height:1.2!important;margin:3px 0!important}
+.grid .card .card-days,
+.rail .card .card-days{font-size:11.5px!important;line-height:1.2!important;margin-top:2px!important}
