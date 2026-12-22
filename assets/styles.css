@@ -5367,3 +5367,7 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
   display:block!important;
 }
 .pdp-editorial-heading{width:100%!important;max-width:none!important}
+
+
+/* Remove the redundant category tile widgets from the catalog page */
+.srch-depts{display:none!important}
