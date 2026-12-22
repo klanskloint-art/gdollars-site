@@ -384,6 +384,7 @@
             <a href="#catalog-acc">${t("dept_acc")}</a>
             <a href="#catalog" data-action="collection" data-sort="new">${t("fresh")}</a>
           </nav>
+          <div class="brand-search-title" aria-label="Brend Avenue">Brend Avenue</div>
           <form class="search" id="searchForm" role="search">
             <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="${t("search_ph")}" aria-label="${t("search_ph")}" value="${esc(state.filters.q)}">
             <button type="submit" aria-label="${t("search")}">${ICON.search}</button>
@@ -796,17 +797,6 @@
       : "";
 
     const html = `
-      <section class="pont-hero">
-        <div class="pont-hero-inner">
-          <p class="pont-kicker">${L("Оригинальные бренды и стильные находки", "Original brands and style finds")}</p>
-          <h1>${L("Любимые бренды<br>со всего мира", "Your favourite brands<br>from around the world")}</h1>
-          <p class="pont-sub">${L("Обувь, одежда и аксессуары с доставкой в Узбекистан", "Shoes, clothing and accessories delivered to Uzbekistan")}</p>
-          <a class="pont-hero-cta" href="#catalog">${L("Перейти в каталог", "Explore catalogue")} <span>→</span></a>
-          <div class="pont-hero-cats">
-            ${[["shoes", "Обувь"], ["hoodies", "Одежда"], ["bags", "Сумки"]].map(([c,n]) => { const p=pool.find(x=>x.category===c && x.images && x.images.length); return p ? `<a class="pont-hero-cat" href="#catalog-${c}">${media(p,"pont-hero-img",true)}<b>${L(n, c==="shoes"?"Shoes":c==="hoodies"?"Clothing":"Bags")}</b></a>` : ""; }).join("")}
-          </div>
-        </div>
-      </section>
       <div class="wrap">
         <div class="gswitch">
           <div class="seg seg-lg" role="group" aria-label="${t("home_for")}">
