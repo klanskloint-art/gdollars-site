@@ -1190,7 +1190,7 @@
     const isSport = p => /pegasus|vomero|alphafly|ultraboost|adizero|kayano|nimbus|novablast|clifton|bondi|mach|speedgoat|cloud|speedcross|xt-|xa pro|gt-2160|charged|response|run/.test(nm(p));
     let all, h1, tiles;
     if (cat === "shoes") {
-      all = PRODUCTS.filter(p => p.category === "shoes" && gOk(p)); h1 = L("Обувь", "Shoes");
+      all = PRODUCTS.filter(p => DEPT(p) === "shoes" && gOk(p)); h1 = L("Обувь", "Shoes");
       tiles = [["snk", L("Кроссовки и кеды", "Sneakers"), p => !isBoot(p) && !isSlide(p) && !isSport(p)], ["sport", L("Обувь для спорта", "Sports shoes"), isSport], ["boots", L("Ботинки", "Boots"), isBoot], ["slides", L("Тапки и сандалии", "Slides & sandals"), isSlide]];
     } else if (cat === "acc") {
       all = PRODUCTS.filter(p => ACC.includes(p.category) && gOk(p)); h1 = L("Аксессуары", "Accessories");
@@ -1279,7 +1279,6 @@
       html: `<section class="sale-land">
         <div class="wrap">
           <div class="sl-head">
-            <span class="sl-eyebrow">G&amp;DLLARS</span>
             <h1>${L("Большая", "The big")}<br><mark>${L("распродажа", "sale")}</mark></h1>
           </div>
           <div class="sl-grid">${tiles.map(x => `<a class="sl-tile ${x.cls || ""}" href="${x.href}">
@@ -1631,7 +1630,7 @@
     if (grid._io) { grid._io.disconnect(); grid._io = null; }
     const old = grid.parentNode.querySelector(".more-wrap");
     if (old) old.remove();
-    const STEP = 40;
+    const STEP = 24; // smaller first batch makes the catalogue interactive sooner
     let shown = Math.min(STEP, list.length);
     if (list.length > shown) {
       const wrap = document.createElement("div");
