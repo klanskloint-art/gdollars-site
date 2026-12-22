@@ -4502,3 +4502,30 @@ input,select,textarea{border-radius:0!important}
 .ab-category-grid .card-name{font-size:11px!important;line-height:1.25!important}
 .ab-category-grid .card-brand{font-size:10px!important}
 .ab-category-grid .card-price{font-size:13px!important}
+
+/* AVENUE SHOP brand palette: blue logo, black text, white surfaces */
+:root{--ink:#111!important;--muted:#666!important;--line:#e5e5e5!important}
+body,#app,.page,.wrap{background:#fff!important;color:#111!important}
+.logo-word{color:#075bff!important}
+.hdr-links a,.hdr a,.nav a{color:#111!important}
+.hdr-links a:hover,.hdr a:hover,.nav a:hover{color:#075bff!important}
+.sale-badge,.flag,.card-label,.orig-chip,.pdp-tags .ptag{background:#f0f0f0!important;color:#111!important;border-color:#ddd!important}
+.flag,.card-label{background:#f0f0f0!important;color:#111!important}
+.card-days .gem,.gem{stroke:#075bff!important;color:#075bff!important}
+.pdp-title mark{background:transparent!important;color:#075bff!important}
+.pdp-badges .orig-chip svg{stroke:#075bff!important}
+.pdp-tags .ptag{background:#f2f2f2!important;color:#111!important}
+.pdp-specs,.acc,.pdp-info{color:#111!important}
+.pbox{background:#f1f1f1!important;color:#111!important}
+.pbox-price,.pbox-days{color:#111!important}
+.pbuy{background:#080808!important;color:#fff!important;border:1px solid #080808!important;border-radius:3px!important}
+.pbuy:active{background:#075bff!important;border-color:#075bff!important}
+.psz-b{background:#fff!important;color:#111!important;border:1px solid #ccc!important;border-radius:4px!important}
+.psz-b[aria-pressed=true]{background:#075bff!important;border-color:#075bff!important;color:#fff!important}
+.ab-category{border-bottom:1px solid #e7e7e7!important;padding-bottom:34px!important;margin-bottom:54px!important}
+.ab-category-head h2{color:#111!important}
+.ab-category-head a{color:#075bff!important;border-color:#075bff!important}
+.ab-category-grid .card{background:#fff!important}
+.ab-category-grid .card-art-wrap{background:#f5f5f5!important}
+.ab-category-grid .card-brand,.ab-category-grid .card-name{color:#222!important}
+.ab-category-grid .card-price{color:#111!important}
