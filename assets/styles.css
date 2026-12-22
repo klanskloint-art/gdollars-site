@@ -4325,3 +4325,27 @@ input,select,textarea{border-radius:0!important}
  .ab-new-rail .fav{top:12px!important;right:12px!important}
  .tabbar{display:grid!important;grid-template-columns:repeat(4,1fr)!important;position:fixed!important;bottom:0!important;left:0!important;right:0!important;z-index:90!important;background:#fff!important;border-top:1px solid #eee!important;padding:8px 4px max(8px,env(safe-area-inset-bottom))!important}
 }
+
+/* Final alignment to the supplied Farfetch mobile reference */
+@media(max-width:760px){
+ .hdr-row{display:grid!important;grid-template-columns:minmax(0,1fr) 48px!important;grid-template-rows:auto auto!important;align-items:center!important;padding:20px 20px 16px!important;gap:16px!important}
+ .hdr-row>.menubtn,.hdr-row>.profbtn,.hdr-row>.hdr-tools .profbtn{display:none!important}
+ .hdr-row>.logo{grid-column:1!important;grid-row:1!important;justify-self:start!important}
+ .hdr-row>.hdr-tools{display:contents!important}
+ .hdr-row>.cartbtn,.hdr-row>.hdr-tools>.cartbtn{grid-column:2!important;grid-row:1!important;justify-self:end!important;width:42px!important;height:42px!important}
+ .hdr-row>.search{grid-column:1/-1!important;grid-row:2!important;margin:8px 0 0!important}
+ .ab-new{padding:34px 0 112px!important}
+ .ab-new-head{padding:0 20px 22px!important}
+ .ab-new-head h1{font-size:28px!important;font-weight:400!important;letter-spacing:-.7px!important}
+ .ab-new-head p{font-size:15px!important;line-height:1.4!important}
+ .ab-new-rail{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:58vw!important;grid-template-columns:none!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory!important;scrollbar-width:none!important;gap:24px!important;padding:0 20px 12px!important}
+ .ab-new-rail::-webkit-scrollbar{display:none!important}
+ .ab-new-rail .card{scroll-snap-align:start!important;min-width:0!important}
+ .ab-new-rail .card-art-wrap{aspect-ratio:3/4!important;background:#f5f5f5!important}
+ .ab-new-rail .card-art-wrap img{width:100%!important;height:100%!important;object-fit:contain!important}
+ .ab-new-rail .card-brand{font-size:14px!important;color:#777!important;text-transform:none!important;letter-spacing:0!important}
+ .ab-new-rail .card-name{font-size:15px!important;line-height:1.35!important;font-weight:500!important}
+ .ab-new-rail .card-price{font-size:17px!important}
+ .ab-new-rail .card-days{font-size:13px!important}
+ .tabbar{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;position:fixed!important;left:0!important;right:0!important;bottom:0!important;z-index:100!important;background:#fff!important;border-top:1px solid #eee!important;min-height:72px!important;padding:8px 4px max(8px,env(safe-area-inset-bottom))!important}
+}
