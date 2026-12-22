@@ -4982,3 +4982,119 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
  .ab-new-rail .card-price,.ab-category .card-price{margin:5px 9px 0!important;font-size:13px!important}
  .ab-new-rail .card-days,.ab-category .card-days{margin:4px 9px 0!important;font-size:10px!important}
 }
+
+
+/* FINAL storefront reset: clean product cards, no stretched grid rows */
+.ab-new-rail,.ab-category{background:#fff!important}
+.ab-category-grid{
+  align-content:start!important;
+  align-items:start!important;
+  grid-auto-rows:max-content!important;
+}
+.ab-new-rail .card,.ab-category .card{
+  display:block!important;
+  align-self:start!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:hidden!important;
+  background:#fff!important;
+  border:1px solid #e9e9e9!important;
+  border-radius:12px!important;
+  box-shadow:none!important;
+}
+.ab-new-rail .card-link,.ab-category .card-link{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:flex-start!important;
+  height:auto!important;
+  min-height:0!important;
+  padding:0 0 12px!important;
+  gap:0!important;
+}
+.ab-new-rail .card-art-wrap,.ab-category .card-art-wrap{
+  display:block!important;
+  position:relative!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  min-height:0!important;
+  flex:none!important;
+  overflow:hidden!important;
+  background:#fff!important;
+}
+.ab-new-rail .card-art-wrap>.card-art,.ab-category .card-art-wrap>.card-art{
+  position:relative!important;
+  inset:auto!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:1/1!important;
+  max-width:none!important;
+  display:grid!important;
+  place-items:center!important;
+  overflow:hidden!important;
+  background:#fff!important;
+}
+.ab-new-rail .card-art-wrap>.card-art img,.ab-category .card-art-wrap>.card-art img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  padding:4px!important;
+  background:#fff!important;
+}
+.ab-new-rail .card-label,.ab-category .card-label{display:none!important}
+.ab-new-rail .card-brand,.ab-category .card-brand{
+  display:block!important;
+  order:1!important;
+  margin:9px 11px 2px!important;
+  font-size:10px!important;
+  line-height:1.2!important;
+  letter-spacing:.04em!important;
+  color:#777!important;
+}
+.ab-new-rail .card-name,.ab-category .card-name{
+  display:-webkit-box!important;
+  order:2!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  overflow:hidden!important;
+  min-height:0!important;
+  max-height:2.5em!important;
+  margin:0 11px!important;
+  font-size:12px!important;
+  line-height:1.25!important;
+  font-weight:600!important;
+  color:#111!important;
+}
+.ab-new-rail .card-name .cn-brand,.ab-category .card-name .cn-brand{display:none!important}
+.ab-new-rail .card-price,.ab-category .card-price{
+  display:block!important;
+  order:3!important;
+  margin:7px 11px 0!important;
+  font-size:13px!important;
+  line-height:1.25!important;
+  font-weight:700!important;
+  color:#111!important;
+}
+.ab-new-rail .card-days,.ab-category .card-days{
+  display:flex!important;
+  order:4!important;
+  align-items:center!important;
+  margin:5px 11px 0!important;
+  font-size:10px!important;
+  line-height:1.2!important;
+  color:#777!important;
+}
+.ab-new-rail .card-split,.ab-category .card-split{order:3!important;margin:5px 11px 0!important}
+@media(max-width:760px){
+  .ab-new-rail,.ab-category{padding-left:16px!important;padding-right:16px!important}
+  .ab-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 12px!important}
+  .ab-new-rail .card,.ab-category .card{width:100%!important}
+  .ab-new-rail .card-brand,.ab-category .card-brand{margin:8px 9px 2px!important}
+  .ab-new-rail .card-name,.ab-category .card-name{margin:0 9px!important;font-size:12px!important}
+  .ab-new-rail .card-price,.ab-category .card-price{margin:6px 9px 0!important;font-size:13px!important}
+  .ab-new-rail .card-days,.ab-category .card-days{margin:4px 9px 0!important}
+}
