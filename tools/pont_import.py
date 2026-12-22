@@ -91,6 +91,52 @@ def category_for(obj, name):
             return category
     return "accessories"
 
+def extract_sizes(obj):
+    """Collect explicitly labelled sizes from public structured product data."""
+    found = []
+    def add(value):
+        if isinstance(value, (str, int, float)):
+            value = str(value).strip()
+            if value and len(value) <= 24 and value.lower() not in {"one size", "onesize", "универсальный"}:
+                found.append(value)
+        elif isinstance(value, list):
+            for part in value:
+                add(part)
+        elif isinstance(value, dict):
+            for key in ("name", "value", "@value"):
+                if key in value:
+                    add(value[key])
+    def walk(node):
+        if isinstance(node, list):
+            for child in node:
+                walk(child)
+        elif isinstance(node, dict):
+            for key, value in node.items():
+                low = str(key).lower()
+                if low in {"size", "sizevalue", "sizes"}:
+                    add(value)
+                elif low in {"size_specification", "sizespecification"}:
+                    if isinstance(value, dict):
+                        add(value.get("name") or value.get("size") or value.get("value"))
+                    else:
+                        add(value)
+                elif low in {"additionalproperty", "additional_properties"}:
+                    props = value if isinstance(value, list) else [value]
+                    for prop in props:
+                        if isinstance(prop, dict):
+                            label = str(prop.get("name") or prop.get("propertyID") or "").lower()
+                            if "size" in label or "размер" in label:
+                                add(prop.get("value") or prop.get("valueReference"))
+                elif low in {"hasvariant", "offers", "itemlistelement"}:
+                    walk(value)
+    walk(obj)
+    result = []
+    for value in found:
+        value = re.sub(r"\s+", " ", value).strip()
+        if value not in result:
+            result.append(value)
+    return result
+
 def parse_product(obj, page_url):
     offers = obj.get("offers") or {}
     if isinstance(offers, list):
@@ -120,7 +166,7 @@ def parse_product(obj, page_url):
         "basePrice": price,
         "currency": "UZS",
         "images": list(dict.fromkeys(images))[:12],
-        "sizes": [str(x) for x in (obj.get("size") if isinstance(obj.get("size"), list) else [])],
+        "sizes": extract_sizes(obj),
         "description": str(scalar(obj.get("description")))[:1500],
         "sourceUrl": page_url
     }
@@ -165,6 +211,15 @@ def main():
     product_urls = product_urls[BATCH_OFFSET:BATCH_OFFSET + BATCH_SIZE]
     print(f"Permitted product URLs found: {total_urls}; processing batch {BATCH_OFFSET + 1}-{BATCH_OFFSET + len(product_urls)}")
     rows, seen_ids = [], set()
+    existing = []
+    if os.path.exists(OUT):
+        try:
+            previous = open(OUT, encoding="utf-8").read()
+            match = re.search(r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?", previous, re.S)
+            if match:
+                existing = json.loads(match.group(1))
+        except Exception as exc:
+            print("Could not read previous feed:", exc)
     for index, url in enumerate(product_urls, 1):
         try:
             raw, kind = fetch(url)
@@ -188,11 +243,18 @@ def main():
         except Exception as exc:
             print("Skipped", url, exc)
         time.sleep(DELAY)
+    merged = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
+    for item in rows:
+        prior = merged.get(item["id"], {})
+        if not item.get("sizes") and prior.get("sizes"):
+            item["sizes"] = prior["sizes"]
+        merged[item["id"]] = {**prior, **item}
+    final_rows = list(merged.values())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write("// Generated from permitted public PONT product pages. Review before publishing.\n")
-        handle.write("window.GD_FEED = " + json.dumps(rows, ensure_ascii=False, indent=2) + ";\n")
-    print(f"Exported {len(rows)} products to {OUT}; scanned {len(product_urls)} pages from offset {BATCH_OFFSET} of {total_urls}.")
+        handle.write("window.GD_FEED = " + json.dumps(final_rows, ensure_ascii=False, indent=2) + ";\n")
+    print(f"Exported/retained {len(final_rows)} products; parsed {len(rows)} this batch; scanned {len(product_urls)} pages from offset {BATCH_OFFSET} of {total_urls}.")
 
 if __name__ == "__main__":
     main()
