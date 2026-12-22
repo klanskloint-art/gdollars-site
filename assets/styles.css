@@ -5442,3 +5442,17 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
   font-weight:900!important;
   letter-spacing:-.55px!important;
 }
+
+
+/* Make the AVENUE GLOBAL wordmark larger and wider */
+.hdr .logo-word{
+  font-size:clamp(25px,6.8vw,34px)!important;
+  letter-spacing:-.25px!important;
+  font-weight:900!important;
+  transform:scaleX(1.06);
+  transform-origin:left center;
+  white-space:nowrap!important;
+}
+@media(max-width:390px){
+  .hdr .logo-word{font-size:23px!important;letter-spacing:-.35px!important;transform:scaleX(1.02)}
+}
