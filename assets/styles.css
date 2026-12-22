@@ -5665,3 +5665,18 @@ body.is-sale .hdr{
     overflow:hidden!important;
   }
 }
+
+
+/* White search field on the black AVENUE GLOBAL header */
+.hdr .search{
+  background:#fff!important;
+  border:1px solid #e7e7e7!important;
+}
+.hdr .search input,
+.hdr .search input[type="search"]{
+  color:#111!important;
+  background:transparent!important;
+}
+.hdr .search input::placeholder{color:#777!important}
+.hdr .search button{color:#111!important}
+.hdr .search button svg{stroke:#111!important}
