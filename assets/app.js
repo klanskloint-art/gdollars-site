@@ -1053,7 +1053,7 @@
   function viewListing(cfg) {
     const L = (r, e) => (state.lang === "ru" ? r : e);
     const all = cfg.all;
-    if (!state.sf || state.sf.q !== cfg.key) state.sf = { q: cfg.key, dept: "all", min: "", max: "", sys: "EU", sizes: [], brands: [], bq: "", sort: cfg.sort || "rel", shown: 40 };
+    if (!state.sf || state.sf.q !== cfg.key) state.sf = { q: cfg.key, dept: "all", min: "", max: "", sys: "EU", sizes: [], brands: [], bq: "", sort: cfg.sort || "rel", shown: 100 };
     const sf = state.sf;
     const tileFn = {}; 
     const depts = cfg.tiles.map(([k, n, fn]) => { tileFn[k] = fn; return [k, n, all.filter(fn)]; }).filter(d => d[2].length);
@@ -1138,21 +1138,21 @@
           $$(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
         };
         root.addEventListener("click", e => {
-          const d = e.target.closest(".srch-dept"); if (d) { sf.dept = sf.dept === d.dataset.dept ? "all" : d.dataset.dept; sf.sizes = []; sf.shown = 40; draw(); return; }
+          const d = e.target.closest(".srch-dept"); if (d) { sf.dept = sf.dept === d.dataset.dept ? "all" : d.dataset.dept; sf.sizes = []; sf.shown = 100; draw(); return; }
           const sy = e.target.closest(".srch-sys button"); if (sy) { sf.sys = sy.dataset.sys; draw(); return; }
-          if (e.target.closest("#srMore")) { sf.shown += 40; draw(); return; }
+          if (e.target.closest("#srMore")) { sf.shown += 100; draw(); return; }
           const op = e.target.closest("[data-open]"); if (op) { openSheet(op.dataset.open); return; }
           if (e.target.closest("#srClose") || e.target.closest("#srBack") || e.target.closest("#srApply")) { closeSheet(); return; }
-          if (e.target.closest("#srReset")) { Object.assign(sf, { dept: "all", min: "", max: "", sizes: [], brands: [], bq: "", shown: 40 }); if ($("#srBq", root)) $("#srBq", root).value = ""; $("#srMin", root).value = ""; $("#srMax", root).value = ""; draw(); }
+          if (e.target.closest("#srReset")) { Object.assign(sf, { dept: "all", min: "", max: "", sizes: [], brands: [], bq: "", shown: 100 }); if ($("#srBq", root)) $("#srBq", root).value = ""; $("#srMin", root).value = ""; $("#srMax", root).value = ""; draw(); }
         });
         root.addEventListener("change", e => {
-          if (e.target.closest(".srch-size")) { const v = e.target.value; sf.sizes = e.target.checked ? sf.sizes.concat(v) : sf.sizes.filter(x => x !== v); sf.shown = 40; draw(); }
+          if (e.target.closest(".srch-size")) { const v = e.target.value; sf.sizes = e.target.checked ? sf.sizes.concat(v) : sf.sizes.filter(x => x !== v); sf.shown = 100; draw(); }
           if (e.target.id === "srSort" || e.target.id === "srSortM") { sf.sort = e.target.value; if ($("#srSort", root)) $("#srSort", root).value = sf.sort; draw(); }
-          if (e.target.closest(".srch-brand")) { const v = e.target.value; sf.brands = e.target.checked ? sf.brands.concat(v) : sf.brands.filter(x => x !== v); sf.shown = 40; draw(); }
+          if (e.target.closest(".srch-brand")) { const v = e.target.value; sf.brands = e.target.checked ? sf.brands.concat(v) : sf.brands.filter(x => x !== v); sf.shown = 100; draw(); }
         });
         let tm;
         root.addEventListener("input", e => {
-          if (e.target.id === "srMq") { sf.mq = e.target.value.trim(); sf.shown = 40; clearTimeout(tm); tm = setTimeout(draw, 250); return; }
+          if (e.target.id === "srMq") { sf.mq = e.target.value.trim(); sf.shown = 100; clearTimeout(tm); tm = setTimeout(draw, 250); return; }
           if (e.target.id === "srBq") { sf.bq = e.target.value; clearTimeout(tm); tm = setTimeout(draw, 200); return; }
           if (e.target.id === "srMin" || e.target.id === "srMax") {
             const d = e.target.value.replace(/\D/g, ""); e.target.value = d ? Number(d).toLocaleString("ru-RU") : "";
