@@ -3231,3 +3231,75 @@ body { font-family:Inter,Arial,sans-serif; color:#171717; background:#fff; }
  .pont-all { padding:13px 17px; }
  .pont-rec-rail { gap:12px; }
 }
+
+
+/* G&Dllars — quiet luxury monochrome refresh */
+:root {
+  --bg:#fff;
+  --surface:#fff;
+  --surface-2:#f7f7f6;
+  --art-bg:#f4f4f2;
+  --ink:#111;
+  --muted:#737373;
+  --line:#e8e8e6;
+  --green:#111;
+  --green-ink:#fff;
+  --tag:#111;
+  --tag-ink:#fff;
+  --danger:#9d2929;
+  --art-line:rgba(0,0,0,.16);
+  --shadow:rgba(0,0,0,.08);
+  --radius:3px;
+  --hdr:#fff;
+  --hdr-ink:#111;
+}
+body { background:#fff; color:#111; letter-spacing:-.012em; }
+.wrap { max-width:1440px; padding-left:clamp(18px,3.2vw,52px); padding-right:clamp(18px,3.2vw,52px); }
+.hdr { background:rgba(255,255,255,.97); border-bottom:1px solid #ededeb; }
+.hdr-row { gap:clamp(16px,2.4vw,36px); padding-block:20px 16px; }
+.logo { font-family:Inter,Arial,sans-serif; font-size:22px; letter-spacing:-.07em; }
+.logo-tag { background:#111; color:#fff; clip-path:none; -webkit-mask:none; mask:none; padding:8px 10px; }
+.logo-word { color:#111; padding-left:3px; }
+.search { background:#f6f6f5; border:1px solid #ededeb; border-radius:2px; }
+.search:focus-within { outline:1px solid #111; }
+.cartbtn { background:#111; color:#fff; border-radius:2px; }
+.cart-count { background:#fff; color:#111; border:1px solid #111; }
+.nav { gap:clamp(18px,2.5vw,34px); }
+.nav a { color:#666; font-size:13px; letter-spacing:.035em; text-transform:uppercase; }
+.nav a[aria-current="page"] { color:#111; border-bottom-color:#111; }
+.demo { background:#f7f7f6; color:#666; }
+.btn { border-radius:2px; letter-spacing:.01em; }
+.btn-primary,.pdp-info .btn-primary,.cartbtn { background:#111 !important; color:#fff !important; border-color:#111 !important; }
+.btn-primary:hover,.pdp-info .btn-primary:hover { background:#333 !important; }
+.btn-outline,.btn-ghost { border-color:#d9d9d7; color:#111; background:#fff; }
+.chip,.lang { border-radius:2px; }
+.card { border-radius:2px; box-shadow:none; }
+.card-art,.tile,.slide,.pdp-media,.thumb { border-radius:2px !important; }
+.card-art { background:#f5f5f3; }
+.card-name { color:#191919; font-weight:500; }
+.card-price { color:#111; font-weight:700; }
+.badge,.sale-badge,.tag { background:#111 !important; color:#fff !important; border-radius:1px !important; }
+.sec { padding-block:clamp(42px,6vw,82px); }
+.sec-head { margin-bottom:clamp(20px,3vw,34px); }
+.sec-head h2,.hsec-head h2 { font-family:Inter,Arial,sans-serif; font-weight:600; letter-spacing:-.055em; }
+.page { padding-top:clamp(26px,4vw,52px); }
+.page-head h1,.pdp-info h1 { font-family:Inter,Arial,sans-serif; font-weight:600; letter-spacing:-.06em; }
+.pont-hero { background:#f7f7f5; }
+.pont-hero-cta,.pont-all { background:#111; color:#fff; border-radius:2px; box-shadow:none; }
+.pont-cat-tile > span { border-radius:2px; border-color:#e8e8e6; }
+.pont-search,.pont-quick button { background:#f6f6f5; border-radius:2px; }
+.pont-filter,.pont-sort select { color:#111; }
+.band { background:#111; color:#fff; }
+.band .btn-tag { background:#fff; color:#111; }
+.footer { background:#f7f7f6; color:#222; }
+.owner-box,.panel,.summary,.acard { border-radius:2px; box-shadow:none; }
+@media (min-width:900px) {
+  .hdr-row > .search { flex:0 1 620px !important; }
+  .grid:not(.srch-cards) { gap:clamp(20px,2.2vw,34px); }
+}
+@media (max-width:760px) {
+  .hdr-row { padding-block:12px 10px; }
+  .sec { padding-top:38px; }
+  .grid { gap:28px 12px; }
+  .pont-hero { padding-block:42px 30px; }
+}
