@@ -6790,3 +6790,23 @@ body.is-home .hdr{
     text-align:right!important;overflow-wrap:anywhere!important;white-space:normal!important}
   .cart2 .cl-head{grid-column:1/-1!important}
 }
+
+
+/* Restore normal compact cart card proportions on phones */
+@media(max-width:760px){
+  .cart2 .cl-list{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important;align-items:start!important}
+  .cart2 .cl{
+    grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-areas:"l l" "m x" "q t"!important;
+    align-content:start!important;align-items:start!important;
+    gap:8px 6px!important;padding:10px!important;min-height:0!important;height:auto!important;
+  }
+  .cart2 .cl-left,.cart2 .cl-left>a{height:158px!important;min-height:158px!important;max-height:158px!important;width:100%!important}
+  .cart2 .cl-art{
+    width:100%!important;height:158px!important;min-height:158px!important;max-height:158px!important;
+    aspect-ratio:auto!important;object-fit:contain!important;display:block!important;
+  }
+  .cart2 .cl-meta{min-height:58px!important;height:auto!important}
+  .cart2 .cl-qty{align-self:center!important}
+  .cart2 .cl-total{align-self:center!important}
+}
