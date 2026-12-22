@@ -4145,3 +4145,43 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 input,select,textarea,.field,.form-control{background:#fff!important;color:#111!important;border-color:#dedede!important}
 .footer,.site-footer{background:#fff!important;color:#777!important;border-color:#eee!important}
 @media(max-width:760px){.wrap{padding-left:16px!important;padding-right:16px!important}.pont-hero{padding:32px 16px 24px!important}.pont-hero h1{font-size:clamp(36px,9vw,52px)!important;line-height:1.02!important}.pont-category-rail{gap:10px!important}.pont-cat-tile{border-radius:12px!important}.pont-listing .grid{gap:20px 10px!important}}
+
+
+/* Final mobile polish: Farfetch-inspired, original Avenue Brend identity */
+:root { color-scheme:light; }
+* { -webkit-tap-highlight-color:transparent; }
+body,main,#app,.app-shell { background:#fff !important; }
+header,.header,.hdr,.mobile-header,.bottom-nav,.tabbar,.dock { background:#fff !important; color:#171717 !important; box-shadow:none !important; }
+button,a,input,select,textarea { font-family:Arial,Helvetica,sans-serif !important; }
+button,.btn,.pill,.chip,.filter-chip { box-shadow:none !important; }
+button:not(.dot):not(.slider-arrow):active { opacity:.72; }
+.pont-hero { min-height:0 !important; }
+.pont-hero-cta,.hero-cta,.hero-button { background:#171717 !important; color:#fff !important; border:1px solid #171717 !important; border-radius:0 !important; box-shadow:none !important; }
+.pont-hero-cta:hover,.hero-cta:hover { background:#333 !important; }
+.pont-hero-img { filter:none !important; }
+.pont-hero-cat b { color:#171717 !important; font-weight:600 !important; }
+.pont-listing .pont-search,.search,.srch-msearch { height:54px !important; min-height:54px !important; }
+.pont-listing .pont-category-rail .pont-cat-tile { border-radius:0 !important; }
+.pont-listing .pont-category-rail .pont-cat-tile > span { background:#f5f5f5 !important; }
+.pont-listing .pont-category-rail .pont-cat-tile img { object-fit:contain !important; }
+.pont-listing .pont-toolbar { display:flex !important; justify-content:space-between !important; }
+.pont-listing .pont-quick button,.pont-listing .pont-filter { min-height:40px !important; padding:0 14px !important; border:0 !important; }
+.grid .card-art-wrap,.rail .card-art-wrap,.pont-rec-rail .card-art-wrap { overflow:hidden !important; }
+.grid .card-art-wrap img,.rail .card-art-wrap img { object-fit:contain !important; }
+.grid .card-name,.rail .card-name { display:-webkit-box !important; -webkit-box-orient:vertical !important; -webkit-line-clamp:2 !important; overflow:hidden !important; }
+.prof .pcard,.prof .plinks,.prof .plink,.prof .pout,.prof .pcard-top,.prof .pwho { border-radius:0 !important; box-shadow:none !important; }
+.prof .pcard { border:1px solid #e8e8e8 !important; padding:20px !important; }
+.prof .plink { min-height:58px !important; border-bottom:1px solid #e8e8e8 !important; }
+.prof .plink-ico,.prof .plink-go { color:#171717 !important; }
+.prof .tg-btn,.prof .pedit,.prof .pform-btns .btn { background:#171717 !important; color:#fff !important; border:1px solid #171717 !important; border-radius:0 !important; }
+.prof input,.prof select { border:1px solid #dedede !important; background:#fff !important; color:#171717 !important; }
+.prof .prof-lead,.prof .plogin-p,.prof .plink-go { color:#777 !important; }
+@media(max-width:760px) {
+ .pont-hero h1 { font-size:clamp(36px,9.5vw,52px) !important; line-height:1.02 !important; }
+ .pont-hero-cats { gap:12px !important; }
+ .pont-hero-img { height:105px !important; }
+ .pont-listing .pont-category-rail { grid-auto-columns:132px !important; }
+ .pont-listing .pont-category-rail .pont-cat-tile > span { aspect-ratio:1 / 1 !important; }
+ .pont-listing .grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+ .prof .pcard { padding:16px !important; }
+}
