@@ -1462,9 +1462,22 @@
     if (f.brand !== "all" && !brands.includes(f.brand)) f.brand = "all";
     if (f.size !== "all" && !sizesFor(f.cat).includes(f.size)) f.size = "all";
 
-    const html = `<section class="wrap page">
+    const html = `<section class="wrap page pont-listing">
+      <div class="pont-breadcrumb"><a href="#home">${L("Главная","Home")}</a><span>›</span><a href="#catalog">${t("nav_catalog")}</a><span>›</span><b id="catCrumb"></b></div>
       <div class="page-head" id="catHead"><h1 id="catTitle"></h1><p class="muted" id="catCount"></p></div>
-      <nav class="chips" aria-label="${t("categories")}">
+      <label class="pont-search"><input id="pontSearch" type="search" placeholder="${L("Поиск","Search")}" aria-label="${L("Поиск","Search")}" value="${esc(f.q)}"><span aria-hidden="true">${ICON.search}</span></label>
+      <div class="pont-category-rail" id="pontCategoryRail"></div>
+      <div class="pont-toolbar">
+        <label class="pont-sort"><span aria-hidden="true">↕</span><select id="sortSel">${["popular", "new", "asc", "desc"].map(s => `<option value="${s}" ${f.sort === s ? "selected" : ""}>${t("sort_" + s)}</option>`).join("")}</select><span>⌄</span></label>
+        <button type="button" class="pont-filter" data-action="open-filters">${t("filters")} <span aria-hidden="true">☷</span><i class="fcount" id="fcount" hidden></i></button>
+      </div>
+      <div class="pont-quick">
+        <button type="button" data-action="open-filters">${t("size")} <span>⌄</span></button>
+        <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
+        <button type="button" data-action="open-filters">${t("brand")} <span>⌄</span></button>
+      </div>
+      <section class="pont-recommend"><div class="pont-rec-head"><div><h2>🔥 ${L("Вам может подойти","You may like")}</h2><p>${L("Подборка от алгоритма персональных рекомендаций","A selection from personalised recommendations")}</p></div><a href="#catalog" class="pont-all">${t("see_all")} <span>›</span></a></div><div class="pont-rec-rail" id="pontRecRail"></div></section>
+      <nav class="chips pont-legacy-chips" aria-label="${t("categories")}">
         ${inAcc
           ? `<a class="chip" href="#catalog-acc" ${f.cat === "acc" ? 'aria-current="page"' : ""}>${t("all")}</a>
              ${ACC.filter(c => PRODUCTS.some(p => p.category === c)).map(c => `<a class="chip" href="#catalog-${c}" ${f.cat === c ? 'aria-current="page"' : ""}>${catName(c)}</a>`).join("")}`
@@ -1537,6 +1550,8 @@
       html,
       title: f.cat === "all" ? t("nav_catalog") : f.cat === "acc" ? t("dept_acc") : catName(f.cat),
       mount(root) {
+        const ps = $("#pontSearch", root);
+        if (ps) ps.addEventListener("input", e => { f.q = e.target.value; const hq = $("#q"); if (hq) hq.value = f.q; updateCatalog(); });
         $("#brandSel", root).addEventListener("change", e => { f.brand = e.target.value; updateCatalog(); });
         $("#sortSel", root).addEventListener("change", e => { f.sort = e.target.value; updateCatalog(); });
         $("#sizeSel", root).addEventListener("change", e => { f.size = e.target.value; updateCatalog(); });
@@ -1591,6 +1606,19 @@
     grid.classList.toggle("grid-min", isSearch);
     $("#catTitle").textContent = isSearch ? f.q : (f.cat === "all" ? t("nav_catalog") : f.cat === "acc" ? t("dept_acc") : catName(f.cat));
     $("#catCount").textContent = plural(list.length, "items");
+    const crumb = $("#catCrumb"); if (crumb) crumb.textContent = $("#catTitle").textContent;
+    const rail = $("#pontCategoryRail");
+    if (rail && !rail.dataset.ready) {
+      const source = f.cat === "all" || f.cat === "acc" ? PRODUCTS : PRODUCTS.filter(p => p.category === f.cat);
+      const kinds = [];
+      source.forEach(p => { const k = kindOf(p); if (!kinds.some(x => x.name === k)) kinds.push({name:k, product:p}); });
+      const fallback = ["shoes","hoodies","jackets","bags"].filter(c => PRODUCTS.some(p => p.category === c)).map(c => ({name:catName(c),product:PRODUCTS.find(p => p.category === c)}));
+      const tiles = (kinds.length >= 3 ? kinds : fallback).slice(0,8);
+      rail.innerHTML = tiles.map(x => `<a class="pont-cat-tile" href="#catalog-${x.product.category}"><span>${media(x.product,"pont-cat-photo",false)}</span><b>${esc(x.name)}</b></a>`).join("");
+      rail.dataset.ready = "1";
+    }
+    const recRail = $("#pontRecRail");
+    if (recRail) recRail.innerHTML = popularPick(list, 6).map(card).join("");
     const active = ["gender", "brand", "color", "size", "price", "tier"].filter(k => f[k] !== "all").length;
     const fc = $("#fcount");
     if (fc) { fc.textContent = active; fc.hidden = !active; }
