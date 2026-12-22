@@ -258,7 +258,7 @@
 
   const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#BDFF14">GD</text></svg>';
   function logoHtml() {
-    return `${LOGO_MARK}<span class="logo-word">${esc(CFG.brand)}</span>`;
+    return `<span class="logo-word">AVENUE BREND</span>`;
   }
 
   const ICON_HEART = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 20.3c-.3 0-.6-.1-.8-.3C7.6 17 3 13.4 3 9.1 3 6.3 5.1 4.2 7.7 4.2c1.8 0 3.3.9 4.3 2.4 1-1.5 2.5-2.4 4.3-2.4 2.6 0 4.7 2.1 4.7 4.9 0 4.3-4.6 7.9-8.2 10.9-.2.2-.5.3-.8.3Z"/></svg>';
@@ -369,11 +369,6 @@
     document.documentElement.lang = state.lang;
     const c = CFG.contacts;
     $("#app").innerHTML = `
-      <div class="appbar" id="appbar">
-        <span class="appbar-ico" aria-hidden="true">${LOGO_MARK}</span>
-        <span class="appbar-t"><b>${state.lang === "ru" ? "Установите приложение" : "Install the app"}</b><span>${state.lang === "ru" ? "Там быстрее, удобнее и всё под рукой" : "One tap from your home screen"}</span></span>
-        <button type="button" class="appbar-soon appbar-install" id="appInstall">${state.lang === "ru" ? "Установить" : "Install"}</button>
-      </div>
       <header class="hdr">
         <div class="wrap hdr-row">
           <a class="menubtn" href="#shop" data-action="drawer-open" aria-label="${t("menu")}" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
