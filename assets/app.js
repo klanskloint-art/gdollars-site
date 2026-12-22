@@ -384,7 +384,7 @@
             <a href="#catalog-acc">${t("dept_acc")}</a>
             <a href="#catalog" data-action="collection" data-sort="new">${t("fresh")}</a>
           </nav>
-          <div class="brand-search-title" aria-label="AVENUE SHOP">AVENUE SHOP</div>
+          <div class="brand-search-title" aria-label="AVENUE GLOBAL">AVENUE GLOBAL</div>
           <form class="search" id="searchForm" role="search">
             <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="${t("search_ph")}" aria-label="${t("search_ph")}" value="${esc(state.filters.q)}">
             <button type="submit" aria-label="${t("search")}">${ICON.search}</button>
