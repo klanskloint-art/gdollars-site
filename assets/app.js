@@ -1721,6 +1721,7 @@
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
       <div class="pdp-editorial-gallery">
         ${media(p, "pdp-media", true)}
+        ${p.images.length > 1 ? `<button type="button" class="pdp-gallery-arrow pdp-gallery-prev" data-action="gallery-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="pdp-gallery-arrow pdp-gallery-next" data-action="gallery-next" aria-label="Следующее фото">›</button>` : ""}
         ${gallery}
       </div>
       <div class="pdp-editorial-body">
@@ -3536,14 +3537,18 @@
         state.keepFilters = false;
         navigate(target.slice(1));
       }
-    } else if (action === "gallery-dot") {
-      const p = byId[location.hash.split("/").pop()];
-      const index = Number(el.dataset.index) || 0;
+    } else if (action === "gallery-dot" || action === "gallery-prev" || action === "gallery-next") {
+      const p = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
       const img = $(".pdp-media img");
-      if (p && img && p.images[index]) {
-        img.dataset.orig = p.images[index];
-        img.src = imgUrl(p.images[index], 900);
-        $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+      if (p && img && p.images.length > 1) {
+        let current = p.images.findIndex(src => src === img.dataset.orig);
+        if (current < 0) current = 0;
+        const index = action === "gallery-dot" ? Number(el.dataset.index) : (current + (action === "gallery-next" ? 1 : -1) + p.images.length) % p.images.length;
+        if (p.images[index]) {
+          img.dataset.orig = p.images[index];
+          img.src = imgUrl(p.images[index], 900);
+          $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+        }
       }
     } else if (action === "fav") {
       const id = el.dataset.id;
