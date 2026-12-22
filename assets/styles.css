@@ -5912,3 +5912,56 @@ body.is-sale .hdr{
     margin:0 0 0 clamp(4px,1vw,16px)!important;
   }
 }
+
+
+/* Desktop: move search to its own second row and highlight it in bright yellow */
+@media (min-width: 761px){
+  .hdr .hdr-row{
+    display:flex!important;
+    flex-wrap:wrap!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    column-gap:clamp(12px,1.5vw,24px)!important;
+    row-gap:12px!important;
+  }
+  .hdr .menubtn{order:1!important;flex:0 0 42px!important;margin-right:8px!important}
+  .hdr .logo{order:2!important;margin-right:auto!important}
+  .hdr .hdr-links{
+    order:3!important;
+    flex:1 1 auto!important;
+    min-width:300px!important;
+    display:flex!important;
+    flex-wrap:wrap!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:10px 16px!important;
+    margin:0!important;
+  }
+  .hdr .hdr-links .hl-sale{display:inline-flex!important}
+  .hdr .hdr-tools{
+    order:4!important;
+    flex:0 0 auto!important;
+    margin-left:auto!important;
+  }
+  .hdr .hdr-row>.search{
+    order:5!important;
+    flex:0 0 100%!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    height:48px!important;
+    margin:0!important;
+    background:#FFD400!important;
+    border:2px solid #FFD400!important;
+    border-radius:12px!important;
+    box-shadow:0 3px 12px rgba(255,212,0,.22)!important;
+  }
+  .hdr .hdr-row>.search input,
+  .hdr .hdr-row>.search input[type="search"]{
+    color:#171717!important;
+    background:transparent!important;
+  }
+  .hdr .hdr-row>.search input::placeholder{color:#5b4a00!important}
+  .hdr .hdr-row>.search button{color:#171717!important}
+  .hdr .hdr-row>.search button svg{stroke:#171717!important}
+}
