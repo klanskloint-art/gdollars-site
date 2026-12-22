@@ -3587,3 +3587,83 @@ input,select,textarea { background:#fffefa; border-color:#d9d4c9 !important; col
   .card,.pont-cat-tile,.btn,.chip { transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease; }
   .card:hover,.pont-cat-tile:hover { transform:translateY(-2px); box-shadow:0 9px 24px rgba(35,32,25,.08) !important; }
 }
+
+
+/* POLISHED CLASSIC — refined spacing, product presentation and mobile rhythm */
+:root {
+  --bg:#f5f3ee; --surface:#fffefa; --surface-2:#eeece5;
+  --ink:#242720; --muted:#77796f; --line:#e2ded4;
+  --green:#303b32; --green-ink:#fffefa;
+}
+body { letter-spacing:.005em; }
+.hdr { box-shadow:0 5px 22px rgba(39,38,31,.035); }
+.logo { font-size:26px; }
+.search { min-height:48px; }
+.nav a { transition:color .18s ease,border-color .18s ease; }
+.page-head { padding-bottom:8px; }
+.page-head h1 { margin-bottom:8px; }
+.pont-hero {
+  min-height:clamp(260px,34vw,430px);
+  box-shadow:0 14px 38px rgba(47,48,39,.055);
+}
+.pont-hero h1 { max-width:13ch; line-height:1.04; }
+.pont-hero p { max-width:42ch; color:#66675e !important; line-height:1.7; }
+.pont-hero-cta { min-height:48px; padding-inline:22px; box-shadow:0 5px 14px rgba(37,43,35,.12); }
+.hsec { margin-block:42px; }
+.hsec-head,.pont-rec-head { align-items:end; gap:18px; margin-bottom:17px; }
+.hsec-head h2,.pont-rec-head h2 { margin:0; }
+.hsec-head p,.pont-rec-head p { margin-top:6px; }
+.card {
+  overflow:hidden;
+  background:var(--surface) !important;
+  border:1px solid #e6e2d9 !important;
+  border-radius:5px !important;
+  box-shadow:0 7px 22px rgba(42,40,32,.045) !important;
+}
+.card-art-wrap { overflow:hidden; }
+.card-art-wrap img { transition:transform .35s ease; }
+.card:hover .card-art-wrap img { transform:scale(1.035); }
+.card-info { padding:13px 14px 15px; }
+.card-brand { font-size:10px; letter-spacing:.15em; }
+.card-name { line-height:1.45; min-height:2.8em; }
+.card-price { margin-top:9px; font-size:17px; letter-spacing:-.02em; }
+.card .tag { font-size:10px; }
+.pont-cat-tile {
+  overflow:hidden; border-radius:5px !important;
+  box-shadow:0 6px 18px rgba(42,40,32,.045) !important;
+}
+.pont-cat-tile > span { overflow:hidden; }
+.pont-cat-tile img { transition:transform .35s ease; }
+.pont-cat-tile:hover img { transform:scale(1.04); }
+.pont-cat-tile b { display:block; padding:12px 13px 14px; }
+.pont-toolbar { gap:12px; }
+.pont-filter,.pont-quick button,.chip,.srch-dept {
+  min-height:40px; font-weight:500;
+}
+.pont-legacy-chips { overflow-x:auto; scrollbar-width:none; }
+.pont-legacy-chips::-webkit-scrollbar { display:none; }
+.pont-legacy-chips .chip { white-space:nowrap; }
+.pont-search { min-height:50px; }
+.footer { margin-top:52px; padding-top:28px; padding-bottom:30px; }
+.footer a { text-decoration-color:#c7c1b5; text-underline-offset:3px; }
+.empty { border:1px dashed #d8d2c6; background:#fbfaf6; border-radius:5px; padding:32px 18px; }
+@media (min-width:900px) {
+  .wrap { max-width:1360px; }
+  .grid:not(.srch-cards) { column-gap:24px !important; row-gap:34px !important; }
+  .card-info { padding:15px 16px 17px; }
+  .pont-hero { margin-top:12px; }
+}
+@media (max-width:760px) {
+  .hdr { box-shadow:0 3px 14px rgba(39,38,31,.04); }
+  .pont-hero { min-height:260px; padding:24px 20px; }
+  .pont-hero h1 { font-size:clamp(30px,8vw,40px) !important; }
+  .hsec { margin-block:30px; }
+  .hsec-head,.pont-rec-head { align-items:start; }
+  .card-info { padding:10px 10px 12px; }
+  .card-name { font-size:12.5px; }
+  .card-price { font-size:15px; }
+  .pont-legacy-chips { margin-inline:-2px; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .card,.pont-cat-tile { transition:transform .22s ease,box-shadow .22s ease; }
+}
