@@ -6251,3 +6251,97 @@ body.is-sale .hdr{
   right:auto!important;
   z-index:10!important;
 }
+
+
+/* Responsive AVENUE GLOBAL header: desktop navigation + centered search;
+   on phones replace the navigation links with the search row. */
+@media (max-width:760px){
+  .hdr{
+    background:#fff!important;
+    color:#111!important;
+    border-bottom:1px solid #e8e8e8!important;
+    box-shadow:none!important;
+  }
+  .hdr .hdr-row{
+    display:grid!important;
+    grid-template-columns:34px minmax(0,1fr) 76px!important;
+    grid-template-areas:
+      "menu logo tools"
+      "search search search"!important;
+    align-items:center!important;
+    column-gap:12px!important;
+    row-gap:12px!important;
+    padding:12px 16px 14px!important;
+  }
+  .hdr .menubtn{grid-area:menu!important;display:grid!important;width:34px!important;height:38px!important;margin:0!important;color:#00B83F!important}
+  .hdr .menubtn svg{stroke:#00B83F!important;width:25px!important;height:25px!important}
+  .hdr .logo{grid-area:logo!important;justify-self:start!important;min-width:0!important;margin:0!important}
+  .hdr .logo-word{
+    color:#111!important;
+    -webkit-text-fill-color:#111!important;
+    background:transparent!important;
+    padding:0!important;
+    border-radius:0!important;
+    font-size:clamp(19px,5.4vw,25px)!important;
+    line-height:1.1!important;
+    white-space:nowrap!important;
+  }
+  .hdr .hdr-links,
+  .hdr .brand-search-title{display:none!important}
+  .hdr .hdr-tools{
+    grid-area:tools!important;
+    display:flex!important;
+    justify-content:flex-end!important;
+    align-items:center!important;
+    gap:8px!important;
+    margin:0!important;
+  }
+  .hdr .cartbtn,.hdr .profbtn{
+    display:grid!important;
+    width:34px!important;
+    height:36px!important;
+    min-width:34px!important;
+    margin:0!important;
+    color:#00B83F!important;
+    background:transparent!important;
+    border:0!important;
+  }
+  .hdr .cartbtn svg,.hdr .profbtn svg{width:25px!important;height:25px!important;stroke:#00B83F!important}
+  .hdr .cart-count{background:#00B83F!important;color:#fff!important;border-color:#fff!important}
+  .hdr .hdr-row>.search{
+    grid-area:search!important;
+    display:flex!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    height:46px!important;
+    margin:0!important;
+    padding:4px 6px 4px 14px!important;
+    gap:4px!important;
+    background:#18C943!important;
+    border:0!important;
+    border-radius:999px!important;
+    box-shadow:none!important;
+  }
+  .hdr .hdr-row>.search input,
+  .hdr .hdr-row>.search input[type="search"]{
+    flex:1 1 auto!important;
+    min-width:0!important;
+    height:38px!important;
+    padding:0 12px!important;
+    color:#171717!important;
+    background:#fff!important;
+    border:0!important;
+    border-radius:999px!important;
+    font-size:15px!important;
+  }
+  .hdr .hdr-row>.search input::placeholder{color:#888!important;opacity:1!important}
+  .hdr .hdr-row>.search button{
+    flex:0 0 34px!important;
+    width:34px!important;height:34px!important;
+    color:#171717!important;
+    background:#fff!important;
+    border-radius:50%!important;
+  }
+  .hdr .hdr-row>.search button svg{stroke:#171717!important}
+}
