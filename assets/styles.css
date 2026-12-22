@@ -3747,3 +3747,63 @@ input,select,textarea { border-color:var(--line) !important; background-color:va
 @media (max-width: 380px) {
   .pont-listing .grid { gap: 10px 6px; }
 }
+
+
+/* Product card silhouette — refined compact rounded tile */
+.grid .card,.rail .card,.pont-rec-rail .card {
+  border:1px solid #e9e6df !important;
+  border-radius:12px !important;
+  overflow:hidden !important;
+  background:#fffefa !important;
+  box-shadow:0 2px 8px rgba(35,32,25,.045) !important;
+  padding:0 !important;
+}
+.grid .card-link,.rail .card-link {
+  gap:0 !important;
+}
+.grid .card-art,.rail .card-art,
+.grid .card-art-wrap,.rail .card-art-wrap {
+  border-radius:0 !important;
+  overflow:hidden !important;
+  background:#f1efe9 !important;
+}
+.grid .card-art,.rail .card-art { aspect-ratio:1 / 1 !important; }
+.grid .card-info,.rail .card-info {
+  padding:10px 11px 12px !important;
+  background:#fffefa !important;
+}
+.grid .card-brand,.rail .card-brand {
+  font-size:9px !important;
+  line-height:1.3 !important;
+  letter-spacing:.12em !important;
+  color:#777268 !important;
+}
+.grid .card-name,.rail .card-name {
+  font-size:12px !important;
+  line-height:1.35 !important;
+  min-height:2.7em !important;
+  color:#25241f !important;
+}
+.grid .card-price,.rail .card-price {
+  font-size:15px !important;
+  line-height:1.2 !important;
+  margin-top:7px !important;
+  color:#25241f !important;
+}
+.grid .card .fav,.rail .card .fav {
+  top:8px !important; left:8px !important;
+  width:30px !important; height:30px !important;
+  border-radius:50% !important;
+  background:rgba(255,254,250,.92) !important;
+  box-shadow:0 1px 5px rgba(0,0,0,.08) !important;
+}
+.grid .card .flag,.rail .card .flag {
+  top:8px !important; right:8px !important;
+  border-radius:4px !important;
+}
+@media (max-width:760px) {
+  .grid .card,.rail .card,.pont-rec-rail .card { border-radius:10px !important; }
+  .grid .card-info,.rail .card-info { padding:8px 8px 10px !important; }
+  .grid .card-name,.rail .card-name { font-size:11px !important; }
+  .grid .card-price,.rail .card-price { font-size:13px !important; }
+}
