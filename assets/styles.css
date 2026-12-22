@@ -5380,3 +5380,8 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 /* Remove legacy blue AVENUE GLOBAL wordmarks; keep the gold header logo */
 .logo-word{color:#F2B51C!important}
 .hdr .logo-word{color:#F2B51C!important}
+
+
+/* Hide the extra AVENUE GLOBAL title inside the side drawer only */
+.drawer .drawer-head .drawer-logo{display:none!important}
+.drawer .drawer-head{justify-content:flex-end!important}
