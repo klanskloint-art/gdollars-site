@@ -2,15 +2,31 @@ name: Import public PONT catalog
 
 on:
   workflow_dispatch:
+    inputs:
+      batch_offset:
+        description: "Starting product page offset (0, 4000, 8000, ...)"
+        required: true
+        default: "0"
+        type: string
+      batch_size:
+        description: "Pages to scan in this run (keep at 4000 or less)"
+        required: true
+        default: "4000"
+        type: string
   schedule:
     - cron: "17 3 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: public-pont-catalog-import
+  cancel-in-progress: false
+
 jobs:
   import:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -21,9 +37,9 @@ jobs:
       - name: Import permitted public PONT product data
         env:
           PONT_DELAY: "1.5"
-          PONT_BATCH_SIZE: "100000"
-          PONT_BATCH_OFFSET: "0"
-          PONT_FULL_SYNC: "1"
+          PONT_BATCH_SIZE: ${{ inputs.batch_size || '4000' }}
+          PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
+          PONT_FULL_SYNC: "0"
         run: python tools/pont_import.py
       - name: Commit catalog update
         run: |
@@ -33,6 +49,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
-            git commit -m "Sync public PONT catalog"
+            git commit -m "Sync public PONT catalog batch"
             git push
           fi
