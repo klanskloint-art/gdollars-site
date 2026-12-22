@@ -6578,3 +6578,56 @@ body.is-home .hdr{
   }
   .hdr .search button svg{stroke:#08B83F!important;width:20px!important;height:20px!important}
 }
+
+
+/* Desktop category listings: larger cards and wider product area, aligned to page edges */
+@media (min-width:1000px){
+  .page.srch{
+    width:calc(100% - 64px)!important;
+    max-width:1500px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  .page.srch .srch-grid{
+    display:grid!important;
+    grid-template-columns:190px minmax(0,1fr)!important;
+    gap:22px!important;
+    align-items:start!important;
+    width:100%!important;
+  }
+  .page.srch .srch-side{width:190px!important;min-width:190px!important}
+  .page.srch .srch-main{min-width:0!important;width:100%!important}
+  .page.srch .srch-cards{
+    display:grid!important;
+    width:100%!important;
+    max-width:none!important;
+    margin:0!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    column-gap:22px!important;
+    row-gap:30px!important;
+  }
+  .page.srch .srch-cards>.card{width:100%!important;min-width:0!important;max-width:none!important}
+  .page.srch .srch-cards .card-art-wrap{
+    width:100%!important;
+    aspect-ratio:1/1!important;
+    min-height:230px!important;
+    overflow:hidden!important;
+  }
+  .page.srch .srch-cards .card-art-wrap img{
+    width:90%!important;
+    height:90%!important;
+    max-width:90%!important;
+    object-fit:contain!important;
+    object-position:center!important;
+  }
+  .page.srch .srch-cards .card-brand{font-size:13px!important}
+  .page.srch .srch-cards .card-name{font-size:14px!important;line-height:1.35!important}
+  .page.srch .srch-cards .card-price{font-size:15px!important}
+}
+/* Remove Sale and New Arrivals from all navigation bars */
+.hdr .hdr-links .hl-sale,
+.hdr .hdr-links a[data-sort="new"],
+.hdr .nav a[href="#sale"],
+.hdr .nav a[data-nav="sale"],
+.drawer-list a[href="#sale"],
+.drawer-list a[data-sort="new"]{display:none!important}
