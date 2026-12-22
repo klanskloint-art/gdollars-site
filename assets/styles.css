@@ -4850,3 +4850,14 @@ html,body,#app{background:#fff!important;color:#111!important}
   }
   .ab-new-rail>.ab-category-head{display:block!important}
 }
+
+
+/* AVENUE GLOBAL header + two-row sneaker preview on mobile */
+.hdr .logo{display:flex!important;visibility:visible!important;opacity:1!important;min-width:0!important}
+.hdr .logo-word{display:inline-block!important;color:#075bff!important;font-size:26px!important;font-weight:800!important;letter-spacing:-1px!important;white-space:nowrap!important}
+@media(max-width:760px){
+ .hdr .hdr-row{grid-template-columns:34px minmax(0,1fr) auto!important;grid-template-areas:"menu logo tools" "search search search"!important}
+ .hdr .logo{grid-area:logo!important;display:flex!important;visibility:visible!important;justify-self:start!important}
+ .hdr .logo-word{font-size:19px!important;letter-spacing:-.7px!important}
+ .ab-category-shoes .ab-category-grid .card:nth-child(n+5){display:none!important}
+}
