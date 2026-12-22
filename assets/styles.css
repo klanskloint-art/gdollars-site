@@ -5777,3 +5777,60 @@ body.is-sale .hdr{
     gap:24px 16px!important;
   }
 }
+
+
+/* Desktop header refinement: wider AVENUE wordmark, right-aligned search and larger round tools */
+@media (min-width: 761px){
+  .hdr .hdr-row{
+    display:flex!important;
+    align-items:center!important;
+    gap:clamp(12px,1.4vw,24px)!important;
+  }
+  .hdr .logo{
+    flex:0 0 auto!important;
+    min-width:max-content!important;
+    margin-right:clamp(8px,1.5vw,24px)!important;
+  }
+  .hdr .logo-word{
+    display:inline-block!important;
+    font-size:clamp(29px,2.65vw,40px)!important;
+    letter-spacing:-.5px!important;
+    transform:scaleX(1.12)!important;
+    transform-origin:left center!important;
+    white-space:nowrap!important;
+  }
+  .hdr .brand-search-title{display:none!important}
+  .hdr .search{
+    flex:1 1 520px!important;
+    width:auto!important;
+    min-width:300px!important;
+    max-width:none!important;
+    margin-left:auto!important;
+    margin-right:clamp(18px,2.2vw,38px)!important;
+    height:48px!important;
+    border-radius:999px!important;
+  }
+  .hdr .hdr-tools{
+    flex:0 0 auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:clamp(22px,2.4vw,40px)!important;
+    margin-left:0!important;
+    padding:0!important;
+  }
+  .hdr .cartbtn{
+    width:50px!important;height:50px!important;flex:0 0 50px!important;
+    display:grid!important;place-items:center!important;
+  }
+  .hdr .cartbtn svg{width:29px!important;height:29px!important}
+  .hdr .profbtn{
+    width:52px!important;height:52px!important;flex:0 0 52px!important;
+    display:grid!important;place-items:center!important;
+    border:1.5px solid rgba(255,255,255,.85)!important;
+    border-radius:50%!important;
+    background:rgba(255,255,255,.09)!important;
+    margin-right:clamp(4px,1vw,18px)!important;
+  }
+  .hdr .profbtn svg{width:30px!important;height:30px!important;stroke-width:1.7!important}
+}
