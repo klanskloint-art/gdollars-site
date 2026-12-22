@@ -6682,3 +6682,77 @@ body.is-home .hdr{
   .cart2 .cl-x{grid-area:x!important;justify-self:end!important}
   .cart2 .cl-total{grid-area:t!important;justify-self:end!important;font-size:14px!important}
 }
+
+
+/* Product cards: same generous proportions as the home page in every product section */
+.page.srch .srch-grid{grid-template-columns:190px minmax(0,1fr)!important;gap:22px!important}
+.page.srch .srch-side{min-width:0!important}
+.page.srch .srch-main{min-width:0!important;width:100%!important}
+.page.srch .srch-cards,
+.page .fav-grid{
+  display:grid!important;width:100%!important;max-width:none!important;margin:0!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:22px 14px!important;
+}
+.page.srch .srch-cards>.card,.page .fav-grid>.card{width:100%!important;min-width:0!important;max-width:none!important}
+.page.srch .srch-cards .card-art-wrap,.page .fav-grid .card-art-wrap{
+  width:100%!important;aspect-ratio:4/5!important;min-height:0!important;overflow:hidden!important;
+}
+.page.srch .srch-cards .card-art-wrap img,.page .fav-grid .card-art-wrap img{
+  width:100%!important;height:100%!important;max-width:100%!important;object-fit:contain!important;object-position:center!important;
+}
+.page.srch .srch-cards .card-name,.page .fav-grid .card-name{font-size:14px!important;line-height:1.35!important}
+.page.srch .srch-cards .card-price,.page .fav-grid .card-price{font-size:15px!important}
+
+/* Cart uses the same two-column mobile and four-column desktop product-card size */
+.cart2 .cart-grid{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
+.cart2 .cl-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;align-content:start!important}
+.cart2 .cl-head{grid-column:1/-1!important}
+.cart2 .cl{
+  display:grid!important;grid-template-columns:minmax(0,1fr) auto auto!important;
+  grid-template-areas:"l l l" "m m x" "q q t"!important;
+  gap:9px!important;align-items:center!important;padding:10px!important;
+  border:1px solid #e7e7e7!important;border-radius:16px!important;min-width:0!important;background:#fff!important;
+}
+.cart2 .cl-left{grid-area:l!important;width:100%!important;position:relative!important}
+.cart2 .cl-left>a{display:grid!important;width:100%!important}
+.cart2 .cl-art{width:100%!important;height:auto!important;aspect-ratio:4/5!important;border-radius:10px!important}
+.cart2 .cl-meta{grid-area:m!important;min-width:0!important}
+.cart2 .cl-name{font-size:13px!important}
+.cart2 .cl-size{font-size:12px!important}
+.cart2 .cl-qty{grid-area:q!important;gap:6px!important}
+.cart2 .cl-qty button{width:30px!important;height:30px!important}
+.cart2 .cl-qty span{font-size:14px!important}
+.cart2 .cl-x{grid-area:x!important;justify-self:end!important}
+.cart2 .cl-total{grid-area:t!important;justify-self:end!important;font-size:14px!important}
+
+/* Profile advertising placeholder — intentionally empty for the user's future creative */
+.profile-ad-slot{
+  width:min(100%,360px)!important;aspect-ratio:1/1!important;
+  margin:28px 0!important;background:#18D94B!important;border:0!important;
+  border-radius:18px!important;display:block!important;
+}
+
+/* Desktop header: outlined circular profile and clean handled shopping bag */
+@media(min-width:761px){
+  .hdr .profbtn{
+    width:42px!important;height:42px!important;border:2px solid #08B83F!important;
+    border-radius:50%!important;display:grid!important;place-items:center!important;
+    color:#08B83F!important;background:#fff!important;box-shadow:none!important;
+  }
+  .hdr .profbtn svg{width:23px!important;height:23px!important;stroke:#08B83F!important}
+}
+@media(min-width:1000px){
+  .page.srch{width:calc(100% - 64px)!important;max-width:1500px!important;margin-inline:auto!important}
+  .page.srch .srch-grid{grid-template-columns:190px minmax(0,1fr)!important;gap:22px!important}
+  .page.srch .srch-cards,.page .fav-grid,.cart2 .cl-list{
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:26px 20px!important;
+  }
+  .page.srch .srch-cards .card-art-wrap,.page .fav-grid .card-art-wrap{aspect-ratio:4/5!important}
+  .cart2 .cart-grid{grid-template-columns:minmax(0,1fr) 340px!important;gap:28px!important}
+}
+@media(max-width:760px){
+  .page.srch .srch-grid{display:block!important}
+  .page.srch .srch-side{width:100%!important}
+  .page.srch .srch-cards,.page .fav-grid,.cart2 .cl-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
