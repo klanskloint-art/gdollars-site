@@ -53,7 +53,7 @@
       currency: "USD",
       description: "Long-sleeve dress with irregular pleats.",
       image: "https://cdn.scenesku.com/scene-packs/8672bb13-c2c0-4fd0-bb6e-e5e53c25182d/b7ea7316-330d-4325-8ad4-9e61c4bc4a6a.webp",
-      demo: true
+      demo: true 
     }
   ];
 
