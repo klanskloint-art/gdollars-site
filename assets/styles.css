@@ -5648,3 +5648,20 @@ body.is-sale .hdr{
 .hdr .search input::placeholder{color:#aaa!important}
 .hdr .search button{color:#fff!important}
 .hdr .search button svg{stroke:#fff!important}
+
+
+/* Desktop only: actually narrow the product photo element (the card layout stays unchanged) */
+@media (min-width: 761px){
+  .ab-category-grid .card-art-wrap img{
+    width:72%!important;
+    max-width:72%!important;
+    height:100%!important;
+    object-fit:contain!important;
+    display:block!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  .ab-category-grid .card-art-wrap{
+    overflow:hidden!important;
+  }
+}
