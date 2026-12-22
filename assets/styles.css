@@ -5706,3 +5706,29 @@ body.is-sale .hdr{
     justify-content:center!important;
   }
 }
+
+
+/* Desktop header: longer search field and more separation for cart/profile */
+@media (min-width: 761px){
+  .hdr-row>.search{
+    flex:1 1 560px!important;
+    width:auto!important;
+    max-width:760px!important;
+    min-width:360px!important;
+    margin-left:clamp(12px,2vw,32px)!important;
+    margin-right:clamp(18px,3vw,46px)!important;
+  }
+  .hdr .hdr-tools{
+    display:flex!important;
+    flex:0 0 auto!important;
+    align-items:center!important;
+    gap:24px!important;
+    margin-left:auto!important;
+    padding-left:12px!important;
+  }
+  .hdr .cartbtn,.hdr .profbtn{
+    flex:0 0 42px!important;
+    width:42px!important;
+    height:42px!important;
+  }
+}
