@@ -5849,3 +5849,66 @@ body.is-sale .hdr{
 .hdr .hdr-tools>.profbtn{
   display:none!important;
 }
+
+
+/* Desktop header layout: menu in the far-left corner, brand beside it, tools on the far right */
+@media (min-width: 761px){
+  .hdr .hdr-row{
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    justify-content:space-between!important;
+    gap:clamp(12px,1.5vw,24px)!important;
+  }
+  .hdr .menubtn{
+    order:1!important;
+    flex:0 0 42px!important;
+    width:42px!important;
+    height:42px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    margin:0 clamp(8px,1.2vw,20px) 0 0!important;
+  }
+  .hdr .menubtn svg{width:28px!important;height:28px!important;stroke:#fff!important}
+  .hdr .logo{
+    order:2!important;
+    margin:0 auto 0 0!important;
+    flex:0 0 auto!important;
+  }
+  .hdr .hdr-links{
+    order:3!important;
+  }
+  .hdr .hdr-links .hl-sale{display:none!important}
+  .hdr .brand-search-title{display:none!important}
+  .hdr .search{
+    order:4!important;
+    flex:1 1 420px!important;
+    min-width:260px!important;
+    max-width:none!important;
+    margin:0 clamp(18px,2vw,34px) 0 auto!important;
+  }
+  .hdr .hdr-tools{
+    order:5!important;
+    flex:0 0 auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:clamp(18px,2vw,32px)!important;
+    margin-left:auto!important;
+    padding:0!important;
+  }
+  .hdr .hdr-tools>.cartbtn{
+    display:grid!important;
+    width:52px!important;height:52px!important;flex:0 0 52px!important;
+    place-items:center!important;
+  }
+  .hdr .hdr-tools>.profbtn{
+    display:grid!important;
+    width:52px!important;height:52px!important;flex:0 0 52px!important;
+    place-items:center!important;
+    border:1.5px solid rgba(255,255,255,.9)!important;
+    border-radius:50%!important;
+    background:rgba(255,255,255,.08)!important;
+    margin:0 0 0 clamp(4px,1vw,16px)!important;
+  }
+}
