@@ -100,8 +100,9 @@
       if (p.noPrice && p.price === null) { p.price = 0; return true; }   // real Poizon item, price asked live on its page
       if (p.price === null) console.warn("[G&Dllars] Hidden product (unknown category or missing dewuCny):", p.id);
       return p.price !== null;
-    });
-  // Hide catalog entries without at least one product image.\n  const PRODUCTS_WITH_PHOTOS = PRODUCTS.filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && src.trim()));\n  PRODUCTS.length = 0;\n  PRODUCTS.push(...PRODUCTS_WITH_PHOTOS);\n  const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+    })
+    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && /^https?:\\/\\//i.test(src.trim())));
+  const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
 
   // Price per size, like on Poizon: common sizes cost the base price, rare ones a bit more.
   // Exact per-size Poizon prices can be given per product as sizeCny: { "40": 689, "45": 799 }.
