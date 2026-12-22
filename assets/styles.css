@@ -3717,3 +3717,33 @@ input,select,textarea { border-color:var(--line) !important; background-color:va
  .empty { padding:20px; }
 }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; } }
+
+
+/* Compact product cards */
+.pont-listing .grid {
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 18px 12px;
+}
+.pont-listing .grid .card-art,
+.pont-listing .grid .card-art-wrap,
+.pont-listing .grid .pic {
+  aspect-ratio: 4 / 4.35;
+}
+.pont-listing .grid .card-info { padding: 9px 10px 11px; }
+.pont-listing .grid .card-brand { font-size: 10px; }
+.pont-listing .grid .card-name { font-size: 12px; line-height: 1.35; }
+.pont-listing .grid .card-price { font-size: 14px; }
+.pont-rec-rail { gap: 12px; }
+@media (max-width: 760px) {
+  .pont-listing .grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 13px 8px;
+  }
+  .pont-listing .grid .card-info { padding: 7px 7px 9px; }
+  .pont-listing .grid .card-name { font-size: 11px; line-height: 1.3; }
+  .pont-listing .grid .card-price { font-size: 12px; }
+  .pont-listing .grid .card-brand { font-size: 9px; }
+}
+@media (max-width: 380px) {
+  .pont-listing .grid { gap: 10px 6px; }
+}
