@@ -6,7 +6,7 @@
   "use strict";
   const CFG = (window.GD_CONFIG || {}).poparce || {};
   const BASE = (CFG.base || "https://poizon-api.com/api/dewu").replace(/\/$/, "");
-  const ON = !!CFG.token;
+  const ON = CFG.secureProxy === true && !!CFG.base;
   const FEN = CFG.fen !== false;              // Dewu prices are in fen (1/100 ¥)
   const TTL_MATCH = 7 * 864e5, TTL_DETAIL = 3 * 3600e3;
   const LS = "gd_pp_cache";
@@ -44,7 +44,7 @@
     if (disabledReason) return Promise.reject(new Error(disabledReason));
     const url = BASE + path + "?" + new URLSearchParams(params).toString();
     return new Promise((resolve, reject) => {
-      queue.push(() => fetch(url, { headers: { "x-api-key": CFG.token, "Accept": "application/json" } })
+      queue.push(() => fetch(url, { headers: { "Accept": "application/json" } })
         .then(async r => {
           if (r.status === 401) { disabledReason = "Токен не принят (401)"; throw new Error(disabledReason); }
           if (!r.ok) { let t = ""; try { t = (await r.text()).slice(0, 160); } catch (e) {} throw new Error("HTTP " + r.status + (t ? " — " + t : "") + (r.headers.get("x-upstream") ? " [" + r.headers.get("x-upstream") + "]" : "")); }
