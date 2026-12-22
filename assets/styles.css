@@ -6219,3 +6219,35 @@ body.is-sale .hdr{
   left:10px!important;
   z-index:4!important;
 }
+
+
+/* Favourite heart is now inside the image wrapper, opposite the NEW badge */
+.card-art-wrap{position:relative!important}
+.card-art-wrap > .fav{
+  position:absolute!important;
+  top:9px!important;
+  right:9px!important;
+  left:auto!important;
+  bottom:auto!important;
+  z-index:30!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:34px!important;
+  height:34px!important;
+  min-width:34px!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:50%!important;
+  background:#fff!important;
+  color:#111!important;
+  box-shadow:0 1px 5px rgba(0,0,0,.14)!important;
+}
+.card-art-wrap > .flag{
+  position:absolute!important;
+  top:9px!important;
+  left:9px!important;
+  right:auto!important;
+  z-index:10!important;
+}
