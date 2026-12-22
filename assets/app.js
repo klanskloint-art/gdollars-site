@@ -3535,6 +3535,15 @@
         state.keepFilters = false;
         navigate(target.slice(1));
       }
+    } else if (action === "gallery-dot") {
+      const p = byId[location.hash.split("/").pop()];
+      const index = Number(el.dataset.index) || 0;
+      const img = $(".pdp-media img");
+      if (p && img && p.images[index]) {
+        img.dataset.orig = p.images[index];
+        img.src = imgUrl(p.images[index], 900);
+        $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+      }
     } else if (action === "fav") {
       const id = el.dataset.id;
       state.favs = isFav(id) ? state.favs.filter(x => x !== id) : state.favs.concat(id);
