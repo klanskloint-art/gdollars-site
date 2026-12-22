@@ -1,5 +1,5 @@
 window.GD_CONFIG = {
-  brand: "G&Dllars",
+  brand: "AVENUE SHOP",
 
   // true shows the "demo catalog" notice; set false once data/products.js holds real items and prices
   demo: true,
