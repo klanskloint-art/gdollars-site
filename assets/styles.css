@@ -4456,3 +4456,49 @@ input,select,textarea{border-radius:0!important}
  .pbuy{min-height:62px!important}
  .pdp-info .acc{margin-top:24px!important}
 }
+
+/* AVENUE SHOP identity — monochrome with vivid blue signature */
+.logo-word{color:#075bff!important;font-weight:800!important;letter-spacing:-1.15px!important}
+.brand-search-title{color:#075bff!important}
+.pdp-title mark{color:#075bff!important}
+.pdp-badges .orig-text{color:#171717!important}
+.orig-chip svg{stroke:#075bff!important}
+.pdp-tags .ptag{background:#f0f0f0!important;color:#222!important}
+.pdp-tags .ptag:first-child{border-left:2px solid #075bff!important}
+.pdp-specs dt,.pdp-specs dd,.pdp-info,.pdp-links a,.pnote,.acc{color:#171717!important}
+.pdp-specs dt{font-size:12px!important}
+.pdp-specs dd{font-size:13px!important}
+.pdp-title{font-size:clamp(25px,2.4vw,36px)!important}
+.pdp-info .pnote{font-size:12px!important;line-height:1.5!important}
+.pdp-info .acc p,.pdp-info .acc li{font-size:12px!important;line-height:1.5!important}
+.pdp-info .psz-eu,.pdp-info .psz-b{font-size:13px!important}
+.psz-b{border:1px solid #d8d8d8!important;border-radius:2px!important;min-width:46px!important;min-height:44px!important;background:#fff!important;color:#171717!important}
+.psz-b[aria-pressed=true]{background:#075bff!important;border-color:#075bff!important;color:#fff!important}
+.pbox{background:#f0f0f0!important;color:#111!important}
+.pbox-price{font-size:24px!important;font-weight:700!important;color:#111!important}
+.pbox-days{font-size:13px!important;color:#555!important}
+.pbuy{background:#080808!important;color:#fff!important;border:1px solid #080808!important;border-radius:2px!important;font-size:15px!important;letter-spacing:.04em!important}
+.pbuy .pbuy-price{font-weight:700!important}
+@media(min-width:761px){
+ .pdp{grid-template-columns:minmax(0,1.35fr) minmax(340px,.65fr)!important;gap:clamp(40px,5vw,88px)!important}
+ .pdp-media{aspect-ratio:4/5!important;min-height:min(76vh,900px)!important;max-height:1000px!important}
+ .pdp-info{position:sticky!important;top:30px!important}
+}
+@media(max-width:760px){
+ .pdp{gap:20px!important}
+ .pdp-media{aspect-ratio:4/5!important;min-height:0!important;width:100%!important;background:#f2f2f2!important}
+ .pdp-gallery{width:100%!important;margin:0!important}
+ .pdp-title{font-size:24px!important;line-height:1.18!important}
+ .pdp-info .pnote{font-size:11px!important}
+ .pdp-info .acc p,.pdp-info .acc li{font-size:11px!important}
+ .pdp-specs dt{font-size:11px!important}
+ .pdp-specs dd{font-size:12px!important}
+ .pbox-price{font-size:22px!important}
+ .pbuy{min-height:60px!important}
+ .thumb{width:76px!important;height:92px!important}
+}
+.ab-category-head h2{font-weight:600!important}
+.ab-category-head a{color:#075bff!important;border-color:#075bff!important}
+.ab-category-grid .card-name{font-size:11px!important;line-height:1.25!important}
+.ab-category-grid .card-brand{font-size:10px!important}
+.ab-category-grid .card-price{font-size:13px!important}
