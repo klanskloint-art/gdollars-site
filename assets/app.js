@@ -789,10 +789,10 @@
     const FRAME = `<span class="ps-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`;
     const slides = [{
       cls: "pslide pslide-solo pslide-pink",
-      body: `<div class="ps-solo"><h2>${L("Совсем ...", "Very ...")}</h2></div>`
+      body: `<div class="ps-solo"><h2>${L("Новый сезон — новые образы", "New season, new looks")}</h2></div>`
     }, {
       cls: "pslide pslide-solo pslide-blue",
-      body: `<div class="ps-solo"><h2>${L("Скоро...", "Soon...")}</h2></div>`
+      body: `<div class="ps-solo"><h2>${L("Любимые бренды со всего мира", "Your favourite brands from around the world")}</h2></div>`
     }];
 
     const slideHtml = slides.map((s, i) => `<div class="slide ${s.cls}${i === 0 ? " is-on" : ""}" role="group" aria-roledescription="slide" aria-label="${i + 1} / ${slides.length}"${i ? ' aria-hidden="true"' : ""}><div class="slide-grid">${s.body}</div></div>`).join("");
@@ -801,6 +801,17 @@
       : "";
 
     const html = `
+      <section class="pont-hero">
+        <div class="pont-hero-inner">
+          <p class="pont-kicker">${L("Оригинальные бренды и стильные находки", "Original brands and style finds")}</p>
+          <h1>${L("Любимые бренды<br>со всего мира", "Your favourite brands<br>from around the world")}</h1>
+          <p class="pont-sub">${L("Обувь, одежда и аксессуары с доставкой в Узбекистан", "Shoes, clothing and accessories delivered to Uzbekistan")}</p>
+          <a class="pont-hero-cta" href="#catalog">${L("Перейти в каталог", "Explore catalogue")} <span>→</span></a>
+          <div class="pont-hero-cats">
+            ${[["shoes", "Обувь"], ["hoodies", "Одежда"], ["bags", "Сумки"]].map(([c,n]) => { const p=pool.find(x=>x.category===c && x.images && x.images.length); return p ? `<a class="pont-hero-cat" href="#catalog-${c}">${media(p,"pont-hero-img",true)}<b>${L(n, c==="shoes"?"Shoes":c==="hoodies"?"Clothing":"Bags")}</b></a>` : ""; }).join("")}
+          </div>
+        </div>
+      </section>
       <div class="wrap">
         <div class="gswitch">
           <div class="seg seg-lg" role="group" aria-label="${t("home_for")}">
