@@ -3343,3 +3343,50 @@ body { background:#fff; color:#111; letter-spacing:-.012em; }
 :focus-visible { outline-color:#ff4d8d; }
 .btn-primary:hover,.pdp-info .btn-primary:hover { background:#c4eb00 !important; }
 .sale,.sale-badge { background:#ff4d8d !important; color:#fff !important; }
+
+
+/* G&Dllars — vivid premium color pass */
+:root {
+  --bg:#fff;
+  --surface:#fff;
+  --surface-2:#f5f6f2;
+  --art-bg:#f1f3ee;
+  --ink:#10110f;
+  --muted:#62665f;
+  --line:#e5e8e1;
+  --green:#baff00;
+  --green-ink:#111;
+  --tag:#c6ff00;
+  --tag-ink:#111;
+  --hdr:#c6ff00;
+  --hdr-ink:#111;
+}
+body { background:#fff; color:#10110f; }
+.logo-tag { background:#c6ff00; color:#111; }
+.search { background:#f4f6ef; border-color:#e5e9dc; }
+.search:focus-within { outline:2px solid #baff00; }
+.cartbtn { background:#baff00 !important; color:#111 !important; border:1px solid #a5e900; }
+.cart-count { background:#111; color:#c6ff00; border-color:#fff; }
+.nav a[aria-current="page"] { border-bottom-color:#b5f000; }
+.btn-primary,.pdp-info .btn-primary { background:#baff00 !important; color:#111 !important; border-color:#baff00 !important; }
+.btn-primary:hover,.pdp-info .btn-primary:hover { background:#a8e900 !important; }
+.badge,.sale-badge,.tag { background:#c6ff00 !important; color:#111 !important; }
+.pont-hero { background:linear-gradient(135deg,#f4ffe1 0%,#fff 48%,#f0f5ff 100%); }
+.pont-hero h1 { color:#10110f; }
+.pont-hero-cta,.pont-all { background:#baff00; color:#111; border:1px solid #a8e900; }
+.pont-cat-tile > span { background:#f3f7eb; border-color:#e5edda; }
+.pont-search,.pont-quick button { background:#f2f6e9; }
+.band { background:#111; color:#fff; }
+.band .btn-tag { background:#c6ff00; color:#111; }
+.footer { background:#f4f6ef; }
+.pdp-info .btn-primary { box-shadow:0 8px 22px rgba(186,255,0,.22); }
+.tile:hover,.card:hover { transform:translateY(-2px); transition:transform .2s ease, box-shadow .2s ease; }
+.card-art { background:linear-gradient(145deg,#f7f8f5,#eef2e8); }
+@media (min-width:900px) {
+ .hdr-row { padding-block:22px 17px; }
+ .grid:not(.srch-cards) { row-gap:38px; }
+}
+@media (max-width:760px) {
+ .pont-hero { background:linear-gradient(150deg,#f3ffdc,#fff 70%); }
+ .cartbtn { box-shadow:0 4px 14px rgba(186,255,0,.25); }
+}
