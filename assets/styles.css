@@ -5269,3 +5269,17 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 .rail .card-name{color:#111!important}
 .grid .card-days,
 .rail .card-days{color:#777}
+
+
+/* Soft blush header and brighter Avenue gold */
+.hdr,.hdr-inner,.hdr-main,.hdr .hdr-inner{background:#F8DDE5!important;color:#171313!important}
+.hdr a,.hdr button,.hdr svg{color:#171313}
+.hdr .logo,.hdr .logo-word,.hdr .brand-search-title{color:#F2B928!important;text-shadow:0 1px 0 rgba(125,75,0,.12)}
+/* Slightly more compact product cards */
+.grid .card,.rail .card{padding:9px!important;border-radius:16px!important}
+.grid .card-art,.rail .card-art{aspect-ratio:1/1!important;border-radius:9px!important}
+.grid .card-link,.rail .card-link{gap:5px!important}
+.grid .card-price,.rail .card-price{font-size:clamp(16px,4.4vw,21px)!important;margin-top:5px!important}
+.grid .card-name,.rail .card-name{font-size:14px!important;line-height:1.25!important;height:2.5em!important}
+.grid .card-days,.rail .card-days{font-size:12px!important}
+@media(min-width:640px){.grid .card-price,.rail .card-price{font-size:18px!important}.grid .card-name,.rail .card-name{font-size:14px!important}}
