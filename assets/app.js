@@ -1463,9 +1463,9 @@
     if (f.size !== "all" && !sizesFor(f.cat).includes(f.size)) f.size = "all";
 
     const html = `<section class="wrap page pont-listing">
-      <div class="pont-breadcrumb"><a href="#home">${L("Главная","Home")}</a><span>›</span><a href="#catalog">${t("nav_catalog")}</a><span>›</span><b id="catCrumb"></b></div>
+      <div class="pont-breadcrumb"><a href="#home">${(state.lang === "ru" ? "Главная" : "Home")}</a><span>›</span><a href="#catalog">${t("nav_catalog")}</a><span>›</span><b id="catCrumb"></b></div>
       <div class="page-head" id="catHead"><h1 id="catTitle"></h1><p class="muted" id="catCount"></p></div>
-      <label class="pont-search"><input id="pontSearch" type="search" placeholder="${L("Поиск","Search")}" aria-label="${L("Поиск","Search")}" value="${esc(f.q)}"><span aria-hidden="true">${ICON.search}</span></label>
+      <label class="pont-search"><input id="pontSearch" type="search" placeholder="${(state.lang === "ru" ? "Поиск" : "Search")}" aria-label="${L("Поиск","Search")}" value="${esc(f.q)}"><span aria-hidden="true">${ICON.search}</span></label>
       <div class="pont-category-rail" id="pontCategoryRail"></div>
       <div class="pont-toolbar">
         <label class="pont-sort"><span aria-hidden="true">↕</span><select id="sortSel">${["popular", "new", "asc", "desc"].map(s => `<option value="${s}" ${f.sort === s ? "selected" : ""}>${t("sort_" + s)}</option>`).join("")}</select><span>⌄</span></label>
@@ -1476,7 +1476,7 @@
         <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("brand")} <span>⌄</span></button>
       </div>
-      <section class="pont-recommend"><div class="pont-rec-head"><div><h2>🔥 ${L("Вам может подойти","You may like")}</h2><p>${L("Подборка от алгоритма персональных рекомендаций","A selection from personalised recommendations")}</p></div><a href="#catalog" class="pont-all">${t("see_all")} <span>›</span></a></div><div class="pont-rec-rail" id="pontRecRail"></div></section>
+      <section class="pont-recommend"><div class="pont-rec-head"><div><h2>🔥 ${(state.lang === "ru" ? "Вам может подойти" : "You may like")}</h2><p>${(state.lang === "ru" ? "Подборка от алгоритма персональных рекомендаций" : "A selection from personalised recommendations")}</p></div><a href="#catalog" class="pont-all">${t("see_all")} <span>›</span></a></div><div class="pont-rec-rail" id="pontRecRail"></div></section>
       <nav class="chips pont-legacy-chips" aria-label="${t("categories")}">
         ${inAcc
           ? `<a class="chip" href="#catalog-acc" ${f.cat === "acc" ? 'aria-current="page"' : ""}>${t("all")}</a>
@@ -1485,19 +1485,6 @@
              ${CATS.filter(WEAR).map(c => `<a class="chip" href="#catalog-${c}" ${f.cat === c ? 'aria-current="page"' : ""}>${catName(c)}</a>`).join("")}
              <a class="chip chip-dept" href="#catalog-acc">${t("dept_acc")} ›</a>`}
       </nav>
-      <div class="ctool">
-        <button type="button" class="ftoggle" data-action="open-filters" aria-haspopup="dialog" aria-controls="fsheet">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
-          ${t("filters")}<span class="fcount" id="fcount" hidden></span>
-        </button>
-        <label class="sortwrap" for="sortSel">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
-          <span class="sortlbl">${t("sort_btn")}</span>
-        </label>
-        <select id="sortSel" class="sortsel">
-          ${["popular", "new", "asc", "desc"].map(s => `<option value="${s}" ${f.sort === s ? "selected" : ""}>${t("sort_" + s)}</option>`).join("")}
-        </select>
-      </div>
       <div class="fsheet" id="fsheet" hidden>
         <div class="fsheet-back" data-action="close-filters"></div>
         <div class="fsheet-panel" role="dialog" aria-modal="true" aria-labelledby="fsheetTitle">
