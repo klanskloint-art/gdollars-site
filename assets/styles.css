@@ -4529,3 +4529,36 @@ body,#app,.page,.wrap{background:#fff!important;color:#111!important}
 .ab-category-grid .card-art-wrap{background:#f5f5f5!important}
 .ab-category-grid .card-brand,.ab-category-grid .card-name{color:#222!important}
 .ab-category-grid .card-price{color:#111!important}
+
+/* AVENUE SHOP — final monochrome storefront; blue reserved for wordmark */
+:root{--accent:#111!important;--green:#111!important;--green-ink:#fff!important;--lime:#111!important}
+.logo-word{color:#075bff!important}
+.card .flag,.card-label,.sale-badge,.orig-text,.orig-chip,.pdp-tags .ptag,
+.pont-quick button,.chip,.pill,.badge,.tag,.flag,.sale-badge{
+ background:#ededed!important;color:#171717!important;border-color:#d7d7d7!important;
+}
+.card .flag,.card-label{background:#ededed!important;color:#171717!important}
+.gem,.card-days svg,.pdp-badges svg{color:#222!important;stroke:#222!important}
+.pdp-title mark{background:transparent!important;color:#111!important}
+.pdp-title .pdp-kind{color:#111!important}
+.pdp-info .orig-chip{background:#ededed!important;color:#111!important}
+.pdp-info .orig-chip svg{stroke:#111!important}
+.pdp-info .pdp-tags .ptag{background:#ededed!important;color:#111!important}
+.pdp-info .pbox{background:#ededed!important;color:#111!important}
+.pdp-info .pbuy{background:#111!important;color:#fff!important;border-color:#111!important}
+.pdp-info .psz-b[aria-pressed=true]{background:#111!important;color:#fff!important;border-color:#111!important}
+.ab-category{margin-top:64px!important}
+.ab-category-head{border-bottom:1px solid #e6e6e6!important;padding-bottom:14px!important}
+.ab-category-head h2{color:#111!important}
+.ab-category-head a{color:#111!important;border-color:#111!important}
+.ab-category-grid{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:20px!important}
+.ab-category-grid .card{flex:0 0 clamp(210px,20vw,285px)!important;width:clamp(210px,20vw,285px)!important}
+.ab-category-grid .card-art-wrap{aspect-ratio:3/4!important;background:#f2f2f2!important}
+.ab-category-grid .card-name{font-size:12px!important;line-height:1.25!important}
+.ab-category-grid .card-brand{font-size:10px!important}
+.ab-category-grid .card-price{font-size:13px!important}
+@media(max-width:760px){
+ .ab-category{margin-top:48px!important}
+ .ab-category-grid{gap:14px!important}
+ .ab-category-grid .card{flex-basis:66vw!important;width:66vw!important}
+}
