@@ -250,9 +250,10 @@
     const box = img.parentElement;
     if (!p || !box) return;
     if (box.classList.contains("thumb")) { box.hidden = true; return; }
-    box.setAttribute("role", "img");
-    box.setAttribute("aria-label", p.brand + " " + p.name);
-    box.outerHTML = media(Object.assign({}, p, { images: [] }), box.className);
+    // A failed image is not a product photo: remove the product tile instead of showing an illustration.
+    const tile = img.closest(".card, .htag, .rail-card, .home-product");
+    if (tile) tile.remove();
+    else box.remove();
   }, true);
 
   const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#BDFF14">GD</text></svg>';
@@ -317,6 +318,7 @@
   }
 
   function card(p) {
+    if (!Array.isArray(p.images) || !p.images.some(src => typeof src === "string" && src.trim())) return "";
     const flag = p.tags.includes("new") ? t("flag_new") : "";
     const sp = p.price && CFG.split && CFG.split.parts > 1 ? Math.ceil(p.price / CFG.split.parts / 100) * 100 : 0;
     return `<div class="card">
