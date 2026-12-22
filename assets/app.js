@@ -558,15 +558,20 @@
   }
   document.addEventListener("input", e => { if (e.target && e.target.id === "sovQ") drawSearch(); });
   document.addEventListener("submit", e => { if (e.target && e.target.id === "sovForm") { e.preventDefault(); doSearch($("#sovQ").value); } });
-  let galleryTouchStartX = 0;
+  let galleryTouchStartX = null;
+  let galleryTouchActive = false;
   document.addEventListener("touchstart", e => {
-    if (e.target.closest(".pdp-media")) galleryTouchStartX = e.touches[0].clientX;
+    const mediaBox = e.target.closest && e.target.closest(".pdp-media");
+    if (!mediaBox || !e.touches || !e.touches.length) return;
+    galleryTouchStartX = e.touches[0].clientX;
+    galleryTouchActive = true;
   }, { passive: true });
   document.addEventListener("touchend", e => {
-    if (!galleryTouchStartX || !e.target.closest(".pdp-media")) return;
+    if (!galleryTouchActive || galleryTouchStartX === null || !e.changedTouches || !e.changedTouches.length) return;
     const dx = e.changedTouches[0].clientX - galleryTouchStartX;
-    galleryTouchStartX = 0;
-    if (Math.abs(dx) < 35) return;
+    galleryTouchStartX = null;
+    galleryTouchActive = false;
+    if (Math.abs(dx) < 30) return;
     const p = byId[location.hash.split("/").pop()];
     const img = $(".pdp-media img");
     if (!p || !img || p.images.length < 2) return;
@@ -574,7 +579,11 @@
     const next = (current + (dx < 0 ? 1 : -1) + p.images.length) % p.images.length;
     img.dataset.orig = p.images[next];
     img.src = imgUrl(p.images[next], 900);
-    $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+    $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+  }, { passive: true });
+  document.addEventListener("touchcancel", () => {
+    galleryTouchStartX = null;
+    galleryTouchActive = false;
   }, { passive: true });
 
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeSearch(); });
