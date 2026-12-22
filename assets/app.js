@@ -1669,35 +1669,16 @@
     if (!p) return viewNotFound();
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
-    const related = PRODUCTS.filter(x => x.brand === p.brand && x.id !== p.id)
-      .concat(PRODUCTS.filter(x => x.brand !== p.brand && x.category === p.category))
-      .slice(0, 10);
-    const ask = t("ask_text", { name: p.brand + " " + p.name, code: code(p) });
-    const meta = [colorName(p), t("gender_" + p.gender)].filter(Boolean).join(" · ");
     const thumbs = p.images.length > 1
       ? `<div class="thumbs">${p.images.map((src, i) => `<button type="button" class="thumb" data-action="thumb" data-src="${esc(imgUrl(src, 900))}" aria-pressed="${i === 0}" aria-label="${t("photo", { n: i + 1 })}"><img src="${esc(imgUrl(src, 140))}" alt="" loading="lazy" decoding="async" data-orig="${esc(src)}" data-pid="${esc(p.id)}" referrerpolicy="no-referrer"></button>`).join("")}</div>`
       : "";
-
-    const html = `<section class="wrap page">
+    const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
+    const html = `<section class="wrap page pdp-page">
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
-      <div class="pdp">
+      <div class="pdp pdp-clean">
         <div class="pdp-gallery">${media(p, "pdp-media", true)}${thumbs}</div>
-        <div class="pdp-info">
-          <h1 class="pdp-title"><span class="pdp-kind">${esc(kindOf(p))}</span> <mark>${esc(p.brand)} ${esc(p.name)}</mark></h1>
-          <div class="pdp-badges">
-            <span class="orig-chip"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2F9E44" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.5 2.6 2.6L16.5 9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="orig-text">${t("badge_original")}</span></span>
-            ${favBtn(p)}
-          </div>
-          <div class="pdp-tags">
-            <a class="ptag" href="#catalog-${p.category}">${catName(p.category)}</a>
-            <a class="ptag" href="#brand-${esc(p.brand)}" data-action="brand" data-brand="${esc(p.brand)}">${esc(p.brand)}</a>
-            <span class="ptag">${t(PREMIUM.has(p.brand) ? "tier_premium" : "tier_casual")}</span>
-          </div>
-          <dl class="pdp-specs">
-            <div><dt>${t("article")}</dt><dd class="mono">${esc(code(p))}</dd></div>
-            <div><dt>${t("fit")}</dt><dd>${t(p.gender === "men" ? "gender_men" : p.gender === "women" ? "gender_women" : "gender_unisex")}</dd></div>
-            <div><dt>${t("season")}</dt><dd>${esc(seasonOf(p))}</dd></div>
-          </dl>
+        <div class="pdp-info pdp-clean-info">
+          <h1 class="pdp-title"><mark>${esc(p.brand)} ${esc(p.name)}</mark></h1>
           <div class="psz" role="group" aria-label="${t("size")}">
             <div class="psz-bar">
               <span class="psz-eu">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span>
@@ -1708,54 +1689,29 @@
             </div>
           </div>
           <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
-          <ul class="pdp-links pl2">
-            <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#DD2048" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m4 15 11-11 5 5-11 11z"/><path d="m8 11 2 2M11 8l2 2M14 5l2 2"/></svg><a href="#" data-action="open-size-help">${t("size_how")}</a></li>
-            <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 1 3.4 6.5L4 20l1.3-3.6A8 8 0 0 1 4 12z"/></svg><a href="${esc(tgUrl(t("ask_text", { name: p.brand + " " + p.name, code: code(p) })))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</a></li>
-          </ul>
-          <div class="pbox">
-            <span class="pbox-price${p.oldPrice ? " is-sale" : ""}" id="pdpPrice">${!p.price ? (state.lang === "ru" ? "Узнаём цену на Poizon…" : "Checking the Poizon price…") : !sel && hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${p.price ? money(priceAt(p, sel)) : ""}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s> <em class="sale-pct">−${p.salePct}%</em>` : ""}</span>
-            <span class="pbox-days">${state.lang === "ru" ? CFG.deliveryDays + " дней" : CFG.deliveryDays + " days"}</span>
-            <span id="pdpSplit">${p.price ? splitLine(priceAt(p, sel)) : ""}</span>
+          <div class="pdp-clean-order">
+            <span class="pbox-price" id="pdpPrice">${p.price ? money(priceAt(p, sel)) : (state.lang === "ru" ? "Цена уточняется" : "Price on request")}</span>
+            <label class="pdp-qty-label" for="pdpQty">${state.lang === "ru" ? "Количество" : "Quantity"}</label>
+            <div class="pdp-qty">
+              <button type="button" data-action="qty-down" aria-label="${state.lang === "ru" ? "Уменьшить количество" : "Decrease quantity"}">−</button>
+              <input id="pdpQty" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="${state.lang === "ru" ? "Количество" : "Quantity"}">
+              <button type="button" data-action="qty-up" aria-label="${state.lang === "ru" ? "Увеличить количество" : "Increase quantity"}">+</button>
+            </div>
+            <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button>
           </div>
-          <p class="pnote">${state.lang === "ru" ? "Обратите внимание: срок доставки указан ориентировочно — от оплаты до получения заказа." : "Please note: the delivery time is an estimate — from payment to receiving your order."} <a href="#delivery">${state.lang === "ru" ? "Подробнее." : "Learn more."}</a></p>
-          ${p.est ? `<p class="pnote">${state.lang === "ru" ? "Наличие этой расцветки и точную цену оператор подтвердит после оформления — до оплаты." : "The operator confirms this colorway and the exact price after checkout — before payment."}</p>` : ""}
-          <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span class="pbuy-price">${p.price ? money(priceAt(p, sel)) : "…"}</span><span>${t("buy_short")}</span></button>
-          <div class="acc acc-caps">
+          <div class="acc acc-caps pdp-clean-accordions">
             <details open>
               <summary>${t("pd_desc")}</summary>
-              <p class="muted acc-sub">${t("about_model")}</p>
-              <ul class="bullets">
-                <li>${t("brand")}: ${esc(p.brand)}</li>
-                <li>${t("pd_model")}: ${esc(p.name)}</li>
-                ${colorName(p) ? `<li>${t("color")}: ${esc(colorName(p).toLowerCase())}</li>` : ""}
-                <li>${t("category")}: ${esc(catName(p.category).toLowerCase())}</li>
-                <li>${t("gender")}: ${esc(t(p.gender === "men" ? "gender_men" : p.gender === "women" ? "gender_women" : "gender_unisex").toLowerCase())}</li>
-                <li>${t("sizes_avail")}: ${esc(p.sizes.map(sizeLabel).join(", "))}</li>
-                ${PREMIUM.has(p.brand) ? `<li>${t("tier")}: ${esc(t("tier_premium").toLowerCase())}</li>` : ""}
-                <li>${t("article")}: <span class="mono">${esc(code(p))}</span></li>
-              </ul>
+              <p>${esc(describe(p))}</p>
             </details>
             <details>
               <summary>${t("pd_care_caps")}</summary>
               <p>${t("composition_note")}</p>
-              <p>${t("care_" + (p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel"))}</p>
-              <p>${t(p.category === "shoes" ? "size_help_shoes" : (p.category === "watches" || p.category === "accessories") ? "size_help_watches" : "size_help_apparel")}</p>
-            </details>
-            <details>
-              <summary>${t("pd_delivery_caps")}</summary>
-              <p>${t("pd_delivery_text", { days: CFG.deliveryDays })}</p>
-              <p>${t("seller_text", { brand: esc(CFG.brand) })}</p>
-              <p><a href="${esc(tgUrl())}" target="_blank" rel="noopener">Telegram @${esc(CFG.contacts.telegram)}</a> · ${esc(CFG.contacts.phoneDisplay)}</p>
+              <p>${t("care_" + careKey)}</p>
             </details>
           </div>
         </div>
       </div>
-      ${related.length ? `<section class="sec rec">
-        <h2 class="rec-h">${t("recommended")}</h2>
-        <div class="rail rail-min">${related.map(card).join("")}</div>
-        <a class="btn btn-outline btn-block" href="#brand-${esc(p.brand)}" data-action="brand" data-brand="${esc(p.brand)}">${t("show_all")}</a>
-      </section>` : ""}
-      <div class="buybar2"><button class="btn buy2" type="button" data-action="add" data-id="${esc(p.id)}"><span id="buyPrice">${money(priceAt(p, sel))}</span><span>${t("buy_short")}</span></button></div>
     </section>`;
     return { html, title: p.brand + " " + p.name };
   }
@@ -3388,9 +3344,12 @@
     }
     if (byId[id] && !byId[id].price) { toast(state.lang === "ru" ? "Цена ещё загружается — подождите пару секунд" : "Price is still loading"); return; }
     if (byId[id] && isSoldOut(byId[id], size)) { toast(state.lang === "ru" ? "Этого размера сейчас нет" : "Size sold out"); return; }
+    const qtyInput = $("#pdpQty");
+    const qty = Math.max(1, Math.min(99, Math.floor(Number(qtyInput && qtyInput.value) || 1)));
+    if (qtyInput) qtyInput.value = String(qty);
     const line = state.cart.find(l => l.id === id && l.size === size);
-    if (line) line.qty += 1;
-    else state.cart.push({ id, size, qty: 1 });
+    if (line) line.qty += qty;
+    else state.cart.push({ id, size, qty });
     saveCart();
     addedFx(btn);
     toast(t("added"), { href: "#cart", label: t("to_cart") });
@@ -3656,6 +3615,9 @@
       $("#coPay").textContent = money(payTotal());
     } else if (action === "add") {
       addToCart(el.dataset.id, el);
+    } else if (action === "qty-up" || action === "qty-down") {
+      const input = $("#pdpQty");
+      if (input) input.value = String(Math.max(1, Math.min(99, (Number(input.value) || 1) + (action === "qty-up" ? 1 : -1))));
     } else if (action === "inc" || action === "dec" || action === "remove") {
       const line = state.cart[Number(el.dataset.i)];
       if (!line) return;
