@@ -6171,3 +6171,21 @@ body.is-sale .hdr{
     display:inline-block!important;
   }
 }
+
+
+/* Product cards: keep the favourite heart separate from the NEW badge */
+.card{position:relative!important}
+.card .fav{
+  position:absolute!important;
+  top:8px!important;
+  right:8px!important;
+  left:auto!important;
+  z-index:5!important;
+}
+.card .flag{
+  position:absolute!important;
+  top:8px!important;
+  left:8px!important;
+  right:auto!important;
+  z-index:4!important;
+}
