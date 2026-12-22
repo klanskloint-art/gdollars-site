@@ -24,13 +24,13 @@ BASE = "https://pont.uz"
 OUT = "data/feed.js"
 UA = "GDollars-PublicCatalogImporter/1.0"
 DELAY = float(os.getenv("PONT_DELAY", "0.35"))
-BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "250")))
+BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "1")))
 BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
 
 def fetch(url):
     req = Request(url, headers=HEADERS)
-    with urlopen(req, timeout=25) as response:
+    with urlopen(req, timeout=12) as response:
         return response.read(), response.headers.get_content_type()
 
 class JsonLdScripts(HTMLParser):
