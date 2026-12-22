@@ -2743,14 +2743,14 @@
     return {
       title: t("prof_title"),
       html: `<section class="wrap page prof">
-        <div class="page-head"><h1>${t("prof_settings")}</h1></div>
+        <div class="page-head"><h1>${state.lang === "ru" ? "Мой профиль" : "My profile"}</h1></div>
         ${profTabs("settings")}
-        <p class="prof-lead">${t("prof_lead")}</p>
+        <p class="prof-lead">${state.lang === "ru" ? "Ваша личная информация и всё необходимое для покупок в AVENUE GLOBAL." : "Your personal information and everything you need at AVENUE GLOBAL."}</p>
         ${logged ? `        <div class="pcard">
-          <div class="pcard-top"><h2>${t("prof_data")}</h2><button type="button" class="pedit" id="profEditBtn">${t("edit")}</button></div>
+          <div class="pcard-top"><h2>${state.lang === "ru" ? "Профиль" : "Profile"}</h2><button type="button" class="pedit" id="profEditBtn">${state.lang === "ru" ? "Редактировать" : "Edit profile"}</button></div>
           <div class="pwho">
             <span class="pav${initials ? " has" : ""}${pr.photo ? " ph" : ""}" aria-hidden="true">${pr.photo ? `<img src="${esc(pr.photo)}" alt="">` : initials ? esc(initials) : ""}</span>
-            <span class="pwho-t"><b>${esc(pr.name || (pr.tg ? "@" + pr.tg : t("prof_guest")))}</b><span>${esc(pr.tg ? "@" + pr.tg : (pr.phone || t("prof_nophone")))}</span></span>
+            <span class="pwho-t"><b>${esc(pr.name || (pr.tg ? "@" + pr.tg : t("prof_guest")))}</b><span>${state.lang === "ru" ? "Добро пожаловать в AVENUE GLOBAL" : "Welcome to AVENUE GLOBAL"}</span></span>
           </div>
           <dl class="prows" id="profRows">
             <div><dt>${t("f_name")}</dt><dd>${esc(pr.name || "—")}</dd></div>
@@ -2784,7 +2784,7 @@
             <li>${PI.addr}<span>${t("login_l3")}</span></li>
           </ul>
         </div><!--/plogin-->`}
-        <h2 class="prof-h2">${t("prof_links")}</h2>
+        <h2 class="prof-h2">${state.lang === "ru" ? "Помощь и информация" : "Help & information"}</h2>
         <div class="plinks">
           ${link(tgUrl(), PI.support, t("prof_support"), true)}
           ${link("#delivery", PI.truck, t("prof_delivery"))}
