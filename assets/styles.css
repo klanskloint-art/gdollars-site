@@ -5556,3 +5556,30 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
     object-position:center!important;
   }
 }
+
+
+/* Desktop catalogue: narrower photo tiles by using five columns instead of four */
+@media (min-width: 761px){
+  .ab-category-grid,
+  .ab-new-rail{
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    gap:26px 16px!important;
+  }
+  .ab-category-grid .card,
+  .ab-new-rail .card{
+    min-width:0!important;
+    max-width:100%!important;
+  }
+  .ab-category-grid .card-art-wrap,
+  .ab-new-rail .card-art-wrap{
+    width:100%!important;
+    aspect-ratio:1/1!important;
+  }
+  .ab-category-grid .card-art img,
+  .ab-new-rail .card-art img{
+    width:82%!important;
+    max-width:82%!important;
+    height:100%!important;
+    object-fit:contain!important;
+  }
+}
