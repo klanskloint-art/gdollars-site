@@ -72,14 +72,10 @@ window.GD_CONFIG = {
   // With it, brand cards load the brands' logos by website domain (list in data/brand-domains.js).
   // Free plan for a shop requires the "Logos provided by Logo.dev" link — it is added to the footer automatically.
   logoDevToken: "pk_euY7XDktSAKsmq6KkjDeyQ",
-  // Poparce / poizon-api.com: live photos, sizes, stock and prices from Poizon.
-  // token = your API key (sent in the "x-api-key" header). It is visible to anyone who opens the site's code.
-  // fen: true = the API returns prices in fen (1/100 of a yuan), as Poizon does.
-  // cards: true = look up photos for every card on screen (costs 1 request per card — only with a big plan).
-  // live: true = every visitor's product page asks Poizon (2 requests per product); "owner" = only on the owner's device.
-  // Show only real products (with Poizon data or official photos). Generated sample items are hidden; all brands stay.
+  // Poparce credentials are stored only as a Cloudflare Worker secret.
+  // The browser never receives the provider API key.
   onlyReal: false,
-  poparce: { token: "e330aa03-b888-4676-9cfc-90e3fdd31a17", base: "https://empty-hill-838d.klanskloint.workers.dev", fen: true, cards: false, live: "owner" },
+  poparce: { secureProxy: true, base: "https://empty-hill-838d.klanskloint.workers.dev", fen: true, cards: false, live: "owner" },
   // Brandfetch Logo API client ID (public, free at developers.brandfetch.com): full brand logos like on Pont. Empty = logo.dev icons.
   brandfetchClientId: "1idn33yRl6lJI-lS95j",
   // Price = official retail (retailUsd) minus belowRetail, but never lower than
