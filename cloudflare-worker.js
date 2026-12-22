@@ -4,7 +4,7 @@ const APIS = ["https://poparce.ru/api/dewu", "https://poizon-api.com/api/dewu"];
 const ALLOWED_PATHS = ["/searchProducts", "/productDetail", "/productsDetailSimple", "/getCategories"];
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     const cors = {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
@@ -17,8 +17,9 @@ export default {
     if (!shihuo && !ALLOWED_PATHS.includes(url.pathname)) {
       return new Response(JSON.stringify({ error: "path not allowed" }), { status: 404, headers: { ...cors, "content-type": "application/json" } });
     }
-    const key = request.headers.get("x-api-key") || url.searchParams.get("key") || "";
+    const key = env.POPARCE_API_KEY || "";
     url.searchParams.delete("key");
+    if (!key) return new Response(JSON.stringify({ error: "API secret is not configured" }), { status: 503, headers: { ...cors, "content-type": "application/json" } });
     if (shihuo) { url.searchParams.set("apiKey", key); url.searchParams.set("api_key", key); }
     const reqBody = request.method === "POST" ? await request.text() : undefined;
     const bases = shihuo ? ["https://poparce.ru/api"] : APIS;
