@@ -19,6 +19,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Import permitted public PONT product data
+        env:
+          PONT_DELAY: "0.35"
+          PONT_BATCH_SIZE: "250"
+          PONT_BATCH_OFFSET: "0"
         run: python tools/pont_import.py
       - name: Commit catalog update
         run: |
