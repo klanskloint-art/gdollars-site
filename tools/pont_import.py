@@ -39,16 +39,34 @@ class JsonLdScripts(HTMLParser):
         self.active = False
         self.parts = []
         self.blocks = []
+        self.meta = {}
+        self.images = []
+        self.text_parts = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag.lower() == "script" and attrs.get("type", "").lower() == "application/ld+json":
+        tag = tag.lower()
+        if tag == "meta":
+            key = (attrs.get("property") or attrs.get("name") or attrs.get("itemprop") or "").lower()
+            value = attrs.get("content")
+            if key and value:
+                self.meta.setdefault(key, value.strip())
+        if tag == "img":
+            for key in ("src", "data-src", "data-original", "data-lazy-src"):
+                value = attrs.get(key)
+                if value and value.startswith("https://"):
+                    self.images.append(value)
+        if tag == "script":
             self.active, self.parts = True, []
     def handle_data(self, data):
         if self.active:
             self.parts.append(data)
+        if data.strip():
+            self.text_parts.append(data.strip())
     def handle_endtag(self, tag):
         if tag.lower() == "script" and self.active:
-            self.blocks.append("".join(self.parts))
+            value = "".join(self.parts).strip()
+            if value:
+                self.blocks.append(value)
             self.active = False
 
 def products_in(value):
@@ -136,6 +154,68 @@ def extract_sizes(obj):
         if value not in result:
             result.append(value)
     return result
+
+def find_values(node, names):
+    values = []
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if str(key).lower() in names:
+                if isinstance(value, (str, int, float)):
+                    values.append(value)
+                elif isinstance(value, list):
+                    values.extend(x for x in value if isinstance(x, (str, int, float)))
+            values.extend(find_values(value, names))
+    elif isinstance(node, list):
+        for value in node:
+            values.extend(find_values(value, names))
+    return values
+
+def parse_page(parser, page_url):
+    """Extract product data from JSON-LD, embedded public JSON and standard metadata."""
+    candidates = []
+    for block in parser.blocks:
+        try:
+            data = json.loads(block)
+        except Exception:
+            continue
+        candidates.extend(products_in(data))
+        if not candidates:
+            candidates.extend(x for x in data if isinstance(x, dict)) if isinstance(data, list) else None
+    for obj in candidates:
+        item = parse_product(obj, page_url)
+        if item:
+            # Product variants may be represented as nested public JSON rather than JSON-LD fields.
+            sizes = extract_sizes(obj)
+            if sizes:
+                item["sizes"] = sizes
+            return item
+    meta = parser.meta
+    name = (meta.get("og:title") or meta.get("twitter:title") or meta.get("title") or "").strip()
+    description = (meta.get("og:description") or meta.get("description") or "").strip()
+    image = meta.get("og:image") or meta.get("twitter:image")
+    images = ([image] if image else []) + parser.images
+    images = list(dict.fromkeys(x for x in images if x.startswith("https://")))
+    price_raw = (meta.get("product:price:amount") or meta.get("og:price:amount") or
+                 meta.get("price") or meta.get("product:price"))
+    currency = (meta.get("product:price:currency") or meta.get("og:price:currency") or "UZS").upper()
+    try:
+        price = float(re.sub(r"[^0-9.]", "", str(price_raw)))
+    except Exception:
+        price = None
+    if not name or not images or not price:
+        return None
+    clean_name = re.sub(r"\\s*[|–—-]\\s*(PONT.*)$", "", name, flags=re.I).strip()
+    article = ""
+    match = re.search(r"(?:артикул|article|sku)\\s*[:#№]?\\s*([A-Za-z0-9-]+)", " ".join(parser.text_parts), re.I)
+    if match:
+        article = match.group(1)
+    return {
+        "id": "pont-" + (article or re.sub(r"[^a-z0-9]+", "-", clean_name.lower()).strip("-"))[:70],
+        "source": "pont", "category": category_for({}, clean_name),
+        "brand": "Unknown", "name": clean_name, "article": article,
+        "basePrice": price, "currency": currency, "images": images[:30],
+        "sizes": [], "description": description[:3000], "sourceUrl": page_url
+    }
 
 def parse_product(obj, page_url):
     offers = obj.get("offers") or {}
@@ -227,17 +307,10 @@ def main():
                 continue
             parser = JsonLdScripts()
             parser.feed(raw.decode("utf-8", "replace"))
-            for block in parser.blocks:
-                try:
-                    data = json.loads(block)
-                except Exception:
-                    continue
-                for obj in products_in(data):
-                    item = parse_product(obj, url)
-                    if item and item["id"] not in seen_ids:
-                        rows.append(item)
-                        seen_ids.add(item["id"])
-                        break
+            item = parse_page(parser, url)
+            if item and item["id"] not in seen_ids:
+                rows.append(item)
+                seen_ids.add(item["id"])
             if index % 20 == 0:
                 print(f"Checked {index}/{len(product_urls)} pages; parsed {len(rows)} products")
         except Exception as exc:
