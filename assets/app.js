@@ -558,6 +558,25 @@
   }
   document.addEventListener("input", e => { if (e.target && e.target.id === "sovQ") drawSearch(); });
   document.addEventListener("submit", e => { if (e.target && e.target.id === "sovForm") { e.preventDefault(); doSearch($("#sovQ").value); } });
+  let galleryTouchStartX = 0;
+  document.addEventListener("touchstart", e => {
+    if (e.target.closest(".pdp-media")) galleryTouchStartX = e.touches[0].clientX;
+  }, { passive: true });
+  document.addEventListener("touchend", e => {
+    if (!galleryTouchStartX || !e.target.closest(".pdp-media")) return;
+    const dx = e.changedTouches[0].clientX - galleryTouchStartX;
+    galleryTouchStartX = 0;
+    if (Math.abs(dx) < 35) return;
+    const p = byId[location.hash.split("/").pop()];
+    const img = $(".pdp-media img");
+    if (!p || !img || p.images.length < 2) return;
+    const current = Math.max(0, p.images.findIndex(src => src === img.dataset.orig));
+    const next = (current + (dx < 0 ? 1 : -1) + p.images.length) % p.images.length;
+    img.dataset.orig = p.images[next];
+    img.src = imgUrl(p.images[next], 900);
+    $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+  }, { passive: true });
+
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeSearch(); });
   document.addEventListener("click", e => { if (e.target && e.target.id === "sovClear") { $("#sovQ").value = ""; drawSearch(); } });
 
@@ -1681,7 +1700,7 @@
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
     const gallery = p.images.length > 1
-      ? `<div class="pdp-editorial-thumbs">${p.images.map((src, i) => `<button type="button" class="thumb" data-action="thumb" data-src="${esc(imgUrl(src, 900))}" aria-pressed="${i === 0}" aria-label="${t("photo", { n: i + 1 })}"><img src="${esc(imgUrl(src, 220))}" alt="" loading="lazy" decoding="async" data-orig="${esc(src)}" data-pid="${esc(p.id)}" referrerpolicy="no-referrer"></button>`).join("")}</div>`
+      ? `<div class="pdp-gallery-dots" aria-label="Фото товара">${p.images.slice(0, 3).map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"></button>`).join("")}</div>`
       : "";
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
     const priceText = p.price ? money(priceAt(p, sel)) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
@@ -3632,10 +3651,15 @@
       else state.cart.splice(Number(el.dataset.i), 1);
       saveCart();
       rerender();
-    } else if (action === "thumb") {
+    } else if (action === "gallery-dot") {
+      const p = byId[location.hash.split("/").pop()];
+      const index = Number(el.dataset.index) || 0;
       const img = $(".pdp-media img");
-      if (img) { img.dataset.orig = el.dataset.src.replace(/[?&]x-oss-process=[^&]*/, ""); img.src = el.dataset.src; }
-      $$(".thumb").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      if (p && img && p.images[index]) {
+        img.dataset.orig = p.images[index];
+        img.src = imgUrl(p.images[index], 900);
+        $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+      }
     } else if (action === "copy") {
       const box = $("#" + el.dataset.target);
       const msg = $("#copyMsg");
