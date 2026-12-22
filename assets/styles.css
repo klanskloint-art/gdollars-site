@@ -3420,3 +3420,12 @@ button:disabled { opacity:.48; cursor:not-allowed; }
  .br-search2 input { min-width:0; }
  .br-letters2 { overflow-x:auto; overscroll-behavior-x:contain; }
 }
+
+/* Clear all category filter on product listing; ensure mobile controls remain tappable */
+.srch-depts { position:relative; z-index:4; isolation:isolate; }
+.srch-dept { position:relative; z-index:1; pointer-events:auto; touch-action:manipulation; }
+.srch-dept-all { border:1px solid #baff00 !important; background:#f4ffdc !important; color:#111 !important; }
+.srch-dept-all-icon { display:grid; place-items:center; font-size:26px; font-weight:800; color:#111; background:#d7ff70; }
+.srch-dept[aria-pressed="true"] { outline:2px solid #baff00; outline-offset:2px; }
+.srch-mbar,.srch-mchips,.srch-cards { position:relative; z-index:1; }
+.srch-depts button,.srch-mbar button,.srch-mchips button { -webkit-user-select:none; user-select:none; }
