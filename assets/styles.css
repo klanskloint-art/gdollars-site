@@ -5371,3 +5371,7 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 
 /* Remove the redundant category tile widgets from the catalog page */
 .srch-depts{display:none!important}
+
+
+/* Hide the recommended-products block on catalog search */
+.srch-rec{display:none!important}
