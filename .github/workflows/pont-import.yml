@@ -3,7 +3,7 @@ name: Import public PONT catalog
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 3 * * 1"
+    - cron: "17 3 * * *"
 
 permissions:
   contents: write
@@ -20,18 +20,19 @@ jobs:
           python-version: "3.12"
       - name: Import permitted public PONT product data
         env:
-          PONT_DELAY: "0.35"
-          PONT_BATCH_SIZE: "1"
+          PONT_DELAY: "1.5"
+          PONT_BATCH_SIZE: "100000"
           PONT_BATCH_OFFSET: "0"
+          PONT_FULL_SYNC: "1"
         run: python tools/pont_import.py
       - name: Commit catalog update
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add data/feed.js
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
-            git commit -m "Update public PONT catalog"
+            git commit -m "Sync public PONT catalog"
             git push
           fi
