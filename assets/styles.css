@@ -5375,3 +5375,8 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
 
 /* Hide the recommended-products block on catalog search */
 .srch-rec{display:none!important}
+
+
+/* Remove legacy blue AVENUE GLOBAL wordmarks; keep the gold header logo */
+.logo-word{color:#F2B51C!important}
+.hdr .logo-word{color:#F2B51C!important}
