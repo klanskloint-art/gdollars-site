@@ -87,7 +87,7 @@
     .filter(p => !CFG.onlyReal || isReal(p));
   const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { category: accSub(p) }))
     .map((p, i) => Object.assign({}, p, {
-      price: officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny)),
+      price: p.source === "pont" && typeof p.basePrice === "number" ? Math.ceil(p.basePrice / CFG.roundTo) * CFG.roundTo : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
       order: i, tags: p.tags || [], images: p.images || [], sizes: p.sizes && p.sizes.length ? p.sizes : ["One size"]
     }))
     .map(p => {
