@@ -6935,3 +6935,17 @@ body.is-home .hdr{
   .cart2 .cl-qty .cl-total{display:block!important;position:static!important;grid-area:auto!important;flex:0 1 auto!important;width:auto!important;min-width:0!important;max-width:none!important;margin-left:auto!important;padding:0!important;font-size:14px!important;line-height:1.25!important;text-align:right!important;white-space:normal!important;overflow-wrap:anywhere!important}
   .cart2 .cl-x{grid-area:remove!important;position:static!important;justify-self:end!important;align-self:start!important}
 }
+
+
+/* Cart badge: show the real item quantity, never an empty dot */
+.hdr .cartbtn{position:relative!important}
+.hdr .cart-count{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  position:absolute!important;top:-8px!important;right:-8px!important;
+  min-width:24px!important;width:auto!important;height:24px!important;
+  padding:0 6px!important;border-radius:999px!important;
+  font-size:13px!important;font-weight:800!important;line-height:1!important;
+  font-variant-numeric:tabular-nums!important;
+}
+.hdr .cart-count[hidden]{display:none!important}
+.hdr .cartbtn::after{content:none!important;display:none!important}
