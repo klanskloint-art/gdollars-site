@@ -101,7 +101,7 @@
       if (p.price === null) console.warn("[G&Dllars] Hidden product (unknown category or missing dewuCny):", p.id);
       return p.price !== null;
     })
-    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && /^https?:\\/\\//i.test(src.trim())));
+    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (src.trim().startsWith("https://") || src.trim().startsWith("http://"))));
   const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
 
   // Price per size, like on Poizon: common sizes cost the base price, rare ones a bit more.
