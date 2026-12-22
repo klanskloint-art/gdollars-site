@@ -5965,3 +5965,78 @@ body.is-sale .hdr{
   .hdr .hdr-row>.search button{color:#171717!important}
   .hdr .hdr-row>.search button svg{stroke:#171717!important}
 }
+
+
+/* Desktop header: keep all navigation links visible and put a clear yellow search below */
+@media (min-width: 1000px){
+  .hdr .hdr-row{
+    display:grid!important;
+    grid-template-columns:40px max-content minmax(0,1fr) auto!important;
+    grid-template-areas:
+      "menu logo links tools"
+      "search search search search"!important;
+    align-items:center!important;
+    column-gap:clamp(12px,1.25vw,22px)!important;
+    row-gap:12px!important;
+    padding-top:14px!important;
+    padding-bottom:14px!important;
+  }
+  .hdr .menubtn{grid-area:menu!important;margin:0!important;width:40px!important;height:42px!important}
+  .hdr .menubtn svg{stroke:#fff!important;width:28px!important;height:28px!important}
+  .hdr .logo{grid-area:logo!important;margin:0!important;min-width:max-content!important}
+  .hdr .logo-word{font-size:clamp(25px,2vw,34px)!important;transform:none!important}
+  .hdr .hdr-links{
+    grid-area:links!important;
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    justify-content:center!important;
+    align-items:center!important;
+    gap:clamp(7px,.85vw,14px)!important;
+    min-width:0!important;
+    margin:0!important;
+    white-space:nowrap!important;
+  }
+  .hdr .hdr-links a{
+    display:inline-flex!important;
+    font-size:clamp(10px,.82vw,13px)!important;
+    line-height:1.2!important;
+    white-space:nowrap!important;
+  }
+  .hdr .hdr-links .hl-sale{display:inline-flex!important}
+  .hdr .hdr-tools{grid-area:tools!important;display:flex!important;align-items:center!important;gap:18px!important;margin:0!important}
+  .hdr .hdr-row>.search{
+    grid-area:search!important;
+    display:flex!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    height:48px!important;
+    margin:0!important;
+    background:#FFD400!important;
+    border:2px solid #FFD400!important;
+    border-radius:12px!important;
+    box-shadow:0 3px 14px rgba(255,212,0,.25)!important;
+  }
+  .hdr .hdr-row>.search input{color:#151515!important;background:transparent!important}
+  .hdr .hdr-row>.search input::placeholder{color:#5b4a00!important;opacity:1!important}
+  .hdr .hdr-row>.search button{color:#151515!important}
+  .hdr .hdr-row>.search button svg{stroke:#151515!important}
+}
+
+/* Desktop product cards: narrower overall grid with more breathing room at both sides */
+@media (min-width: 1000px){
+  .ab-new-rail,
+  .ab-category-grid,
+  .srch-cards{
+    width:calc(100% - 64px)!important;
+    max-width:1180px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    column-gap:18px!important;
+    row-gap:26px!important;
+  }
+  .ab-new-rail .card,
+  .ab-category-grid .card,
+  .srch-cards .card{min-width:0!important;width:100%!important}
+}
