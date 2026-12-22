@@ -844,7 +844,7 @@
         if (!list.length) return "";
         const sorted = popularPick(list, 12);
         return `<section class="sec hsec"><div class="wrap">
-          <div class="hsec-head"><h2>${catName(c)}</h2><a class="pill-more" href="#catalog-${c}" data-action="prefilter" data-g="${g}">${t("see_all")} <span aria-hidden="true">›</span></a></div>
+          <div class="hsec-head"><h2>${catName(c)}</h2><a class="pill-more" href="#catalog-${c}">${t("see_all")} <span aria-hidden="true">›</span></a></div>
           <div class="rail">${sorted.map(card).join("")}${railMore("#catalog-" + c, t("see_all"), "card", g)}</div>
         </div></section>`;
       }).join("")}
