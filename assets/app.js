@@ -384,7 +384,7 @@
             <a href="#catalog-acc">${t("dept_acc")}</a>
             <a href="#catalog" data-action="collection" data-sort="new">${t("fresh")}</a>
           </nav>
-          <div class="brand-search-title" aria-label="Brend Avenue">Brend Avenue</div>
+          <div class="brand-search-title" aria-label="AVENUE SHOP">AVENUE SHOP</div>
           <form class="search" id="searchForm" role="search">
             <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="${t("search_ph")}" aria-label="${t("search_ph")}" value="${esc(state.filters.q)}">
             <button type="submit" aria-label="${t("search")}">${ICON.search}</button>
@@ -821,7 +821,9 @@
         <div class="ab-category-grid">${items.map(card).join("")}</div>
       </section>`;
     }).join("");
-    const html = categorySections;
+    const newItems = (fresh.length ? fresh : pool).filter(p => Array.isArray(p.images) && p.images.length).slice(0, 4);
+    const newSection = newItems.length ? `<section class="ab-new-rail"><div class="ab-category-head"><div><h2>${L("Новинки","New arrivals")}</h2><p>${L("Из коллекций лучших брендов","From the latest brand collections")}</p></div></div><div class="ab-category-grid">${newItems.map(card).join("")}</div></section>` : "";
+    const html = newSection + categorySections;
 
     return {
       html,
