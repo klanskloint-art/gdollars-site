@@ -5597,3 +5597,54 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
     margin-right:auto!important;
   }
 }
+
+
+/* AVENUE GLOBAL monochrome header: black background, white brand and controls */
+.hdr,
+.hdr-inner,
+.hdr-main,
+.hdr .hdr-inner,
+body .hdr,
+body.is-sale .hdr{
+  background:#050505!important;
+  color:#fff!important;
+}
+.hdr .logo-word,
+.hdr .logo,
+.hdr .brand-search-title{
+  color:#fff!important;
+  background:none!important;
+  -webkit-text-fill-color:#fff!important;
+  text-shadow:none!important;
+}
+.hdr .hdr-links a,
+.hdr .nav a,
+.hdr .menubtn,
+.hdr .cartbtn,
+.hdr .profbtn,
+.hdr .hdr-row button,
+.hdr .hdr-row>button{
+  color:#fff!important;
+}
+.hdr .hdr-row button svg,
+.hdr .cartbtn svg,
+.hdr .profbtn svg{
+  stroke:#fff!important;
+}
+.hdr .cart-count{
+  background:#fff!important;
+  color:#050505!important;
+  border-color:#050505!important;
+}
+.hdr .search{
+  background:#202020!important;
+  border:1px solid #444!important;
+}
+.hdr .search input,
+.hdr .search input[type="search"]{
+  color:#fff!important;
+  background:transparent!important;
+}
+.hdr .search input::placeholder{color:#aaa!important}
+.hdr .search button{color:#fff!important}
+.hdr .search button svg{stroke:#fff!important}
