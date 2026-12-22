@@ -258,7 +258,7 @@
 
   const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#BDFF14">GD</text></svg>';
   function logoHtml() {
-    return `<span class="logo-word">AVENUE SHOP</span>`;
+    return `<span class="logo-word">AVENUE GLOBAL</span>`;
   }
 
   const ICON_HEART = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 20.3c-.3 0-.6-.1-.8-.3C7.6 17 3 13.4 3 9.1 3 6.3 5.1 4.2 7.7 4.2c1.8 0 3.3.9 4.3 2.4 1-1.5 2.5-2.4 4.3-2.4 2.6 0 4.7 2.1 4.7 4.9 0 4.3-4.6 7.9-8.2 10.9-.2.2-.5.3-.8.3Z"/></svg>';
@@ -813,9 +813,13 @@
     };
     const categoryOrder = ["shoes", "jackets", "coats", "pants", "tshirts", "hoodies", "shorts", "backpacks", "bags", "socks", "underwear", "watches", "caps", "beanies", "eyewear", "belts", "luggage", "accessories"];
     const categorySections = categoryOrder.map(cat => {
-      const items = pool.filter(p => Array.isArray(p.images) && p.images.length && homeCategory(p) === cat).slice(0, 12);
+      const items = pool.filter(p => {
+        if (!Array.isArray(p.images) || !p.images.length || homeCategory(p) !== cat) return false;
+        if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
+        return true;
+      }).slice(0, 8);
       if (!items.length) return "";
-      const title = cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
+      const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
       return `<section class="ab-category ab-category-${cat}">
         <div class="ab-category-head"><h2>${esc(title)}</h2><a href="#catalog-${cat === "backpacks" ? "bags" : cat}">${L("Смотреть все", "View all")} <span>→</span></a></div>
         <div class="ab-category-grid">${items.map(card).join("")}</div>
