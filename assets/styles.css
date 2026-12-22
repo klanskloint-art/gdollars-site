@@ -5353,3 +5353,17 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
   pointer-events:none!important;
   -webkit-user-drag:none!important;
 }
+
+
+/* Larger, more spacious product name on the detail page */
+.pdp-editorial .pdp-title{
+  font-size:clamp(30px,6.2vw,42px)!important;
+  line-height:1.16!important;
+  letter-spacing:-.025em!important;
+  max-width:100%!important;
+  width:100%!important;
+  overflow-wrap:anywhere!important;
+  -webkit-line-clamp:unset!important;
+  display:block!important;
+}
+.pdp-editorial-heading{width:100%!important;max-width:none!important}
