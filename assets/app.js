@@ -258,7 +258,7 @@
 
   const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#BDFF14">GD</text></svg>';
   function logoHtml() {
-    return `<span class="logo-word">AVENUE BREND</span>`;
+    return `<span class="logo-word">BREND AVENUE</span>`;
   }
 
   const ICON_HEART = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 20.3c-.3 0-.6-.1-.8-.3C7.6 17 3 13.4 3 9.1 3 6.3 5.1 4.2 7.7 4.2c1.8 0 3.3.9 4.3 2.4 1-1.5 2.5-2.4 4.3-2.4 2.6 0 4.7 2.1 4.7 4.9 0 4.3-4.6 7.9-8.2 10.9-.2.2-.5.3-.8.3Z"/></svg>';
@@ -796,63 +796,15 @@
       ? `<div class="dots">${slides.map((_, i) => `<button type="button" class="dot" data-action="slide" data-i="${i}" aria-label="${t("slide_n", { n: i + 1 })}" aria-current="${i === 0}"></button>`).join("")}</div>`
       : "";
 
+    const newest = (fresh.length ? fresh : pool).filter(p => Array.isArray(p.images) && p.images.length).slice(0, 18);
     const html = `
-      <div class="wrap">
-        <div class="gswitch">
-          <div class="seg seg-lg" role="group" aria-label="${t("home_for")}">
-            ${["men", "women"].map(x => `<button type="button" data-action="home-gender" data-g="${x}" aria-pressed="${g === x}">${t("home_" + x)}</button>`).join("")}
-          </div>
+      <section class="ab-new">
+        <div class="ab-new-head">
+          <h1>${L("Новинки", "New arrivals")}</h1>
+          <p>${L("Из коллекций лучших брендов", "From the collections of the best brands")}</p>
         </div>
-        <section class="promo" aria-roledescription="carousel" aria-label="${t("promo_label")}">
-          <div class="slides">${slideHtml}</div>
-          ${dots}
-        </section>
-      </div>
-
-      ${(() => {
-        const inPool = new Set(pool.map(p => p.brand));
-        const rank = n => { const i = BRAND_RANK.indexOf(n); return i < 0 ? 999 : i; };
-        const top = BRANDS.filter(b => inPool.has(b.name))
-          .sort((a, b) => (rank(a.name) - rank(b.name)) || (b.popular - a.popular) || (b.count - a.count)).slice(0, 15);
-        if (!top.length) return "";
-        return `<section class="sec hsec"><div class="wrap">
-          <div class="hsec-head"><h2>${t("brands_title")}</h2><a class="pill-more" href="#brands">${t("see_all")} <span aria-hidden="true">›</span></a></div>
-          <div class="brail">${top.map(b => `<button type="button" class="btile" data-action="brand" data-brand="${esc(b.name)}">
-            <span class="btile-box">${CFG.logoDevToken || b.logo ? brandLogo(b.name, "", true) : `<span class="btile-word">${esc(b.name)}</span>`}</span>
-            <span class="btile-name">${esc(b.name)}</span>
-          </button>`).join("")}${railMore("#brands", t("see_all"), "btile")}</div>
-        </div></section>`;
-      })()}
-
-      ${["shoes", "hoodies", "tshirts", "pants", "jackets", "shorts"].map(c => {
-        const list = pool.filter(p => p.category === c);
-        if (!list.length) return "";
-        const sorted = popularPick(list, 12);
-        return `<section class="sec hsec"><div class="wrap">
-          <div class="hsec-head"><h2>${catName(c)}</h2><a class="pill-more" href="#catalog-${c}">${t("see_all")} <span aria-hidden="true">›</span></a></div>
-          <div class="rail">${sorted.map(card).join("")}${railMore("#catalog-" + c, t("see_all"), "card", g)}</div>
-        </div></section>`;
-      }).join("")}
-
-      ${(() => {
-        const acc = PRODUCTS.filter(p => ACC.includes(p.category));
-        if (!acc.length) return "";
-        const subs = ACC.filter(c => acc.some(p => p.category === c));
-        return `<section class="sec hsec dept"><div class="wrap">
-          <div class="dept-box">
-            <div class="hsec-head"><h2>${t("dept_acc")}</h2><a class="pill-more" href="#catalog-acc">${t("see_all")} <span aria-hidden="true">›</span></a></div>
-            <div class="chips dept-chips">${subs.map(c => `<a class="chip" href="#catalog-${c}">${catName(c)} <span class="chip-n">${acc.filter(p => p.category === c).length}</span></a>`).join("")}</div>
-            <div class="rail">${popularPick(acc, 12).map(card).join("")}${railMore("#catalog-acc", t("see_all"), "card")}</div>
-          </div>
-        </div></section>`;
-      })()}
-
-      ${fresh.length ? `<section class="sec hsec"><div class="wrap">
-        <div class="hsec-head"><h2>${t("fresh")}</h2><a class="pill-more" href="#catalog" data-action="prefilter" data-sort="new" data-g="${g}">${t("see_all")} <span aria-hidden="true">›</span></a></div>
-        <div class="rail">${fresh.slice(0, 12).map(card).join("")}${railMore("#catalog", t("see_all"), "card", g)}</div>
-      </div></section>` : ""}
-
-      <div class="home-end"></div>`;
+        <div class="ab-new-rail">${newest.map(card).join("")}</div>
+      </section>`;
 
     return {
       html,
