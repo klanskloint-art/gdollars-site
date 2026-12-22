@@ -5425,3 +5425,20 @@ html,body,#app,.ab-new-rail,.ab-category,.ab-category-grid .card,
     white-space:nowrap!important;
   }
 }
+
+
+/* Premium brighter gold brand finish across the app header */
+.hdr .logo-word,
+.hdr .logo,
+.hdr .brand-search-title{
+  background:linear-gradient(105deg,#FFD84A 0%,#FFC21A 32%,#FFE88A 54%,#E9A900 78%,#FFD84A 100%)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  color:#FFC21A!important;
+  text-shadow:0 1px 0 rgba(128,82,0,.12),0 0 12px rgba(255,190,35,.12)!important;
+}
+.hdr .logo-word{
+  font-weight:900!important;
+  letter-spacing:-.55px!important;
+}
