@@ -961,8 +961,8 @@
     list.forEach(b => { const a = agg[b.name]; b.count = a ? a.n : 0; b.from = a ? a.min : null; });
     const sum = {}; PRODUCTS.forEach(p => { sum[p.brand] = (sum[p.brand] || 0) + p.price; });
     list.forEach(b => { b.budget = !b.premium && b.count > 0 && sum[b.name] / b.count < 1300000; });
-    // Only brands that have items in the catalog are shown.
-    return list.filter(b => CFG.onlyReal || b.count > 0).sort((a, b) => a.name.localeCompare(b.name, "en"));
+    // Keep the complete brand directory visible; product counts update from imported catalog data.
+    return list.sort((a, b) => a.name.localeCompare(b.name, "en"));
   })();
   const brandLetter = name => {
     const ch = name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").charAt(0).toUpperCase();
