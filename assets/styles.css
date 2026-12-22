@@ -5732,3 +5732,48 @@ body.is-sale .hdr{
     height:42px!important;
   }
 }
+
+
+/* Desktop-only compact product tiles with sharper source images */
+@media (min-width: 761px){
+  .ab-category-grid,
+  .ab-new-rail,
+  .srch-cards{
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    gap:22px 14px!important;
+  }
+  .ab-category-grid .card,
+  .ab-new-rail .card,
+  .srch-cards .card{
+    min-width:0!important;
+    width:100%!important;
+    max-width:100%!important;
+  }
+  .ab-category-grid .card-art-wrap,
+  .ab-new-rail .card-art-wrap,
+  .srch-cards .card-art-wrap{
+    width:100%!important;
+    aspect-ratio:1/1!important;
+    overflow:hidden!important;
+  }
+  .ab-category-grid .card-art img,
+  .ab-new-rail .card-art img,
+  .srch-cards .card-art img{
+    width:84%!important;
+    max-width:84%!important;
+    height:100%!important;
+    object-fit:contain!important;
+    object-position:center!important;
+    display:block!important;
+    margin:0 auto!important;
+    image-rendering:auto!important;
+  }
+}
+@media (min-width: 1450px){
+  .ab-category-grid,
+  .ab-new-rail,
+  .srch-cards{
+    grid-template-columns:repeat(6,minmax(0,1fr))!important;
+    gap:24px 16px!important;
+  }
+}
