@@ -1537,6 +1537,17 @@
       html,
       title: f.cat === "all" ? t("nav_catalog") : f.cat === "acc" ? t("dept_acc") : catName(f.cat),
       mount(root) {
+        const allChip = $(".pont-legacy-chips .chip", root);
+        if (allChip) allChip.addEventListener("click", e => {
+          e.preventDefault();
+          Object.assign(f, { q: "", gender: "all", tier: "all", brand: "all", color: "all", size: "all", price: "all" });
+          if ($("#pontSearch", root)) $("#pontSearch", root).value = "";
+          if ($("#brandSel", root)) $("#brandSel", root).value = "all";
+          if ($("#sizeSel", root)) $("#sizeSel", root).value = "all";
+          if ($("#priceSel", root)) $("#priceSel", root).value = "all";
+          const hq = $("#q"); if (hq) hq.value = "";
+          updateCatalog();
+        });
         const ps = $("#pontSearch", root);
         if (ps) ps.addEventListener("input", e => { f.q = e.target.value; const hq = $("#q"); if (hq) hq.value = f.q; updateCatalog(); });
         $("#brandSel", root).addEventListener("change", e => { f.brand = e.target.value; updateCatalog(); });
