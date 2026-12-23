@@ -1541,6 +1541,7 @@
       ${items.length ? `<nav class="chips brand-cats" aria-label="${t("categories")}">
         <button type="button" class="chip" data-action="brand-cat" data-c="all" aria-pressed="${state.brandCat === "all"}">${t("all")} <span class="chip-n">${items.length}</span></button>
         ${cats.map(c => `<button type="button" class="chip" data-action="brand-cat" data-c="${c}" aria-pressed="${state.brandCat === c}">${catName(c)} <span class="chip-n">${items.filter(p => p.category === c).length}</span></button>`).join("")}
+        <button type="button" class="brand-cats-next" data-action="brand-cats-next" aria-label="${state.lang === "ru" ? "Показать следующие категории" : "Show more categories"}">›</button>
       </nav>
       <div id="brandBody"></div>` : `<div class="empty"><p>${t("brand_empty")}</p><a class="btn btn-primary" href="#link">${t("nav_link")}</a></div>`}
     </section>`;
@@ -3650,6 +3651,11 @@
     const action = el.dataset.action;
     const f = state.filters;
 
+    if (action === "brand-cats-next") {
+      const bar = el.closest(".brand-cats");
+      if (bar) bar.scrollBy({ left: Math.max(220, bar.clientWidth * 0.72), behavior: "smooth" });
+      return;
+    }
     if (action === "owner-demo") {
       const id = el.dataset.id;
       if (demoRuns[id]) { clearInterval(demoRuns[id]); delete demoRuns[id]; rerender(); return; }
