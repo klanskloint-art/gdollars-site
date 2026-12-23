@@ -1142,10 +1142,12 @@
     const list = base.filter(b => state.brLetter === "all" || brandLetter(b.name) === state.brLetter)
       .sort((a, b) => (tier(a) - tier(b)) || (rk(a.name) - rk(b.name)) || (b.count - a.count) || a.name.localeCompare(b.name, "en"));
     $$('[data-action="br-tab"]').forEach(x => x.setAttribute("aria-pressed", String(x.dataset.k === state.brTab)));
-    grid.innerHTML = list.length ? list.map((b, bi) => `<button type="button" class="br-card" data-action="brand" data-brand="${esc(b.name)}" data-g="all">
-        <span class="br-card-mark">${brandLogo(b.name, "", bi < 16)}</span>
+    grid.innerHTML = list.length ? list.map((b, bi) => `<div class="br-entry">
+        <button type="button" class="br-card" data-action="brand" data-brand="${esc(b.name)}" data-g="all" aria-label="${esc(b.name)}">
+          <span class="br-card-mark">${brandLogo(b.name, "", bi < 16)}</span>
+        </button>
         <span class="br-card-name">${esc(b.name)}</span>
-      </button>`).join("") : `<div class="empty"><p>${t("br_none")}</p></div>`;
+      </div>`).join("") : `<div class="empty"><p>${t("br_none")}</p></div>`;
   }
 
   // ===== Search results page (Pont layout) =====
