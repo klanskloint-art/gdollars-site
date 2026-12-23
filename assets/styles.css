@@ -10865,3 +10865,18 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   #app .br-entry .br-card-mark img,
   #app .br-pic img { padding: 12% !important; }
 }
+
+
+/* Desktop cleanup: no side brand labels or empty logo cards.
+   Mobile layout is intentionally unchanged. */
+@media (min-width: 861px) {
+  #app .card-brand { display: none !important; }
+  #app .ab-home-brand:has(.brand-mark-empty),
+  #app .ab-home-brand:has(.ab-home-brand-logo img[hidden]),
+  #app .br-entry:has(.brand-mark-empty),
+  #app .br-entry:has(.br-card-mark img[hidden]) {
+    display: none !important;
+  }
+  #app .ab-home-brand > span:last-child { display: none !important; }
+  #app .br-entry .br-card-name { display: none !important; }
+}
