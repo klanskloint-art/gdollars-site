@@ -9550,3 +9550,50 @@ html, body, #app, #app > main, .app-shell {
 .ab-home-brand > span:last-child {
   color: #111111 !important;
 }
+
+
+/* Brand strip: match the supplied PONT reference — white tiles, native logo colours, larger cards. */
+.ab-home-brands,
+.ab-home-brands .ab-category-head,
+.ab-home-brand-rail {
+  background: #fff !important;
+}
+.ab-home-brand-rail {
+  grid-auto-columns: 112px !important;
+  gap: 12px !important;
+}
+.ab-home-brand {
+  width: 112px !important;
+}
+.ab-home-brand-logo {
+  width: 112px !important;
+  height: 78px !important;
+  min-height: 78px !important;
+  padding: 10px !important;
+  border: 1px solid #e7e7e7 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+.ab-home-brand-logo img,
+.ab-home-brand-logo svg {
+  max-width: 100% !important;
+  max-height: 56px !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+.ab-home-brand > span:last-child {
+  color: #111 !important;
+}
+@media (max-width: 650px) {
+  .ab-home-brand-rail { grid-auto-columns: 112px !important; gap: 12px !important; }
+  .ab-home-brand { width: 112px !important; }
+  .ab-home-brand-logo {
+    width: 112px !important;
+    height: 78px !important;
+    min-height: 78px !important;
+    padding: 10px !important;
+  }
+  .ab-home-brand-logo img,
+  .ab-home-brand-logo svg { max-height: 56px !important; }
+}
