@@ -8222,7 +8222,7 @@ html,body,#app{background:#fff!important}
    min-height:62px!important;border-width:6px!important;padding:4px 5px 4px 20px!important;
  }
  .hdr .search input{height:44px!important;font-size:19px!important;padding-inline:8px!important}
- .hdr .search button{width:52px!important;height:52px!important;flex-basis:52px!important;background:#fff!important}
+ .hdr .search button{width:52px!important;height:52px!important;flex-basis:52px!important;background:var(--avenue-lime)!important}
  .hdr .search button svg{width:32px!important;height:32px!important}
 }
 @media(max-width:380px){
