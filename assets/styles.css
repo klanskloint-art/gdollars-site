@@ -10905,3 +10905,37 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
     padding: 2% !important;
   }
 }
+
+
+/* Restore the original brand marks, refined: larger, crisp, centred, no inner frames. */
+#app .br-entry .br-card-mark {
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:100% !important;
+  height:100% !important;
+  padding:0 !important;
+  background:#fff !important;
+}
+#app .br-entry .br-card-mark img.blogo,
+#app .br-entry .br-card-mark img {
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:100% !important;
+  max-height:100% !important;
+  padding:5% !important;
+  margin:0 auto !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  filter:none !important;
+  clip-path:none !important;
+  mix-blend-mode:multiply !important;
+}
+@media (min-width:861px) {
+  #app .br-entry .br-card { min-height:150px !important; }
+}
