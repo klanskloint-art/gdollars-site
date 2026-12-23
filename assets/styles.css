@@ -7028,3 +7028,22 @@ body, #app { background: var(--bg); }
 .hdr .cartbtn svg{stroke:#20D96A!important}
 .hdr .cart-count{background:#20D96A!important;color:#082012!important;border-color:var(--bg)!important}
 @media(max-width:600px){.pdp-pont-specs{gap:8px}.pdp-pont-specs b,.pdp-pont-specs span{font-size:12px}.pdp-pont-breadcrumb{font-size:12px}}
+
+/* AVENUE GLOBAL — floating lime basket, no square tile */
+:root { --avenue-lime: #B9FF00; }
+.hdr .cartbtn, .hdr .cartbtn:hover, .hdr .cartbtn:focus, .hdr .cartbtn:active {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  color: var(--avenue-lime) !important;
+}
+.hdr .cartbtn::before, .hdr .cartbtn::after { content: none !important; display: none !important; }
+.hdr .cartbtn svg, .hdr .cartbtn svg * { stroke: var(--avenue-lime) !important; }
+.hdr .cartbtn svg {
+  filter: drop-shadow(0 0 3px rgba(185,255,0,.95)) drop-shadow(0 0 8px rgba(185,255,0,.82)) drop-shadow(0 0 15px rgba(185,255,0,.55)) !important;
+  background: transparent !important;
+}
+.hdr .cart-count { background: var(--avenue-lime) !important; color: #172000 !important; border: 1px solid var(--bg) !important; }
