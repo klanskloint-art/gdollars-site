@@ -9463,3 +9463,65 @@ body.on-pdp2 .hdr { display: none !important; }
     line-height: 1.1 !important;
   }
 }
+
+
+/* AVENUE GLOBAL — compact information area on product cards site-wide.
+   Photo frame, image source, image dimensions and object-fit are deliberately untouched. */
+@media (max-width: 760px) {
+  .ab-category-grid > .card,
+  .ab-new-rail > .card,
+  .grid > .card,
+  .rail > .card {
+    border-radius: 11px !important;
+  }
+  .ab-category-grid > .card .card-link,
+  .ab-new-rail > .card .card-link,
+  .grid > .card .card-link,
+  .rail > .card .card-link {
+    gap: 0 !important;
+    padding-bottom: 6px !important;
+  }
+  .ab-category-grid > .card .card-brand,
+  .ab-new-rail > .card .card-brand,
+  .grid > .card .card-brand,
+  .rail > .card .card-brand {
+    margin: 3px 7px 0 !important;
+    font-size: 9px !important;
+    line-height: 1.05 !important;
+  }
+  .ab-category-grid > .card .card-name,
+  .ab-new-rail > .card .card-name,
+  .grid > .card .card-name,
+  .rail > .card .card-name {
+    margin: 2px 7px 0 !important;
+    font-size: 11px !important;
+    line-height: 1.12 !important;
+    max-height: 2.24em !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+  .ab-category-grid > .card .card-price,
+  .ab-new-rail > .card .card-price,
+  .grid > .card .card-price,
+  .rail > .card .card-price {
+    margin: 3px 7px 0 !important;
+    font-size: 13px !important;
+    line-height: 1.1 !important;
+  }
+  .ab-category-grid > .card .card-split,
+  .ab-new-rail > .card .card-split,
+  .grid > .card .card-split,
+  .rail > .card .card-split {
+    margin: 2px 7px 0 !important;
+    font-size: 9px !important;
+    line-height: 1.05 !important;
+  }
+  .ab-category-grid > .card .card-days,
+  .ab-new-rail > .card .card-days,
+  .grid > .card .card-days,
+  .rail > .card .card-days {
+    margin: 3px 7px 0 !important;
+    font-size: 9px !important;
+    line-height: 1.05 !important;
+  }
+}
