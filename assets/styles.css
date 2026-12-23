@@ -9168,3 +9168,68 @@ body.on-pdp2 .hdr { display: none !important; }
   }
 }
 /* The product image element, its dimensions, crop and source are deliberately untouched. */
+
+
+/* AVENUE GLOBAL — compact square-feel product info block on mobile.
+   Keep product image wrapper, image dimensions, crop and source unchanged. */
+@media (max-width: 760px) {
+  .ab-new-rail .card-info,
+  .ab-category .card-info,
+  .grid .card-info,
+  .rail .card-info,
+  .pont-listing #grid > .card .card-info {
+    padding: 6px 8px 7px !important;
+    gap: 2px !important;
+    min-height: 0 !important;
+  }
+  .ab-new-rail .card-brand,
+  .ab-category .card-brand,
+  .grid .card-brand,
+  .rail .card-brand,
+  .pont-listing #grid > .card .card-brand {
+    margin: 0 !important;
+    font-size: 9px !important;
+    line-height: 1.05 !important;
+  }
+  .ab-new-rail .card-name,
+  .ab-category .card-name,
+  .grid .card-name,
+  .rail .card-name,
+  .pont-listing #grid > .card .card-name {
+    margin: 2px 0 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: 2.24em !important;
+    font-size: 11px !important;
+    line-height: 1.12 !important;
+    -webkit-line-clamp: 2 !important;
+  }
+  .ab-new-rail .card-price,
+  .ab-category .card-price,
+  .grid .card-price,
+  .rail .card-price,
+  .pont-listing #grid > .card .card-price {
+    margin: 3px 0 0 !important;
+    font-size: 12px !important;
+    line-height: 1.1 !important;
+  }
+  .ab-new-rail .card-split,
+  .ab-category .card-split,
+  .grid .card-split,
+  .rail .card-split,
+  .pont-listing #grid > .card .card-split {
+    margin: 2px 0 0 !important;
+    font-size: 10px !important;
+    line-height: 1.08 !important;
+  }
+  .ab-new-rail .card-days,
+  .ab-category .card-days,
+  .grid .card-days,
+  .rail .card-days,
+  .pont-listing #grid > .card .card-days {
+    margin: 3px 0 0 !important;
+    font-size: 9px !important;
+    line-height: 1.08 !important;
+  }
+  /* Intentionally no rules for .card-art-wrap, .card-art or its img. */
+}
