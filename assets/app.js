@@ -908,9 +908,15 @@
         <div class="ab-category-grid">${items.map(card).join("")}</div>
       </section>`;
     }).join("");
-    const newItems = (fresh.length ? fresh : pool).filter(p => Array.isArray(p.images) && p.images.length).slice(0, 12);
-    const newSection = newItems.length ? `<section class="ab-new-rail"><div class="ab-category-head"><div><h2>${L("Новинки","New arrivals")}</h2><p>${L("Из коллекций лучших брендов","From the latest brand collections")}</p></div></div><div class="ab-category-grid">${newItems.map(card).join("")}</div></section>` : "";
-    const html = newSection + categorySections;
+    const brandOrder = BRAND_RANK.concat(brands.filter(b => !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
+    const brandTiles = brandOrder.filter(name => brands.includes(name)).slice(0, 16);
+    const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
+      <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
+      <div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
+        <span class="ab-home-brand-logo">${brandLogo(name, "", i < 16)}</span><span>${esc(name)}</span>
+      </a>`).join("")}</div>
+    </section>` : "";
+    const html = brandsSection + categorySections;
 
     return {
       html,
