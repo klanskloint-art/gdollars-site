@@ -2979,8 +2979,11 @@ body.is-sale .sale-land { padding-top: 34px; }
 .pz-actions .btn { min-height: 44px; height: auto; padding: 10px 18px; font-size: 14px; }
 
 /* v165: Pont mobile catalog: in-page search, sort + Filters bar, chips, recommendations, bottom-sheet filters */
-.srch-msearch, .srch-mbar, .srch-mchips, .srch-sheet-head, .srch-apply, .srch-sheet-back { display: none; }
-.srch-rec { display: none; }
+.srch-msearch { display: flex; align-items: center; width: min(360px, 42%); height: 48px; margin: -48px 0 8px auto; background: var(--green); color: var(--green-ink); border-radius: 14px; padding: 0 8px 0 16px; }
+.srch-msearch input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--green-ink); font: 500 15px Inter, sans-serif; }
+.srch-msearch button { border: 0; background: rgba(255,255,255,.24); width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: var(--green-ink); }
+.srch-mbar, .srch-mchips, .srch-sheet-head, .srch-apply, .srch-sheet-back { display: none; }
+.srch-rec { display: none !important; }
 .srch-ftoggle { display: none !important; }
 @media (max-width: 900px) {
   .srch-head h1 { font-size: 30px; margin-top: 6px; }
