@@ -9753,3 +9753,49 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 .srch-dept-more .srch-dept-pic b{font-size:16px!important;font-weight:600!important}
 .srch-dept-more .srch-dept-pic span{font-size:22px!important;line-height:1!important}
 @media(min-width:901px){.srch-grid{grid-template-columns:280px minmax(0,1fr)!important}.srch-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+
+/* Exact desktop catalog structure from the supplied reference */
+.pont-title-search{display:flex;align-items:center;justify-content:space-between;gap:28px;margin:0 0 18px}
+.pont-title-search .page-head{flex:1;margin:0!important;min-width:0}
+.pont-title-search .page-head h1{font-size:30px!important;margin:0 0 4px!important}
+.pont-title-search .page-head #catCount{display:block!important;margin:0;color:#777}
+.pont-title-search .pont-search{flex:0 1 43%;width:43%;height:50px;margin:0;background:#a7f23e;border-radius:16px;padding:0 18px 0 22px}
+.pont-title-search .pont-search input{font-size:16px;color:#18210e}
+.pont-title-search .pont-search input::placeholder{color:#42572b;opacity:.9}
+.pont-title-search .pont-search svg{width:23px;height:23px;color:#17210d}
+.pont-category-rail{gap:12px;margin:0 0 22px;padding-bottom:4px}
+.pont-cat-tile{flex:0 0 110px;font-size:13px}
+.pont-cat-tile>span{height:130px;border-radius:15px;margin-bottom:7px}
+.pont-cat-photo img{padding:7px}
+.pont-cat-more{border:0;background:transparent;cursor:pointer;font-family:inherit}
+.pont-cat-more>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:1px solid #e2e2e2!important;border-radius:15px!important;color:#111}
+.pont-cat-more i{font-style:normal;font-size:22px}
+.pont-toolbar{border:0;padding:0 0 10px;justify-content:flex-end}
+.pont-filter,.pont-quick{display:none!important}
+.pont-results-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
+.pont-sidebar{display:flex;flex-direction:column;gap:24px;padding:0 24px 20px 0;border-right:1px solid #ededed}
+.pont-sidebar section h3{font-size:17px;font-weight:700;margin:0 0 12px}
+.pont-price-inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pont-price-inputs input,.pont-brand-search{width:100%;height:40px;min-width:0;border:1px solid #dedede;border-radius:9px;padding:0 12px;font:14px Inter,Arial,sans-serif;background:#fff}
+.pont-size-systems{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.pont-size-systems button{height:36px;border:0;border-radius:7px;background:#f1f1f1;font-weight:600}
+.pont-size-systems button.active{border:1px solid #111;background:#fff}
+.pont-size-systems button:disabled{opacity:1;color:#555}
+.pont-size-list,.pont-brand-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 7px;max-height:260px;overflow:auto}
+.pont-size-list label,.pont-brand-list label{display:flex;align-items:center;gap:7px;min-width:0;font-size:14px;cursor:pointer}
+.pont-size-list input,.pont-brand-list input{width:17px;height:17px;accent-color:#111;flex:none}
+.pont-brand-search{margin-bottom:12px}
+.pont-brand-list{grid-template-columns:1fr;max-height:240px}
+.pont-brand-list label span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pont-results{min-width:0}
+.pont-results .grid{margin-top:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px}
+.pont-results .card-art{background:#fff}
+.pont-results .card-art img{object-fit:contain;background:#fff;mix-blend-mode:multiply}
+@media(max-width:900px){
+ .pont-title-search{display:block}
+ .pont-title-search .pont-search{width:100%;margin-top:14px}
+ .pont-results-layout{display:block}
+ .pont-sidebar{display:none}
+ .pont-results .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+ .pont-category-rail{margin-bottom:18px}
+}
