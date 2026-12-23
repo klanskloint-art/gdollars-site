@@ -10163,3 +10163,23 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   }
   #app .ab-home-brands .ab-home-brand-wrap { padding:0 48px !important; }
 }
+
+
+/* Search refinement: white magnifier and more compact desktop width */
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] {
+  background:#171A17 !important;
+  color:#fff !important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg,
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg * {
+  color:#fff !important;
+  stroke:#fff !important;
+}
+@media(min-width:861px) {
+  #app > .hdr .hdr-row > form#searchForm.search {
+    flex:0 1 500px !important;
+    width:500px !important;
+    max-width:500px !important;
+    min-width:300px !important;
+  }
+}
