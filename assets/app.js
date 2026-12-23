@@ -1561,6 +1561,7 @@
   }
 
   function viewCatalog(hash) {
+    const L = (ru, en) => (state.lang === "ru" ? ru : en);
     const f = state.filters;
     const cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
     f.cat = (CATS.includes(cat) || cat === "acc") ? cat : "all";
