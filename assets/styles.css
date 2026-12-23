@@ -9316,3 +9316,71 @@ body.on-pdp2 .hdr { display: none !important; }
   .rail:not(.rail-min) .card-price,
   .hsec .rail .card-price { margin-top: 4px !important; }
 }
+
+
+/* AVENUE GLOBAL — final mobile card layout override.
+   Widen the two-column cards; shorten the blank photo frame without cropping images. */
+@media (max-width: 650px) {
+  .wrap { padding-left: 10px !important; padding-right: 10px !important; }
+  .grid:not(.grid-min) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 8px !important;
+    row-gap: 16px !important;
+  }
+  .hsec .rail {
+    grid-auto-columns: calc((100% - 8px) / 2) !important;
+    gap: 8px !important;
+  }
+  .grid:not(.grid-min) .card,
+  .hsec .rail .card {
+    min-width: 0 !important;
+    background: #fff !important;
+  }
+  .grid:not(.grid-min) .card-link,
+  .hsec .rail .card-link {
+    gap: 3px !important;
+  }
+  .grid:not(.grid-min) .card-art-wrap,
+  .hsec .rail .card-art-wrap {
+    height: clamp(170px, 48vw, 198px) !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+    background: #fff !important;
+  }
+  .grid:not(.grid-min) .card-art,
+  .hsec .rail .card-art {
+    height: 100% !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+    background: #fff !important;
+  }
+  .grid:not(.grid-min) .card-art img,
+  .hsec .rail .card-art img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: top center !important;
+    padding: 0 !important;
+  }
+  .grid:not(.grid-min) .card-brand,
+  .hsec .rail .card-brand { margin-top: 2px !important; }
+  .grid:not(.grid-min) .card-name,
+  .hsec .rail .card-name {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 2.3em !important;
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+    margin-top: 2px !important;
+  }
+  .grid:not(.grid-min) .card-price,
+  .hsec .rail .card-price {
+    font-size: 14px !important;
+    line-height: 1.15 !important;
+    margin-top: 4px !important;
+  }
+}
+/* End mobile card layout override */
