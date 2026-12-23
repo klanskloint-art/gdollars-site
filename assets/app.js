@@ -4005,7 +4005,7 @@
   window.addEventListener("appinstalled", () => { installEvt = null; const b = $("#appbar"); if (b) b.hidden = true; toast(state.lang === "ru" ? "Приложение установлено ✓" : "App installed ✓"); });
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) { const b = $("#appbar"); if (b) b.hidden = true; }
   if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    navigator.serviceWorker.register("sw.js?v=6", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
   }
   document.addEventListener("wheel", e => {
     const n = e.target.closest && e.target.closest(".hdr-links");
