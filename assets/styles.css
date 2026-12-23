@@ -10767,3 +10767,17 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 #app .br-grid2 .br-entry .br-card-mark .brand-mark-empty {
   display: none !important;
 }
+
+
+/* v-logo-blend: remove white rectangles baked into logo image files */
+#app .br-entry .br-card,
+#app .ab-home-brand-logo {
+  background: var(--surface, #fff) !important;
+}
+#app .br-entry .br-card-mark img,
+#app .ab-home-brand-logo img {
+  background: transparent !important;
+  mix-blend-mode: multiply !important;
+  padding: 0 !important;
+  object-fit: contain !important;
+}
