@@ -14,35 +14,21 @@ self.addEventListener("fetch", event => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // HTML always checks the network first so new releases appear immediately.
   if (request.mode === "navigate") {
-    event.respondWith((async () => {
-      try {
-        const fresh = await fetch(request);
-        const copy = fresh.clone();
-        caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {});
-        return fresh;
-      } catch (error) {
-        return (await caches.match(request)) || (await caches.match(new URL("./", self.location).href)) || Response.error();
-      }
-    })());
+    const refresh = fetch(request).then(response => {
+      if (response && response.ok) caches.open(CACHE).then(cache => cache.put(request, response.clone())).catch(() => {});
+      return response;
+    });
+    event.respondWith(refresh.catch(async () => (await caches.match(request)) || (await caches.match(new URL("./", self.location).href)) || Response.error()));
     return;
   }
 
-  // JS, CSS, images and data: serve cached copy instantly, refresh cache silently.
-  event.respondWith((async () => {
-    const cached = await caches.match(request);
-    const refresh = fetch(request).then(response => {
-      if (response && (response.ok || response.type === "opaque")) {
-        const copy = response.clone();
-        caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {});
-      }
-      return response;
-    }).catch(() => null);
-    if (cached) {
-      event.waitUntil(refresh.then(() => undefined));
-      return cached;
+  const refresh = fetch(request).then(response => {
+    if (response && (response.ok || response.type === "opaque")) {
+      caches.open(CACHE).then(cache => cache.put(request, response.clone())).catch(() => {});
     }
-    return (await refresh) || Response.error();
-  })());
+    return response;
+  });
+  event.waitUntil(refresh.then(() => undefined).catch(() => undefined));
+  event.respondWith(caches.match(request).then(cached => cached || refresh).catch(() => refresh));
 });
