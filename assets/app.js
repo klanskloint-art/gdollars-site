@@ -923,9 +923,31 @@
         const brandNext = $(".ab-brand-next", root);
         const brandPrev = $(".ab-brand-prev", root);
         if (brandRail) {
-          const step = Math.max(brandRail.clientWidth * 0.85, 180);
-          if (brandNext) brandNext.addEventListener("click", () => brandRail.scrollBy({ left: step, behavior: "smooth" }));
-          if (brandPrev) brandPrev.addEventListener("click", () => brandRail.scrollBy({ left: -step, behavior: "smooth" }));
+          const updateBrandArrows = () => {
+            const maxScroll = Math.max(0, brandRail.scrollWidth - brandRail.clientWidth);
+            const canScroll = maxScroll > 2;
+            if (brandPrev) {
+              brandPrev.hidden = !canScroll;
+              brandPrev.disabled = !canScroll || brandRail.scrollLeft <= 2;
+              brandPrev.setAttribute("aria-disabled", String(brandPrev.disabled));
+            }
+            if (brandNext) {
+              brandNext.hidden = !canScroll;
+              brandNext.disabled = !canScroll || brandRail.scrollLeft >= maxScroll - 2;
+              brandNext.setAttribute("aria-disabled", String(brandNext.disabled));
+            }
+          };
+          const moveBrands = direction => {
+            const first = $(".ab-home-brand", brandRail);
+            const gap = first ? parseFloat(getComputedStyle(brandRail).columnGap || getComputedStyle(brandRail).gap || 0) : 10;
+            const step = first ? first.getBoundingClientRect().width + gap : Math.max(brandRail.clientWidth * 0.8, 160);
+            brandRail.scrollBy({ left: direction * step * Math.max(1, Math.floor(brandRail.clientWidth / Math.max(step, 1))), behavior: "smooth" });
+          };
+          if (brandNext) brandNext.addEventListener("click", () => moveBrands(1));
+          if (brandPrev) brandPrev.addEventListener("click", () => moveBrands(-1));
+          brandRail.addEventListener("scroll", updateBrandArrows, { passive: true });
+          window.addEventListener("resize", updateBrandArrows, { passive: true });
+          requestAnimationFrame(updateBrandArrows);
         }
         const track = $(".ads-track", root);
         if (track) {
