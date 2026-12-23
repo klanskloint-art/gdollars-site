@@ -7175,3 +7175,21 @@ body, #app { background: var(--bg); }
  .ab-category-grid .card-art-wrap{aspect-ratio:1/1!important}
  .ab-category-grid .card-art img{padding:9px!important}
 }
+
+
+/* Brand logo tiles: pure white canvas and slightly larger marks */
+.ab-home-brand-logo{
+  background:#fff!important;
+  background-color:#fff!important;
+  padding:6px!important;
+}
+.ab-home-brand-logo img,
+.ab-home-brand-logo svg{
+  max-width:100%!important;
+  max-height:42px!important;
+}
+@media(max-width:600px){
+  .ab-home-brand-logo{padding:5px!important}
+  .ab-home-brand-logo img,
+  .ab-home-brand-logo svg{max-height:40px!important}
+}
