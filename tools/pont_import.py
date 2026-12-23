@@ -108,7 +108,7 @@ def category_for(obj, name):
     raw = str(scalar(obj.get("category"))).lower()
     text = (raw + " " + name.lower())
     rules = [
-        ("shoes", r"shoe|sneaker|boot|sandal|кроссов|ботин|обув|кед"),
+        ("shoes", r"shoe|sneaker|boot|sandal|кроссов|ботин|обув|кед|air force|air jordan|dunk|samba|gazelle|campus|nite jogger|xt[- ]?(?:whisper|6|4)|speedcross|ultraboost|superstar|stan smith|574|530|2002r"),
         ("hoodies", r"hoodie|sweatshirt|худи|толстов"),
         ("tshirts", r"t-shirt|tee|футбол"),
         ("jackets", r"jacket|куртк|ветров"),
