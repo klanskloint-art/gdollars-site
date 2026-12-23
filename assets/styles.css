@@ -7647,3 +7647,25 @@ body, #app { background: var(--bg); }
 .ab-home-brands .ab-category-head>a{margin-left:auto!important;white-space:nowrap!important}
 .ab-home-brands .ab-brand-next{font-family:Arial,sans-serif!important;font-weight:500!important}
 .ab-home-brands .ab-brand-next:focus-visible{outline:2px solid #111!important;outline-offset:3px!important}
+
+
+/* Desktop brand rail: two navigation arrows at both ends; mobile keeps one forward arrow */
+.ab-home-brands .ab-home-brand-wrap{padding:0 42px!important}
+.ab-home-brands .ab-brand-prev,.ab-home-brands .ab-brand-next{
+ position:absolute!important;top:18px!important;z-index:6!important;
+ width:36px!important;height:36px!important;border:0!important;border-radius:50%!important;
+ display:grid!important;place-items:center!important;background:#BDFF14!important;
+ color:#111!important;font:500 27px/1 Arial,sans-serif!important;
+ box-shadow:0 2px 12px rgba(189,255,20,.28)!important;cursor:pointer!important;
+}
+.ab-home-brands .ab-brand-prev{left:2px!important}
+.ab-home-brands .ab-brand-next{right:2px!important}
+.ab-category-shoes{max-width:1240px!important;margin-left:auto!important;margin-right:auto!important}
+.ab-category-shoes .ab-category-head{max-width:1120px!important;margin-left:auto!important;margin-right:auto!important}
+.ab-category-shoes .ab-category-grid{justify-content:center!important;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important}
+@media(max-width:650px){
+ .ab-home-brands .ab-home-brand-wrap{padding:0!important}
+ .ab-home-brands .ab-brand-prev{display:none!important}
+ .ab-home-brands .ab-brand-next{right:0!important;top:14px!important;width:30px!important;height:30px!important;font-size:24px!important}
+ .ab-home-brands .ab-home-brand-rail{padding-right:40px!important}
+}
