@@ -38,7 +38,8 @@ jobs:
         run: python -m py_compile tools/pont_import.py
       - name: Import permitted public PONT product data
         env:
-          PONT_DELAY: "1.5"
+          # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
+          PONT_DELAY: "0.35"
           PONT_BATCH_SIZE: ${{ inputs.batch_size || '4000' }}
           PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
           PONT_FULL_SYNC: "0"
