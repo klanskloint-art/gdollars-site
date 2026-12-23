@@ -239,6 +239,10 @@
     keepFilters: false,
     keepScroll: false
   };
+
+  // Two-language helper used by the storefront templates.
+  function L(ru, en) { return state.lang === "en" ? en : ru; }
+
   let sliderTimer = null;
   let sliderRaf = 0;
   let adTimer = null;
