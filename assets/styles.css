@@ -9525,3 +9525,28 @@ body.on-pdp2 .hdr { display: none !important; }
     line-height: 1.05 !important;
   }
 }
+
+
+/* AVENUE GLOBAL — clean white canvas and black brand-logo tiles */
+html, body, #app, #app > main, .app-shell {
+  background: #ffffff !important;
+}
+.ab-home-brands,
+.ab-home-brands .ab-category-head,
+.ab-home-brand-rail {
+  background: #ffffff !important;
+}
+.ab-home-brand-logo {
+  background: #080808 !important;
+  border: 1px solid #080808 !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+.ab-home-brand-logo img,
+.ab-home-brand-logo svg {
+  filter: brightness(0) invert(1) !important;
+  opacity: 1 !important;
+}
+.ab-home-brand > span:last-child {
+  color: #111111 !important;
+}
