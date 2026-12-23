@@ -8683,3 +8683,62 @@ html,body,#app{background:#fff!important;color:#111!important}
  .page.srch{width:calc(100% - 40px)!important}
  .page.srch .srch-cards{gap:20px 14px!important}
 }
+
+
+/* HOTFIX 285: unified PONT-style "View all" catalogue on phone, iPad and desktop */
+.page.srch{
+ width:calc(100% - 40px)!important;max-width:1500px!important;
+ margin:0 auto!important;padding-left:0!important;padding-right:0!important;
+}
+.page.srch .srch-grid{
+ display:block!important;width:100%!important;
+ grid-template-columns:minmax(0,1fr)!important;gap:0!important;
+}
+.page.srch .srch-side{display:none!important}
+.page.srch .srch-main{display:block!important;width:100%!important;min-width:0!important;margin:0!important}
+.page.srch .srch-msearch{display:flex!important;width:100%!important}
+.page.srch .srch-mbar{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;
+ width:100%!important;margin:14px 0 8px!important;
+}
+.page.srch .srch-mchips{
+ display:flex!important;gap:9px!important;overflow-x:auto!important;
+ padding:4px 0 13px!important;white-space:nowrap!important;
+}
+.page.srch .srch-rec{display:block!important;margin:12px 0 12px!important}
+.page.srch .srch-cards{
+ display:grid!important;width:100%!important;max-width:none!important;margin:0!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ gap:clamp(12px,2vw,24px)!important;align-items:start!important;
+}
+.page.srch .srch-cards>.card{
+ display:flex!important;flex-direction:column!important;
+ width:100%!important;min-width:0!important;max-width:none!important;
+ padding:clamp(4px,1vw,12px)!important;box-sizing:border-box!important;
+}
+.page.srch .srch-cards .card-art-wrap{
+ display:block!important;width:100%!important;aspect-ratio:1.3/1!important;
+ min-height:0!important;max-height:none!important;overflow:hidden!important;
+}
+.page.srch .srch-cards .card-art-wrap img,
+.page.srch .srch-cards .card-art-wrap picture img{
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:contain!important;
+}
+.page.srch .srch-cards .card-brand,
+.page.srch .srch-cards .card-name,
+.page.srch .srch-cards .card-price{
+ font-size:clamp(10px,1.25vw,16px)!important;line-height:1.3!important;
+ overflow-wrap:anywhere!important;
+}
+.page.srch .srch-cards .card-name{min-height:2.6em!important}
+@media(max-width:600px){
+ .page.srch{width:calc(100% - 20px)!important}
+ .page.srch .srch-cards{gap:9px!important}
+ .page.srch .srch-cards>.card{padding:3px!important;border-radius:10px!important}
+ .page.srch .srch-cards .card-art-wrap{aspect-ratio:1.12/1!important}
+ .page.srch .srch-cards .card-brand,
+ .page.srch .srch-cards .card-name,
+ .page.srch .srch-cards .card-price{font-size:10px!important;line-height:1.25!important}
+ .page.srch .srch-mchips{gap:6px!important}
+}
