@@ -1181,7 +1181,7 @@
           <div class="srch-head"><h1>${cfg.h1}</h1><p class="muted" id="srCount"></p></div>
           <form class="srch-msearch" id="srMs" role="search"><input id="srMq" type="search" placeholder="${L("Поиск товаров, брендов, категорий", "Search products, brands, categories")}" value="${esc(sf.mq || "")}" autocomplete="off"><button type="submit" aria-label="${L("Искать", "Search")}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg></button></form>
         </div>
-        <div class="srch-depts">${depts.map(([k, n, list]) => `<button type="button" class="srch-dept" data-dept="${k}" aria-pressed="${sf.dept === k}"><span class="srch-dept-pic">${media(list.find(p => p.images.length) || list[0], "sd-art")}</span><span>${n}</span></button>`).join("")}</div>
+        <div class="srch-depts">${depts.slice(0, sf.showMoreDepts ? depts.length : 11).map(([k, n, list]) => `<button type="button" class="srch-dept" data-dept="${k}" aria-pressed="${sf.dept === k}"><span class="srch-dept-pic">${media(list.find(p => p.images.length) || list[0], "sd-art")}</span><span>${n}</span></button>`).join("")}${depts.length > 11 ? `<button type="button" class="srch-dept srch-dept-more" data-dept-more="1"><span class="srch-dept-pic"><b>${sf.showMoreDepts ? L("Скрыть", "Less") : L("Ещё " + (depts.length - 11), "More " + (depts.length - 11))}</b><span aria-hidden="true">⌄</span></span></button>` : ""}</div>
         <div class="srch-mbar">
           <label class="srch-msort"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M7 4v16M3.5 7.5 7 4l3.5 3.5M17 20V4M13.5 16.5 17 20l3.5-3.5"/></svg>
             <select id="srSortM" aria-label="${L("Сортировка", "Sort")}">${[["rel", L("Релевантные", "Relevant")], ["asc", L("Сначала дешевле", "Cheapest first")], ["desc", L("Сначала дороже", "Most expensive first")], ["new", L("Новинки", "New")]].map(([k, n]) => `<option value="${k}" ${sf.sort === k ? "selected" : ""}>${n}</option>`).join("")}</select></label>
@@ -1251,6 +1251,7 @@
           $$(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
         };
         root.addEventListener("click", e => {
+          if (e.target.closest("[data-dept-more]")) { sf.showMoreDepts = !sf.showMoreDepts; draw(); return; }
           const d = e.target.closest(".srch-dept"); if (d) { sf.dept = sf.dept === d.dataset.dept ? "all" : d.dataset.dept; sf.sizes = []; sf.shown = 100; draw(); return; }
           const sy = e.target.closest(".srch-sys button"); if (sy) { sf.sys = sy.dataset.sys; draw(); return; }
           if (e.target.closest("#srMore")) { sf.shown += 100; draw(); return; }
