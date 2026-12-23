@@ -144,6 +144,36 @@ def extract_sizes(obj):
             result.append(value)
     return result
 
+def extract_size_prices(obj):
+    """Extract size-to-price pairs only when public structured data explicitly links them."""
+    result = {}
+    def walk(node):
+        if isinstance(node, list):
+            for child in node:
+                walk(child)
+        elif isinstance(node, dict):
+            size = node.get("size") or node.get("sizeValue") or node.get("size_value")
+            offers = node.get("offers") or node.get("offer") or {}
+            offer_list = offers if isinstance(offers, list) else [offers]
+            if size is not None:
+                for offer in offer_list:
+                    if not isinstance(offer, dict):
+                        continue
+                    raw = offer.get("price") or offer.get("lowPrice")
+                    if raw is None:
+                        continue
+                    try:
+                        price = float(re.sub(r"[^0-9.]", "", str(raw)))
+                        currency = str(offer.get("priceCurrency") or "UZS").upper()
+                        result[str(size).strip()] = {"price": price, "currency": currency}
+                    except Exception:
+                        pass
+            for key, value in node.items():
+                if key not in {"offers", "offer"}:
+                    walk(value)
+    walk(obj)
+    return result
+
 def find_values(node, names):
     values = []
     if isinstance(node, dict):
@@ -236,6 +266,7 @@ def parse_product(obj, page_url):
         "currency": "UZS",
         "images": list(dict.fromkeys(images))[:12],
         "sizes": extract_sizes(obj),
+        "sizePrices": extract_size_prices(obj),
         "description": str(scalar(obj.get("description")))[:1500],
         "sourceUrl": page_url
     }
