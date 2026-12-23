@@ -1090,7 +1090,7 @@
   function brandLogo(name, cls, eager) {
     const local = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
     const domains = window.GD_BRAND_DOMAINS || {};
-    const domain = String(domains[name] || "").trim().replace(/^https?:\\/\\//i, "").replace(/\\/$/, "");
+    const domain = String(domains[name] || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "");
     const token = String(CFG.logoDevToken || "").trim();
     let src = "";
     if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/"))) src = local;
