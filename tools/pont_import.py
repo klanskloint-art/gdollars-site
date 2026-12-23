@@ -294,7 +294,7 @@ def main():
     if os.path.exists(OUT):
         try:
             previous = open(OUT, encoding="utf-8").read()
-            match = re.search(r"window\\.GD_FEED\\s*=\\s*(\\[.*\\])\\s*;?", previous, re.S)
+            match = re.search(r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?", previous, re.S)
             if match:
                 existing = json.loads(match.group(1))
         except Exception as exc:
