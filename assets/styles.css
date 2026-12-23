@@ -9045,3 +9045,36 @@ body.on-pdp2 .hdr { display: none !important; }
 .hdr {
   top: auto !important;
 }
+
+
+/* AVENUE GLOBAL card refinement: slightly wider cards, shorter info block; photos stay identical */
+@media (max-width:650px){
+  .pont-listing #grid{
+    width:calc(100% + 8px)!important;
+    margin-left:-4px!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    column-gap:9px!important;
+    row-gap:17px!important;
+  }
+  .pont-listing #grid>.card .card-brand{
+    margin-top:6px!important;
+    line-height:1.1!important;
+  }
+  .pont-listing #grid>.card .card-name{
+    margin-top:3px!important;
+    line-height:1.22!important;
+  }
+  .pont-listing #grid>.card .card-price{
+    margin-top:6px!important;
+    line-height:1.15!important;
+  }
+  .pont-listing #grid>.card .card-split{
+    margin-top:5px!important;
+    line-height:1.1!important;
+  }
+  .pont-listing #grid>.card .card-days{
+    margin-top:5px!important;
+    line-height:1.1!important;
+  }
+  /* Deliberately do not change .card-art-wrap or image sizing. */
+}
