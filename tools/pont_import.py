@@ -54,15 +54,23 @@ class JsonLdScripts(HTMLParser):
             value = attrs.get("content")
             if key and value:
                 self.meta.setdefault(key, value.strip())
-        if tag == "img":
-            for key in ("src", "data-src", "data-original", "data-lazy-src", "data-zoom-image"):
-                value = attrs.get(key)
-                if value and value.startswith("https://"):
+        # Collect gallery images from public img/source/link and lazy-load attributes.
+        image_keys = ("src", "data-src", "data-original", "data-lazy-src", "data-zoom-image", "data-image", "data-large-image", "data-full", "data-original-src", "href")
+        if tag in {"img", "source", "a"}:
+            for key in image_keys:
+                value = attrs.get(key, "")
+                if value.startswith("https://") and re.search(r"\\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", value, re.I):
                     self.images.append(value)
-            for key in ("srcset", "data-srcset"):
+            for key in ("srcset", "data-srcset", "imagesrcset"):
                 for candidate in attrs.get(key, "").split(","):
                     url = candidate.strip().split(" ")[0]
                     if url.startswith("https://"):
+                        self.images.append(url)
+        for key, value in attrs.items():
+            if key.startswith("data-") and isinstance(value, str):
+                for url in re.findall(r"https://[^\\s\\\"<>]+", value):
+                    url = url.rstrip("),;]")
+                    if re.search(r"\\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", url, re.I):
                         self.images.append(url)
         if tag == "button":
             self.button_active, self.button_parts = True, []
