@@ -8633,3 +8633,53 @@ html,body,#app{background:#fff!important;color:#111!important}
  #app .ab-home-brands .ab-home-brand-logo{height:48px!important;min-height:48px!important;padding:4px 5px!important}
  #app .ab-home-brands .ab-home-brand-logo img{max-height:38px!important}
 }
+
+
+/* HOTFIX 284: iPad/tablet catalog "All" view — full-width three-column product layout */
+@media (min-width:761px) and (max-width:1100px){
+ .page.srch{
+  width:calc(100% - 56px)!important;max-width:1100px!important;
+  margin:0 auto!important;padding-left:0!important;padding-right:0!important;
+ }
+ .page.srch .srch-grid{
+  display:block!important;width:100%!important;
+  grid-template-columns:minmax(0,1fr)!important;gap:0!important;
+ }
+ .page.srch .srch-side{display:none!important}
+ .page.srch .srch-main{display:block!important;width:100%!important;min-width:0!important}
+ .page.srch .srch-msearch{display:flex!important;width:100%!important}
+ .page.srch .srch-mbar{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  width:100%!important;margin:16px 0 10px!important;
+ }
+ .page.srch .srch-mchips{
+  display:flex!important;gap:10px!important;overflow-x:auto!important;
+  padding:4px 0 14px!important;white-space:nowrap!important;
+ }
+ .page.srch .srch-cards{
+  display:grid!important;width:100%!important;max-width:none!important;margin:0!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:26px 20px!important;align-items:start!important;
+ }
+ .page.srch .srch-cards>.card{
+  display:flex!important;flex-direction:column!important;
+  width:100%!important;min-width:0!important;max-width:none!important;
+  padding:10px!important;box-sizing:border-box!important;
+ }
+ .page.srch .srch-cards .card-art-wrap{
+  width:100%!important;aspect-ratio:1.35/1!important;
+  min-height:0!important;max-height:none!important;
+ }
+ .page.srch .srch-cards .card-art-wrap img,
+ .page.srch .srch-cards .card-art-wrap picture img{
+  width:100%!important;height:100%!important;object-fit:contain!important;
+ }
+ .page.srch .srch-cards .card-brand,
+ .page.srch .srch-cards .card-name,
+ .page.srch .srch-cards .card-price{font-size:clamp(13px,1.45vw,17px)!important;line-height:1.35!important}
+ .page.srch .srch-cards .card-name{min-height:2.6em!important}
+}
+@media (min-width:761px) and (max-width:860px){
+ .page.srch{width:calc(100% - 40px)!important}
+ .page.srch .srch-cards{gap:20px 14px!important}
+}
