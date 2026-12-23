@@ -6949,3 +6949,59 @@ body.is-home .hdr{
 }
 .hdr .cart-count[hidden]{display:none!important}
 .hdr .cartbtn::after{content:none!important;display:none!important}
+
+
+/* AVENUE GLOBAL — soft sage storefront and PONT-style controls */
+:root {
+  --bg: #F3F5F1;
+  --surface: #F8FAF7;
+  --surface-2: #E9EEE8;
+  --art-bg: #F3F5F1;
+  --line: #DDE4DC;
+  --green: #20D96A;
+  --green-ink: #082012;
+}
+body, #app { background: var(--bg); }
+.pdp-media,
+.pdp-editorial-gallery .pdp-media,
+.thumb,
+.fly-ghost {
+  background: var(--bg) !important;
+}
+.pdp-media img { mix-blend-mode: multiply; }
+.psz-row { gap: 8px; padding: 3px 2px 6px; }
+.psz-b,
+.pdp-editorial .psz-b {
+  min-width: 52px !important;
+  height: 46px !important;
+  padding: 0 15px !important;
+  border: 1px solid #D7E0D7 !important;
+  border-radius: 999px !important;
+  background: var(--surface) !important;
+  color: #17231A !important;
+  font: 600 15px Inter, sans-serif !important;
+}
+.psz-b[aria-pressed="true"],
+.pdp-editorial .psz-b[aria-pressed="true"] {
+  border-color: #20D96A !important;
+  background: #20D96A !important;
+  color: #082012 !important;
+  box-shadow: 0 3px 10px rgba(32,217,106,.22);
+}
+.psz-b.is-out { background: #E8ECE7 !important; color: #929B92 !important; }
+.pbuy, .buy2, .btn[data-action="add"],
+.cartbtn {
+  background: #20D96A !important;
+  color: #082012 !important;
+  border-color: #20D96A !important;
+  box-shadow: 0 8px 20px rgba(32,217,106,.22) !important;
+}
+.pbuy:hover, .buy2:hover, .btn[data-action="add"]:hover { background: #16C85D !important; }
+.pbuy.is-added, .buy2.is-added, .btn[data-action="add"].is-added {
+  background: #A9F5C2 !important;
+  color: #082012 !important;
+}
+.cart-count { background: #082012; color: #A9F5C2; border-color: var(--bg); }
+.pdp-editorial-buy .pdp-qty { border-radius: 999px; background: var(--surface); border-color: var(--line); }
+.pdp-editorial-buy .pdp-qty button { background: transparent; color: #14964B; }
+.pdp-editorial-buy .pbuy { border-radius: 999px !important; }
