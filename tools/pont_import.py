@@ -279,7 +279,6 @@ def parse_page(parser, page_url):
         "sizes": list(dict.fromkeys(x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I))), "description": description[:3000], "sourceUrl": page_url
     }
     return item if product_is_complete(item) else None
-    return item if product_is_complete(item) else None
 
 def parse_product(obj, page_url, page_images=None):
     offers = obj.get("offers") or {}
