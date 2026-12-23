@@ -946,7 +946,6 @@
           if (brandNext) brandNext.addEventListener("click", () => moveBrands(1));
           if (brandPrev) brandPrev.addEventListener("click", () => moveBrands(-1));
           brandRail.addEventListener("scroll", updateBrandArrows, { passive: true });
-          window.addEventListener("resize", updateBrandArrows, { passive: true });
           requestAnimationFrame(updateBrandArrows);
         }
         const track = $(".ads-track", root);
