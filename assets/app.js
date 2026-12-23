@@ -1186,7 +1186,6 @@
           <button type="button" class="srch-mfbtn" data-open="all">${L("Фильтры", "Filters")} <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><b id="srFn" hidden></b></button>
         </div>
         <div class="srch-mchips">${[["size", L("Размер", "Size")], ["price", L("Цена", "Price")], ["brand", L("Бренд", "Brand")]].map(([k, n]) => `<button type="button" class="srch-mchip" data-open="${k}">${n} <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>`).join("")}</div>
-        <section class="srch-rec" id="srRec"></section>
         <div class="srch-grid">
           <div class="srch-sheet-back" id="srBack"></div>
           <aside class="srch-side" id="srSide">
@@ -1213,7 +1212,6 @@
         </div>
       </section>`,
       mount(root) {
-        let recDone = false;
         const side = $("#srSide", root);
         const openSheet = sec => {
           side.classList.add("is-open"); $("#srBack", root).classList.add("is-open"); document.body.classList.add("noscroll");
@@ -1245,7 +1243,6 @@
           const fnb = $("#srFn", root); fnb.hidden = !nf; fnb.textContent = nf;
           $("#srApply", root).textContent = L("Показать ", "Show ") + plural(list.length, "items");
           $("#srSortM", root).value = sf.sort;
-          if (!recDone) { recDone = true; const rec = popularPick(list, 10);
             $("#srRec", root).innerHTML = rec.length > 2 ? `<div class="hsec-head"><div><h2>${L("Популярные модели", "Popular styles")}</h2><p class="muted">${L("Выберите бренд для просмотра коллекции", "Explore a brand collection")}</p></div><a class="pill-more" href="#brands">${L("Каталог брендов", "Brand directory")} <span aria-hidden="true">›</span></a></div><div class="hsec"><div class="rail">${rec.map(card).join("")}</div></div>` : ""; enhanceRails($("#srRec", root)); }
           $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(card).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
           $("#srMore", root).hidden = list.length <= sf.shown;
