@@ -1246,7 +1246,7 @@
           $("#srApply", root).textContent = L("Показать ", "Show ") + plural(list.length, "items");
           $("#srSortM", root).value = sf.sort;
           if (!recDone) { recDone = true; const rec = popularPick(list, 10);
-            $("#srRec", root).innerHTML = rec.length > 2 ? `<div class="hsec-head"><div><h2>🔥 ${L("Вам может подойти", "You may like")}</h2><p class="muted">${L("Подборка популярных моделей", "Popular picks")}</p></div><a class="pill-more" href="#catalog" data-action="prefilter" data-sort="popular">${t("see_all")} <span aria-hidden="true">›</span></a></div><div class="hsec"><div class="rail">${rec.map(card).join("")}</div></div>` : ""; enhanceRails($("#srRec", root)); }
+            $("#srRec", root).innerHTML = rec.length > 2 ? `<div class="hsec-head"><div><h2>${L("Популярные модели", "Popular styles")}</h2><p class="muted">${L("Выберите бренд для просмотра коллекции", "Explore a brand collection")}</p></div><a class="pill-more" href="#brands">${L("Каталог брендов", "Brand directory")} <span aria-hidden="true">›</span></a></div><div class="hsec"><div class="rail">${rec.map(card).join("")}</div></div>` : ""; enhanceRails($("#srRec", root)); }
           $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(card).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
           $("#srMore", root).hidden = list.length <= sf.shown;
           $$(".srch-dept", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dept === sf.dept)));
