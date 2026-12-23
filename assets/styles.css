@@ -9972,3 +9972,40 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   .cat-ic { width:72px !important; height:72px !important; border-radius:20px !important; }
 }
 @media(prefers-reduced-motion:reduce){.cat-ic{transition:none!important}}
+
+
+/* AVENUE GLOBAL — translucent rounded brand category filters */
+.brand-cats {
+  display:flex !important;
+  align-items:center !important;
+  gap:10px !important;
+  overflow-x:auto !important;
+  padding:8px 2px 14px !important;
+  scrollbar-width:none !important;
+}
+.brand-cats::-webkit-scrollbar { display:none !important; }
+.brand-cats .chip {
+  flex:0 0 auto !important;
+  min-height:46px !important;
+  padding:0 20px !important;
+  border-radius:999px !important;
+  border:1px solid rgba(120,135,105,.16) !important;
+  background:rgba(245,248,240,.42) !important;
+  color:rgba(25,30,23,.78) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.68), 0 3px 12px rgba(25,35,15,.035) !important;
+  backdrop-filter:blur(18px) saturate(1.25) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.25) !important;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease !important;
+}
+.brand-cats .chip[aria-pressed="true"] {
+  background:rgba(189,255,20,.38) !important;
+  color:#171b12 !important;
+  border-color:rgba(170,225,35,.42) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.72),0 4px 14px rgba(80,110,20,.07) !important;
+}
+.brand-cats .chip-n {
+  background:rgba(255,255,255,.48) !important;
+  border-radius:999px !important;
+  padding:3px 8px !important;
+}
+@media(prefers-reduced-motion:reduce){.brand-cats .chip{transition:none!important}}
