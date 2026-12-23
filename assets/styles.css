@@ -7005,3 +7005,26 @@ body, #app { background: var(--bg); }
 .pdp-editorial-buy .pdp-qty { border-radius: 999px; background: var(--surface); border-color: var(--line); }
 .pdp-editorial-buy .pdp-qty button { background: transparent; color: #14964B; }
 .pdp-editorial-buy .pbuy { border-radius: 999px !important; }
+
+
+/* PONT-inspired product facts, fit, size guide, returns and support */
+.pdp-pont-meta{display:grid;gap:18px;margin:14px 0 22px}
+.pdp-pont-tags{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pdp-pont-original{display:inline-flex;align-items:center;gap:7px;color:#269B58;font-size:14px}
+.pdp-pont-original:first-letter{font-size:18px}
+.pdp-pont-tag{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border-radius:999px;background:var(--surface-2);color:var(--ink);font-weight:600}
+.pdp-pont-breadcrumb{color:var(--muted);font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.pdp-pont-specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pdp-pont-specs>div{display:grid;gap:3px;min-width:0}
+.pdp-pont-specs b{font-size:14px;font-weight:700;color:var(--ink)}
+.pdp-pont-specs span{font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.pdp-pont-help{display:grid;gap:12px;margin:18px 0 20px;color:var(--muted);font-size:14px;line-height:1.5}
+.pdp-pont-help a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.pdp-pont-help p{margin:0;display:flex;gap:8px;align-items:flex-start}
+.pdp-pont-gem{color:#D64A78;font-size:20px;line-height:1}
+.pdp-pont-help>a:last-child{color:var(--ink)}
+/* Header basket blends into the sage background and glows green */
+.hdr .cartbtn{background:transparent!important;color:#20D96A!important;border:0!important;box-shadow:0 0 0 5px rgba(32,217,106,.08),0 0 18px rgba(32,217,106,.38)!important}
+.hdr .cartbtn svg{stroke:#20D96A!important}
+.hdr .cart-count{background:#20D96A!important;color:#082012!important;border-color:var(--bg)!important}
+@media(max-width:600px){.pdp-pont-specs{gap:8px}.pdp-pont-specs b,.pdp-pont-specs span{font-size:12px}.pdp-pont-breadcrumb{font-size:12px}}
