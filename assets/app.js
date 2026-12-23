@@ -1177,9 +1177,11 @@
       title: cfg.title,
       html: `<section class="wrap page srch">
         <nav class="crumbs" aria-label="${t("crumbs")}">${cfg.crumbs}</nav>
-        <div class="srch-head"><h1>${cfg.h1}</h1><p class="muted" id="srCount"></p></div>
-        <form class="srch-msearch" id="srMs" role="search"><input id="srMq" type="search" placeholder="${L("Поиск", "Search")}" value="${esc(sf.mq || "")}" autocomplete="off"><button type="submit" aria-label="${L("Искать", "Search")}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg></button></form>
-        <div class="srch-depts"><button type="button" class="srch-dept srch-dept-all" data-dept="all" aria-pressed="${sf.dept === "all"}"><span class="srch-dept-pic srch-dept-all-icon">✦</span><span>${L("Все", "All")}</span></button>${depts.map(([k, n, list]) => `<button type="button" class="srch-dept" data-dept="${k}" aria-pressed="${sf.dept === k}"><span class="srch-dept-pic">${media(list.find(p => p.images.length) || list[0], "sd-art")}</span><span>${n}</span></button>`).join("")}</div>
+        <div class="srch-topline">
+          <div class="srch-head"><h1>${cfg.h1}</h1><p class="muted" id="srCount"></p></div>
+          <form class="srch-msearch" id="srMs" role="search"><input id="srMq" type="search" placeholder="${L("Поиск товаров, брендов, категорий", "Search products, brands, categories")}" value="${esc(sf.mq || "")}" autocomplete="off"><button type="submit" aria-label="${L("Искать", "Search")}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg></button></form>
+        </div>
+        <div class="srch-depts">${depts.map(([k, n, list]) => `<button type="button" class="srch-dept" data-dept="${k}" aria-pressed="${sf.dept === k}"><span class="srch-dept-pic">${media(list.find(p => p.images.length) || list[0], "sd-art")}</span><span>${n}</span></button>`).join("")}</div>
         <div class="srch-mbar">
           <label class="srch-msort"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M7 4v16M3.5 7.5 7 4l3.5 3.5M17 20V4M13.5 16.5 17 20l3.5-3.5"/></svg>
             <select id="srSortM" aria-label="${L("Сортировка", "Sort")}">${[["rel", L("Релевантные", "Relevant")], ["asc", L("Сначала дешевле", "Cheapest first")], ["desc", L("Сначала дороже", "Most expensive first")], ["new", L("Новинки", "New")]].map(([k, n]) => `<option value="${k}" ${sf.sort === k ? "selected" : ""}>${n}</option>`).join("")}</select></label>
@@ -1194,7 +1196,7 @@
             <h3>${L("Цена, сум", "Price, UZS")}</h3>
             <div class="srch-price"><input id="srMin" inputmode="numeric" placeholder="${L("от", "from")}" value="${esc(sf.min)}"><span>—</span><input id="srMax" inputmode="numeric" placeholder="${L("до", "to")}" value="${esc(sf.max)}"></div>
             <h3 id="srSecSize">${L("Размер", "Size")}</h3>
-            <div class="srch-sys">${["EU", "US", "RU", "UK"].map(x => `<button type="button" data-sys="${x}" aria-pressed="${sf.sys === x}">${x}</button>`).join("")}</div>
+            <div class="srch-sys">${["EU", "US", "UK"].map(x => `<button type="button" data-sys="${x}" aria-pressed="${sf.sys === x}">${x}</button>`).join("")}</div>
             <div class="srch-sizes" id="srSizes"></div>
             <h3 class="srch-bh" id="srSecBrand">${L("Бренды", "Brands")}</h3>
             <label class="srch-bq"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="srBq" type="search" placeholder="${L("Поиск бренда", "Search brand")}" value="${esc(sf.bq)}" autocomplete="off"></label>
