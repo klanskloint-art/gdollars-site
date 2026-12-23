@@ -8325,3 +8325,33 @@ html,body,#app{background:#fff!important;color:#111!important}
   #app .ab-home-brand-logo{height:58px!important;min-height:58px!important}
   #app .ab-home-brand>span:last-child{font-size:9px!important}
 }
+
+
+/* AVENUE GLOBAL — larger, clearer brand marks on phones */
+@media(max-width:700px){
+  #app .ab-home-brand-wrap{padding-inline:38px!important}
+  #app .ab-home-brand-rail{gap:7px!important}
+  #app .ab-home-brand-logo{
+    height:76px!important;min-height:76px!important;
+    padding:4px!important;border-radius:15px!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+  }
+  #app .ab-home-brand-logo img,
+  #app .ab-home-brand-logo svg{
+    width:100%!important;height:62px!important;max-height:62px!important;
+    object-fit:contain!important;transform:scale(1.28)!important;
+  }
+  #app .ab-home-brand>span:last-child{
+    font-size:12px!important;line-height:1.18!important;
+    min-height:2.36em!important;font-weight:600!important;
+  }
+  #app .ab-brand-prev,#app .ab-brand-next{
+    width:34px!important;height:34px!important;font-size:25px!important;
+  }
+}
+@media(max-width:380px){
+  #app .ab-home-brand-logo{height:70px!important;min-height:70px!important}
+  #app .ab-home-brand-logo img,#app .ab-home-brand-logo svg{
+    height:58px!important;max-height:58px!important;transform:scale(1.22)!important;
+  }
+}
