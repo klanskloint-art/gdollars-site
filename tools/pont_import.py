@@ -26,7 +26,7 @@ UA = "GDollars-PublicCatalogImporter/1.0"
 DELAY = float(os.getenv("PONT_DELAY", "0.35"))
 BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "1")))
 BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
-MIN_PRODUCT_IMAGES = 3
+MIN_PRODUCT_IMAGES = 1
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
 
 def fetch(url):
@@ -389,7 +389,7 @@ def main():
             parser = JsonLdScripts()
             parser.feed(raw.decode("utf-8", "replace"))
             item = parse_page(parser, url)
-            if item and item["id"] not in seen_ids and item["id"] not in existing_pont_ids:
+            if item and item["id"] not in seen_ids:
                 rows.append(item)
                 seen_ids.add(item["id"])
             if scanned % 20 == 0:
@@ -401,11 +401,18 @@ def main():
     merged = {} if full_sync else dict(previous_by_id)
     for item in rows:
         prior = previous_by_id.get(item["id"], {})
-        if not item.get("sizes") and prior.get("sizes"):
-            item["sizes"] = prior["sizes"]
-        if item.get("brand") in {"", "Unknown"} and prior.get("brand") not in {"", "Unknown", None}:
-            item["brand"] = prior["brand"]
-        merged[item["id"]] = {**prior, **item}
+        combined = dict(prior)
+        for key, value in item.items():
+            if value not in (None, "", [], {}):
+                if key == "images":
+                    combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
+                elif key == "sizes":
+                    combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))
+                elif key == "sizePrices":
+                    combined[key] = {**(prior.get(key) or {}), **value}
+                else:
+                    combined[key] = value
+        merged[item["id"]] = combined
     final_rows = list(merged.values())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as handle:
