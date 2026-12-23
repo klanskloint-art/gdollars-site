@@ -42,6 +42,9 @@ class JsonLdScripts(HTMLParser):
         self.meta = {}
         self.images = []
         self.text_parts = []
+        self.button_active = False
+        self.button_parts = []
+        self.button_labels = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         tag = tag.lower()
@@ -55,6 +58,8 @@ class JsonLdScripts(HTMLParser):
                 value = attrs.get(key)
                 if value and value.startswith("https://"):
                     self.images.append(value)
+        if tag == "button":
+            self.button_active, self.button_parts = True, []
         if tag == "script":
             self.active, self.parts = True, []
     def handle_data(self, data):
@@ -62,7 +67,14 @@ class JsonLdScripts(HTMLParser):
             self.parts.append(data)
         if data.strip():
             self.text_parts.append(data.strip())
+        if self.button_active:
+            self.button_parts.append(data.strip())
     def handle_endtag(self, tag):
+        if tag.lower() == "button" and self.button_active:
+            value = " ".join(x for x in self.button_parts if x).strip()
+            if value:
+                self.button_labels.append(value)
+            self.button_active = False
         if tag.lower() == "script" and self.active:
             value = "".join(self.parts).strip()
             if value:
@@ -205,8 +217,10 @@ def parse_page(parser, page_url):
         if item:
             # Product variants may be represented as nested public JSON rather than JSON-LD fields.
             sizes = extract_sizes(obj)
+            if not sizes:
+                sizes = [x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
             if sizes:
-                item["sizes"] = sizes
+                item["sizes"] = list(dict.fromkeys(sizes))
             size_prices = extract_size_prices(obj)
             if size_prices:
                 item["sizePrices"] = size_prices
