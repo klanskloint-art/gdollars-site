@@ -1573,8 +1573,10 @@
 
     const html = `<section class="wrap page pont-listing">
       <div class="pont-breadcrumb"><a href="#home">${(state.lang === "ru" ? "Главная" : "Home")}</a><span>›</span><a href="#catalog">${t("nav_catalog")}</a><span>›</span><b id="catCrumb"></b></div>
-      <div class="page-head" id="catHead"><h1 id="catTitle"></h1><p class="muted" id="catCount"></p></div>
-      <label class="pont-search"><input id="pontSearch" type="search" placeholder="${(state.lang === "ru" ? "Поиск" : "Search")}" aria-label="${L("Поиск","Search")}" value="${esc(f.q)}"><span aria-hidden="true">${ICON.search}</span></label>
+      <div class="pont-title-search">
+        <div class="page-head" id="catHead"><h1 id="catTitle"></h1><p class="muted" id="catCount"></p></div>
+        <label class="pont-search"><input id="pontSearch" type="search" placeholder="${(state.lang === "ru" ? "Поиск товаров, брендов, категорий" : "Search products, brands, categories")}" aria-label="${L("Поиск","Search")}" value="${esc(f.q)}"><span aria-hidden="true">${ICON.search}</span></label>
+      </div>
       <div class="pont-category-rail" id="pontCategoryRail"></div>
       <div class="pont-toolbar">
         <label class="pont-sort"><span aria-hidden="true">↕</span><select id="sortSel">${["popular", "new", "asc", "desc"].map(s => `<option value="${s}" ${f.sort === s ? "selected" : ""}>${t("sort_" + s)}</option>`).join("")}</select><span>⌄</span></label>
@@ -1585,7 +1587,7 @@
         <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("brand")} <span>⌄</span></button>
       </div>
-      <section class="pont-recommend"><div class="pont-rec-head"><div><h2>🔥 ${(state.lang === "ru" ? "Вам может подойти" : "You may like")}</h2><p>${(state.lang === "ru" ? "Подборка от алгоритма персональных рекомендаций" : "A selection from personalised recommendations")}</p></div><a href="#catalog" class="pont-all">${t("see_all")} <span>›</span></a></div><div class="pont-rec-rail" id="pontRecRail"></div></section>
+
       <nav class="chips pont-legacy-chips" aria-label="${t("categories")}">
         ${inAcc
           ? `<a class="chip" href="#catalog-acc" ${f.cat === "acc" ? 'aria-current="page"' : ""}>${t("all")}</a>
