@@ -114,7 +114,7 @@
     const hit = rules.find(([, re]) => re.test(n));
     return hit ? hit[0] : p.category;
   }
-  const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { brand: inferCatalogBrand(p), category: accSub(Object.assign({}, p, { category: inferCatalogCategory(p) })) }))
+  const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { brand: inferCatalogBrand(p), gender: p.gender || (p.source === "pont" ? "unisex" : p.gender), category: accSub(Object.assign({}, p, { category: inferCatalogCategory(p) })) }))
     .map((p, i) => Object.assign({}, p, {
       price: p.source === "pont" && typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
       order: i, tags: p.tags || [], images: p.images || [], sizes: p.sizes && p.sizes.length ? p.sizes : ["One size"]
