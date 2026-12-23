@@ -1672,6 +1672,14 @@
         $("#sortSel", root).addEventListener("change", e => { f.sort = e.target.value; updateCatalog(); });
         $("#sizeSel", root).addEventListener("change", e => { f.size = e.target.value; updateCatalog(); });
         $("#priceSel", root).addEventListener("change", e => { f.price = e.target.value; updateCatalog(); });
+        const pmin = $("#sidePriceMin", root), pmax = $("#sidePriceMax", root);
+        if (pmin) pmin.addEventListener("change", e => { f.minAmount = e.target.value; updateCatalog(); });
+        if (pmax) pmax.addEventListener("change", e => { f.maxAmount = e.target.value; updateCatalog(); });
+        const sideSizes = $("#pontSidebarSize", root);
+        $("[data-side-size]", root).forEach(el => el.addEventListener("change", () => { f.size = el.checked ? el.dataset.sideSize : "all"; $("[data-side-size]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
+        $("[data-side-brand]", root).forEach(el => el.addEventListener("change", () => { f.brand = el.checked ? el.dataset.sideBrand : "all"; $("[data-side-brand]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
+        const brandSearch = $("#sideBrandSearch", root);
+        if (brandSearch) brandSearch.addEventListener("input", () => { const q = brandSearch.value.toLowerCase(); $("[data-side-brand]", root).forEach(el => { el.closest("label").hidden = !el.dataset.sideBrand.toLowerCase().includes(q); }); });
         updateCatalog();
       }
     };
@@ -1704,6 +1712,8 @@
       (f.color === "all" || p.colorGroup === f.color) &&
       (f.size === "all" || p.sizes.includes(f.size)) &&
       (f.price === "all" || (p.price >= PRICE_BANDS[f.price][0] && p.price < PRICE_BANDS[f.price][1])) &&
+      (!(Number(f.minAmount) > 0) || p.price >= Number(f.minAmount)) &&
+      (!(Number(f.maxAmount) > 0) || p.price <= Number(f.maxAmount)) &&
       (f.tier === "all" || (f.tier === "premium") === PREMIUM.has(p.brand)) &&
       (!q || matchesQuery(p)));
     const lacks = (p, tag) => (p.tags.includes(tag) ? 0 : 1);
