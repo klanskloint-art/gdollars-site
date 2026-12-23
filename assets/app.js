@@ -1102,7 +1102,7 @@
     if (!domain) domain = brandKey ? brandKey + ".com" : "";
     const token = String(CFG.logoDevToken || "").trim();
     let src = "";
-    if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/"))) src = local;
+    if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/") || local.startsWith("assets/"))) src = local;
     else if (domain && token) src = "https://img.logo.dev/" + encodeURIComponent(domain) + "?token=" + encodeURIComponent(token) + "&size=256&format=png";
     if (!src) return wordmark(name);
     return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="${esc(name)}" loading="lazy" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
