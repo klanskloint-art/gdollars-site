@@ -325,7 +325,9 @@ def main():
         if parsed.netloc == host and "/product/" in parsed.path and rp.can_fetch(UA, url):
             product_urls.append(url)
     total_urls = len(product_urls)
-    print(f"Permitted product URLs found: {total_urls}; target: {BATCH_SIZE} NEW unique products")
+    if BATCH_OFFSET:
+        product_urls = product_urls[BATCH_OFFSET:]
+    print(f"Permitted product URLs found: {total_urls}; starting at offset {BATCH_OFFSET}; target: {BATCH_SIZE} NEW unique products")
     rows, seen_ids = [], set()
     existing = []
     if os.path.exists(OUT):
