@@ -8932,3 +8932,56 @@ html,body,#app{background:#fff!important;color:#111!important}
   .hdr .search button svg { width: 24px !important; height: 24px !important; }
   .hdr > .nav { display: none !important; }
 }
+
+
+/* AVENUE GLOBAL — slightly shorter product cards on phones; keep photo height exactly as-is */
+@media (max-width: 760px) {
+  .ab-new-rail .card-info,
+  .ab-category .card-info,
+  .grid .card-info,
+  .rail .card-info {
+    padding-top: 7px !important;
+    padding-bottom: 8px !important;
+    gap: 2px !important;
+  }
+  .ab-new-rail .card-brand,
+  .ab-category .card-brand,
+  .grid .card-brand,
+  .rail .card-brand {
+    margin-top: 0 !important;
+    font-size: 11px !important;
+    line-height: 1.15 !important;
+  }
+  .ab-new-rail .card-name,
+  .ab-category .card-name,
+  .grid .card-name,
+  .rail .card-name {
+    font-size: 13px !important;
+    line-height: 1.22 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin-top: 3px !important;
+  }
+  .ab-new-rail .card-price,
+  .ab-category .card-price,
+  .grid .card-price,
+  .rail .card-price {
+    font-size: 14px !important;
+    line-height: 1.18 !important;
+    margin: 3px 0 !important;
+  }
+  .ab-new-rail .card-days,
+  .ab-category .card-days,
+  .grid .card-days,
+  .rail .card-days {
+    font-size: 11px !important;
+    line-height: 1.15 !important;
+    margin-top: 4px !important;
+  }
+  .ab-new-rail .card-art-wrap,
+  .ab-category .card-art-wrap,
+  .grid .card-art-wrap,
+  .rail .card-art-wrap {
+    /* intentionally unchanged: preserve the current photo height */
+  }
+}
