@@ -10726,3 +10726,44 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
     padding: 8px !important;
   }
 }
+
+
+/* v-logo-clean-2: hard override for logo-only brand tiles on every viewport */
+#app .br-grid2 .br-entry .br-card,
+#app .br-grid2 .br-entry .br-card-mark,
+#app .br-grid2 .br-entry .br-card-mark img,
+#app .ab-home-brand-logo {
+  background-color: #fff !important;
+}
+#app .br-grid2 .br-entry .br-card {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+#app .br-grid2 .br-entry .br-card-mark {
+  display: flex !important;
+  width: 100% !important;
+  height: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+#app .br-grid2 .br-entry .br-card-mark img.blogo {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  padding: 14px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: #fff !important;
+  mix-blend-mode: normal !important;
+}
+#app .br-grid2 .br-entry .br-card-mark .wm,
+#app .br-grid2 .br-entry .br-card-mark .brand-mark-empty {
+  display: none !important;
+}
