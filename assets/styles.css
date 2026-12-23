@@ -10814,3 +10814,54 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   border: 0 !important;
   outline: 0 !important;
 }
+
+
+/* FINAL BRAND TILE FIX — one clean white logo surface on every screen */
+#app .ab-home-brand-logo,
+#app .br-entry .br-card,
+#app .br-entry .br-card-mark,
+#app .br-pic,
+#app .br-logo {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  box-shadow: none !important;
+}
+#app .ab-home-brand-logo,
+#app .br-entry .br-card,
+#app .br-entry .br-card-mark,
+#app .br-pic {
+  overflow: hidden !important;
+}
+#app .ab-home-brand-logo img,
+#app .br-entry .br-card-mark img,
+#app .br-pic img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  padding: 16% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  background: #FFFFFF !important;
+  box-shadow: none !important;
+  filter: none !important;
+  clip-path: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  mix-blend-mode: multiply !important;
+}
+#app .ab-home-brand-logo .wm,
+#app .br-entry .br-card-mark .wm,
+#app .br-entry .br-card-mark .brand-mark-empty,
+#app .br-pic .wm { display: none !important; }
+#app .br-entry .br-card-name,
+#app .ab-home-brand > span:last-child { color: #202020; }
+@media (max-width: 760px) {
+  #app .ab-home-brand-logo img,
+  #app .br-entry .br-card-mark img,
+  #app .br-pic img { padding: 12% !important; }
+}
