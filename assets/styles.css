@@ -9233,3 +9233,40 @@ body.on-pdp2 .hdr { display: none !important; }
   }
   /* Intentionally no rules for .card-art-wrap, .card-art or its img. */
 }
+
+
+/* AVENUE GLOBAL — visibly shorten the empty lower part of mobile product-photo frames.
+   Keep the image's rendered width and scale; only clip excess blank space below it. */
+@media (max-width: 760px) {
+  .ab-new-rail .card-art,
+  .ab-category .card-art,
+  .grid .card-art,
+  .rail .card-art,
+  .pont-listing #grid > .card .card-art {
+    height: clamp(176px, 68vw, 218px) !important;
+    aspect-ratio: auto !important;
+    display: block !important;
+    overflow: hidden !important;
+    background: #fff !important;
+  }
+  .ab-new-rail .card-art img,
+  .ab-category .card-art img,
+  .grid .card-art img,
+  .rail .card-art img,
+  .pont-listing #grid > .card .card-art img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    object-position: top center !important;
+  }
+  .ab-new-rail .card,
+  .ab-category .card,
+  .grid .card,
+  .rail .card,
+  .pont-listing #grid > .card {
+    gap: 4px !important;
+    background: #fff !important;
+  }
+}
