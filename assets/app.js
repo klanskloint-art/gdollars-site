@@ -1090,22 +1090,13 @@
   function brandLogo(name, cls, eager) {
     const local = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
     const domains = window.GD_BRAND_DOMAINS || {};
-    const domain = String(domains[name] || "").trim().replace(/^https?:\\/\\//i, "").replace(/\\/$/, "");
+    const domain = String(domains[name] || "").trim().replace(/^https?:\/\//i, "").replace(/\/$/, "");
     const token = String(CFG.logoDevToken || "").trim();
-    const brandfetchId = String(CFG.brandfetchClientId || "").trim();
     let src = "";
-    let fallback = "";
     if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/"))) src = local;
-    else if (domain && token) {
-      src = "https://img.logo.dev/" + encodeURIComponent(domain) + "?token=" + encodeURIComponent(token) + "&size=256&format=png";
-      if (brandfetchId) fallback = "https://cdn.brandfetch.io/" + encodeURIComponent(domain) + "?c=" + encodeURIComponent(brandfetchId);
-    } else if (domain && brandfetchId) {
-      src = "https://cdn.brandfetch.io/" + encodeURIComponent(domain) + "?c=" + encodeURIComponent(brandfetchId);
-    }
+    else if (domain && token) src = "https://img.logo.dev/" + encodeURIComponent(domain) + "?token=" + encodeURIComponent(token) + "&size=256&format=png";
     if (!src) return wordmark(name);
-    const fallbackAttr = fallback ? ` data-fallback="${esc(fallback)}"` : "";
-    return `<img class="blogo ${cls || ""}" src="${esc(src)}"${fallbackAttr} alt="${esc(name)}" loading="${eager ? "eager" : "lazy"}" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="if(this.dataset.fallback&&!this.dataset.fbTried){this.dataset.fbTried='1';this.src=this.dataset.fallback;}else{this.hidden=true;this.nextElementSibling.hidden=false;}">${wordmark(name).replace("<span ", "<span hidden ") }>`;
-  }
+    return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="${esc(name)}" loading="${eager ? "eager" : "lazy"}" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")} `;
 
   function wordmark(name) {
     // Plain text wordmark (no official logos): style varies a little by brand for a varied grid.
