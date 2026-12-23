@@ -1088,13 +1088,17 @@
   const ICO_CROWN = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l4 4 4-6 4 6 4-4-1.6 10H5.6L4 8Z"/><path d="M6 20.5h12"/></svg>`;
 
   function brandLogo(name, cls, eager) {
-    // Avoid third-party logo requests that can break the app in restricted browsers.
-    const candidate = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
-    const value = String(candidate);
-    const src = value.startsWith("/") || value.startsWith("data:image/") ? value : "";
+    const local = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
+    const domains = window.GD_BRAND_DOMAINS || {};
+    const domain = String(domains[name] || "").trim().replace(/^https?:\\/\\//i, "").replace(/\\/$/, "");
+    const token = String(CFG.logoDevToken || "").trim();
+    let src = "";
+    if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/"))) src = local;
+    else if (domain && token) src = "https://img.logo.dev/" + encodeURIComponent(domain) + "?token=" + encodeURIComponent(token) + "&size=256&format=png";
     if (!src) return wordmark(name);
-    return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="" loading="lazy" decoding="async" width="80" height="80" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
+    return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="${esc(name)}" loading="${eager ? "eager" : "lazy"}" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
   }
+
   function wordmark(name) {
     // Plain text wordmark (no official logos): style varies a little by brand for a varied grid.
     const h = Array.from(name).reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
