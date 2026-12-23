@@ -7428,3 +7428,41 @@ body, #app { background: var(--bg); }
   object-fit:contain!important;
   mix-blend-mode:multiply!important;
 }
+
+
+/* Final brand presentation: one tidy row, no white boxes around individual logos */
+.ab-home-brands{background:transparent!important}
+.ab-home-brands .ab-home-brand-rail{
+ display:grid!important;grid-auto-flow:column!important;
+ grid-template-columns:repeat(6,minmax(0,1fr))!important;
+ grid-auto-columns:unset!important;gap:12px!important;
+ width:100%!important;overflow:hidden!important;
+ padding:0!important;margin:0!important;background:#fff!important;
+}
+.ab-home-brands .ab-home-brand{
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ width:100%!important;min-width:0!important;max-width:100%!important;
+ gap:5px!important;background:transparent!important;border:0!important;
+ border-radius:0!important;overflow:hidden!important;
+}
+.ab-home-brands .ab-home-brand-logo{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;height:70px!important;min-height:70px!important;
+ box-sizing:border-box!important;padding:5px!important;
+ background:transparent!important;background-color:transparent!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+.ab-home-brands .ab-home-brand-logo img,
+.ab-home-brands .ab-home-brand-logo svg{
+ display:block!important;max-width:100%!important;max-height:52px!important;
+ object-fit:contain!important;background:transparent!important;
+ mix-blend-mode:multiply!important;
+}
+.ab-home-brands .ab-home-brand>span:last-child{
+ width:100%!important;text-align:center!important;font-size:11px!important;line-height:1.2!important;
+}
+@media(max-width:650px){
+ .ab-home-brands .ab-home-brand-rail{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+ .ab-home-brands .ab-home-brand-logo{height:62px!important;min-height:62px!important}
+ .ab-home-brands .ab-home-brand-logo img,.ab-home-brands .ab-home-brand-logo svg{max-height:44px!important}
+}
