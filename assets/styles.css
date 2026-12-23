@@ -7466,3 +7466,39 @@ body, #app { background: var(--bg); }
  .ab-home-brands .ab-home-brand-logo{height:62px!important;min-height:62px!important}
  .ab-home-brands .ab-home-brand-logo img,.ab-home-brands .ab-home-brand-logo svg{max-height:44px!important}
 }
+
+
+/* Header accent: match navigation, search and hamburger to the lime cart accent */
+.hdr .nav a,
+.hdr .nav a:hover,
+.hdr .nav a[aria-current="page"],
+.hdr .nav a[data-nav="brands"]{
+  color:#BDFF14!important;
+  border-bottom-color:transparent!important;
+  font-weight:650!important;
+}
+.hdr .nav a[aria-current="page"]{
+  border-bottom-color:#BDFF14!important;
+}
+.hdr .menubtn,
+.hdr .menubtn svg{
+  color:#BDFF14!important;
+  stroke:#BDFF14!important;
+}
+.hdr .search{
+  background:#FFFFFF!important;
+  border:3px solid #BDFF14!important;
+  border-radius:999px!important;
+  box-shadow:0 0 0 2px rgba(189,255,20,.10)!important;
+}
+.hdr .search:focus-within{
+  outline:2px solid rgba(189,255,20,.35)!important;
+  outline-offset:2px!important;
+}
+.hdr .search button{
+  width:40px!important;height:40px!important;
+  border-radius:999px!important;
+  background:#BDFF14!important;
+  color:#0B0F0C!important;
+}
+.hdr .search button svg{stroke:#0B0F0C!important}
