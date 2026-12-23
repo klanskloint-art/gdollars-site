@@ -9944,3 +9944,31 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   display:grid!important;place-items:center!important;width:36px!important;height:36px!important;
   border:1px solid #e8e8e8!important;border-radius:10px!important;background:#fff!important;
 }
+
+
+/* AVENUE GLOBAL — modern translucent category widgets */
+.cat-row { gap:14px !important; padding:6px 2px 12px !important; }
+.cat-chip { gap:9px !important; }
+.cat-ic {
+  width:78px !important; height:78px !important;
+  border-radius:22px !important;
+  background:rgba(255,255,255,.72) !important;
+  border:1px solid rgba(185,255,0,.28) !important;
+  box-shadow:0 5px 18px rgba(20,28,10,.045), inset 0 1px 0 rgba(255,255,255,.9) !important;
+  backdrop-filter:blur(14px) saturate(1.15);
+  -webkit-backdrop-filter:blur(14px) saturate(1.15);
+  transition:transform .22s ease, border-color .22s ease, box-shadow .22s ease !important;
+}
+.cat-row .cat-chip:nth-child(n) .cat-ic { background:rgba(255,255,255,.72) !important; }
+.cat-ic svg { width:68% !important; height:68% !important; color:#252a20 !important; stroke-width:1.45 !important; }
+.cat-nm { font-size:12px !important; font-weight:550 !important; letter-spacing:-.01em; color:#252525 !important; }
+.cat-chip:hover .cat-ic, .cat-chip:focus-visible .cat-ic {
+  transform:translateY(-3px) !important;
+  border-color:rgba(174,239,0,.85) !important;
+  box-shadow:0 9px 22px rgba(40,55,15,.09), inset 0 1px 0 #fff !important;
+}
+@media(max-width:600px){
+  .cat-row { grid-auto-columns:78px !important; gap:12px !important; }
+  .cat-ic { width:72px !important; height:72px !important; border-radius:20px !important; }
+}
+@media(prefers-reduced-motion:reduce){.cat-ic{transition:none!important}}
