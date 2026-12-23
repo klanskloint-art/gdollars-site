@@ -146,8 +146,8 @@ def unique_images(values):
 def product_is_complete(item):
     if len(item.get("images", [])) < MIN_PRODUCT_IMAGES:
         return False
-    description = re.sub(r"\\s+", " ", str(item.get("description") or "")).strip()
-    name = re.sub(r"\\s+", " ", str(item.get("name") or "")).strip()
+    description = re.sub(r"\s+", " ", str(item.get("description") or "")).strip()
+    name = re.sub(r"\s+", " ", str(item.get("name") or "")).strip()
     if len(description) < 24 or description.casefold() == name.casefold():
         return False
     if item.get("brand") in ("", "Unknown"):
