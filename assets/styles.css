@@ -2985,9 +2985,9 @@ body.is-sale .sale-land { padding-top: 34px; }
 @media (max-width: 900px) {
   .srch-head h1 { font-size: 30px; margin-top: 6px; }
   .srch-head p { display: none; }
-  .srch-msearch { display: flex; align-items: center; height: 54px; background: #F2F2F2; border-radius: 16px; padding: 0 8px 0 18px; margin: 12px 0 4px; }
-  .srch-msearch input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: 400 17px Inter, sans-serif; }
-  .srch-msearch button { border: 0; background: none; width: 40px; height: 40px; display: grid; place-items: center; color: #111; }
+  .srch-msearch { display: flex; align-items: center; height: 58px; background: var(--green); color: var(--green-ink); border-radius: 16px; padding: 0 9px 0 18px; margin: 12px 0 4px; box-shadow: 0 5px 16px rgba(0,0,0,.07); }
+  .srch-msearch input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--green-ink); font: 500 17px Inter, sans-serif; }
+  .srch-msearch button { border: 0; background: rgba(255,255,255,.24); width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; color: var(--green-ink); }
   .srch-depts { margin: 14px -16px 4px; padding: 0 16px; }
   .srch-dept-pic { width: 104px; height: 104px; border-radius: 18px; }
   .srch-dept { max-width: 108px; font-size: 14px; }
@@ -2998,7 +2998,7 @@ body.is-sale .sale-land { padding-top: 34px; }
   .srch-mfbtn b { min-width: 24px; height: 22px; padding: 0 7px; border-radius: 999px; background: #111; color: #fff; font: 700 12.5px/22px Inter, sans-serif; text-align: center; }
   .srch-mfbtn b[hidden] { display: none; }
   .srch-mchips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 14px 0 6px; }
-  .srch-mchip { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #F2F2F2; font: 500 15px Inter, sans-serif; color: #111; }
+  .srch-mchip { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 46px; padding: 0 19px; font-size: 15px; border: 0; border-radius: 999px; background: #F2F2F2; font: 500 15px Inter, sans-serif; color: #111; }
   .srch-rec { display: block; margin: 14px 0 6px; }
   .srch-rec .hsec-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
   .srch-rec h2 { font: 800 22px/1.2 Inter, sans-serif; margin: 0; letter-spacing: -.02em; }
