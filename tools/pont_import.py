@@ -110,11 +110,11 @@ def category_for(obj, name):
     return "accessories"
 
 def extract_sizes(obj):
-    """Collect explicitly labelled sizes from public structured product data."""
+    """Collect explicit sizes from all nested public product variant data."""
     found = []
     def add(value):
         if isinstance(value, (str, int, float)):
-            value = str(value).strip()
+            value = re.sub(r"\\s+", " ", str(value)).strip()
             if value and len(value) <= 24 and value.lower() not in {"one size", "onesize", "универсальный"}:
                 found.append(value)
         elif isinstance(value, list):
@@ -131,26 +131,15 @@ def extract_sizes(obj):
         elif isinstance(node, dict):
             for key, value in node.items():
                 low = str(key).lower()
-                if low in {"size", "sizevalue", "sizes"}:
+                if low in {"size", "sizevalue", "size_value", "sizes"}:
                     add(value)
                 elif low in {"size_specification", "sizespecification"}:
-                    if isinstance(value, dict):
-                        add(value.get("name") or value.get("size") or value.get("value"))
-                    else:
-                        add(value)
-                elif low in {"additionalproperty", "additional_properties"}:
-                    props = value if isinstance(value, list) else [value]
-                    for prop in props:
-                        if isinstance(prop, dict):
-                            label = str(prop.get("name") or prop.get("propertyID") or "").lower()
-                            if "size" in label or "размер" in label:
-                                add(prop.get("value") or prop.get("valueReference"))
-                elif low in {"hasvariant", "offers", "itemlistelement"}:
+                    add(value)
+                elif low in {"additionalproperty", "additional_properties", "hasvariant", "offers", "offer", "itemlistelement", "variants", "variant"}:
                     walk(value)
     walk(obj)
     result = []
     for value in found:
-        value = re.sub(r"\s+", " ", value).strip()
         if value not in result:
             result.append(value)
     return result
