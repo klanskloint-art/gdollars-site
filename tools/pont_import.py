@@ -240,9 +240,9 @@ def parse_page(parser, page_url):
         price = None
     if not name or not images or not price:
         return None
-    clean_name = re.sub(r"\s*[|–—-]\\s*(PONT.*)$", "", name, flags=re.I).strip()
+    clean_name = re.sub(r"\s*[|–—-]\s*(PONT.*)$", "", name, flags=re.I).strip()
     article = ""
-    match = re.search(r"(?:артикул|article|sku)\\s*[:#№]?\\s*([A-Za-z0-9-]+)", " ".join(parser.text_parts), re.I)
+    match = re.search(r"(?:артикул|article|sku)\s*[:#№]?\s*([A-Za-z0-9-]+)", " ".join(parser.text_parts), re.I)
     if match:
         article = match.group(1)
     return {
