@@ -9270,3 +9270,49 @@ body.on-pdp2 .hdr { display: none !important; }
     background: #fff !important;
   }
 }
+
+
+/* AVENUE GLOBAL — compact mobile product cards (target the actual card markup).
+   Preserve the image's natural proportions and width; shorten only the photo frame's
+   unused lower area and tighten the text stack. */
+@media (max-width: 650px) {
+  .grid:not(.grid-min) .card-art-wrap,
+  .rail:not(.rail-min) .card-art-wrap,
+  .hsec .rail .card-art-wrap {
+    height: clamp(178px, 54vw, 212px) !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+    background: #fff !important;
+  }
+  .grid:not(.grid-min) .card-art,
+  .rail:not(.rail-min) .card-art,
+  .hsec .rail .card-art {
+    height: 100% !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    background: #fff !important;
+    overflow: hidden !important;
+  }
+  .grid:not(.grid-min) .card-art img,
+  .rail:not(.rail-min) .card-art img,
+  .hsec .rail .card-art img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: top center !important;
+    padding: 0 !important;
+  }
+  .grid:not(.grid-min) .card-link,
+  .rail:not(.rail-min) .card-link,
+  .hsec .rail .card-link {
+    gap: 3px !important;
+  }
+  .grid:not(.grid-min) .card-brand,
+  .rail:not(.rail-min) .card-brand,
+  .hsec .rail .card-brand { margin-top: 3px !important; }
+  .grid:not(.grid-min) .card-price,
+  .rail:not(.rail-min) .card-price,
+  .hsec .rail .card-price { margin-top: 4px !important; }
+}
