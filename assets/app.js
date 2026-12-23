@@ -1681,10 +1681,10 @@
         if (pmin) pmin.addEventListener("change", e => { f.minAmount = e.target.value; updateCatalog(); });
         if (pmax) pmax.addEventListener("change", e => { f.maxAmount = e.target.value; updateCatalog(); });
         const sideSizes = $("#pontSidebarSize", root);
-        $("[data-side-size]", root).forEach(el => el.addEventListener("change", () => { f.size = el.checked ? el.dataset.sideSize : "all"; $("[data-side-size]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
-        $("[data-side-brand]", root).forEach(el => el.addEventListener("change", () => { f.brand = el.checked ? el.dataset.sideBrand : "all"; $("[data-side-brand]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
+        $$("[data-side-size]", root).forEach(el => el.addEventListener("change", () => { f.size = el.checked ? el.dataset.sideSize : "all"; $$("[data-side-size]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
+        $$("[data-side-brand]", root).forEach(el => el.addEventListener("change", () => { f.brand = el.checked ? el.dataset.sideBrand : "all"; $$("[data-side-brand]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
         const brandSearch = $("#sideBrandSearch", root);
-        if (brandSearch) brandSearch.addEventListener("input", () => { const q = brandSearch.value.toLowerCase(); $("[data-side-brand]", root).forEach(el => { el.closest("label").hidden = !el.dataset.sideBrand.toLowerCase().includes(q); }); });
+        if (brandSearch) brandSearch.addEventListener("input", () => { const q = brandSearch.value.toLowerCase(); $$("[data-side-brand]", root).forEach(el => { el.closest("label").hidden = !el.dataset.sideBrand.toLowerCase().includes(q); }); });
         updateCatalog();
       }
     };
