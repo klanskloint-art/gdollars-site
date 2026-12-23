@@ -127,6 +127,36 @@ def category_for(obj, name):
             return category
     return "accessories"
 
+def brand_from_name(name):
+    known = ["New Balance", "Adidas Originals", "Adidas", "Nike", "Jordan", "Puma", "Salomon", "Asics", "Skechers", "ANTA", "Converse", "Vans", "Reebok", "The North Face", "Under Armour", "Zara", "Calvin Klein", "Tommy Hilfiger", "Lacoste", "Levi's", "Guess", "Michael Kors"]
+    title = str(name or "").strip()
+    for brand in sorted(known, key=len, reverse=True):
+        if title.lower().startswith(brand.lower() + " ") or title.lower() == brand.lower():
+            return brand
+    return "Unknown"
+
+def unique_images(values):
+    result = []
+    for value in values or []:
+        url = str(scalar(value)).strip()
+        if url.startswith("https://") and url not in result:
+            result.append(url)
+    return result
+
+def product_is_complete(item):
+    if len(item.get("images", [])) < MIN_PRODUCT_IMAGES:
+        return False
+    description = re.sub(r"\\s+", " ", str(item.get("description") or "")).strip()
+    name = re.sub(r"\\s+", " ", str(item.get("name") or "")).strip()
+    if len(description) < 24 or description.casefold() == name.casefold():
+        return False
+    if item.get("brand") in ("", "Unknown"):
+        return False
+    sized = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks", "underwear", "bras"}
+    if item.get("category") in sized and not item.get("sizes"):
+        return False
+    return bool(item.get("category") and item.get("name") and item.get("basePrice"))
+
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
     found = []
@@ -219,7 +249,7 @@ def parse_page(parser, page_url):
         if not candidates:
             candidates.extend(x for x in data if isinstance(x, dict)) if isinstance(data, list) else None
     for obj in candidates:
-        item = parse_product(obj, page_url)
+        item = parse_product(obj, page_url, parser.images)
         if item:
             # Product variants may be represented as nested public JSON rather than JSON-LD fields.
             sizes = extract_sizes(obj)
@@ -230,7 +260,8 @@ def parse_page(parser, page_url):
             size_prices = extract_size_prices(obj)
             if size_prices:
                 item["sizePrices"] = size_prices
-            return item
+            if product_is_complete(item):
+                return item
     meta = parser.meta
     name = (meta.get("og:title") or meta.get("twitter:title") or meta.get("title") or "").strip()
     description = (meta.get("og:description") or meta.get("description") or "").strip()
