@@ -10331,3 +10331,89 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   #app .ab-home-brands .ab-home-brand { flex-basis:142px !important; width:142px !important; min-width:142px !important; max-width:142px !important; }
   #app .ab-home-brands .ab-home-brand-logo { width:142px !important; height:88px !important; min-height:88px !important; }
 }
+
+
+/* Desktop header reference layout — preserve the existing AVENUE GLOBAL wordmark */
+@media (min-width: 901px) {
+  #app > .hdr { background:#fff !important; border-bottom:0 !important; }
+  #app > .hdr > .hdr-row {
+    display:grid !important;
+    grid-template-columns:42px auto minmax(0,1fr) 52px !important;
+    grid-template-rows:auto auto !important;
+    align-items:center !important;
+    column-gap:34px !important;
+    row-gap:42px !important;
+    padding-top:34px !important;
+    padding-bottom:32px !important;
+    flex-wrap:unset !important;
+  }
+  #app > .hdr .menubtn {
+    grid-column:1 !important; grid-row:1 !important;
+    color:#8BE600 !important; margin:0 !important;
+    width:42px !important; height:42px !important;
+  }
+  #app > .hdr .menubtn svg { width:42px !important; height:42px !important; stroke-width:2.5 !important; }
+  /* Keep the AVENUE GLOBAL logo and its typography untouched. */
+  #app > .hdr .logo { grid-column:2 !important; grid-row:1 !important; }
+  #app > .hdr .hdr-links {
+    grid-column:3 !important; grid-row:1 !important;
+    display:flex !important; align-items:center !important;
+    justify-content:space-between !important; gap:22px !important;
+    min-width:0 !important; overflow:visible !important;
+    mask:none !important; -webkit-mask:none !important;
+  }
+  #app > .hdr .hdr-links a {
+    color:#55B900 !important; font-size:18px !important;
+    font-weight:500 !important; white-space:nowrap !important;
+  }
+  #app > .hdr .hdr-links a:first-child { color:#55B900 !important; font-weight:600 !important; }
+  #app > .hdr .hdr-tools {
+    grid-column:4 !important; grid-row:1 !important;
+    display:flex !important; align-items:center !important;
+    justify-content:flex-end !important; margin:0 !important;
+  }
+  #app > .hdr .cartbtn {
+    display:grid !important; place-items:center !important;
+    width:52px !important; height:52px !important;
+    color:#8BE600 !important; background:transparent !important;
+  }
+  #app > .hdr .cartbtn svg { width:46px !important; height:46px !important; stroke-width:1.5 !important; }
+  #app > .hdr .cart-count {
+    background:#8BE600 !important; color:#111 !important;
+    border:0 !important; min-width:34px !important; height:34px !important;
+    line-height:34px !important; font-size:17px !important;
+  }
+  #app > .hdr .profbtn { display:none !important; }
+  #app > .hdr .search {
+    grid-column:1 / -1 !important; grid-row:2 !important;
+    justify-self:center !important;
+    width:min(900px, 72vw) !important;
+    max-width:900px !important; min-width:0 !important;
+    height:88px !important; min-height:88px !important;
+    box-sizing:border-box !important;
+    display:flex !important; align-items:center !important;
+    padding:0 7px 0 34px !important;
+    margin:0 !important;
+    border:6px solid #8BE600 !important;
+    border-radius:999px !important;
+    background:#fff !important;
+    box-shadow:none !important;
+  }
+  #app > .hdr .search input {
+    height:72px !important; min-width:0 !important;
+    font-size:28px !important; color:#171717 !important;
+    background:transparent !important;
+  }
+  #app > .hdr .search input::placeholder { color:#777 !important; opacity:1 !important; }
+  #app > .hdr .search button {
+    flex:0 0 70px !important; width:70px !important; height:70px !important;
+    border-radius:50% !important; background:#8BE600 !important;
+    color:#101010 !important; display:grid !important; place-items:center !important;
+  }
+  #app > .hdr .search button svg,
+  #app > .hdr .search button svg * {
+    width:32px !important; height:32px !important;
+    color:#101010 !important; stroke:#101010 !important;
+  }
+  #app > .hdr > .nav { display:none !important; }
+}
