@@ -7265,3 +7265,63 @@ body, #app { background: var(--bg); }
   .ab-home-brand-logo{width:90px!important;height:60px!important;min-height:60px!important;padding:5px!important;background:#fff!important}
   .ab-home-brand-logo img,.ab-home-brand-logo svg{max-height:42px!important}
 }
+
+
+/* Home brands: fixed single row, no sideways scrolling, white tiles */
+.ab-home-brands{background:transparent!important}
+.ab-home-brand-rail{
+  display:grid!important;
+  grid-auto-flow:row!important;
+  grid-template-columns:repeat(6,minmax(0,1fr))!important;
+  grid-auto-columns:unset!important;
+  gap:10px!important;
+  overflow:hidden!important;
+  overflow-x:hidden!important;
+  overflow-y:hidden!important;
+  white-space:normal!important;
+  padding:0!important;
+  margin:0!important;
+  scrollbar-width:none!important;
+}
+.ab-home-brand{
+  display:flex!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:100%!important;
+  overflow:hidden!important;
+}
+.ab-home-brand-logo{
+  display:flex!important;
+  width:100%!important;
+  height:72px!important;
+  min-height:72px!important;
+  box-sizing:border-box!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:8px!important;
+  background:#fff!important;
+  background-color:#fff!important;
+  border:1px solid #eee!important;
+  border-radius:12px!important;
+  overflow:hidden!important;
+}
+.ab-home-brand-logo img,.ab-home-brand-logo svg{
+  display:block!important;
+  width:auto!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:52px!important;
+  object-fit:contain!important;
+}
+.ab-home-brand>span:last-child{
+  display:block!important;
+  font-size:11px!important;
+  line-height:1.15!important;
+  text-align:center!important;
+}
+@media(max-width:650px){
+  .ab-home-brand-rail{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:9px!important}
+  .ab-home-brand:nth-child(n+5){display:none!important}
+  .ab-home-brand-logo{height:64px!important;min-height:64px!important;padding:6px!important;background:#fff!important}
+  .ab-home-brand-logo img,.ab-home-brand-logo svg{max-height:46px!important}
+}
