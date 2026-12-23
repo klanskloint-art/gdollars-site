@@ -85,7 +85,36 @@
   const PZCAT = (window.GD_PZCAT || []).map(p => Object.assign({ gender: "unisex", tags: [], live: true }, p, { noPrice: !(p.dewuCny > 0) }));
   const BASE_ITEMS = (window.GD_PRODUCTS || []).filter(p => !(p.est && PZ_KEYS.has((p.brand + "|" + p.name).toLowerCase())))
     .filter(p => !CFG.onlyReal || isReal(p));
-  const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { category: accSub(p) }))
+  function inferCatalogBrand(p) {
+    if (p.brand && p.brand !== "Unknown") return p.brand;
+    const n = String(p.name || "");
+    const rules = [
+      ["New Balance", /\\bnew balance\\b|\\bNB\\s?\\d/i], ["adidas Originals", /\\badidas originals\\b|\\bsamba\\b|\\bgazelle\\b|\\bcampus 00s\\b|\\bspezial\\b/i],
+      ["Adidas", /\\badidas\\b/i], ["Nike", /\\bnike\\b|\\bair force\\b|\\bdunk low\\b/i], ["Jordan", /\\bair jordan\\b|\\bjordan\\b|\\bjumpman\\b/i],
+      ["Salomon", /\\bsalomon\\b|\\bxt[- ]?[0-96]/i], ["Puma", /\\bpuma\\b|\\bspeedcat\\b/i], ["ASICS", /\\basics\\b|\\bgel[- ]?(?:1130|kayano|nyc)\\b/i],
+      ["Converse", /\\bconverse\\b|\\bchuck taylor\\b/i], ["Vans", /\\bvans\\b|\\bold skool\\b/i], ["Reebok", /\\breebok\\b/i],
+      ["Uniqlo", /\\buniqlo\\b/i], ["A BATHING APE", /\\ba bathing ape\\b|\\bbape\\b/i], ["Stone Island", /\\bstone island\\b/i],
+      ["Gucci", /\\bgucci\\b/i], ["Prada", /\\bprada\\b/i], ["Coach", /\\bcoach\\b/i], ["Louis Vuitton", /\\blouis vuitton\\b/i],
+      ["Michael Kors", /\\bmichael kors\\b/i], ["Carhartt WIP", /\\bcarhartt\\b/i], ["New Era", /\\bnew era\\b/i]
+    ];
+    const hit = rules.find(([, re]) => re.test(n));
+    return hit ? hit[0] : (p.brand || "Unknown");
+  }
+  function inferCatalogCategory(p) {
+    const n = String(p.name || "");
+    const rules = [
+      ["shoes", /\\b(shoes?|sneakers?|boots?|sandals?|trainers?|air force|air jordan|dunk|samba|gazelle|campus|xt[- ]?[0-9]|speedcat|574|530|2002r)\\b|кроссов|кед|обувь|ботин|сандал/i],
+      ["hoodies", /\\bhoodie|sweatshirt\\b|худи|толстов/i], ["tshirts", /\\bt-?shirt|tee\\b|футболк/i],
+      ["jackets", /\\bjacket|windbreaker\\b|куртк|ветров/i], ["coats", /\\bcoat\\b|пальто/i],
+      ["pants", /\\bpants|trousers?|jeans\\b|джинс|брюк/i], ["shorts", /\\bshorts\\b|шорт/i],
+      ["bags", /\\bbag|backpack|tote|duffel\\b|сумк|рюкзак/i], ["caps", /\\bcap|hat|beanie\\b|кепк|панам|шапк/i],
+      ["watches", /\\bwatch\\b|часы/i], ["eyewear", /\\bsunglasses|eyewear|glasses\\b|очки/i],
+      ["socks", /\\bsocks?\\b|носк/i], ["belts", /\\bbelt|wallet|cardholder\\b|ремень|кошел/i]
+    ];
+    const hit = rules.find(([, re]) => re.test(n));
+    return hit ? hit[0] : p.category;
+  }
+  const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { brand: inferCatalogBrand(p), category: accSub(Object.assign({}, p, { category: inferCatalogCategory(p) })) }))
     .map((p, i) => Object.assign({}, p, {
       price: p.source === "pont" && typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
       order: i, tags: p.tags || [], images: p.images || [], sizes: p.sizes && p.sizes.length ? p.sizes : ["One size"]
