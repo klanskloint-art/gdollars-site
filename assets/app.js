@@ -419,17 +419,14 @@
           <a class="menubtn" href="#shop" data-action="drawer-open" aria-label="${t("menu")}" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
           <a class="logo" href="#home" aria-label="${esc(CFG.brand)}, ${t("home")}">${logoHtml()}</a>
           <nav class="hdr-links" aria-label="${t("nav_label")}">
-            <a href="#delivery" class="hl-m">${state.lang === "ru" ? "Оплата" : "Payment"}</a>
-            <a href="#brands" class="hl-m">${t("nav_brands")}</a>
-            <a href="#contacts" class="hl-m">${state.lang === "ru" ? "Помощь" : "Help"}</a>
-            <a href="#sale" class="hl-sale">${t("nav_sale")}</a>
+            <a href="#brands">${t("nav_brands")}</a>
             <a href="#delivery">${t("del_short")}</a>
-            <a href="#catalog-wear">${t("nav_wear")}</a>
             <a href="#catalog-shoes">${t("cat_shoes")}</a>
+            <a href="#catalog-wear">${t("nav_wear")}</a>
             <a href="#catalog-acc">${t("dept_acc")}</a>
-            <a href="#catalog" data-action="collection" data-sort="new">${t("fresh")}</a>
+            <a href="#delivery">${state.lang === "ru" ? "Оплата" : "Payment"}</a>
+            <a href="#contacts">${state.lang === "ru" ? "Помощь" : "Help"}</a>
           </nav>
-          <div class="brand-search-title" aria-label="AVENUE GLOBAL">AVENUE GLOBAL</div>
           <form class="search" id="searchForm" role="search">
             <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="${t("search_ph")}" aria-label="${t("search_ph")}" value="${esc(state.filters.q)}">
             <button type="submit" aria-label="${t("search")}">${ICON.search}</button>
