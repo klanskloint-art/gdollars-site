@@ -8147,3 +8147,87 @@ html,body,#app{background:#fff!important}
  }
  #app .hdr .hdr-row > form#searchForm.search button[type="submit"] svg{width:23px!important;height:23px!important}
 }
+
+
+/* ===== AVENUE GLOBAL reference header: precise lime search on desktop + mobile ===== */
+:root{
+  --avenue-lime:#BDFF14;
+  --avenue-green:#12C94A;
+}
+.hdr{
+  background:#fff!important;
+  border-bottom:1px solid #f0f0f0!important;
+}
+.hdr .hdr-row{
+  display:grid!important;
+  grid-template-columns:42px auto minmax(0,1fr) auto!important;
+  grid-template-areas:
+    "menu logo nav tools"
+    "search search search search"!important;
+  align-items:center!important;
+  column-gap:24px!important;
+  row-gap:22px!important;
+  padding:22px max(24px,env(safe-area-inset-left,0px)) 22px!important;
+  max-width:1480px!important;
+}
+.hdr .menubtn{grid-area:menu!important;color:var(--avenue-lime)!important;display:grid!important;place-items:center!important}
+.hdr .menubtn svg{width:34px!important;height:34px!important;stroke:var(--avenue-lime)!important}
+.hdr .logo{grid-area:logo!important;white-space:nowrap!important;font-size:clamp(22px,2.6vw,34px)!important;letter-spacing:-.045em!important}
+.hdr .hdr-links{grid-area:nav!important;display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:clamp(12px,1.55vw,25px)!important;min-width:0!important;overflow:visible!important}
+.hdr .hdr-links a{color:#159C32!important;font-size:clamp(13px,1.05vw,16px)!important;font-weight:600!important;text-decoration:none!important;white-space:nowrap!important}
+.hdr .hdr-tools{grid-area:tools!important;margin:0!important;display:flex!important;align-items:center!important;gap:14px!important}
+.hdr .search{
+  grid-area:search!important;
+  justify-self:center!important;
+  width:min( min( min(100%, 900px), 68vw), 900px)!important;
+  max-width:900px!important;
+  min-height:66px!important;
+  display:flex!important;align-items:center!important;gap:8px!important;
+  padding:5px 6px 5px 28px!important;
+  background:#fff!important;
+  border:6px solid var(--avenue-lime)!important;
+  border-radius:999px!important;
+  box-shadow:none!important;outline:none!important;
+}
+.hdr .search:focus-within{outline:none!important;box-shadow:0 0 0 2px rgba(189,255,20,.12)!important}
+.hdr .search input{
+  height:48px!important;min-width:0!important;flex:1!important;
+  border:0!important;background:transparent!important;box-shadow:none!important;
+  font-size:22px!important;color:#111!important;padding:0 10px!important;
+}
+.hdr .search input::placeholder{color:#777!important;opacity:1!important}
+.hdr .search button{
+  flex:0 0 58px!important;width:58px!important;height:58px!important;
+  display:grid!important;place-items:center!important;border:0!important;
+  border-radius:50%!important;background:var(--avenue-lime)!important;color:#111!important;
+}
+.hdr .search button svg{width:30px!important;height:30px!important;stroke:#111!important;stroke-width:2.2!important}
+.hdr .cartbtn{background:transparent!important;color:var(--avenue-lime)!important;box-shadow:none!important}
+.hdr .cartbtn svg{stroke:var(--avenue-lime)!important;filter:drop-shadow(0 0 7px rgba(189,255,20,.65))!important}
+.hdr .cart-count{background:var(--avenue-lime)!important;color:#111!important}
+.hdr .profbtn{color:#111!important}
+@media(max-width:860px){
+ .hdr .hdr-row{
+   grid-template-columns:42px minmax(0,1fr) 48px!important;
+   grid-template-areas:"menu logo tools" "search search search"!important;
+   column-gap:10px!important;row-gap:22px!important;
+   padding:16px 20px 22px!important;
+ }
+ .hdr .logo{justify-self:center!important;font-size:clamp(21px,5.6vw,29px)!important}
+ .hdr .hdr-links{display:none!important}
+ .hdr .hdr-tools{justify-self:end!important}
+ .hdr .profbtn{display:none!important}
+ .hdr .search{
+   justify-self:stretch!important;width:100%!important;max-width:none!important;
+   min-height:62px!important;border-width:6px!important;padding:4px 5px 4px 20px!important;
+ }
+ .hdr .search input{height:44px!important;font-size:19px!important;padding-inline:8px!important}
+ .hdr .search button{width:52px!important;height:52px!important;flex-basis:52px!important;background:#fff!important}
+ .hdr .search button svg{width:32px!important;height:32px!important}
+}
+@media(max-width:380px){
+ .hdr .hdr-row{padding-inline:14px!important;column-gap:6px!important}
+ .hdr .logo{font-size:20px!important}
+ .hdr .search{min-height:56px!important}
+ .hdr .search button{width:46px!important;height:46px!important;flex-basis:46px!important}
+}
