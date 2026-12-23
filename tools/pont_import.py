@@ -288,19 +288,24 @@ def main():
         if parsed.netloc == host and "/product/" in parsed.path and rp.can_fetch(UA, url):
             product_urls.append(url)
     total_urls = len(product_urls)
-    product_urls = product_urls[BATCH_OFFSET:BATCH_OFFSET + BATCH_SIZE]
-    print(f"Permitted product URLs found: {total_urls}; processing batch {BATCH_OFFSET + 1}-{BATCH_OFFSET + len(product_urls)}")
+    print(f"Permitted product URLs found: {total_urls}; target: {BATCH_SIZE} NEW unique products")
     rows, seen_ids = [], set()
     existing = []
     if os.path.exists(OUT):
         try:
             previous = open(OUT, encoding="utf-8").read()
-            match = re.search(r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?", previous, re.S)
+            match = re.search(r"window\\.GD_FEED\\s*=\\s*(\\[.*\\])\\s*;?", previous, re.S)
             if match:
                 existing = json.loads(match.group(1))
         except Exception as exc:
             print("Could not read previous feed:", exc)
-    for index, url in enumerate(product_urls, 1):
+    previous_by_id = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
+    existing_pont_ids = {key for key, value in previous_by_id.items() if value.get("source") == "pont"}
+    scanned = 0
+    for url in product_urls:
+        if len(rows) >= BATCH_SIZE:
+            break
+        scanned += 1
         try:
             raw, kind = fetch(url)
             if "html" not in kind:
@@ -308,15 +313,14 @@ def main():
             parser = JsonLdScripts()
             parser.feed(raw.decode("utf-8", "replace"))
             item = parse_page(parser, url)
-            if item and item["id"] not in seen_ids:
+            if item and item["id"] not in seen_ids and item["id"] not in existing_pont_ids:
                 rows.append(item)
                 seen_ids.add(item["id"])
-            if index % 20 == 0:
-                print(f"Checked {index}/{len(product_urls)} pages; parsed {len(rows)} products")
+            if scanned % 20 == 0:
+                print(f"Checked {scanned}/{total_urls} pages; found {len(rows)}/{BATCH_SIZE} new products")
         except Exception as exc:
             print("Skipped", url, exc)
         time.sleep(DELAY)
-    previous_by_id = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
     full_sync = os.getenv("PONT_FULL_SYNC", "0").lower() in {"1", "true", "yes"}
     merged = {} if full_sync else dict(previous_by_id)
     for item in rows:
@@ -331,7 +335,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write("// Generated from permitted public PONT product pages. Review before publishing.\n")
         handle.write("window.GD_FEED = " + json.dumps(final_rows, ensure_ascii=False, indent=2) + ";\n")
-    print(f"Exported/retained {len(final_rows)} products; parsed {len(rows)} this batch; scanned {len(product_urls)} pages from offset {BATCH_OFFSET} of {total_urls}.")
+    print(f"Exported/retained {len(final_rows)} products; added {len(rows)} new products; scanned {scanned} pages of {total_urls}.")
 
 if __name__ == "__main__":
     main()
