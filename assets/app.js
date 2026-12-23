@@ -909,12 +909,12 @@
       </section>`;
     }).join("");
     const brandOrder = BRAND_RANK.concat(brands.filter(b => !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
-    const brandTiles = brandOrder.filter(name => brands.includes(name)).slice(0, 6);
+    const brandTiles = brandOrder.filter(name => brands.includes(name));
     const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
       <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
-      <div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
+      <div class="ab-home-brand-wrap"><div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
         <span class="ab-home-brand-logo">${brandLogo(name, "", i < 16)}</span><span>${esc(name)}</span>
-      </a>`).join("")}</div>
+      </a>`).join("")}</div><button class="ab-brand-next" type="button" aria-label="${L("Следующие бренды","Next brands")}">›</button></div>
     </section>` : "";
     const html = brandsSection + categorySections;
 
@@ -922,6 +922,9 @@
       html,
       title: "",
       mount(root) {
+        const brandRail = $(".ab-home-brand-rail", root);
+        const brandNext = $(".ab-brand-next", root);
+        if (brandRail && brandNext) brandNext.addEventListener("click", () => brandRail.scrollBy({ left: Math.max(brandRail.clientWidth * 0.85, 180), behavior: "smooth" }));
         const track = $(".ads-track", root);
         if (track) {
           const adDots = $$(".ads-dots .dot", root);
