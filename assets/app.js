@@ -1822,7 +1822,7 @@
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
     const gallery = p.images.length > 1
-      ? `<div class="pdp-gallery-dots" aria-label="Фото товара">${p.images.slice(0, 3).map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"></button>`).join("")}</div>`
+      ? `<div class="pdp-gallery-dots" aria-label="Фотографии товара">${p.images.map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(imgUrl(src, 180))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`
       : "";
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
     const priceText = p.price ? money(priceAt(p, sel)) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
