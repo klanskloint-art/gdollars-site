@@ -9625,3 +9625,63 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 .ab-home-brand > span:last-child {
   color: #111111 !important;
 }
+
+
+/* Brand directory: logo tile only; brand caption sits underneath, outside the frame. */
+.br-grid2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start !important;
+  gap: 18px 14px !important;
+}
+.br-entry {
+  display: grid !important;
+  grid-template-rows: auto auto !important;
+  min-width: 0 !important;
+  gap: 8px !important;
+  text-align: center !important;
+}
+.br-entry .br-card {
+  width: 100% !important;
+  aspect-ratio: 1 / .78 !important;
+  min-height: 0 !important;
+  padding: 10px !important;
+  border: 1px solid #e7e7e7 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  display: grid !important;
+  place-items: center !important;
+}
+.br-entry .br-card-mark {
+  display: grid !important;
+  place-items: center !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 !important;
+}
+.br-entry .br-card-mark .blogo,
+.br-entry .br-card-mark img {
+  max-width: 78% !important;
+  max-height: 72% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+.br-entry .br-card-name {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 3px !important;
+  color: #555 !important;
+  font: 400 14px/1.25 Inter, sans-serif !important;
+  text-align: center !important;
+  overflow-wrap: anywhere !important;
+}
+@media (min-width: 720px) {
+  .br-grid2 { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+}
+@media (min-width: 1100px) {
+  .br-grid2 { grid-template-columns: repeat(7, minmax(0, 1fr)) !important; }
+}
