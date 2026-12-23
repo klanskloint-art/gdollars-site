@@ -9034,3 +9034,14 @@ html,body,#app{background:#fff!important;color:#111!important}
   .hdr { position: relative; top: auto; }
 }
 body.on-pdp2 .hdr { display: none !important; }
+
+
+/* Do not pin the catalog header/search while the visitor scrolls. */
+.hdr,
+.hdr-row,
+.search {
+  position: static !important;
+}
+.hdr {
+  top: auto !important;
+}
