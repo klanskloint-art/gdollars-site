@@ -1088,7 +1088,19 @@
   const ICO_CROWN = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l4 4 4-6 4 6 4-4-1.6 10H5.6L4 8Z"/><path d="M6 20.5h12"/></svg>`;
 
   function brandLogo(name, cls, eager) {
-    const local = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
+    const localLogos = {
+      nike: "/gdollars-site/assets/brand-logos/nike.svg",
+      adidas: "/gdollars-site/assets/brand-logos/adidas.svg",
+      newbalance: "/gdollars-site/assets/brand-logos/new-balance.svg",
+      jordan: "/gdollars-site/assets/brand-logos/jordan.svg",
+      jordanbrand: "/gdollars-site/assets/brand-logos/jordan.svg",
+      puma: "/gdollars-site/assets/brand-logos/puma.svg",
+      zara: "/gdollars-site/assets/brand-logos/zara.svg",
+      skechers: "/gdollars-site/assets/brand-logos/skechers.svg",
+      anta: "/gdollars-site/assets/brand-logos/anta.svg"
+    };
+    const localKey = String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const local = localLogos[localKey] || (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
     const domains = window.GD_BRAND_DOMAINS || {};
     const brandKey = String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
     const domainExceptions = {
