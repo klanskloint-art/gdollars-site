@@ -7595,3 +7595,48 @@ body, #app { background: var(--bg); }
   .hdr .cartbtn{background:transparent!important;color:#82E900!important;box-shadow:none!important}
   .hdr .profbtn{background:transparent!important;color:#111!important}
 }
+
+
+/* Brand carousel: six complete tiles visible on mobile; arrow advances the row */
+.ab-home-brands .ab-home-brand-wrap{position:relative!important;min-width:0!important}
+.ab-home-brands .ab-home-brand-rail{
+ display:flex!important;flex-wrap:nowrap!important;grid-template-columns:none!important;
+ gap:12px!important;width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;
+ scroll-snap-type:x mandatory!important;scrollbar-width:none!important;
+ padding:4px 42px 8px 0!important;box-sizing:border-box!important;
+}
+.ab-home-brands .ab-home-brand-rail::-webkit-scrollbar{display:none!important}
+.ab-home-brands .ab-home-brand{
+ flex:0 0 112px!important;width:112px!important;min-width:112px!important;
+ scroll-snap-align:start!important;display:flex!important;overflow:visible!important;
+}
+.ab-home-brands .ab-home-brand-logo{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;height:70px!important;min-height:70px!important;
+ box-sizing:border-box!important;padding:6px!important;
+ background:#fff!important;background-color:#fff!important;
+ border:1px solid #e5e5e5!important;border-radius:14px!important;box-shadow:none!important;
+}
+.ab-home-brands .ab-home-brand-logo img,.ab-home-brands .ab-home-brand-logo svg{
+ max-width:100%!important;max-height:54px!important;object-fit:contain!important;
+ background:#fff!important;mix-blend-mode:multiply!important;
+}
+.ab-home-brands .ab-home-brand>span:last-child{
+ text-align:center!important;white-space:normal!important;font-size:12px!important;
+ line-height:1.15!important;overflow-wrap:anywhere!important;
+}
+.ab-home-brands .ab-brand-next{
+ position:absolute!important;right:3px!important;top:18px!important;z-index:5!important;
+ width:36px!important;height:36px!important;border:0!important;border-radius:50%!important;
+ display:grid!important;place-items:center!important;background:#BDFF14!important;
+ color:#111!important;font-size:28px!important;line-height:1!important;
+ box-shadow:0 2px 12px rgba(189,255,20,.32)!important;cursor:pointer!important;
+}
+@media(max-width:650px){
+ .ab-home-brands .ab-home-brand-rail{gap:7px!important;padding-right:40px!important}
+ .ab-home-brands .ab-home-brand{flex:0 0 calc((100vw - 82px)/6)!important;width:calc((100vw - 82px)/6)!important;min-width:calc((100vw - 82px)/6)!important}
+ .ab-home-brands .ab-home-brand-logo{height:58px!important;min-height:58px!important;padding:4px!important;border-radius:11px!important}
+ .ab-home-brands .ab-home-brand-logo img,.ab-home-brands .ab-home-brand-logo svg{max-height:46px!important}
+ .ab-home-brands .ab-home-brand>span:last-child{font-size:9px!important}
+ .ab-home-brands .ab-brand-next{right:0!important;top:14px!important;width:30px!important;height:30px!important;font-size:24px!important}
+}
