@@ -10509,3 +10509,100 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 /* Hide only the fallback text layered inside a real brand-logo tile.
    Keep the original mobile carousel sizing, spacing, and brand captions. */
 #app .ab-home-brand-logo .wm { display:none !important; }
+
+
+/* Mobile brand row — compact four-across white logo tiles, like the supplied reference.
+   Keep desktop layout and AVENUE GLOBAL header untouched. */
+@media (max-width: 650px) {
+  #app .ab-home-brands {
+    width:100% !important;
+    margin:18px 0 24px !important;
+    padding:0 0 0 16px !important;
+    box-sizing:border-box !important;
+  }
+  #app .ab-home-brands .ab-category-head {
+    margin:0 16px 12px 0 !important;
+    align-items:center !important;
+  }
+  #app .ab-home-brands .ab-category-head h2 {
+    font-size:25px !important;
+    line-height:1.15 !important;
+    font-weight:800 !important;
+  }
+  #app .ab-home-brands .ab-category-head>a {
+    padding:7px 12px !important;
+    border-radius:999px !important;
+    background:#f5f6f1 !important;
+    color:#8b8f84 !important;
+    font-size:13px !important;
+  }
+  #app .ab-home-brands .ab-home-brand-wrap {
+    padding:0 !important;
+    margin:0 !important;
+    overflow:hidden !important;
+  }
+  #app .ab-home-brands .ab-home-brand-rail {
+    display:flex !important;
+    flex-wrap:nowrap !important;
+    width:100% !important;
+    gap:10px !important;
+    padding:0 16px 7px 0 !important;
+    margin:0 !important;
+    overflow-x:auto !important;
+    overflow-y:hidden !important;
+    scroll-snap-type:x mandatory !important;
+    -webkit-overflow-scrolling:touch !important;
+  }
+  #app .ab-home-brands .ab-home-brand {
+    flex:0 0 calc((100vw - 74px) / 4) !important;
+    width:calc((100vw - 74px) / 4) !important;
+    min-width:calc((100vw - 74px) / 4) !important;
+    max-width:calc((100vw - 74px) / 4) !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    gap:6px !important;
+    overflow:visible !important;
+    scroll-snap-align:start !important;
+  }
+  #app .ab-home-brands .ab-home-brand-logo {
+    display:flex !important;
+    width:100% !important;
+    height:62px !important;
+    min-height:62px !important;
+    padding:8px !important;
+    box-sizing:border-box !important;
+    align-items:center !important;
+    justify-content:center !important;
+    background:#fff !important;
+    border:1px solid #e9e9e9 !important;
+    border-radius:19px !important;
+    box-shadow:0 1px 3px rgba(0,0,0,.025) !important;
+    overflow:hidden !important;
+  }
+  #app .ab-home-brands .ab-home-brand-logo img,
+  #app .ab-home-brands .ab-home-brand-logo svg {
+    display:block !important;
+    width:auto !important;
+    max-width:100% !important;
+    height:auto !important;
+    max-height:38px !important;
+    object-fit:contain !important;
+    object-position:center !important;
+  }
+  #app .ab-home-brands .ab-home-brand-logo .wm { display:none !important; }
+  #app .ab-home-brands .ab-home-brand > span:last-child {
+    display:block !important;
+    width:100% !important;
+    color:#262626 !important;
+    font-size:10px !important;
+    line-height:1.15 !important;
+    font-weight:600 !important;
+    text-align:center !important;
+    white-space:nowrap !important;
+    overflow:hidden !important;
+    text-overflow:ellipsis !important;
+  }
+  #app .ab-home-brands .ab-brand-prev,
+  #app .ab-home-brands .ab-brand-next { display:none !important; }
+}
