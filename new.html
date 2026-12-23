@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AVENUE GLOBAL</title>
+<meta name="claude:search" content="Макет главной страницы интернет-каталога AVENUE GLOBAL на русском языке. Есть поиск, лента брендов и карточки кроссовок на белом фоне с салатовыми акцентами.">
+<style>
+:root{--g:#a6ff00;--t:#3fa900}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:#000;font-family:-apple-system,BlinkMacSystemFont,Inter,Roboto,sans-serif;padding:env(safe-area-inset-top) 0 40px}
+.w{max-width:1100px;margin:auto;padding:0 28px}
+button,a{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none}
+header{display:flex;align-items:center;gap:28px;padding-top:28px}
+#menu{font-size:34px;color:var(--g);line-height:1}
+h1{font-size:32px;letter-spacing:-1.2px;white-space:nowrap}
+nav{display:flex;gap:20px;color:var(--t);font-size:15px}
+.ic{margin-left:auto;display:flex;gap:20px}
+svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;display:block}
+.bag{position:relative;color:#6fd000}
+.bag b{position:absolute;top:-10px;right:-14px;background:var(--g);color:#000;border-radius:20px;font-size:12px;padding:3px 6px}
+.s{display:flex;max-width:680px;margin:38px auto;border:5px solid var(--g);border-radius:40px;padding:4px}
+.s input{flex:1;min-width:0;border:0;outline:0;font-size:21px;padding:0 20px}
+.s button{background:var(--g);border-radius:30px;padding:8px 16px}
+.h{display:flex;justify-content:space-between;align-items:center;margin:28px 0 14px}
+h2{font-size:25px}
+.all{background:#f3f3f3;border-radius:20px;padding:8px 18px;font-weight:600}
+.br{position:relative}
+.row{display:flex;gap:8px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;padding:0 44px}
+.b{flex:0 0 76px;font-size:12px;font-weight:600;text-align:center}
+.b i{display:grid;place-items:center;height:58px;border:1px solid #eee;border-radius:12px;box-shadow:0 2px 8px #0000000d;margin-bottom:7px;font-style:normal;font-size:22px;font-weight:900}
+.b img{max-width:80%;max-height:70%}
+.ar{position:absolute;top:12px;width:36px;height:36px;border-radius:50%;background:var(--g);font-size:24px}
+.ar.l{left:0}.ar.r{right:0}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.c{border:1px solid #eee;border-radius:14px;padding:10px;font-size:13px;line-height:1.5}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top span{background:#f3f3f3;border-radius:10px;font-size:10px;font-weight:700;padding:4px 8px}
+.like{font-size:26px}.like.on{color:#e0245e}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;color:#bbb}
+.ph img{width:100%;height:100%;object-fit:contain}
+@media(max-width:900px){nav{display:none}.grid{grid-template-columns:repeat(3,1fr)}nav.open{display:flex;position:absolute;left:0;right:0;top:80px;flex-direction:column;background:#fff;padding:20px 28px;box-shadow:0 12px 20px #0001;z-index:2}}
+@media(max-width:600px){.w{padding:0 16px}header{gap:16px}h1{font-size:21px}#user{display:none}.s{margin:22px 0}.s input{font-size:16px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.row{padding:0 0 0 0;margin-right:38px}.b{flex-basis:52px;font-size:10px}.b i{height:52px;font-size:17px}.ar.l{display:none}}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+<button id="menu" aria-label="Меню">☰</button>
+<h1>AVENUE GLOBAL</h1>
+<nav id="nav"><a href="#">Бренды</a><a href="#">Доставка</a><a href="#">Обувь</a><a href="#">Одежда</a><a href="#">Аксессуары</a><a href="#">Оплата</a><a href="#">Помощь</a></nav>
+<div class="ic">
+<button class="bag" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4zM8 10V7a4 4 0 0 1 8 0v3"/></svg><b>44</b></button>
+<button id="user" aria-label="Профиль"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-9 15-9 16 0"/></svg></button>
+</div>
+</header>
+<div class="s"><input id="q" placeholder="Поиск" aria-label="Поиск"><button aria-label="Найти"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button></div>
+<div class="h"><h2>Бренды</h2><button class="all">Все ›</button></div>
+<div class="br"><button class="ar l" aria-label="Назад">‹</button><div class="row" id="brands"></div><button class="ar r" aria-label="Вперёд">›</button></div>
+<div class="h"><h2>Кроссовки</h2></div>
+<div class="grid" id="goods"></div>
+</div>
+<script>
+// Логотип: впишите путь к картинке вторым значением
+const brands=[["Nike",""],["Adidas",""],["New Balance",""],["Jordan",""],["Puma",""],["Asics",""],["Converse",""],["Vans",""],["The North Face",""],["Lacoste",""],["Salomon",""]];
+// Товар: бренд, название, путь к фото
+const goods=[["NIKE","24.7",""],["NIKE","24.7 Cream 2 Phantom",""],["NIKE","Air Zoom Vomero 5 Vast Grey",""],["NIKE","Zoom Vomero Roam",""],["NIKE","Air Zoom Vomero 5 Beige",""]];
+const $=s=>document.querySelector(s);
+$('#brands').innerHTML=brands.map(([n,l])=>`<div class="b"><i>${l?`<img src="${l}" alt="">`:n.split(' ').map(w=>w[0]).join('')}</i>${n}</div>`).join('');
+$('#goods').innerHTML=goods.map(([b,n,p])=>`<article class="c"><div class="top"><span>НОВИНКА</span><button class="like" aria-label="В избранное">♡</button></div><div class="ph">${p?`<img src="${p}" alt="${n}">`:'Фото'}</div>${b}<br>${n}</article>`).join('');
+$('#menu').onclick=()=>$('#nav').classList.toggle('open');
+document.querySelectorAll('.like').forEach(x=>x.onclick=()=>x.textContent=x.classList.toggle('on')?'♥':'♡');
+$('.ar.l').onclick=()=>$('#brands').scrollBy(-250,0);
+$('.ar.r').onclick=()=>$('#brands').scrollBy(250,0);
+$('#q').oninput=e=>document.querySelectorAll('.c').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(e.target.value.toLowerCase()));
+</script>
+</body>
+</html>
