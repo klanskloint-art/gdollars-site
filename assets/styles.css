@@ -8231,3 +8231,97 @@ html,body,#app{background:#fff!important}
  .hdr .search{min-height:56px!important}
  .hdr .search button{width:46px!important;height:46px!important;flex-basis:46px!important}
 }
+
+
+/* AVENUE GLOBAL — responsive storefront polish, desktop + iPhone */
+:root{
+  --ag-lime:#bdff14;
+  --ag-green:#45ad00;
+}
+html,body,#app{background:#fff!important;color:#111!important}
+#app .ab-home-brands,
+#app .ab-category{width:100%;max-width:1440px;margin-left:auto!important;margin-right:auto!important;background:#fff!important}
+#app .ab-home-brands{padding:0 28px!important;margin-top:24px!important;margin-bottom:34px!important}
+#app .ab-category{padding:0 28px!important;margin-top:28px!important;margin-bottom:38px!important}
+#app .ab-category-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important}
+#app .ab-category-head h2{color:#111!important;font-weight:800!important;letter-spacing:-.035em!important}
+#app .ab-category-head>a{color:#111!important;white-space:nowrap!important;font-weight:650!important}
+#app .ab-home-brand-wrap{position:relative!important;min-width:0!important;padding:0 40px!important}
+#app .ab-home-brand-rail{
+  display:flex!important;flex-wrap:nowrap!important;align-items:flex-start!important;
+  gap:10px!important;width:100%!important;min-width:0!important;
+  overflow-x:auto!important;overflow-y:hidden!important;
+  scroll-behavior:smooth!important;scroll-snap-type:x mandatory!important;
+  scrollbar-width:none!important;padding:3px 0 10px!important;
+}
+#app .ab-home-brand-rail::-webkit-scrollbar{display:none!important}
+#app .ab-home-brand{
+  display:flex!important;flex:0 0 calc((100% - 100px)/11)!important;
+  min-width:0!important;max-width:none!important;width:auto!important;
+  flex-direction:column!important;align-items:center!important;gap:8px!important;
+  color:#111!important;text-align:center!important;text-decoration:none!important;
+  scroll-snap-align:start!important;
+}
+#app .ab-home-brand-logo{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;height:68px!important;min-height:68px!important;
+  padding:8px!important;background:#fff!important;background-color:#fff!important;
+  border:1px solid #e8e8e8!important;border-radius:13px!important;
+  box-shadow:none!important;overflow:hidden!important;
+}
+#app .ab-home-brand-logo img,
+#app .ab-home-brand-logo svg{display:block!important;max-width:100%!important;max-height:48px!important;object-fit:contain!important}
+#app .ab-home-brand>span:last-child{
+  display:block!important;width:100%!important;min-height:2.4em!important;
+  color:#111!important;font-size:12px!important;line-height:1.2!important;
+  font-weight:600!important;overflow-wrap:anywhere!important;text-align:center!important;
+}
+#app .ab-brand-prev,#app .ab-brand-next{
+  position:absolute!important;top:20px!important;z-index:8!important;
+  display:grid!important;place-items:center!important;
+  width:34px!important;height:34px!important;padding:0!important;
+  border:0!important;border-radius:50%!important;background:var(--ag-lime)!important;
+  color:#111!important;font-size:25px!important;line-height:1!important;
+  box-shadow:0 2px 10px rgba(0,0,0,.08)!important;
+}
+#app .ab-brand-prev{left:0!important}
+#app .ab-brand-next{right:0!important}
+#app .ab-brand-prev:disabled,#app .ab-brand-next:disabled{opacity:.35!important;cursor:default!important}
+#app .ab-category-grid{
+  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  gap:16px!important;width:100%!important;max-width:none!important;margin:0!important;
+}
+#app .ab-category-grid .card{min-width:0!important;background:#fff!important;border:1px solid #e9e9e9!important;border-radius:15px!important;overflow:hidden!important}
+#app .ab-category-grid .card-art-wrap{background:#fff!important}
+#app .ab-category-grid .card-art img{object-fit:contain!important}
+#app .hdr .hdr-links a{color:var(--ag-green)!important}
+#app .hdr .search{background:#fff!important;border-color:var(--ag-lime)!important}
+#app .hdr .search button{background:var(--ag-lime)!important;color:#111!important}
+@media(max-width:860px){
+  #app .ab-home-brands{padding:0 14px!important;margin-top:20px!important;margin-bottom:28px!important}
+  #app .ab-category{padding:0 16px!important;margin-top:24px!important;margin-bottom:30px!important}
+  #app .ab-home-brands .ab-category-head{margin-bottom:12px!important}
+  #app .ab-home-brands .ab-category-head h2{font-size:22px!important}
+  #app .ab-home-brand-wrap{padding:0 38px!important;overflow:hidden!important}
+  #app .ab-home-brand-rail{gap:7px!important;padding:3px 0 8px!important}
+  #app .ab-home-brand{
+    flex:0 0 calc((100% - 35px)/6)!important;
+    min-width:calc((100% - 35px)/6)!important;max-width:calc((100% - 35px)/6)!important;
+    gap:6px!important;
+  }
+  #app .ab-home-brand-logo{height:66px!important;min-height:66px!important;padding:6px!important;border-radius:12px!important}
+  #app .ab-home-brand-logo img,#app .ab-home-brand-logo svg{max-height:45px!important}
+  #app .ab-home-brand>span:last-child{font-size:10px!important;line-height:1.15!important;min-height:2.3em!important;overflow-wrap:normal!important;word-break:normal!important}
+  #app .ab-brand-prev,#app .ab-brand-next{top:18px!important;width:30px!important;height:30px!important;font-size:23px!important}
+  #app .ab-category-head{margin-bottom:12px!important}
+  #app .ab-category-head h2{font-size:23px!important}
+  #app .ab-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  #app .ab-category-grid .card{border-radius:15px!important}
+  #app .ab-category-grid .card-art-wrap{aspect-ratio:1/1!important}
+}
+@media(max-width:380px){
+  #app .ab-home-brand-wrap{padding-inline:34px!important}
+  #app .ab-home-brand{flex-basis:calc((100% - 30px)/6)!important;min-width:calc((100% - 30px)/6)!important;max-width:calc((100% - 30px)/6)!important}
+  #app .ab-home-brand-logo{height:58px!important;min-height:58px!important}
+  #app .ab-home-brand>span:last-child{font-size:9px!important}
+}
