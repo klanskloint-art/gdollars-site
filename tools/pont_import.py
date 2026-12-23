@@ -59,7 +59,7 @@ class JsonLdScripts(HTMLParser):
         if tag in {"img", "source", "a"}:
             for key in image_keys:
                 value = attrs.get(key, "")
-                if value.startswith("https://") and re.search(r"\\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", value, re.I):
+                if value.startswith("https://") and re.search(r"\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", value, re.I):
                     self.images.append(value)
             for key in ("srcset", "data-srcset", "imagesrcset"):
                 for candidate in attrs.get(key, "").split(","):
@@ -68,9 +68,9 @@ class JsonLdScripts(HTMLParser):
                         self.images.append(url)
         for key, value in attrs.items():
             if key.startswith("data-") and isinstance(value, str):
-                for url in re.findall(r"https://[^\\s\\\"<>]+", value):
+                for url in re.findall(r"https://[^\s\"<>]+", value):
                     url = url.rstrip("),;]")
-                    if re.search(r"\\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", url, re.I):
+                    if re.search(r"\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", url, re.I):
                         self.images.append(url)
         if tag == "button":
             self.button_active, self.button_parts = True, []
