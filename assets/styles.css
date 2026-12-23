@@ -9384,3 +9384,82 @@ body.on-pdp2 .hdr { display: none !important; }
   }
 }
 /* End mobile card layout override */
+
+
+/* FIXED TARGET: home page product cards are .ab-category-grid > .card.
+   Two wider columns; compact text block only. Keep the photo frame and image rules intact. */
+@media (max-width: 760px) {
+  .ab-category { padding-left: 10px !important; padding-right: 10px !important; }
+  .ab-category-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-flow: row !important;
+    gap: 12px 8px !important;
+    overflow: visible !important;
+    padding: 0 0 8px !important;
+    margin: 0 !important;
+    scroll-snap-type: none !important;
+  }
+  .ab-category-grid > .card {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    flex: initial !important;
+    margin: 0 !important;
+    border: 1px solid #e9e9e9 !important;
+    border-radius: 12px !important;
+    background: #fff !important;
+    overflow: hidden !important;
+  }
+  .ab-category-grid > .card > .card-link {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 0 8px !important;
+  }
+  /* Image frame remains square; image dimensions, source and object-fit are unchanged. */
+  .ab-category-grid > .card .card-art-wrap {
+    width: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+    height: auto !important;
+    overflow: hidden !important;
+    background: #fff !important;
+  }
+  .ab-category-grid > .card .card-brand {
+    display: block !important;
+    order: 1 !important;
+    margin: 5px 8px 0 !important;
+    font-size: 10px !important;
+    line-height: 1.1 !important;
+  }
+  .ab-category-grid > .card .card-name {
+    order: 2 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 2.3em !important;
+    margin: 2px 8px 0 !important;
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+    -webkit-line-clamp: 2 !important;
+  }
+  .ab-category-grid > .card .card-price {
+    order: 3 !important;
+    margin: 4px 8px 0 !important;
+    font-size: 14px !important;
+    line-height: 1.12 !important;
+  }
+  .ab-category-grid > .card .card-split {
+    order: 4 !important;
+    margin: 3px 8px 0 !important;
+    font-size: 10px !important;
+    line-height: 1.1 !important;
+  }
+  .ab-category-grid > .card .card-days {
+    order: 5 !important;
+    margin: 4px 8px 0 !important;
+    font-size: 10px !important;
+    line-height: 1.1 !important;
+  }
+}
