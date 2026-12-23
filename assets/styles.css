@@ -8096,3 +8096,54 @@ html,body,#app{background:#fff!important}
  }
  #app .ab-home-brands .ab-brand-prev,#app .ab-home-brands .ab-brand-next{display:grid!important}
 }
+
+
+/* AVENUE GLOBAL search — reference-matched final override */
+#app .hdr .hdr-row > form#searchForm.search{
+  box-sizing:border-box!important;
+  display:flex!important;align-items:center!important;
+  width:min(680px,calc(100% - 32px))!important;
+  height:64px!important;min-height:64px!important;
+  margin:24px auto 28px!important;
+  padding:4px!important;gap:4px!important;
+  border:5px solid #b7ff00!important;
+  border-radius:999px!important;
+  background:#fff!important;background-color:#fff!important;
+  box-shadow:none!important;overflow:hidden!important;
+}
+#app .hdr .hdr-row > form#searchForm.search input#q{
+  display:block!important;box-sizing:border-box!important;
+  flex:1 1 auto!important;width:0!important;min-width:0!important;
+  height:100%!important;margin:0!important;padding:0 22px!important;
+  border:0!important;border-radius:999px!important;
+  background:#fff!important;background-color:#fff!important;
+  color:#111!important;font-size:19px!important;
+  box-shadow:none!important;outline:none!important;
+  -webkit-appearance:none!important;appearance:none!important;
+}
+#app .hdr .hdr-row > form#searchForm.search input#q::placeholder{color:#858585!important;opacity:1!important}
+#app .hdr .hdr-row > form#searchForm.search button[type="submit"]{
+  display:grid!important;place-items:center!important;
+  box-sizing:border-box!important;flex:0 0 48px!important;
+  width:48px!important;min-width:48px!important;height:48px!important;
+  margin:0!important;padding:0!important;
+  border:0!important;border-radius:50%!important;
+  background:#b7ff00!important;background-color:#b7ff00!important;
+  color:#111!important;box-shadow:none!important;
+}
+#app .hdr .hdr-row > form#searchForm.search button[type="submit"] svg{
+  width:25px!important;height:25px!important;stroke:#111!important;
+}
+@media(max-width:860px){
+ #app .hdr .hdr-row > form#searchForm.search{
+   width:calc(100% - 36px)!important;height:58px!important;min-height:58px!important;
+   margin:22px auto 26px!important;padding:3px!important;border-width:5px!important;
+ }
+ #app .hdr .hdr-row > form#searchForm.search input#q{
+   padding:0 18px!important;font-size:18px!important;height:100%!important;
+ }
+ #app .hdr .hdr-row > form#searchForm.search button[type="submit"]{
+   flex-basis:42px!important;width:42px!important;min-width:42px!important;height:42px!important;
+ }
+ #app .hdr .hdr-row > form#searchForm.search button[type="submit"] svg{width:23px!important;height:23px!important}
+}
