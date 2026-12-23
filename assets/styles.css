@@ -9597,3 +9597,31 @@ html, body, #app, #app > main, .app-shell {
   .ab-home-brand-logo img,
   .ab-home-brand-logo svg { max-height: 56px !important; }
 }
+
+
+/* AVENUE GLOBAL — pure white canvas and original-colour brand logos only */
+:root {
+  --bg: #ffffff !important;
+  --surface: #ffffff !important;
+  --surface-2: #ffffff !important;
+  --art-bg: #ffffff !important;
+}
+html, body, #app, #app > main, main, .app-shell, .app, .shell,
+.wrap, .page, .content, .home, .home-page,
+.ab-home-brands, .ab-home-brands .ab-category-head,
+.ab-home-brand-rail, .ab-category {
+  background-color: #ffffff !important;
+}
+.ab-home-brand-logo {
+  background: #ffffff !important;
+  border: 1px solid #e7e7e7 !important;
+  box-shadow: none !important;
+}
+.ab-home-brand-logo img,
+.ab-home-brand-logo svg {
+  filter: none !important;
+  opacity: 1 !important;
+}
+.ab-home-brand > span:last-child {
+  color: #111111 !important;
+}
