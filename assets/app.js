@@ -1800,8 +1800,8 @@
           <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button>
         </div>
         <div class="pdp-pont-help">
-          <a href="#size-help" data-action="size-help">${state.lang === "ru" ? "⌁  Как определить размер" : "⌁  Size guide"}</a>
-          <p><span class="pdp-pont-gem">◇</span> ${state.lang === "ru" ? "Этот товар можно вернуть, если он вам не подойдёт." : "You can return this item if it does not fit."} <a href="#returns" data-action="returns-info">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></p>
+          <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите, как определить размер для товара: " + p.brand + " " + p.name : "Please help me choose a size for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "⌁  Как определить размер" : "⌁  Size guide"}</a>
+          <p><span class="pdp-pont-gem">◇</span> ${state.lang === "ru" ? "Этот товар можно вернуть, если он вам не подойдёт." : "You can return this item if it does not fit."} <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите условия возврата товара: " + p.brand + " " + p.name : "Please explain the return policy for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></p>
           <a href="${esc(tgUrl(state.lang === "ru" ? "Здравствуйте! Вопрос по товару: " + p.brand + " " + p.name : "Hello! Question about product: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">◯ ${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</a>
         </div>
         <div class="pdp-editorial-description">
