@@ -8742,3 +8742,51 @@ html,body,#app{background:#fff!important;color:#111!important}
  .page.srch .srch-cards .card-price{font-size:10px!important;line-height:1.25!important}
  .page.srch .srch-mchips{gap:6px!important}
 }
+
+
+/* AVENUE GLOBAL catalogue grid repair — compact PONT-style cards on every screen */
+.pont-listing #grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  align-items:start!important;
+  gap:28px 20px!important;
+  width:100%!important;
+}
+.pont-listing #grid>.card{
+  display:block!important;min-width:0!important;width:100%!important;
+  max-width:none!important;margin:0!important;padding:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  box-shadow:none!important;
+}
+.pont-listing #grid>.card .card-link{
+  display:flex!important;flex-direction:column!important;
+  width:100%!important;min-width:0!important;gap:0!important;
+  text-decoration:none!important;
+}
+.pont-listing #grid>.card .card-art-wrap{
+  display:block!important;position:relative!important;
+  width:100%!important;height:auto!important;min-height:0!important;
+  max-height:none!important;aspect-ratio:1.22/1!important;
+  overflow:hidden!important;background:#fff!important;border-radius:0!important;
+}
+.pont-listing #grid>.card .card-art-wrap img,
+.pont-listing #grid>.card .card-art-wrap picture,
+.pont-listing #grid>.card .card-art-wrap picture img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:100%!important;max-height:100%!important;object-fit:contain!important;
+}
+.pont-listing #grid>.card .card-brand{margin-top:12px!important;font-size:12px!important;line-height:1.3!important;color:#777!important}
+.pont-listing #grid>.card .card-name{margin-top:5px!important;font-size:14px!important;line-height:1.35!important;min-height:0!important;color:#171717!important}
+.pont-listing #grid>.card .card-price{margin-top:10px!important;font-size:17px!important;line-height:1.3!important;font-weight:750!important;color:#111!important}
+.pont-listing #grid>.card .card-split{margin-top:8px!important;font-size:13px!important}
+.pont-listing #grid>.card .card-days{margin-top:8px!important;font-size:12px!important;color:#858585!important}
+@media(min-width:651px) and (max-width:1050px){
+ .pont-listing #grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px 16px!important}
+}
+@media(max-width:650px){
+ .pont-listing #grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:26px 14px!important}
+ .pont-listing #grid>.card .card-art-wrap{aspect-ratio:1.12/1!important}
+ .pont-listing #grid>.card .card-brand{margin-top:9px!important;font-size:11px!important}
+ .pont-listing #grid>.card .card-name{font-size:13px!important;line-height:1.3!important}
+ .pont-listing #grid>.card .card-price{margin-top:8px!important;font-size:15px!important}
+}
