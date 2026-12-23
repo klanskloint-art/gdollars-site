@@ -110,18 +110,33 @@
     return hit ? hit[0] : (p.brand || "Unknown");
   }
   function inferCatalogCategory(p) {
-    const n = String(p.name || "");
+    // Use every public product text field: imported titles can omit the garment type
+    // from the title while describing it in the public description/article.
+    const n = [p.name, p.description, p.article, p.category].filter(Boolean).join(" ").toLowerCase();
+    const brand = String(p.brand || "").toLowerCase();
     const rules = [
-      ["shoes", /\b(shoes?|sneakers?|boots?|sandals?|trainers?|air force|air jordan|dunk|samba|gazelle|campus|xt[- ]?[0-9]|speedcat|574|530|2002r)\b|кроссов|кед|обувь|ботин|сандал/i],
-      ["hoodies", /\bhoodie|sweatshirt\b|худи|толстов/i], ["tshirts", /\bt-?shirt|tee\b|футболк/i],
-      ["jackets", /\bjacket|windbreaker\b|куртк|ветров/i], ["coats", /\bcoat\b|пальто/i],
-      ["pants", /\bpants|trousers?|jeans\b|джинс|брюк/i], ["shorts", /\bshorts\b|шорт/i],
-      ["bags", /\bbag|backpack|tote|duffel\b|сумк|рюкзак/i], ["caps", /\bcap|hat|beanie\b|кепк|панам|шапк/i],
-      ["watches", /\bwatch\b|часы/i], ["eyewear", /\bsunglasses|eyewear|glasses\b|очки/i],
-      ["socks", /\bsocks?\b|носк/i], ["belts", /\bbelt|wallet|cardholder\b|ремень|кошел/i]
+      // Footwear first: "Nite Jogger" is a shoe model, not a pair of jogger trousers.
+      ["shoes", /\b(shoes?|sneakers?|boots?|sandals?|trainers?|air force|air jordan|dunk|samba|gazelle|campus|xt[- ]?[0-9]|speedcat|574|530|2002r|nite jogger|ultraboost|superstar|stan smith|forum low|gel[- ]?(?:1130|kayano|nyc)|990v[0-9])\b|кроссов|кед|обувь|ботин|сандал|тапоч|шлепан/i],
+      ["backpacks", /\b(backpack|rucksack)\b|рюкзак/i],
+      ["bags", /\b(bag|tote|duffel|crossbody|shoulder bag|handbag|purse)\b|сумк/i],
+      ["jackets", /\b(jacket|windbreaker|puffer|bomber|track jacket)\b|куртк|ветров|пуховик|бомбер/i],
+      ["coats", /\b(coat|trench|overcoat|parka)\b|пальто|парка/i],
+      ["pants", /\b(pants|trousers?|jeans|sweatpants|track pants|jogger pants|cargo pants|leggings)\b|джинс|брюк|штаны/i],
+      ["shorts", /\bshorts\b|шорт/i],
+      ["hoodies", /\b(hoodie|sweatshirt|pullover)\b|худи|толстов|свитшот/i],
+      ["tshirts", /\b(t-?shirt|tee shirt|tee|polo)\b|футболк|поло/i],
+      ["socks", /\bsocks?\b|носк/i],
+      ["underwear", /\b(underwear|briefs|boxers?)\b|белье|трусы/i],
+      ["caps", /\b(cap|hat|beanie|bucket hat)\b|кепк|панам|шапк/i],
+      ["watches", /\bwatch(es)?\b|часы/i],
+      ["eyewear", /\b(sunglasses|eyewear|glasses)\b|очки/i],
+      ["belts", /\b(belt|wallet|cardholder|card holder)\b|ремень|кошел/i]
     ];
     const hit = rules.find(([, re]) => re.test(n));
-    return hit ? hit[0] : p.category;
+    if (hit) return hit[0];
+    // Brand/model clue for shoe titles such as "Nite Jogger" with sparse metadata.
+    if (/adidas|nike|jordan|new balance|asics|salomon|puma|reebok|converse|vans/.test(brand) && /\b(jogger|runner|running|trainer)\b/.test(n)) return "shoes";
+    return p.category;
   }
   const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { brand: inferCatalogBrand(p), gender: p.gender || (p.source === "pont" ? "unisex" : p.gender), category: accSub(Object.assign({}, p, { category: inferCatalogCategory(p) })) }))
     .map((p, i) => Object.assign({}, p, {
@@ -897,19 +912,15 @@
       : "";
 
     const homeCategory = p => {
-      const n = (p.name || "").toLowerCase();
-      if (/backpack|rucksack|рюкзак/.test(n)) return "backpacks";
-      if (/sneaker|trainer|running shoe|shoe|boot|sandal|slipper|кроссов|кед|ботин|обув|сандал/.test(n) || p.category === "shoes") return "shoes";
-      if (/puffer|down jacket|windbreaker|bomber|track jacket|jacket|куртк|ветровк|пуховик|бомбер/.test(n)) return "jackets";
-      if (/trench|overcoat|wool coat|parka|coat|пальто|парка/.test(n)) return "coats";
-      if (/jeans|trousers|pants|jogger|sweatpants|cargo pant|leggings|брюк|джинс|штаны/.test(n)) return "pants";
-      if (/shorts|шорт/.test(n)) return "shorts";
-      if (/hoodie|sweatshirt|pullover|толстов|худи|свитшот/.test(n)) return "hoodies";
-      if (/t-shirt|tee shirt|tee$|polo|футболк|поло/.test(n)) return "tshirts";
-      if (/sock|носк/.test(n)) return "socks";
-      if (/underwear|briefs|boxer|бель/.test(n)) return "underwear";
-      if (p.category === "bags") return "bags";
-      return p.category;
+      // Use the same normalized classifier as catalog/search so home shelves
+      // and category pages never disagree (e.g. Adidas Nite Jogger -> shoes).
+      const normalized = inferCatalogCategory(p);
+      if (normalized === "shoes" || normalized === "backpacks" || normalized === "bags" ||
+          normalized === "jackets" || normalized === "coats" || normalized === "pants" ||
+          normalized === "shorts" || normalized === "hoodies" || normalized === "tshirts" ||
+          normalized === "socks" || normalized === "underwear" || normalized === "caps" ||
+          normalized === "watches" || normalized === "eyewear" || normalized === "belts") return normalized;
+      return p.category || normalized;
     };
     const categoryOrder = ["shoes", "jackets", "coats", "pants", "tshirts", "hoodies", "shorts", "backpacks", "bags", "socks", "underwear", "watches", "caps", "beanies", "eyewear", "belts", "luggage", "accessories"];
     const categorySections = categoryOrder.map(cat => {
