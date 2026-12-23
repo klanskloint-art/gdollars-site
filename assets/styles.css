@@ -10880,3 +10880,28 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   #app .ab-home-brand > span:last-child { display: none !important; }
   #app .br-entry .br-card-name { display: none !important; }
 }
+
+
+/* Desktop: enlarge brand symbols inside the existing white tiles. */
+@media (min-width: 861px) {
+  #app .ab-home-brands .ab-home-brand-logo {
+    height: 104px !important;
+    min-height: 104px !important;
+    padding: 4px !important;
+  }
+  #app .ab-home-brands .ab-home-brand-logo img,
+  #app .ab-home-brands .ab-home-brand-logo svg {
+    width: 100% !important;
+    height: 92px !important;
+    max-width: 100% !important;
+    max-height: 92px !important;
+    padding: 0 !important;
+    object-fit: contain !important;
+  }
+  #app .br-entry .br-card-mark img.blogo,
+  #app .br-entry .br-card-mark img {
+    max-width: 96% !important;
+    max-height: 94% !important;
+    padding: 2% !important;
+  }
+}
