@@ -909,7 +909,7 @@
       </section>`;
     }).join("");
     const brandOrder = BRAND_RANK.concat(brands.filter(b => !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
-    const brandTiles = brandOrder.filter(name => brands.includes(name));
+    const brandTiles = brandOrder.filter(name => brands.includes(name) && !/^(unknown|неизвестно|undefined|null)$/i.test(String(name).trim()));
     const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
       <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
       <div class="ab-home-brand-wrap"><div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
@@ -924,7 +924,7 @@
       mount(root) {
         const brandRail = $(".ab-home-brand-rail", root);
         const brandNext = $(".ab-brand-next", root);
-        if (brandRail && brandNext) brandNext.addEventListener("click", () => brandRail.scrollBy({ left: Math.max(brandRail.clientWidth * 0.85, 180), behavior: "smooth" }));
+        if (brandRail && brandNext) brandNext.addEventListener("click", () => { const atEnd = brandRail.scrollLeft + brandRail.clientWidth >= brandRail.scrollWidth - 8; brandRail.scrollBy({ left: atEnd ? -Math.max(brandRail.clientWidth * 0.85, 180) : Math.max(brandRail.clientWidth * 0.85, 180), behavior: "smooth" }); brandNext.textContent = atEnd ? "›" : "‹"; brandNext.setAttribute("aria-label", atEnd ? "Следующие бренды" : "Предыдущие бренды"); });
         const track = $(".ads-track", root);
         if (track) {
           const adDots = $$(".ads-dots .dot", root);
