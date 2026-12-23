@@ -10685,3 +10685,44 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   }
   .hdr .search button svg { width: 36px; height: 36px; stroke-width: 2.2; }
 }
+
+
+/* v-logo-clean: consistent white logo tiles on desktop, tablet and mobile */
+#app .ab-home-brand-logo,
+#app .br-card,
+#app .br-pic {
+  background: #FFFFFF !important;
+}
+#app .ab-home-brand-logo,
+#app .br-card-mark,
+#app .br-pic {
+  overflow: hidden !important;
+}
+#app .ab-home-brand-logo img,
+#app .br-card-mark img,
+#app .br-pic img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  padding: 12px !important;
+  box-sizing: border-box !important;
+  background: #FFFFFF !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  mix-blend-mode: normal !important;
+}
+/* Brand text belongs below the tile, never inside the logo square. */
+#app .ab-home-brand-logo .wm,
+#app .br-card-mark .wm,
+#app .br-pic .wm {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  #app .ab-home-brand-logo img,
+  #app .br-card-mark img,
+  #app .br-pic img {
+    padding: 8px !important;
+  }
+}
