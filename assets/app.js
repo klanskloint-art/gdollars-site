@@ -914,7 +914,7 @@
       <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
       <div class="ab-home-brand-wrap"><div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
         <span class="ab-home-brand-logo">${brandLogo(name, "", i < 16)}</span><span>${esc(name)}</span>
-      </a>`).join("")}</div><button class="ab-brand-next" type="button" aria-label="${L("Следующие бренды","Next brands")}">›</button></div>
+      </a>`).join("")}</div><button class="ab-brand-prev" type="button" aria-label="${L("Предыдущие бренды","Previous brands")}">‹</button><button class="ab-brand-next" type="button" aria-label="${L("Следующие бренды","Next brands")}">›</button></div>
     </section>` : "";
     const html = brandsSection + categorySections;
 
@@ -924,7 +924,12 @@
       mount(root) {
         const brandRail = $(".ab-home-brand-rail", root);
         const brandNext = $(".ab-brand-next", root);
-        if (brandRail && brandNext) brandNext.addEventListener("click", () => { const atEnd = brandRail.scrollLeft + brandRail.clientWidth >= brandRail.scrollWidth - 8; brandRail.scrollBy({ left: atEnd ? -Math.max(brandRail.clientWidth * 0.85, 180) : Math.max(brandRail.clientWidth * 0.85, 180), behavior: "smooth" }); brandNext.textContent = atEnd ? "›" : "‹"; brandNext.setAttribute("aria-label", atEnd ? "Следующие бренды" : "Предыдущие бренды"); });
+        const brandPrev = $(".ab-brand-prev", root);
+        if (brandRail) {
+          const step = Math.max(brandRail.clientWidth * 0.85, 180);
+          if (brandNext) brandNext.addEventListener("click", () => brandRail.scrollBy({ left: step, behavior: "smooth" }));
+          if (brandPrev) brandPrev.addEventListener("click", () => brandRail.scrollBy({ left: -step, behavior: "smooth" }));
+        }
         const track = $(".ads-track", root);
         if (track) {
           const adDots = $$(".ads-dots .dot", root);
