@@ -1088,36 +1088,16 @@
   const ICO_CROWN = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l4 4 4-6 4 6 4-4-1.6 10H5.6L4 8Z"/><path d="M6 20.5h12"/></svg>`;
 
   function brandLogo(name, cls, eager) {
-    const localLogos = {
-      nike: "/gdollars-site/assets/brand-logos/nike.svg",
-      adidas: "/gdollars-site/assets/brand-logos/adidas.svg",
-      newbalance: "/gdollars-site/assets/brand-logos/new-balance.svg",
-      jordan: "/gdollars-site/assets/brand-logos/jordan.svg",
-      jordanbrand: "/gdollars-site/assets/brand-logos/jordan.svg",
-      puma: "/gdollars-site/assets/brand-logos/puma.svg",
-      zara: "/gdollars-site/assets/brand-logos/zara.svg",
-      skechers: "/gdollars-site/assets/brand-logos/skechers.svg",
-      anta: "/gdollars-site/assets/brand-logos/anta.svg"
-    };
-    const localKey = String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
-    const local = localLogos[localKey] || (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
-    const domains = window.GD_BRAND_DOMAINS || {};
-    const brandKey = String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
-    const domainExceptions = {
-      hm: "hm.com",
-      lcwaikiki: "lcwaikiki.com",
-      tissot: "tissotwatches.com",
-      casiogshock: "gshock.com",
-      emporioarmani: "armani.com"
-    };
-    let domain = domainExceptions[brandKey] || String(domains[name] || "").trim().replace("https://", "").replace("http://", "").split("/")[0];
-    if (!domain) domain = brandKey ? brandKey + ".com" : "";
-    const token = String(CFG.logoDevToken || "").trim();
-    let src = "";
-    if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/") || local.startsWith("assets/"))) src = local;
-    else if (domain && token) src = "https://img.logo.dev/" + encodeURIComponent(domain) + "?token=" + encodeURIComponent(token) + "&size=256&format=png";
+    const local = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo;
+    const dom = (window.GD_BRAND_DOMAINS || {})[name];
+    const tok = CFG.logoDevToken;
+    const ldev = tok && dom ? `https://img.logo.dev/${encodeURIComponent(dom)}?token=${encodeURIComponent(tok)}&size=200&format=png&retina=true&fallback=404` : "";
+    const bf = CFG.brandfetchClientId && dom ? `https://cdn.brandfetch.io/domain/${encodeURIComponent(dom)}/h/240/w/480/theme/dark/fallback/404/logo.png?c=${encodeURIComponent(CFG.brandfetchClientId)}` : "";
+    const src = local || bf || ldev;
     if (!src) return wordmark(name);
-    return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="${esc(name)}" loading="lazy" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
+    // Brandfetch (full logo) → logo.dev (icon) → text wordmark
+    const next = !local && bf && ldev ? `if(!this.dataset.f){this.dataset.f=1;this.classList.add('is-icon');this.src='${ldev}';return;}` : "";
+    return `<img class="blogo${bf && !local ? " is-full" : ""} ${cls || ""}" src="${esc(src)}" alt="" referrerpolicy="strict-origin-when-cross-origin" ${eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" width="80" height="80" onerror="${esc(next)}this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
   }
   function wordmark(name) {
     // Plain text wordmark (no official logos): style varies a little by brand for a varied grid.
