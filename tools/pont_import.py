@@ -126,7 +126,7 @@ def extract_sizes(obj):
     found = []
     def add(value):
         if isinstance(value, (str, int, float)):
-            value = re.sub(r"\\s+", " ", str(value)).strip()
+            value = re.sub(r"\s+", " ", str(value)).strip()
             if value and len(value) <= 24 and value.lower() not in {"one size", "onesize", "универсальный"}:
                 found.append(value)
         elif isinstance(value, list):
@@ -240,7 +240,7 @@ def parse_page(parser, page_url):
         price = None
     if not name or not images or not price:
         return None
-    clean_name = re.sub(r"\\s*[|–—-]\\s*(PONT.*)$", "", name, flags=re.I).strip()
+    clean_name = re.sub(r"\s*[|–—-]\\s*(PONT.*)$", "", name, flags=re.I).strip()
     article = ""
     match = re.search(r"(?:артикул|article|sku)\\s*[:#№]?\\s*([A-Za-z0-9-]+)", " ".join(parser.text_parts), re.I)
     if match:
