@@ -2,7 +2,16 @@
 // popular: shown under "Популярные"; premium: shown under "Премиум".
 // Brands with items in data/products.js open the catalog; others open "Заказ по ссылке".
 // To show your own logo files, add them in BRAND_LOGOS below: { "Nike": "images/nike.png" }.
-const BRAND_LOGOS = {};
+const BRAND_LOGOS = {
+  "Nike": "assets/brand-logos/nike.svg",
+  "Adidas": "assets/brand-logos/adidas.svg",
+  "New Balance": "assets/brand-logos/new-balance.svg",
+  "Jordan": "assets/brand-logos/jordan.svg",
+  "Puma": "assets/brand-logos/puma.svg",
+  "Zara": "assets/brand-logos/zara.svg",
+  "Skechers": "assets/brand-logos/skechers.svg",
+  "Anta": "assets/brand-logos/anta.svg"
+};
 
 // Brand groups for the brands menu. Brands not listed fall into "luxury" when premium, else "fashion".
 const BRAND_GROUPS = {
