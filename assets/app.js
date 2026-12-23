@@ -909,7 +909,7 @@
       </section>`;
     }).join("");
     const brandOrder = BRAND_RANK.concat(brands.filter(b => !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
-    const brandTiles = brandOrder.filter(name => brands.includes(name)).slice(0, 16);
+    const brandTiles = brandOrder.filter(name => brands.includes(name)).slice(0, 6);
     const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
       <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
       <div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
