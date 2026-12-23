@@ -471,7 +471,9 @@
                 [["#sale", "nav_sale", "sale", "dl-sale"], ["#brands", "nav_brands", "brands"], ["#catalog-shoes", "cat_shoes", "shoe"], ["#catalog-wear", "nav_wear", "wear"], ["#catalog-acc", "dept_acc", "acc"], ["#catalog", "fresh", "new", "", "new"]],
                 [["#orders", "nav_orders", "box"], ["#delivery", "del_short", "truck"], ["#delivery", "dr_pay", "card"], ["#contacts", "dr_help", "help"]]
               ];
-              return groups.map(g => g.map(row).join("")).join('<li class="dl-sep" aria-hidden="true"></li>');
+              const customerLinks = groups.map(g => g.map(row).join("")).join('<li class="dl-sep" aria-hidden="true"></li>');
+               const adminLink = isOwner() ? '<li class="dl-sep" aria-hidden="true"></li>' + row(["#admin", "adm_title", "box", "admin-menu-link"]) : "";
+               return customerLinks + adminLink;
             })()}
           </ul>
         </nav>
@@ -718,8 +720,10 @@
     else if (hash === "addr-new" || hash.startsWith("addr-edit-")) view = viewAddrForm(hash === "addr-new" ? -1 : Number(hash.slice(10)));
     else if (hash === "favorites") view = viewFavs();
     else if (hash.startsWith("order-")) view = viewOrder(hash.slice(6));
-    else if (hash === "admin" && CFG.adminPage) view = viewAdmin();
-    else if (hash === "admin-import" && CFG.adminPage) view = viewAdminImport();
+    else if (hash === "admin" && CFG.adminPage && isOwner()) view = viewAdmin();
+    else if (hash === "admin-orders" && CFG.adminPage && isOwner()) view = viewAdminOrders();
+    else if (hash === "admin-trading" && CFG.adminPage && isOwner()) view = viewAdminTrading();
+    else if (hash === "admin-import" && CFG.adminPage && isOwner()) view = viewAdminImport();
     else if (hash === "link") view = viewLink();
     else if (hash === "delivery") view = viewDelivery();
     else if (hash === "contacts") view = viewContacts();
@@ -3177,21 +3181,54 @@
   }
 
   function ownerAllowed() {
-    if (location.hostname !== CFG.siteDomain) return true; // claude.ai preview: for testing
     const pr = storage.get("gd_profile", null) || {};
-    const list = (CFG.ownerTelegram || []).map(x => String(x).replace(/^@/, "").toLowerCase());
-    return !!(list.length && ((pr.tg && list.includes(pr.tg.toLowerCase())) || (pr.tgId && list.includes(String(pr.tgId)))));
+    const emails = (CFG.adminEmails || []).map(x => String(x).trim().toLowerCase());
+    const telegram = (CFG.ownerTelegram || []).map(x => String(x).replace(/^@/, "").toLowerCase());
+    return !!((pr.email && emails.includes(pr.email.trim().toLowerCase())) ||
+      (pr.tg && telegram.includes(pr.tg.toLowerCase())) ||
+      (pr.tgId && telegram.includes(String(pr.tgId))));
   }
   const demoRuns = {};
-  function isOwner() { if (!ownerAllowed()) return false; try { return localStorage.getItem("gd_owner") === "1"; } catch (e) { return false; } }
+  function isOwner() { return ownerAllowed(); }
   function viewAdmin() {
-    try { localStorage.setItem("gd_owner", "1"); } catch (e) {}
+    const orders = Array.isArray(ORDERS) ? ORDERS : [];
+    const paid = orders.filter(o => ["paid", "processing", "shipped", "delivered", "completed"].includes(String(o.status || "").toLowerCase()));
+    const revenue = paid.reduce((n, o) => n + (Number(o.total) || 0), 0);
+    const pending = orders.filter(o => !["cancelled", "canceled", "delivered", "completed"].includes(String(o.status || "").toLowerCase())).length;
+    const categories = [...new Set((PRODUCTS || []).map(p => p.category).filter(Boolean))].length;
+    const tile = (label, value, note, href, icon) => `<a class="adm-tile" href="${href}"><span class="adm-tile-icon">${icon}</span><span class="adm-tile-label">${label}</span><strong>${value}</strong><small>${note}</small></a>`;
+    return {
+      title: "Панель администрации",
+      html: `<section class="wrap page admin-dashboard">
+        <div class="admin-hero"><div><span class="admin-eyebrow">AVENUE GLOBAL · CONTROL CENTER</span><h1>Панель администрации</h1><p>Управление магазином и обзор показателей</p></div><span class="admin-secure">OWNER ACCESS</span></div>
+        <div class="admin-section-head"><h2>Обзор магазина</h2><span>Текущие данные</span></div>
+        <div class="adm-metrics">
+          <article class="adm-metric"><span>Заказы</span><strong>${orders.length}</strong><small>Всего заказов</small></article>
+          <article class="adm-metric"><span>Продажи</span><strong>${money(revenue)}</strong><small>По заказам с подтверждённой оплатой</small></article>
+          <article class="adm-metric"><span>В работе</span><strong>${pending}</strong><small>Активные заказы</small></article>
+          <article class="adm-metric"><span>Каталог</span><strong>${(PRODUCTS || []).length}</strong><small>${categories} категорий</small></article>
+        </div>
+        <div class="admin-section-head"><h2>Управление</h2><span>Разделы</span></div>
+        <div class="adm-modules">
+          ${tile("Продажи", "Отчёты и выручка", "Анализ заказов и дохода", "#admin-orders", "↗")}
+          ${tile("Заказы", "Управление", "Статусы и обработка заказов", "#admin-orders", "▤")}
+          ${tile("Товары", "Каталог", "Товары, бренды и цены", "#catalog", "◇")}
+          ${tile("Склад", "Остатки", "Размеры и наличие", "#admin-orders", "▦")}
+          ${tile("Аналитика", "Показатели", "Продажи и популярные товары", "#admin-orders", "⌁")}
+          ${tile("Трейдинг", "Финансовый раздел", "Учёт операций и движения средств", "#admin-trading", "⇄")}
+        </div>
+        <div class="admin-quick"><a class="btn btn-outline" href="#admin-orders">Открыть управление заказами</a><a class="btn btn-ghost" href="#admin-import">Импорт каталога</a></div>
+        <p class="admin-footnote">Показатели рассчитаны по данным, доступным магазину. Финансовый учёт уточняется после подключения серверного источника.</p>
+      </section>`
+    };
+  }
+  function viewAdminOrders() {
     const role = ROLES.includes(state.role) ? state.role : "manager";
     const tasks = ORDERS.filter(o => ROLE_TASKS[role].includes(o.status));
     const list = state.adminAll ? ORDERS : tasks;
     const count = r => ORDERS.filter(o => ROLE_TASKS[r].includes(o.status)).length;
     const html = `<section class="wrap page">
-      <div class="page-head"><h1>${t("adm_title")}</h1><p class="muted prose">${t("adm_note")}</p></div>
+        <div class="page-head"><a class="back" href="#admin">← Панель администрации</a><h1>Управление заказами</h1><p class="muted prose">${t("adm_note")}</p></div>
       <a class="btn btn-outline pz-link" href="#admin-import">⇪ ${state.lang === "ru" ? "Импорт товаров с Poizon" : "Import products from Poizon"}</a>
       <div class="seg adm-roles" role="group" aria-label="${t("adm_roles")}">
         ${ROLES.map(r => `<button type="button" data-action="adm-role" data-r="${r}" aria-pressed="${r === role}">${t("role_" + r)}${count(r) ? ` <span class="badge">${count(r)}</span>` : ""}</button>`).join("")}
@@ -3220,6 +3257,10 @@
     };
   }
 
+
+    function viewAdminTrading() {
+    return { title: "Трейдинг", html: `<section class="wrap page admin-dashboard"><div class="page-head"><a class="back" href="#admin">← Панель администрации</a><h1>Трейдинг</h1><p class="muted prose">Раздел подготовлен для учёта финансовых операций.</p></div><div class="adm-trading-empty"><span>⇄</span><h2>Финансовый учёт</h2><p>Здесь будут отображаться операции, поступления, расходы и баланс после подключения защищённого финансового источника.</p></div></section>` };
+  }
 
   // ===== Admin: Poizon import with visible brand filtering =====
   function viewAdminImport() {
