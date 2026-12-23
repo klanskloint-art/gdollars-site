@@ -9139,3 +9139,32 @@ body.on-pdp2 .hdr { display: none !important; }
   }
   /* Photo wrapper and image dimensions intentionally remain unchanged. */
 }
+
+
+/* AVENUE GLOBAL: slightly tighter product card, white breathing room around unchanged photo */
+@media (max-width: 760px) {
+  .ab-new-rail .card,
+  .ab-category .card,
+  .grid .card,
+  .rail .card,
+  .pont-listing #grid > .card {
+    background: #fff !important;
+    padding-bottom: 6px !important;
+  }
+  .ab-new-rail .card-art-wrap,
+  .ab-category .card-art-wrap,
+  .grid .card-art-wrap,
+  .rail .card-art-wrap,
+  .pont-listing #grid > .card .card-art-wrap {
+    background: #fff !important;
+    box-shadow: 0 0 0 5px #fff !important;
+  }
+  .ab-new-rail .card .card-days,
+  .ab-category .card .card-days,
+  .grid .card .card-days,
+  .rail .card .card-days,
+  .pont-listing #grid > .card .card-days {
+    margin-top: 3px !important;
+  }
+}
+/* The product image element, its dimensions, crop and source are deliberately untouched. */
