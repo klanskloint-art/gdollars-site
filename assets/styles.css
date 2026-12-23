@@ -10089,3 +10089,77 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 @media(min-width:861px) {
   .hdr .search { flex: 1 1 680px !important; max-width: 760px !important; }
 }
+
+
+/* FINAL OVERRIDE — approved AVENUE GLOBAL search + unclipped brand carousel */
+#app > .hdr .hdr-row > form#searchForm.search {
+  display:flex !important;
+  flex:1 1 680px !important;
+  width:100% !important;
+  max-width:760px !important;
+  min-width:0 !important;
+  min-height:58px !important;
+  box-sizing:border-box !important;
+  border:2px solid #171A17 !important;
+  border-radius:999px !important;
+  background:#fff !important;
+  padding:0 7px 0 24px !important;
+  box-shadow:0 2px 10px rgba(20,25,18,.035) !important;
+  outline:none !important;
+}
+#app > .hdr .hdr-row > form#searchForm.search:focus-within {
+  border-color:#171A17 !important;
+  outline:3px solid rgba(23,26,23,.10) !important;
+}
+#app > .hdr .hdr-row > form#searchForm.search input#q {
+  flex:1 1 auto !important;
+  width:100% !important;
+  min-width:0 !important;
+  height:52px !important;
+  background:transparent !important;
+  color:#171A17 !important;
+  font-size:17px !important;
+}
+#app > .hdr .hdr-row > form#searchForm.search input#q::placeholder {
+  color:rgba(23,26,23,.5) !important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] {
+  flex:0 0 44px !important;
+  width:44px !important;
+  height:44px !important;
+  border-radius:50% !important;
+  background:#171A17 !important;
+  color:#fff !important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button svg { stroke:#fff !important; }
+#app .ab-home-brands .ab-home-brand-wrap {
+  position:relative !important;
+  display:block !important;
+  box-sizing:border-box !important;
+  width:100% !important;
+  padding:0 52px !important;
+  overflow:hidden !important;
+}
+#app .ab-home-brands .ab-home-brand-rail {
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  box-sizing:border-box !important;
+  overflow-x:auto !important;
+  overflow-y:hidden !important;
+  padding:2px 3px 10px !important;
+  scroll-padding-inline:8px !important;
+}
+#app .ab-home-brands .ab-brand-prev { left:3px !important; z-index:5 !important; }
+#app .ab-home-brands .ab-brand-next { right:3px !important; z-index:5 !important; }
+#app .ab-home-brands .ab-home-brand { flex-shrink:0 !important; }
+@media(max-width:640px) {
+  #app > .hdr .hdr-row > form#searchForm.search {
+    flex:1 1 100% !important;
+    width:100% !important;
+    max-width:none !important;
+    min-height:58px !important;
+    margin:0 !important;
+  }
+  #app .ab-home-brands .ab-home-brand-wrap { padding:0 48px !important; }
+}
