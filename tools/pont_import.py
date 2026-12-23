@@ -144,18 +144,8 @@ def unique_images(values):
     return result
 
 def product_is_complete(item):
-    if len(item.get("images", [])) < MIN_PRODUCT_IMAGES:
-        return False
-    description = re.sub(r"\s+", " ", str(item.get("description") or "")).strip()
-    name = re.sub(r"\s+", " ", str(item.get("name") or "")).strip()
-    if len(description) < 24 or description.casefold() == name.casefold():
-        return False
-    if item.get("brand") in ("", "Unknown"):
-        return False
-    sized = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks", "underwear", "bras"}
-    if item.get("category") in sized and not item.get("sizes"):
-        return False
-    return bool(item.get("category") and item.get("name") and item.get("basePrice"))
+    # Optional fields may be absent on PONT; keep the product and preserve missing values.
+    return bool(item.get("category") and item.get("name") and item.get("basePrice") and item.get("images"))
 
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
@@ -281,13 +271,14 @@ def parse_page(parser, page_url):
     match = re.search(r"(?:артикул|article|sku)\s*[:#№]?\s*([A-Za-z0-9-]+)", " ".join(parser.text_parts), re.I)
     if match:
         article = match.group(1)
-    return {
+    item = {
         "id": "pont-" + (article or re.sub(r"[^a-z0-9]+", "-", clean_name.lower()).strip("-"))[:70],
         "source": "pont", "category": category_for({}, clean_name),
         "brand": brand_from_name(clean_name), "name": clean_name, "article": article,
         "basePrice": price, "currency": currency, "images": images[:30],
         "sizes": list(dict.fromkeys(x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I))), "description": description[:3000], "sourceUrl": page_url
     }
+    return item if product_is_complete(item) else None
     return item if product_is_complete(item) else None
 
 def parse_product(obj, page_url, page_images=None):
