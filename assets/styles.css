@@ -7080,3 +7080,98 @@ body, #app { background: var(--bg); }
   .ab-home-brand-logo svg,.ab-home-brand-logo img{max-height:34px}
   .ab-home-brand>span:last-child{font-size:10px}
 }
+
+
+/* Final home layout polish: compact cards, contained product photography, aligned brand rail */
+.ab-home-brands{
+  width:min(100% - 48px, 1480px)!important;
+  margin:18px auto 22px!important;
+  padding:0!important;
+}
+.ab-home-brands .ab-category-head{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  width:100%!important;margin:0 0 10px!important;padding:0!important;min-height:32px!important;
+}
+.ab-home-brands .ab-category-head h2{
+  margin:0!important;font-size:24px!important;line-height:1.15!important;font-weight:700!important;
+}
+.ab-home-brands .ab-category-head>a{
+  margin:0!important;padding:5px 10px!important;font-size:12px!important;line-height:1.2!important;
+}
+.ab-home-brand-rail{
+  display:grid!important;grid-auto-flow:column!important;grid-auto-columns:92px!important;
+  gap:9px!important;overflow-x:auto!important;overflow-y:hidden!important;
+  padding:0 0 6px!important;margin:0!important;align-items:start!important;
+}
+.ab-home-brand{width:92px!important;gap:5px!important}
+.ab-home-brand-logo{
+  width:92px!important;height:58px!important;min-height:58px!important;
+  padding:8px!important;border-radius:12px!important;background:var(--surface)!important;
+  overflow:hidden!important;
+}
+.ab-home-brand-logo img,.ab-home-brand-logo svg{
+  display:block!important;width:auto!important;height:auto!important;
+  max-width:100%!important;max-height:34px!important;object-fit:contain!important;
+}
+.ab-home-brand>span:last-child{font-size:10px!important;line-height:1.15!important;max-width:100%!important}
+.ab-category{
+  width:min(100% - 48px,1480px)!important;margin:24px auto 30px!important;
+  padding:0!important;background:transparent!important;
+}
+.ab-category .ab-category-head{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  margin:0 0 12px!important;padding:0!important;
+}
+.ab-category .ab-category-head h2{font-size:24px!important;line-height:1.15!important;margin:0!important}
+.ab-category .ab-category-head a{font-size:12px!important}
+.ab-category-grid{
+  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;gap:14px!important;overflow:visible!important;
+  padding:0!important;margin:0!important;
+}
+.ab-category-grid .card{
+  width:100%!important;min-width:0!important;max-width:none!important;
+  border-radius:12px!important;overflow:hidden!important;background:var(--surface)!important;
+}
+.ab-category-grid .card-link{
+  display:flex!important;flex-direction:column!important;gap:4px!important;
+  height:100%!important;padding:0 0 10px!important;
+}
+.ab-category-grid .card-art-wrap{
+  width:100%!important;height:auto!important;aspect-ratio:1/1!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  overflow:hidden!important;border-radius:12px!important;background:var(--surface-2)!important;
+}
+.ab-category-grid .card-art{
+  width:100%!important;height:100%!important;display:flex!important;
+  align-items:center!important;justify-content:center!important;overflow:hidden!important;
+}
+.ab-category-grid .card-art img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:100%!important;max-height:100%!important;object-fit:contain!important;
+  object-position:center!important;padding:12px!important;box-sizing:border-box!important;
+}
+.ab-category-grid .card-brand,.ab-category-grid .card-name,
+.ab-category-grid .card-price,.ab-category-grid .card-days{
+  margin-left:10px!important;margin-right:10px!important;
+}
+.ab-category-grid .card-brand{font-size:10px!important;line-height:1.2!important;margin-top:6px!important}
+.ab-category-grid .card-name{font-size:12px!important;line-height:1.25!important;max-height:2.5em!important;overflow:hidden!important}
+.ab-category-grid .card-price{font-size:13px!important;line-height:1.2!important;margin-top:4px!important}
+.ab-category-grid .card-days{font-size:10px!important;margin-top:3px!important}
+.ab-category-grid .fav{top:8px!important;right:8px!important}
+@media(max-width:900px){
+ .ab-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+}
+@media(max-width:600px){
+ .ab-home-brands{width:calc(100% - 32px)!important;margin:14px auto 18px!important}
+ .ab-home-brands .ab-category-head h2{font-size:21px!important}
+ .ab-home-brand-rail{grid-auto-columns:82px!important;gap:8px!important}
+ .ab-home-brand,.ab-home-brand-logo{width:82px!important}
+ .ab-home-brand-logo{height:54px!important;min-height:54px!important}
+ .ab-category{width:calc(100% - 32px)!important;margin:20px auto 26px!important}
+ .ab-category .ab-category-head h2{font-size:21px!important}
+ .ab-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .ab-category-grid .card-art-wrap{aspect-ratio:1/1!important}
+ .ab-category-grid .card-art img{padding:9px!important}
+}
