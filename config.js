@@ -9,6 +9,7 @@ window.GD_CONFIG = {
 
   // demo admin panel at #admin (manager, buyer, warehouse, logist); set false before launch
   adminPage: true,
+  adminEmails: ["klausklouns@gmail.com", "klanskloint@gmail.com", "lukasvinston@gmail.com"],
 
   // 1 ¥ (CNY) in сум; update to the current rate
   cnyToUzs: 1750,
