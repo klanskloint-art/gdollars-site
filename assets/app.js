@@ -87,15 +87,24 @@
     .filter(p => !CFG.onlyReal || isReal(p));
   function inferCatalogBrand(p) {
     if (p.brand && p.brand !== "Unknown") return p.brand;
-    const n = String(p.name || "");
+    const n = [p.name, p.description, p.article, p.sourceUrl].filter(Boolean).join(" ");
     const rules = [
-      ["New Balance", /\bnew balance\b|\bNB\s?\d/i], ["adidas Originals", /\badidas originals\b|\bsamba\b|\bgazelle\b|\bcampus 00s\b|\bspezial\b/i],
-      ["Adidas", /\badidas\b/i], ["Nike", /\bnike\b|\bair force\b|\bdunk low\b/i], ["Jordan", /\bair jordan\b|\bjordan\b|\bjumpman\b/i],
-      ["Salomon", /\bsalomon\b|\bxt[- ]?[0-96]/i], ["Puma", /\bpuma\b|\bspeedcat\b/i], ["ASICS", /\basics\b|\bgel[- ]?(?:1130|kayano|nyc)\b/i],
-      ["Converse", /\bconverse\b|\bchuck taylor\b/i], ["Vans", /\bvans\b|\bold skool\b/i], ["Reebok", /\breebok\b/i],
-      ["Uniqlo", /\buniqlo\b/i], ["A BATHING APE", /\ba bathing ape\b|\bbape\b/i], ["Stone Island", /\bstone island\b/i],
-      ["Gucci", /\bgucci\b/i], ["Prada", /\bprada\b/i], ["Coach", /\bcoach\b/i], ["Louis Vuitton", /\blouis vuitton\b/i],
-      ["Michael Kors", /\bmichael kors\b/i], ["Carhartt WIP", /\bcarhartt\b/i], ["New Era", /\bnew era\b/i]
+      ["New Balance", /new balance|\\bNB\\s?(?:530|550|574|2002|1906|9060|990|991|993|327|480)\\b/i],
+      ["adidas Originals", /adidas originals|samba|gazelle|campus(?: 00s)?|spezial|handball spezial/i],
+      ["Adidas", /\\badidas\\b|ultraboost|superstar|stan smith|forum low/i],
+      ["Nike", /\\bnike\\b|air force 1|af1|dunk low|dunk high|air max|p-6000|vomero|cortez|tech fleece|heritage 20l/i],
+      ["Jordan", /\\bair jordan\\b|\\bjordan\\b|jumpman|jordan travel/i],
+      ["Salomon", /\\bsalomon\\b|xt[- ]?(?:6|4|wing)/i], ["Puma", /\\bpuma\\b|speedcat|suede classic/i],
+      ["ASICS", /\\basics\\b|gel[- ]?(?:1130|kayano|nyc|venture)/i], ["Converse", /\\bconverse\\b|chuck taylor/i],
+      ["Vans", /\\bvans\\b|old skool|sk8-hi/i], ["Reebok", /\\breebok\\b|club c|classic leather/i],
+      ["Uniqlo", /\\buniqlo\\b/i], ["A BATHING APE", /a bathing ape|\\bbape\\b/i],
+      ["Stone Island", /stone island/i], ["Gucci", /\\bgucci\\b/i], ["Prada", /\\bprada\\b/i],
+      ["Coach", /\\bcoach\\b/i], ["Louis Vuitton", /louis vuitton|\\blv\\b/i],
+      ["Michael Kors", /michael kors/i], ["Carhartt WIP", /carhartt/i], ["New Era", /new era/i],
+      ["The North Face", /the north face|\\btnf\\b/i], ["Arc'teryx", /arc'teryx|arcteryx/i],
+      ["Burberry", /burberry/i], ["Balenciaga", /balenciaga/i], ["Dior", /\\bdior\\b/i],
+      ["Fendi", /\\bfendi\\b/i], ["Lacoste", /lacoste/i], ["Under Armour", /under armour/i],
+      ["Hugo Boss", /hugo boss/i], ["Tommy Hilfiger", /tommy hilfiger/i], ["Ralph Lauren", /ralph lauren|polo ralph/i]
     ];
     const hit = rules.find(([, re]) => re.test(n));
     return hit ? hit[0] : (p.brand || "Unknown");
