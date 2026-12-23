@@ -207,6 +207,9 @@ def parse_page(parser, page_url):
             sizes = extract_sizes(obj)
             if sizes:
                 item["sizes"] = sizes
+            size_prices = extract_size_prices(obj)
+            if size_prices:
+                item["sizePrices"] = size_prices
             return item
     meta = parser.meta
     name = (meta.get("og:title") or meta.get("twitter:title") or meta.get("title") or "").strip()
