@@ -1723,16 +1723,27 @@
     const crumb = $("#catCrumb"); if (crumb) crumb.textContent = $("#catTitle").textContent;
     const rail = $("#pontCategoryRail");
     if (rail && !rail.dataset.ready) {
-      const source = f.cat === "all" || f.cat === "acc" ? PRODUCTS : PRODUCTS.filter(p => p.category === f.cat);
-      const kinds = [];
-      source.forEach(p => { const k = kindOf(p); if (!kinds.some(x => x.name === k)) kinds.push({name:k, product:p}); });
-      const fallback = ["shoes","hoodies","jackets","bags"].filter(c => PRODUCTS.some(p => p.category === c)).map(c => ({name:catName(c),product:PRODUCTS.find(p => p.category === c)}));
-      const tiles = (kinds.length >= 3 ? kinds : fallback).slice(0,8);
-      rail.innerHTML = tiles.map(x => `<a class="pont-cat-tile" href="#catalog-${x.product.category}"><span>${media(x.product,"pont-cat-photo",false)}</span><b>${esc(x.name)}</b></a>`).join("");
+      // Keep the same cross-category navigation on every catalog page.
+      const categoryOrder = ["jackets","hoodies","tshirts","shoes","pants","shorts","coats","socks","underwear","bras","bags","caps","watches"];
+      const tiles = categoryOrder.map(key => {
+        const product = PRODUCTS.find(p => p.category === key && p.images && p.images.length);
+        return product ? { key, name: catName(key), product } : null;
+      }).filter(Boolean);
+      const drawTiles = expanded => {
+        const visible = expanded ? tiles : tiles.slice(0, 11);
+        rail.innerHTML = visible.map(x => `<a class="pont-cat-tile" href="#catalog-${x.key}"><span>${media(x.product,"pont-cat-photo",false)}</span><b>${esc(x.name)}</b></a>`).join("")
+          + (tiles.length > 11 ? `<button type="button" class="pont-cat-tile pont-cat-more" data-rail-more="1"><span><b>${expanded ? (state.lang === "ru" ? "Скрыть" : "Less") : (state.lang === "ru" ? "Ещё " + (tiles.length - 11) : "More " + (tiles.length - 11))}</b><i>⌄</i></span></button>` : "");
+      };
+      drawTiles(false);
+      rail.addEventListener("click", e => {
+        if (e.target.closest("[data-rail-more]")) {
+          const expanded = rail.dataset.expanded !== "1";
+          rail.dataset.expanded = expanded ? "1" : "0";
+          drawTiles(expanded);
+        }
+      });
       rail.dataset.ready = "1";
     }
-    const recRail = $("#pontRecRail");
-    if (recRail) recRail.innerHTML = popularPick(list, 6).map(card).join("");
     const active = ["gender", "brand", "color", "size", "price", "tier"].filter(k => f[k] !== "all").length;
     const fc = $("#fcount");
     if (fc) { fc.textContent = active; fc.hidden = !active; }
