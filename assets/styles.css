@@ -9708,3 +9708,42 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 .pdp-editorial-gallery .pdp-gallery-dots .pdp-dot[aria-pressed=true]{border:2px solid #171717!important;opacity:1;transform:none!important}
 .pdp-editorial .psz-row .psz-b{display:flex!important;flex-direction:column!important;align-items:center!important;gap:3px!important;min-width:52px!important;padding:9px 10px!important}
 .pdp-editorial .psz-row .psz-b small{font-size:10px!important;line-height:1.2!important;color:#777!important;font-weight:500!important;white-space:nowrap!important}
+
+
+/* AVENUE GLOBAL catalog — PONT reference layout */
+.srch-topline{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:28px!important;margin:14px 0 18px!important}
+.srch-topline .srch-head{margin:0!important;flex:1 1 auto!important;min-width:0!important}
+.srch-topline .srch-head h1{margin:0 0 4px!important;font-size:30px!important;font-weight:600!important}
+.srch-topline .srch-head p{margin:0!important}
+.srch-topline .srch-msearch{display:flex!important;position:static!important;flex:0 1 42%!important;width:42%!important;max-width:620px!important;height:50px!important;margin:0!important;padding:0 10px 0 18px!important;background:#A6F33F!important;color:#15210B!important;border:0!important;border-radius:16px!important;box-shadow:none!important}
+.srch-topline .srch-msearch input{color:#15210B!important;font:500 16px Inter,sans-serif!important}
+.srch-topline .srch-msearch input::placeholder{color:#36521F!important;opacity:.82!important}
+.srch-topline .srch-msearch button{width:38px!important;height:38px!important;background:transparent!important;color:#15210B!important}
+.srch-depts{display:flex!important;gap:12px!important;margin:8px 0 22px!important;overflow-x:auto!important;scrollbar-width:none!important}
+.srch-dept{min-width:108px!important;max-width:112px!important;gap:7px!important;font:600 13px/1.2 Inter,sans-serif!important}
+.srch-dept-pic{width:108px!important;height:130px!important;border:1px solid #E5E5E5!important;border-radius:15px!important;background:#fff!important}
+.srch-dept[aria-pressed=true] .srch-dept-pic{border:2px solid #111!important;box-shadow:none!important}
+.srch-grid{grid-template-columns:280px minmax(0,1fr)!important;gap:28px!important;margin-top:12px!important}
+.srch-side h3{font-size:16px!important;margin:8px 0 12px!important}
+.srch-price input{height:40px!important;border-radius:9px!important}
+.srch-sys{grid-template-columns:repeat(3,1fr)!important}
+.srch-sys button{height:36px!important}
+.srch-sizes{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px 8px!important;max-height:360px!important}
+.srch-size{font-size:14px!important}
+.srch-size input,.srch-brand input{width:17px!important;height:17px!important}
+.srch-bq{height:42px!important;border-radius:10px!important}
+.srch-bq input{font-size:14px!important}
+.srch-bar{margin:0 0 12px!important}
+.srch-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:28px 22px!important}
+.srch-cards .card{min-width:0!important}
+.srch-cards .card-art,.srch-cards .card-art-wrap{background:#fff!important}
+.srch-cards .card-art img{object-fit:contain!important;background:#fff!important;mix-blend-mode:multiply}
+@media(max-width:900px){
+ .srch-topline{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important}
+ .srch-topline .srch-msearch{width:100%!important;max-width:none!important;flex:0 0 50px!important}
+ .srch-dept{min-width:78px!important;max-width:82px!important;font-size:11px!important}
+ .srch-dept-pic{width:78px!important;height:90px!important}
+ .srch-grid{grid-template-columns:1fr!important;gap:12px!important}
+ .srch-side{display:none}
+ .srch-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 12px!important}
+}
