@@ -1090,13 +1090,22 @@
   function brandLogo(name, cls, eager) {
     const local = (window.BRAND_LOGOS_LOCAL || {})[name] || ((window.GD_BRANDS || []).find(b => b.name === name) || {}).logo || "";
     const domains = window.GD_BRAND_DOMAINS || {};
-    const domain = String(domains[name] || "").trim().replace("https://", "").replace("http://", "").split("/")[0];
+    const brandKey = String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const domainExceptions = {
+      hm: "hm.com",
+      lcwaikiki: "lcwaikiki.com",
+      tissot: "tissotwatches.com",
+      casiogshock: "gshock.com",
+      emporioarmani: "armani.com"
+    };
+    let domain = domainExceptions[brandKey] || String(domains[name] || "").trim().replace("https://", "").replace("http://", "").split("/")[0];
+    if (!domain) domain = brandKey ? brandKey + ".com" : "";
     const token = String(CFG.logoDevToken || "").trim();
     let src = "";
     if (typeof local === "string" && (local.startsWith("/") || local.startsWith("data:image/"))) src = local;
     else if (domain && token) src = "https://img.logo.dev/" + encodeURIComponent(domain) + "?token=" + encodeURIComponent(token) + "&size=256&format=png";
     if (!src) return wordmark(name);
-    return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="${esc(name)}" loading="${eager ? "eager" : "lazy"}" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
+    return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="${esc(name)}" loading="lazy" decoding="async" width="80" height="80" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">${wordmark(name).replace("<span ", "<span hidden ")}`;
   }
   function wordmark(name) {
     // Plain text wordmark (no official logos): style varies a little by brand for a varied grid.
