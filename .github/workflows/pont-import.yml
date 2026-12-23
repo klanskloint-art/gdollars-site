@@ -11,7 +11,7 @@ on:
       batch_size:
         description: "Maximum number of new products to add in this run"
         required: true
-        default: "1000"
+        default: "10000"
         type: string
   schedule:
     - cron: "17 3 * * *"
