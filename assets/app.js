@@ -386,7 +386,6 @@
   function card(p) {
     if (!Array.isArray(p.images) || !p.images.some(src => typeof src === "string" && src.trim())) return "";
     const flag = p.tags.includes("new") ? t("flag_new") : "";
-    const sp = p.price && CFG.split && CFG.split.parts > 1 ? Math.ceil(p.price / CFG.split.parts / 100) * 100 : 0;
     return `<div class="card">
       <a class="card-link" href="#p-${esc(p.id)}">
         <div class="card-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}${favBtn(p)}</div>
@@ -395,7 +394,6 @@
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
         ${!p.price ? `<span class="card-price card-ask">${state.lang === "ru" ? "Цена — на странице товара" : "Price on the product page"}</span>` : ""}
         <span class="card-price${p.oldPrice ? " is-sale" : ""}"${!p.price ? " hidden" : ""}>${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
-        ${sp ? `<span class="card-split"><span class="split-chip">${money(sp)} × ${CFG.split.parts}</span><span class="split-word">${t("split_word")}</span></span>` : ""}
         <span class="card-days">${ICON_GEM}${t("days_short", { days: CFG.deliveryDays })}</span>
       </a>
     </div>`;
