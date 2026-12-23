@@ -150,8 +150,13 @@
       return Object.assign(p, { oldPrice: p.price, salePct: pct, price: Math.ceil(p.price * (1 - pct / 100) / CFG.roundTo) * CFG.roundTo });
     })
     .filter(p => {
-      if (p.noPrice && p.price === null) { p.price = 0; return true; }   // real Poizon item, price asked live on its page
-      if (p.price === null) console.warn("[AVENUE SHOP] Hidden product (unknown category or missing dewuCny):", p.id);
+      // Temporarily hide PONT products until a real positive public price is available.
+      if (p.source === "pont" && !(Number(p.price) > 0)) {
+        console.warn("[AVENUE GLOBAL] Temporarily hidden PONT product without a valid price:", p.id);
+        return false;
+      }
+      if (p.noPrice && p.price === null) { p.price = 0; return true; }   // non-PONT item, price asked live on its page
+      if (p.price === null) console.warn("[AVENUE GLOBAL] Hidden product (unknown category or missing price):", p.id);
       return p.price !== null;
     })
     .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (src.trim().startsWith("https://") || src.trim().startsWith("http://"))));
