@@ -7193,3 +7193,26 @@ body, #app { background: var(--bg); }
   .ab-home-brand-logo img,
   .ab-home-brand-logo svg{max-height:40px!important}
 }
+
+
+/* Brand showcase: full logo grid on desktop and mobile */
+.ab-home-brand-rail{
+ display:grid!important;grid-auto-flow:initial!important;
+ grid-template-columns:repeat(6,minmax(0,1fr))!important;
+ grid-auto-columns:unset!important;gap:12px!important;
+ overflow:visible!important;padding:0!important;margin:0!important;
+}
+.ab-home-brand{width:auto!important;min-width:0!important}
+.ab-home-brand-logo{
+ width:100%!important;height:70px!important;min-height:70px!important;
+ padding:7px!important;background:#fff!important;background-color:#fff!important;
+ border-radius:14px!important;
+}
+.ab-home-brand-logo img,.ab-home-brand-logo svg{max-width:100%!important;max-height:48px!important;object-fit:contain!important}
+.ab-home-brand>span:last-child{font-size:11px!important}
+@media(max-width:650px){
+ .ab-home-brand-rail{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important}
+ .ab-home-brand:nth-child(n+5){display:none!important}
+ .ab-home-brand-logo{height:64px!important;min-height:64px!important;padding:6px!important;background:#fff!important}
+ .ab-home-brand-logo img,.ab-home-brand-logo svg{max-height:46px!important}
+}
