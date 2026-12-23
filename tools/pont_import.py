@@ -26,6 +26,7 @@ UA = "GDollars-PublicCatalogImporter/1.0"
 DELAY = float(os.getenv("PONT_DELAY", "0.35"))
 BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "1")))
 BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
+MIN_PRODUCT_IMAGES = 3
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
 
 def fetch(url):
@@ -54,10 +55,15 @@ class JsonLdScripts(HTMLParser):
             if key and value:
                 self.meta.setdefault(key, value.strip())
         if tag == "img":
-            for key in ("src", "data-src", "data-original", "data-lazy-src"):
+            for key in ("src", "data-src", "data-original", "data-lazy-src", "data-zoom-image"):
                 value = attrs.get(key)
                 if value and value.startswith("https://"):
                     self.images.append(value)
+            for key in ("srcset", "data-srcset"):
+                for candidate in attrs.get(key, "").split(","):
+                    url = candidate.strip().split(" ")[0]
+                    if url.startswith("https://"):
+                        self.images.append(url)
         if tag == "button":
             self.button_active, self.button_parts = True, []
         if tag == "script":
