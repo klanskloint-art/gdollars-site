@@ -4,6 +4,16 @@ self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
+    const target = await caches.open(CACHE);
+    for (const key of keys.filter(name => name === "gd-v3" || name.startsWith("avenue-global-"))) {
+      const source = await caches.open(key);
+      for (const request of await source.keys()) {
+        if (!(await target.match(request))) {
+          const response = await source.match(request);
+          if (response) await target.put(request, response);
+        }
+      }
+    }
     await Promise.all(keys.filter(key => key.startsWith("avenue-global-") && key !== CACHE).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
