@@ -9,9 +9,9 @@ on:
         default: "0"
         type: string
       batch_size:
-        description: "Pages to scan in this run (keep at 4000 or less)"
+        description: "Maximum number of new products to add in this run"
         required: true
-        default: "4000"
+        default: "1000"
         type: string
   schedule:
     - cron: "17 3 * * *"
