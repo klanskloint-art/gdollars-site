@@ -10781,3 +10781,26 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   padding: 0 !important;
   object-fit: contain !important;
 }
+
+
+/* v-logo-white-final: remove the inner image frame/shadow; keep the whole tile white */
+#app .br-entry .br-card,
+#app .br-entry .br-card-mark {
+  background: #fff !important;
+}
+#app .br-entry .br-card-mark img.blogo,
+#app .br-entry .br-card-mark img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 90% !important;
+  max-height: 86% !important;
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  object-fit: contain !important;
+  mix-blend-mode: multiply !important;
+}
