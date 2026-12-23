@@ -1641,7 +1641,14 @@
           </div>
         </div>
       </div>
-      <div class="grid" id="grid"></div>
+      <div class="pont-results-layout">
+        <aside class="pont-sidebar">
+          <section><h3>${state.lang === "ru" ? "Цена, сум" : "Price, UZS"}</h3><div class="pont-price-inputs"><input id="sidePriceMin" type="number" min="0" placeholder="${state.lang === "ru" ? "от" : "from"}"><input id="sidePriceMax" type="number" min="0" placeholder="${state.lang === "ru" ? "до" : "to"}"></div></section>
+          <section><h3>${t("size")}</h3><div class="pont-size-systems"><button type="button" class="active">EU</button><button type="button" disabled>US</button><button type="button" disabled>UK</button></div><div class="pont-size-list">${sizesFor(f.cat).map(z => `<label><input type="checkbox" data-side-size="${esc(z)}" ${f.size === z ? "checked" : ""}><span>${esc(sizeLabel(z))}</span></label>`).join("")}</div></section>
+          <section><h3>${t("brand")}</h3><input class="pont-brand-search" id="sideBrandSearch" placeholder="${state.lang === "ru" ? "Поиск бренда" : "Search brand"}"><div class="pont-brand-list" id="sideBrandList">${brandsFor(f.cat).slice(0,30).map(b => `<label><input type="checkbox" data-side-brand="${esc(b)}" ${f.brand === b ? "checked" : ""}><span>${esc(b)}</span></label>`).join("")}</div></section>
+        </aside>
+        <div class="pont-results"><div class="grid" id="grid"></div></div>
+      </div>
     </section>`;
 
     return {
