@@ -8526,3 +8526,69 @@ html,body,#app{background:#fff!important;color:#111!important}
   box-shadow:0 2px 12px #b7ff0044!important;
  }
 }
+
+
+/* iPad / tablet layout: use the available screen like desktop, not narrow phone mode */
+@media (min-width:761px) and (max-width:1100px){
+  html,body{min-width:0!important}
+  #app .wrap{width:100%!important;max-width:1180px!important;padding-left:28px!important;padding-right:28px!important;margin-left:auto!important;margin-right:auto!important}
+  #app .pont-listing .grid,
+  #app .grid:not(.srch-cards){
+    display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    column-gap:22px!important;row-gap:30px!important;
+    width:100%!important;max-width:none!important;
+  }
+  #app .pont-listing .grid .card,
+  #app .grid .card{min-width:0!important;width:100%!important}
+  #app .pont-listing .grid .card-art-wrap,
+  #app .grid .card-art-wrap{width:100%!important;aspect-ratio:1/1!important}
+  #app .pont-listing .grid .card-art-wrap img,
+  #app .grid .card-art-wrap img{width:100%!important;height:100%!important;object-fit:contain!important}
+  #app .pont-listing .grid .card-info,
+  #app .grid .card-info{padding:12px 10px 14px!important}
+  #app .pont-listing .grid .card-name,
+  #app .grid .card-name{font-size:15px!important;line-height:1.35!important}
+  #app .pont-listing .grid .card-price,
+  #app .grid .card-price{font-size:18px!important}
+  /* Product page: gallery and purchase details side by side, like desktop */
+  #app .pdp-editorial{
+    display:grid!important;
+    grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr)!important;
+    column-gap:42px!important;row-gap:0!important;
+    align-items:start!important;
+    max-width:1180px!important;
+    padding:22px 28px 54px!important;
+    margin:0 auto!important;
+  }
+  #app .pdp-editorial>.back{grid-column:1/-1!important;margin:0 0 18px!important}
+  #app .pdp-editorial-gallery{
+    grid-column:1!important;grid-row:2!important;
+    width:100%!important;min-width:0!important;margin:0!important;
+    position:relative!important;align-self:start!important;
+  }
+  #app .pdp-editorial-gallery .pdp-media{
+    width:100%!important;height:auto!important;min-height:0!important;
+    max-height:none!important;aspect-ratio:4/5!important;
+    background:#f7f7f5!important;overflow:hidden!important;
+  }
+  #app .pdp-editorial-gallery .pdp-media img{
+    display:block!important;width:100%!important;height:100%!important;
+    max-width:100%!important;max-height:100%!important;
+    object-fit:contain!important;padding:5%!important;
+    transform:scale(1.12)!important;
+  }
+  #app .pdp-editorial-body{
+    grid-column:2!important;grid-row:2!important;
+    width:100%!important;max-width:none!important;min-width:0!important;
+    margin:0!important;padding:8px 0 40px!important;
+  }
+  #app .pdp-editorial .pdp-title{font-size:clamp(27px,3.3vw,40px)!important;line-height:1.15!important}
+  #app .pdp-editorial-price{font-size:26px!important;margin:18px 0 24px!important}
+  #app .pdp-editorial-thumbs{justify-content:flex-start!important;padding:12px 0!important}
+}
+@media (min-width:761px) and (max-width:900px){
+  #app .pdp-editorial{grid-template-columns:minmax(0,1fr) minmax(300px,.95fr)!important;column-gap:24px!important;padding-inline:20px!important}
+  #app .pdp-editorial-body{padding-top:0!important}
+  #app .pont-listing .grid,#app .grid:not(.srch-cards){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px 16px!important}
+}
