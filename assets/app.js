@@ -637,7 +637,7 @@
     const next = (current + (dx < 0 ? 1 : -1) + p.images.length) % p.images.length;
     img.dataset.orig = p.images[next];
     img.src = imgUrl(p.images[next], 900);
-    $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+    $$$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
   }
   document.addEventListener("pointerdown", e => {
     if (!e.target.closest || !e.target.closest(".pdp-media")) return;
@@ -3745,7 +3745,7 @@
         if (p.images[index]) {
           img.dataset.orig = p.images[index];
           img.src = imgUrl(p.images[index], 900);
-          $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+          $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
         }
       }
     } else if (action === "fav") {
@@ -3883,7 +3883,7 @@
       if (p && img && p.images[index]) {
         img.dataset.orig = p.images[index];
         img.src = imgUrl(p.images[index], 900);
-        $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+        $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
       }
     } else if (action === "copy") {
       const box = $("#" + el.dataset.target);
