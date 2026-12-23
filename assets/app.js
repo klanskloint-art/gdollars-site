@@ -1774,6 +1774,15 @@
           <h1 class="pdp-title">${esc(p.name)}</h1>
         </div>
         <div class="pdp-editorial-price" id="pdpPrice">${priceText}</div>
+        <div class="pdp-pont-meta">
+          <div class="pdp-pont-tags"><span class="pdp-pont-original">✓ <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-tag">${esc(catName(p.category))}</span></div>
+          <div class="pdp-pont-breadcrumb">${state.lang === "ru" ? "Главная" : "Home"} › ${state.lang === "ru" ? "Бренды" : "Brands"} › ${esc(p.brand)} › ${esc(p.name)}</div>
+          <div class="pdp-pont-specs">
+            <div><b>${state.lang === "ru" ? "Артикул" : "Article"}</b><span>${esc(p.article || p.sku || p.id.replace(/^pont-/, ""))}</span></div>
+            <div><b>${state.lang === "ru" ? "Посадка" : "Fit"}</b><span>${esc(p.fit || (p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : (state.lang === "ru" ? "Унисекс" : "Unisex")))}</span></div>
+            <div><b>${state.lang === "ru" ? "Сезон" : "Season"}</b><span>${esc(p.season || p.seasons || (p.category === "shoes" ? (state.lang === "ru" ? "весна, лето, осень, зима" : "Spring, summer, autumn, winter") : (state.lang === "ru" ? "всесезонный" : "All season")))}</span></div>
+          </div>
+        </div>
         <div class="pdp-editorial-size">
           <div class="pdp-editorial-label">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")} <span>${sel ? esc(sizeLabel(sel)) : ""}</span></div>
           <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
@@ -1789,6 +1798,11 @@
             <button type="button" data-action="qty-up" aria-label="+">+</button>
           </div>
           <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button>
+        </div>
+        <div class="pdp-pont-help">
+          <a href="#size-help" data-action="size-help">${state.lang === "ru" ? "⌁  Как определить размер" : "⌁  Size guide"}</a>
+          <p><span class="pdp-pont-gem">◇</span> ${state.lang === "ru" ? "Этот товар можно вернуть, если он вам не подойдёт." : "You can return this item if it does not fit."} <a href="#returns" data-action="returns-info">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></p>
+          <a href="${esc(tgUrl(state.lang === "ru" ? "Здравствуйте! Вопрос по товару: " + p.brand + " " + p.name : "Hello! Question about product: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">◯ ${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</a>
         </div>
         <div class="pdp-editorial-description">
           <details open><summary>${t("pd_desc")}</summary><p>${esc(describe(p))}</p></details>
