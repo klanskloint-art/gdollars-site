@@ -8985,3 +8985,45 @@ html,body,#app{background:#fff!important;color:#111!important}
     /* intentionally unchanged: preserve the current photo height */
   }
 }
+
+
+/* FIX: real product-card markup is .card > .card-link (not .card-info). Compact only the text area. */
+@media (max-width: 760px) {
+  .card > .card-link > .card-brand {
+    display:block!important;
+    margin:7px 0 0!important;
+    font-size:10px!important;
+    line-height:1.1!important;
+  }
+  .card > .card-link > .card-name {
+    display:-webkit-box!important;
+    -webkit-box-orient:vertical!important;
+    -webkit-line-clamp:2!important;
+    overflow:hidden!important;
+    min-height:0!important;
+    height:auto!important;
+    max-height:2.35em!important;
+    margin:4px 0 0!important;
+    font-size:12px!important;
+    line-height:1.17!important;
+  }
+  .card > .card-link > .card-price {
+    display:block!important;
+    margin:7px 0 0!important;
+    font-size:13px!important;
+    line-height:1.15!important;
+  }
+  .card > .card-link > .card-split {
+    display:block!important;
+    margin:5px 0 0!important;
+    font-size:11px!important;
+    line-height:1.15!important;
+  }
+  .card > .card-link > .card-days {
+    display:block!important;
+    margin:6px 0 0!important;
+    font-size:10px!important;
+    line-height:1.1!important;
+  }
+  /* Keep .card-art-wrap and its image dimensions untouched. */
+}
