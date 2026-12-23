@@ -9027,3 +9027,10 @@ html,body,#app{background:#fff!important;color:#111!important}
   }
   /* Keep .card-art-wrap and its image dimensions untouched. */
 }
+
+
+/* Product pages: clean header-free view. Keep the catalog header in normal flow. */
+@media (min-width: 861px) {
+  .hdr { position: relative; top: auto; }
+}
+body.on-pdp2 .hdr { display: none !important; }
