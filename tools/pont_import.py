@@ -266,8 +266,7 @@ def parse_page(parser, page_url):
     name = (meta.get("og:title") or meta.get("twitter:title") or meta.get("title") or "").strip()
     description = (meta.get("og:description") or meta.get("description") or "").strip()
     image = meta.get("og:image") or meta.get("twitter:image")
-    images = ([image] if image else []) + parser.images
-    images = list(dict.fromkeys(x for x in images if x.startswith("https://")))
+    images = unique_images(([image] if image else []) + parser.images)
     price_raw = (meta.get("product:price:amount") or meta.get("og:price:amount") or
                  meta.get("price") or meta.get("product:price"))
     currency = (meta.get("product:price:currency") or meta.get("og:price:currency") or "UZS").upper()
@@ -275,7 +274,7 @@ def parse_page(parser, page_url):
         price = float(re.sub(r"[^0-9.]", "", str(price_raw)))
     except Exception:
         price = None
-    if not name or not images or not price:
+    if not name or len(images) < MIN_PRODUCT_IMAGES or not price:
         return None
     clean_name = re.sub(r"\s*[|–—-]\s*(PONT.*)$", "", name, flags=re.I).strip()
     article = ""
@@ -285,12 +284,12 @@ def parse_page(parser, page_url):
     return {
         "id": "pont-" + (article or re.sub(r"[^a-z0-9]+", "-", clean_name.lower()).strip("-"))[:70],
         "source": "pont", "category": category_for({}, clean_name),
-        "brand": "Unknown", "name": clean_name, "article": article,
+        "brand": brand_from_name(clean_name), "name": clean_name, "article": article,
         "basePrice": price, "currency": currency, "images": images[:30],
         "sizes": [], "description": description[:3000], "sourceUrl": page_url
     }
 
-def parse_product(obj, page_url):
+def parse_product(obj, page_url, page_images=None):
     offers = obj.get("offers") or {}
     if isinstance(offers, list):
         offers = offers[0] if offers else {}
@@ -300,13 +299,13 @@ def parse_product(obj, page_url):
     except Exception:
         return None
     name = str(scalar(obj.get("name"))).strip()
-    brand = str(scalar(obj.get("brand"))).strip()
+    brand = str(scalar(obj.get("brand"))).strip() or brand_from_name(name)
     sku = str(obj.get("sku") or obj.get("mpn") or obj.get("productID") or "").strip()
-    images = obj.get("image") or []
-    if isinstance(images, str):
-        images = [images]
-    images = [str(scalar(x)) for x in images if str(scalar(x)).startswith("https://")]
-    if not name or not images:
+    raw_images = obj.get("image") or []
+    if not isinstance(raw_images, list):
+        raw_images = [raw_images]
+    images = unique_images(raw_images + (page_images or []))
+    if not name or len(images) < MIN_PRODUCT_IMAGES:
         return None
     ident = sku or re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
     return {
@@ -318,7 +317,7 @@ def parse_product(obj, page_url):
         "article": sku,
         "basePrice": price,
         "currency": "UZS",
-        "images": list(dict.fromkeys(images))[:12],
+        "images": images[:30],
         "sizes": extract_sizes(obj),
         "sizePrices": extract_size_prices(obj),
         "description": str(scalar(obj.get("description")))[:1500],
