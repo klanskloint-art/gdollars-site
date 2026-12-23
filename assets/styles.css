@@ -10624,3 +10624,44 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   #app .ab-home-brands .ab-home-brand>span:last-child { display:block!important; width:100%!important; color:#262626!important; font-size:10px!important; line-height:1.15!important; font-weight:600!important; text-align:center!important; white-space:nowrap!important; overflow:hidden!important; text-overflow:ellipsis!important; }
   #app .ab-home-brands .ab-brand-prev, #app .ab-home-brands .ab-brand-next { display:none!important; }
 }
+
+
+/* Desktop search/header matched to the supplied AVENUE GLOBAL reference.
+   Scoped to desktop so the mobile header remains unchanged. */
+@media (min-width: 861px) {
+  .hdr { background: #FFFFFF !important; color: #111111; border-bottom: 0; }
+  .hdr-row { align-items: center; gap: 20px; padding: 30px 0 22px; }
+  .hdr .menubtn { color: #59B900; width: 44px; height: 44px; margin-left: -4px; flex: none; }
+  .hdr .menubtn svg { width: 40px; height: 40px; stroke-width: 2.2; }
+  .hdr .logo { font-size: 50px; line-height: 1; letter-spacing: -.045em; white-space: nowrap; }
+  .hdr .logo-word { color: #050505; }
+  .hdr-links { flex: 1 1 auto; gap: clamp(16px, 2.1vw, 34px); overflow: visible; mask: none; -webkit-mask: none; justify-content: space-between; }
+  .hdr-links a { color: #59B900; font-size: clamp(17px, 1.5vw, 23px); font-weight: 600; }
+  .hdr-links a:first-child { color: #59B900; }
+  .hdr-tools { margin-left: 0; flex: none; }
+  .hdr .cartbtn { width: 58px; height: 58px; background: transparent; color: #59B900; }
+  .hdr .cartbtn svg { width: 48px; height: 48px; stroke-width: 1.35; }
+  .hdr .cart-count { background: #B7FF00; color: #111111; border: 0; min-width: 42px; height: 42px; border-radius: 50%; font: 700 19px/42px var(--body); top: -13px; right: -13px; }
+  .hdr .search {
+    order: 5;
+    flex: 0 0 min(59vw, 906px);
+    width: min(59vw, 906px);
+    max-width: 906px;
+    height: 90px;
+    margin: 34px auto 22px;
+    padding: 0 6px 0 34px;
+    gap: 4px;
+    border: 6px solid #B7FF00;
+    border-radius: 50px;
+    background: #FFFFFF;
+    box-shadow: none;
+  }
+  .hdr .search:focus-within { outline: none; border-color: #B7FF00; }
+  .hdr .search input { height: 78px; font-size: 28px; font-weight: 400; color: #111111; }
+  .hdr .search input::placeholder { color: #686868; opacity: 1; }
+  .hdr .search button {
+    flex: none; width: 76px; height: 76px; border-radius: 50%;
+    background: #B7FF00; color: #111111; display: grid; place-items: center;
+  }
+  .hdr .search button svg { width: 36px; height: 36px; stroke-width: 2.2; }
+}
