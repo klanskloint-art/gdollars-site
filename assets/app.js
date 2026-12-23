@@ -116,8 +116,8 @@
   }
   const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { brand: inferCatalogBrand(p), gender: p.gender || (p.source === "pont" ? "unisex" : p.gender), category: accSub(Object.assign({}, p, { category: inferCatalogCategory(p) })) }))
     .map((p, i) => Object.assign({}, p, {
-      price: p.source === "pont" && typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
-      order: i, tags: p.tags || [], images: p.images || [], sizes: p.sizes && p.sizes.length ? p.sizes : ["One size"]
+      price: p.source === "pont" && typeof p.basePrice === "number" ? (String(p.currency || "UZS").toUpperCase() === "UZS" ? p.basePrice : Math.ceil((p.basePrice * ((CFG.rates || {})[String(p.currency).toUpperCase()] || 0)) / CFG.roundTo) * CFG.roundTo || null) : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
+      order: i, tags: p.tags || [], images: p.images || [], sizes: p.sizes && p.sizes.length ? p.sizes : (p.source === "pont" ? [] : ["One size"])
     }))
     .map(p => {
       const sale = CFG.sale || {};
@@ -338,6 +338,7 @@
     }
   };
   function describe(p) {
+    if (p.source === "pont" && (!p.description || p.description.trim() === p.name.trim())) return state.lang === "ru" ? "Описание уточняется" : "Description to be confirmed";
     if (p.description) return typeof p.description === "string" ? p.description : (p.description[state.lang] || p.description.ru || "");
     const L = state.lang === "en" ? "en" : "ru";
     const base = (DESC[L][p.category] || DESC[L].tshirts).replace("{bn}", p.brand + " " + p.name);
