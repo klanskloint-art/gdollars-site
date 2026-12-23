@@ -9693,3 +9693,15 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 .pdp-gallery-dots .pdp-dot[aria-pressed=true] { border:2px solid #111 !important; opacity:1 !important; }
 .pdp-gallery-dots .pdp-dot img { display:block !important; width:100% !important; height:100% !important; object-fit:contain !important; }
 .psz-row .psz-b small { display:block; font-size:9px; line-height:1.1; margin-top:3px; opacity:.75; }
+
+
+/* AVENUE GLOBAL product detail refinements */
+.pdp-editorial-heading{margin-bottom:10px!important}
+.pdp-editorial .pdp-title{font-size:clamp(22px,5.2vw,34px)!important;line-height:1.16!important;letter-spacing:-.025em!important;margin:4px 0 8px!important;overflow-wrap:anywhere}
+.pdp-editorial-price{margin:12px 0 18px!important}
+.pdp-editorial-gallery .pdp-gallery-dots{display:flex!important;justify-content:flex-start!important;gap:9px!important;overflow-x:auto!important;padding:12px 2px!important}
+.pdp-editorial-gallery .pdp-gallery-dots .pdp-dot{width:64px!important;height:64px!important;min-width:64px!important;border:1px solid #e5e5e5!important;border-radius:5px!important;background:#fff!important;overflow:hidden!important;opacity:.72}
+.pdp-editorial-gallery .pdp-gallery-dots .pdp-dot img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important}
+.pdp-editorial-gallery .pdp-gallery-dots .pdp-dot[aria-pressed=true]{border:2px solid #171717!important;opacity:1;transform:none!important}
+.pdp-editorial .psz-row .psz-b{display:flex!important;flex-direction:column!important;align-items:center!important;gap:3px!important;min-width:52px!important;padding:9px 10px!important}
+.pdp-editorial .psz-row .psz-b small{font-size:10px!important;line-height:1.2!important;color:#777!important;font-weight:500!important;white-space:nowrap!important}
