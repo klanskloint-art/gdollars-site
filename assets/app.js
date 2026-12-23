@@ -661,10 +661,20 @@
 
   /* Router */
 
+  let productReturnScrollY = 0;
+  let restoreProductScroll = false;
+
   function onRoute() {
     closeSearch();
     if (location.hash.startsWith("#tgAuthResult=")) { finishTelegramLogin(location.hash.slice(14)); return; }
     const hash = decodeURIComponent(location.hash.slice(1)) || "home";
+    const previousRoute = state.route || "";
+    if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
+      productReturnScrollY = window.scrollY || document.documentElement.scrollTop || 0;
+      restoreProductScroll = false;
+    } else if (!hash.startsWith("p-") && previousRoute.startsWith("p-")) {
+      restoreProductScroll = true;
+    }
     state.route = hash;
     const tabOf = hash === "home" ? "home"
       : (hash === "shop" || hash.startsWith("search=") || hash === "catalog" || hash.startsWith("catalog-") || hash.startsWith("p-") || hash === "brands" || hash === "sale" || hash.startsWith("brand-") || hash === "link") ? "shop"
@@ -739,7 +749,13 @@
       } else { bar.scrollLeft = target; ind.classList.add("no-anim"); place(ptOn.offsetLeft, ptOn.offsetWidth); }
     }
     setupReveal(main);
-    if (!state.keepScroll) window.scrollTo(0, 0);
+    if (restoreProductScroll) {
+      const savedY = productReturnScrollY;
+      restoreProductScroll = false;
+      requestAnimationFrame(() => window.scrollTo(0, savedY));
+    } else if (!state.keepScroll && !hash.startsWith("p-")) {
+      window.scrollTo(0, 0);
+    }
     state.keepScroll = false;
   }
 
