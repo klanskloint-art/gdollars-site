@@ -151,6 +151,13 @@
   }
   function priceAt(p, z) {
     if (!p) return 0;
+    if (p.source === "pont" && z && p.sizePrices && p.sizePrices[z] && Number(p.sizePrices[z].price) > 0) {
+      const entry = p.sizePrices[z];
+      const currency = String(entry.currency || p.currency || "UZS").toUpperCase();
+      const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
+      if (rate > 0) return Math.round(Number(entry.price) * rate);
+    }
+    if (p.source === "pont") return p.price;
     if (z && p.sizeCny && p.sizeCny[z] > 0) {
       let v = retailPrice(p.category, p.sizeCny[z]);
       if (v && p.salePct) v = Math.ceil(v * (1 - p.salePct / 100) / CFG.roundTo) * CFG.roundTo;
