@@ -1,5 +1,5 @@
 // AVENUE GLOBAL: cache static assets for fast repeat launches; refresh them in the background.
-const CACHE = "avenue-global-v4";
+const CACHE = "avenue-global-v5";
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
@@ -25,11 +25,15 @@ self.addEventListener("fetch", event => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
+    const cached = caches.match(request).then(hit => hit || caches.match(new URL("./", self.location).href));
     const refresh = fetch(request).then(response => {
       if (response && response.ok) caches.open(CACHE).then(cache => cache.put(request, response.clone())).catch(() => {});
       return response;
     });
-    event.respondWith(refresh.catch(async () => (await caches.match(request)) || (await caches.match(new URL("./", self.location).href)) || Response.error()));
+    event.respondWith(cached.then(hit => {
+      if (hit) { event.waitUntil(refresh.catch(() => {})); return hit; }
+      return refresh.catch(() => Response.error());
+    }));
     return;
   }
 
