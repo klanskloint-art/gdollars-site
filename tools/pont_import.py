@@ -187,9 +187,13 @@ def existing_product_needs_refresh(item):
     size_categories = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks"}
     if category not in size_categories:
         return False
-    sizes = [str(size).strip() for size in (item.get("sizes") or [])]
+    sizes = [str(size).strip() for size in (item.get("sizes") or []) if str(size).strip()]
+    # If the public page exposes no size options, there is nothing reliable to
+    # price by size; do not retry this same product on every scheduled run.
+    if not sizes:
+        return False
     prices = item.get("sizePrices") or {}
-    return not sizes or any(
+    return any(
         not isinstance(prices.get(size), dict)
         or not prices[size].get("price")
         or float(prices[size].get("price") or 0) <= 0
