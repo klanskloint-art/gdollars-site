@@ -918,7 +918,10 @@
       ? `<div class="dots">${slides.map((_, i) => `<button type="button" class="dot" data-action="slide" data-i="${i}" aria-label="${t("slide_n", { n: i + 1 })}" aria-current="${i === 0}"></button>`).join("")}</div>`
       : "";
 
+    const HOME_REFERENCE_SHOES = ["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"];
     const homeCategory = p => {
+      // The four reference sneakers belong in the homepage sneaker shelf.
+      if (HOME_REFERENCE_SHOES.includes(p.id)) return "shoes";
       // Use the same normalized classifier as catalog/search so home shelves
       // and category pages never disagree (e.g. Adidas Nite Jogger -> shoes).
       const normalized = inferCatalogCategory(p);
@@ -935,6 +938,10 @@
         if (!Array.isArray(p.images) || !p.images.length || homeCategory(p) !== cat) return false;
         if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
         return true;
+      }).sort((a, b) => {
+        if (cat !== "shoes") return 0;
+        const ai = HOME_REFERENCE_SHOES.indexOf(a.id), bi = HOME_REFERENCE_SHOES.indexOf(b.id);
+        return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
       }).slice(0, 20);
       if (!items.length) return "";
       const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
