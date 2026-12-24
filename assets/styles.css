@@ -11851,3 +11851,55 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 #app .card-art{aspect-ratio:4/5!important;background:#fff!important;overflow:hidden!important}
 #app .pdp-media{aspect-ratio:4/5!important;background:#fff!important}
 #app .pdp-media img{object-fit:contain!important;object-position:center center!important;background:#fff!important;mix-blend-mode:normal!important;padding:5%!important}
+
+
+/* AVENUE GLOBAL — compact four-brand carousel; arrows on touch devices only */
+#app .ab-home-brands .ab-home-brand-rail{
+  display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;
+  justify-content:flex-start!important;gap:12px!important;overflow-x:auto!important;
+  overflow-y:hidden!important;scroll-behavior:smooth!important;scroll-snap-type:x mandatory!important;
+}
+#app .ab-home-brands .ab-home-brand{
+  flex:0 0 calc((100% - 36px)/4)!important;width:calc((100% - 36px)/4)!important;
+  min-width:calc((100% - 36px)/4)!important;max-width:calc((100% - 36px)/4)!important;
+  scroll-snap-align:start!important;gap:5px!important;
+}
+#app .ab-home-brands .ab-home-brand-logo{
+  height:clamp(58px,9vw,94px)!important;min-height:0!important;padding:8px!important;
+  border-radius:14px!important;
+}
+#app .ab-home-brands .ab-home-brand-logo img,
+#app .ab-home-brands .ab-home-brand-logo svg{max-width:82%!important;max-height:72%!important;object-fit:contain!important}
+#app .ab-home-brands .ab-home-brand>span:last-child{font-size:clamp(9px,1.1vw,12px)!important;line-height:1.2!important}
+#app .ab-home-brands .ab-brand-prev,
+#app .ab-home-brands .ab-brand-next{display:none!important}
+@media (hover:none) and (pointer:coarse){
+  #app .ab-home-brands .ab-home-brand-wrap{position:relative!important;overflow:hidden!important}
+  #app .ab-home-brands .ab-brand-prev,
+  #app .ab-home-brands .ab-brand-next{
+    display:flex!important;position:absolute!important;z-index:5!important;top:28px!important;
+    width:30px!important;height:30px!important;align-items:center!important;justify-content:center!important;
+    border:0!important;border-radius:50%!important;background:#dfff91!important;color:#26320d!important;
+    font-size:22px!important;line-height:1!important;box-shadow:none!important;padding:0!important;
+  }
+  #app .ab-home-brands .ab-brand-prev{left:2px!important}
+  #app .ab-home-brands .ab-brand-next{right:2px!important}
+  #app .ab-home-brands .ab-brand-prev[hidden],
+  #app .ab-home-brands .ab-brand-next[hidden]{display:none!important}
+  #app .ab-home-brands .ab-brand-prev:disabled,
+  #app .ab-home-brands .ab-brand-next:disabled{opacity:.35!important}
+}
+@media(min-width:651px) and (max-width:1100px){
+  #app .ab-home-brands .ab-home-brand-logo{height:78px!important}
+}
+@media(max-width:650px){
+  #app .ab-home-brands{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important}
+  #app .ab-home-brands .ab-home-brand-rail{gap:8px!important}
+  #app .ab-home-brands .ab-home-brand{
+    flex-basis:calc((100% - 24px)/4)!important;width:calc((100% - 24px)/4)!important;
+    min-width:calc((100% - 24px)/4)!important;max-width:calc((100% - 24px)/4)!important;
+  }
+  #app .ab-home-brands .ab-home-brand-logo{height:62px!important;padding:5px!important;border-radius:12px!important}
+  #app .ab-home-brands .ab-home-brand>span:last-child{font-size:9px!important}
+  #app .ab-home-brands .ab-brand-prev,#app .ab-home-brands .ab-brand-next{top:16px!important}
+}
