@@ -5,7 +5,7 @@
   let layer = null;
   const flakes = ["❄", "✦", "❅"];
   function sync() {
-    const homeVisible = !!document.querySelector("#app .promo");
+    const homeVisible = !!document.querySelector("#app .ab-home-brands, #app .ab-category");
     if (homeVisible && !layer) {
       layer = document.createElement("div");
       layer.id = "ag-snowfall";
