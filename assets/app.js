@@ -310,7 +310,7 @@
     const label = esc(p.brand + " " + p.name);
     if (!p.images.length && window.GDPoparce && GDPoparce.on) { const c = GDPoparce.cachedImage(p); if (c) p.images = [c]; }
     if (p.images.length) {
-      return `<div class="${cls}"><img src="${esc(imgUrl(p.images[0], cls === "pdp-media" ? 1400 : (window.matchMedia("(min-width: 761px)").matches ? 1000 : 700)))}" alt="${label}" ${eager ? "" : 'loading="lazy"'} decoding="async" data-orig="${esc(p.images[0])}" data-pid="${esc(p.id)}" referrerpolicy="no-referrer"></div>`;
+      return `<div class="${cls}"><img src="${esc(imgUrl(p.images[0], cls === "pdp-media" ? 1200 : (window.matchMedia("(min-width: 761px)").matches ? 640 : 480)))}" alt="${label}" ${eager ? "" : 'loading="lazy"'} decoding="async" data-orig="${esc(p.images[0])}" data-pid="${esc(p.id)}" referrerpolicy="no-referrer"></div>`;
     }
     return `<div class="${cls} pic" role="img" aria-label="${label}">${art(p.category, p.color)}</div>`;
   }
