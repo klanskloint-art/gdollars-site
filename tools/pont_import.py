@@ -74,6 +74,10 @@ class JsonLdScripts(HTMLParser):
                         self.images.append(url)
         if tag == "button":
             self.button_active, self.button_parts = True, []
+            for key in ("aria-label", "title", "data-size", "value"):
+                value = attrs.get(key, "")
+                if value:
+                    self.button_labels.append(value.strip())
         if tag == "script":
             self.active, self.parts = True, []
     def handle_data(self, data):
@@ -189,14 +193,14 @@ def extract_sizes(obj):
             for child in node:
                 walk(child)
         elif isinstance(node, dict):
+            # PONT pages may nest variants under product attributes, SKU data,
+            # JSON-LD offers, or framework state. Inspect every nested object,
+            # but only collect values from explicitly size-named fields.
             for key, value in node.items():
-                low = str(key).lower()
-                if low in {"size", "sizevalue", "size_value", "sizes"}:
+                low = re.sub(r"[^a-z]", "", str(key).lower())
+                if low in {"size", "sizevalue", "sizevalues", "sizes", "sizename", "sizelabel"}:
                     add(value)
-                elif low in {"size_specification", "sizespecification"}:
-                    add(value)
-                elif low in {"additionalproperty", "additional_properties", "hasvariant", "offers", "offer", "itemlistelement", "variants", "variant"}:
-                    walk(value)
+                walk(value)
     walk(obj)
     result = []
     for value in found:
