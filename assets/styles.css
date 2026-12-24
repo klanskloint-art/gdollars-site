@@ -12084,3 +12084,7 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 /* Keep the single Original badge in the card's bottom metadata row, never over the photo. */
 .card-days .card-original{position:static!important;left:auto!important;top:auto!important;z-index:auto!important;display:inline-flex!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;font-size:14px!important;line-height:1.2!important;gap:6px!important}
 .card-days .card-original span{width:18px!important;height:18px!important;font-size:12px!important;flex:none!important}
+
+/* Slightly smaller check and restore the white pill behind the Original badge. */
+.card-days .card-original{padding:5px 9px!important;background:#fff!important;border-radius:999px!important;box-shadow:0 1px 5px #00000012!important;gap:5px!important}
+.card-days .card-original span{width:16px!important;height:16px!important;font-size:10px!important}
