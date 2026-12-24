@@ -12171,3 +12171,12 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
  #app .srch-cards .listing-card .card-price{margin:8px 11px 5px!important;font-size:14px!important}
  #app .srch-cards .listing-card .card-name{margin:0 11px!important;font-size:12.5px!important}
 }
+
+
+/* Product sizes: compact horizontal selector like the supplied reference; no prices inside sizes. */
+.pdp-editorial .psz-row{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:2px!important;overflow-x:auto!important;overflow-y:hidden!important;padding:8px 10px!important;min-height:58px!important;background:#f2f2f0!important;border-radius:18px!important;scrollbar-width:none!important}
+.pdp-editorial .psz-row::-webkit-scrollbar{display:none!important}
+.pdp-editorial .psz-row .psz-b{flex:0 0 auto!important;min-width:48px!important;height:42px!important;padding:0 10px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border:0!important;border-radius:999px!important;background:transparent!important;color:#222!important;font-size:15px!important;font-weight:500!important;box-shadow:none!important}
+.pdp-editorial .psz-row .psz-b[aria-pressed=true]{background:#fff!important;color:#171717!important;border:1px solid #dededb!important;box-shadow:0 1px 3px rgba(0,0,0,.05)!important;font-weight:700!important}
+.pdp-editorial .psz-row .psz-b.is-out{color:#999!important;background:transparent!important;text-decoration:line-through!important;text-decoration-thickness:1.5px!important}
+.pdp-editorial .psz-row .psz-b small{display:none!important}
