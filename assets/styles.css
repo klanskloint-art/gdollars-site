@@ -11144,3 +11144,20 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
     color:#202020!important;
   }
 }
+
+
+/* AVENUE GLOBAL: restore clean brand-logo tiles in the home carousel */
+.ab-home-brand-logo .blogo {
+  width: 50px !important;
+  height: 50px !important;
+  max-width: 100% !important;
+  max-height: 50px !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  object-fit: contain !important;
+}
+@media (max-width: 650px) {
+  .ab-home-brand-logo .blogo { width: 44px !important; height: 44px !important; max-height: 44px !important; }
+}
