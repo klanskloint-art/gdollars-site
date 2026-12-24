@@ -188,8 +188,9 @@
       const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
       if (rate > 0) return Math.round(Number(entry.price) * rate);
     }
-    // If PONT exposes no exact variant price, fall through to the size-based
-    // estimate below instead of freezing every size at the base product price.
+    // PONT prices must come from the selected public variant. Never estimate
+    // a PONT size price from a generic size multiplier.
+    if (p.source === "pont") return p.price;
     if (z && p.sizeCny && p.sizeCny[z] > 0) {
       let v = retailPrice(p.category, p.sizeCny[z]);
       if (v && p.salePct) v = Math.ceil(v * (1 - p.salePct / 100) / CFG.roundTo) * CFG.roundTo;
