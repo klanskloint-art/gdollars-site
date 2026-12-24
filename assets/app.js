@@ -655,7 +655,7 @@
     const next = (current + (dx < 0 ? 1 : -1) + p.images.length) % p.images.length;
     img.dataset.orig = p.images[next];
     img.src = imgUrl(p.images[next], 900);
-    $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+    $$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
   }
   document.addEventListener("pointerdown", e => {
     if (!e.target.closest || !e.target.closest(".pdp-media")) return;
@@ -1309,7 +1309,7 @@
           $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(listingCard).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
           $("#srMore", root).hidden = list.length <= sf.shown;
           $$(".srch-dept", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dept === sf.dept)));
-          $(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
+          $$(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
         };
 
         root.addEventListener("click", e => {
