@@ -12226,3 +12226,7 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 /* Compact show-more button; short loading indicator. */
 #srMore.srch-more{width:min(100%,245px)!important;min-height:46px!important;margin:20px auto 26px!important;padding:0 18px!important;gap:8px!important;border-radius:14px!important;font-size:13px!important;letter-spacing:.025em!important;box-shadow:0 2px 9px rgba(0,0,0,.035)!important}
 .srch-more-spinner{width:13px!important;height:13px!important;border-width:2px!important}
+
+/* Infinite-scroll sentinel: compact quiet loader, no manual button needed. */
+#srMore.srch-more{width:min(100%,245px)!important;min-height:42px!important;margin:18px auto 28px!important;padding:0 14px!important;gap:7px!important;border-radius:14px!important;background:#fff!important;border:1px solid #edf0e5!important;color:#858585!important;font-size:12px!important;letter-spacing:0!important;box-shadow:none!important}
+#srMore.srch-more .srch-more-spinner{width:13px!important;height:13px!important}
