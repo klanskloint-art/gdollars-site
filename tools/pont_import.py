@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Conservative PONT.uz public-catalog exporter for G&Dllars.
 
+Catalog commits are merged by product ID to preserve concurrent updates.
+
 Push-triggered catalog batches are limited to 1000 new unique products.
 
 This tool only reads pages that PONT publicly exposes and permits in robots.txt.
