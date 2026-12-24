@@ -12222,3 +12222,7 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 #srMore.srch-more.is-loading{border-color:#dff5a4!important;background:#fff!important}
 .srch-more-spinner{display:inline-block;width:17px;height:17px;border:2px solid #e5e5e5;border-top-color:#a9ed22;border-radius:50%;animation:srchMoreSpin .7s linear infinite}
 @keyframes srchMoreSpin{to{transform:rotate(360deg)}}
+
+/* Compact show-more button; short loading indicator. */
+#srMore.srch-more{width:min(100%,245px)!important;min-height:46px!important;margin:20px auto 26px!important;padding:0 18px!important;gap:8px!important;border-radius:14px!important;font-size:13px!important;letter-spacing:.025em!important;box-shadow:0 2px 9px rgba(0,0,0,.035)!important}
+.srch-more-spinner{width:13px!important;height:13px!important;border-width:2px!important}
