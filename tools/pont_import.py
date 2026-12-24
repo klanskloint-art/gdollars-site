@@ -209,7 +209,13 @@ def existing_product_needs_refresh(item):
     if category not in size_categories:
         return False
     sizes = [str(size).strip() for size in (item.get("sizes") or []) if str(size).strip()]
-    if not sizes or item.get("sizePriceMode") == "shared_public_price":
+    if not sizes:
+        return False
+    # Revisit single-size records: PONT JSON-LD may expose only the selected
+    # variant while page buttons contain the full size range.
+    if len(sizes) == 1:
+        return True
+    if item.get("sizePriceMode") == "shared_public_price":
         return False
     prices = item.get("sizePrices") or {}
     return any(
