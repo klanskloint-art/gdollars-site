@@ -793,7 +793,9 @@
       } else { bar.scrollLeft = target; ind.classList.add("no-anim"); place(ptOn.offsetLeft, ptOn.offsetWidth); }
     }
     setupReveal(main);
-    if (restoreProductScroll) {
+    if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
+      requestAnimationFrame(() => window.scrollTo(0, 0));
+    } else if (restoreProductScroll) {
       const savedY = productReturnScrollY;
       restoreProductScroll = false;
       requestAnimationFrame(() => window.scrollTo(0, savedY));
@@ -1514,12 +1516,7 @@
     if (!window.GDPoparce || !GDPoparce.on || p._live || (window.GD_PP || {})[p.id]) return;
     const ownerHere = (() => { try { return localStorage.getItem("gd_owner") === "1"; } catch (e) { return false; } })();
     if (!(p.noPrice || (CFG.poparce || {}).live === true || ownerHere)) return;
-    const info = $(".pdp-info") || $("#main");
-    const note = document.createElement("p");
-    note.className = "pp-live"; note.textContent = state.lang === "ru" ? "Проверяем наличие и цены на Poizon…" : "Checking Poizon stock and prices…";
-    if (info) info.prepend(note);
     GDPoparce.full(p).then(d => {
-      note.remove();
       if (!d) { p._live = "none"; return; }
       if (d.images.length) p.images = d.images;
       if (d.sizes.length) { p.sizes = d.sizes; p.sizeCny = d.sizeCny; p.soldOut = d.soldOut; }
@@ -1530,7 +1527,7 @@
       const sel = state.sizes[p.id];
       if (sel && (!p.sizes.includes(sel) || isSoldOut(p, sel))) delete state.sizes[p.id];
       if (location.hash === "#p-" + p.id) rerender();
-    }).catch(() => { note.textContent = state.lang === "ru" ? "Не удалось узнать цену. Напишите оператору — он подскажет." : "Couldn't get the price. Message the operator."; });
+    }).catch(() => { p._live = "error"; });
   }
 
   // Brand page banner in the brand's own colours (bg, accent); unknown brands get a calm colour from a fixed palette.
