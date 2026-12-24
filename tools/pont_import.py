@@ -24,7 +24,7 @@ BASE = "https://pont.uz"
 OUT = "data/feed.js"
 UA = "GDollars-PublicCatalogImporter/1.0"
 DELAY = float(os.getenv("PONT_DELAY", "0.35"))
-BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "1")))
+BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "4000")))
 BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
 MIN_PRODUCT_IMAGES = 1
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
@@ -116,7 +116,7 @@ def category_for(obj, name):
     raw = str(scalar(obj.get("category"))).lower()
     text = (raw + " " + name.lower())
     rules = [
-        ("shoes", r"shoe|sneaker|boot|sandal|кроссов|ботин|обув|кед|air force|air jordan|dunk|samba|gazelle|campus|nite jogger|xt[- ]?(?:whisper|6|4)|speedcross|ultraboost|superstar|stan smith|574|530|2002r"),
+        ("shoes", r"shoe|sneaker|trainer|footwear|boot|sandal|кроссов|ботин|обув|кед|air force|air jordan|dunk|samba|gazelle|campus|nite jogger|xt[- ]?(?:whisper|6|4)|speedcross|ultraboost|superstar|stan smith|574|530|2002r|990v|9060|2002r|gel[- ]?(?:1130|kayano|nyc)|novablast|vomero|pegasus|vomero"),
         ("hoodies", r"hoodie|sweatshirt|худи|толстов"),
         ("tshirts", r"t-shirt|tee|футбол"),
         ("jackets", r"jacket|куртк|ветров"),
@@ -136,10 +136,20 @@ def category_for(obj, name):
     return "accessories"
 
 def brand_from_name(name):
-    known = ["New Balance", "Adidas Originals", "Adidas", "Nike", "Jordan", "Puma", "Salomon", "Asics", "Skechers", "ANTA", "Converse", "Vans", "Reebok", "The North Face", "Under Armour", "Zara", "Calvin Klein", "Tommy Hilfiger", "Lacoste", "Levi's", "Guess", "Michael Kors"]
-    title = str(name or "").strip()
+    known = [
+        "New Balance", "Adidas Originals", "The North Face", "Under Armour",
+        "Tommy Hilfiger", "Calvin Klein", "Michael Kors", "A BATHING APE",
+        "Stone Island", "Carhartt WIP", "Louis Vuitton", "Ralph Lauren",
+        "Dr. Martens", "Birkenstock", "Timberland", "On Running",
+        "Nike", "Jordan", "Adidas", "Puma", "Salomon", "Asics", "Skechers",
+        "ANTA", "Converse", "Vans", "Reebok", "Zara", "Lacoste", "Levi's",
+        "Guess", "Gucci", "Prada", "Coach", "New Era", "Uniqlo",
+    ]
+    title = re.sub(r"^[\W_]+", "", str(name or "").strip(), flags=re.UNICODE)
+    folded = title.casefold()
     for brand in sorted(known, key=len, reverse=True):
-        if title.lower().startswith(brand.lower() + " ") or title.lower() == brand.lower():
+        candidate = brand.casefold()
+        if folded == candidate or folded.startswith(candidate + " ") or folded.startswith(candidate + "-"):
             return brand
     return "Unknown"
 
@@ -298,8 +308,17 @@ def parse_product(obj, page_url, page_images=None):
     except Exception:
         return None
     name = str(scalar(obj.get("name"))).strip()
-    brand = str(scalar(obj.get("brand"))).strip() or brand_from_name(name)
+    raw_brand = str(scalar(obj.get("brand"))).strip()
+    brand = raw_brand if raw_brand and raw_brand.casefold() not in {"unknown", "n/a"} else brand_from_name(name)
+    if brand.casefold() in {"adidas originals", "adidas"}:
+        brand = "Adidas"
+    if brand.casefold() == "asics":
+        brand = "Asics"
     sku = str(obj.get("sku") or obj.get("mpn") or obj.get("productID") or "").strip()
+    try:
+        original = float(re.sub(r"[^0-9.]", "", str(offers.get("highPrice") or "")))
+    except Exception:
+        original = None
     raw_images = obj.get("image") or []
     if not isinstance(raw_images, list):
         raw_images = [raw_images]
@@ -315,7 +334,9 @@ def parse_product(obj, page_url, page_images=None):
         "name": name,
         "article": sku,
         "basePrice": price,
-        "currency": "UZS",
+        "currency": str(offers.get("priceCurrency") or "UZS").upper(),
+        "originalPrice": original if original and original > price else None,
+        "discountPercent": round((1 - price / original) * 100, 2) if original and original > price else None,
         "images": images[:30],
         "sizes": extract_sizes(obj),
         "sizePrices": extract_size_prices(obj),
@@ -374,6 +395,13 @@ def main():
         except Exception as exc:
             print("Could not read previous feed:", exc)
     previous_by_id = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
+    # Repair missing brand/category labels in the already imported catalogue without dropping products.
+    for item in previous_by_id.values():
+        title = item.get("name", "")
+        if not item.get("brand") or str(item.get("brand")).casefold() in {"unknown", "n/a"}:
+            item["brand"] = brand_from_name(title)
+        if item.get("category") in {"", None, "accessories"}:
+            item["category"] = category_for({}, title)
     existing_pont_ids = {key for key, value in previous_by_id.items() if value.get("source") == "pont"}
     scanned = 0
     for url in product_urls:
