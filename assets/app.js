@@ -405,6 +405,20 @@
     </div>`;
   }
 
+  function listingCard(p) {
+    if (!Array.isArray(p.images) || !p.images.length) return "";
+    const flag = p.tags.includes("new") ? t("flag_new") : "";
+    return `<div class="card listing-card">
+      <a class="card-link" href="#p-${esc(p.id)}">
+        <span class="card-brand">${esc(p.brand)}</span>
+        <div class="card-art-wrap listing-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag">${flag}</span>` : ""}${favBtn(p)}</div>
+        <span class="card-price${p.oldPrice ? " is-sale" : ""}">${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
+        <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
+        <span class="card-days">${ICON_GEM}${t("days_short", { days: CFG.deliveryDays })}</span>
+      </a>
+    </div>`;
+  }
+
   function field(id, label, control) {
     return `<div class="field"><label for="${id}">${label}</label>${control}<span class="field-err" id="${id}Err" hidden></span></div>`;
   }
@@ -1251,7 +1265,7 @@
           else if (sf.sort === "new") list = list.slice().sort((a, b) => (b.tags.includes("new") - a.tags.includes("new")) || a.order - b.order);
           else list = list.slice().sort((a, b) => {
             if (String(cfg.key || "").startsWith("c:shoes:")) {
-              const featured = ["pont-601597137", "pont-604051193", "pont-601596868", "pont-600457903"];
+              const featured = ["pont-612174944", "pont-626498836", "pont-609244820", "pont-600457903"];
               const ai = featured.indexOf(a.id), bi = featured.indexOf(b.id);
               const ar = ai < 0 ? 999 : ai, br = bi < 0 ? 999 : bi;
               if (ar !== br) return ar - br;
@@ -1264,7 +1278,7 @@
           const fnb = $("#srFn", root); fnb.hidden = !nf; fnb.textContent = nf;
           $("#srApply", root).textContent = L("Показать ", "Show ") + plural(list.length, "items");
           $("#srSortM", root).value = sf.sort;
-          $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(card).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
+          $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(listingCard).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
           $("#srMore", root).hidden = list.length <= sf.shown;
           $$(".srch-dept", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dept === sf.dept)));
           $$(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
