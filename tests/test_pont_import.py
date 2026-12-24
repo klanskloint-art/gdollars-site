@@ -50,6 +50,15 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(result["38"]["price"], 500000)
         self.assertEqual(result["39"]["price"], 550000)
 
+    def test_existing_product_refreshes_when_exact_size_prices_missing(self):
+        self.assertTrue(pont.existing_product_needs_refresh({
+            "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}
+        }))
+        self.assertFalse(pont.existing_product_needs_refresh({
+            "category": "hoodies", "sizes": ["S", "M"],
+            "sizePrices": {"S": {"price": 100, "currency": "UZS"}}
+        }))
+
     def test_nested_variant_sizes_and_prices(self):
         product = {
             "productData": {
