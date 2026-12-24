@@ -11982,3 +11982,24 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 #app > .hdr .hdr-row > .hdr-tools > .cartbtn svg{width:29px!important;height:29px!important;stroke:#8fbd43!important;stroke-width:1.65!important;filter:none!important}
 #app > .hdr .hdr-row > .hdr-tools > .cartbtn .cart-count{display:none!important}
 @media(max-width:700px){#app > .hdr .hdr-row > form#searchForm.search{flex:1 1 100%!important;width:100%!important;max-width:none!important;min-width:0!important;height:44px!important;min-height:44px!important;margin:0!important;padding-left:18px!important}#app > .hdr .hdr-row > form#searchForm.search input#q{height:40px!important;min-height:40px!important}#app > .hdr .hdr-row > .hdr-tools > .cartbtn{width:44px!important;height:44px!important;border-radius:14px!important}}
+
+
+/* AVENUE GLOBAL — lift brands and product shelves; vivid-lime shopping bag */
+#app .ab-home-brands{margin-top:-9px!important;margin-bottom:0!important}
+#app .ab-category{margin-top:-8px!important}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:48px!important;height:48px!important;border-radius:15px!important;
+ background:#b7ff00!important;border:1px solid #a9ed00!important;
+ color:#fff!important;box-shadow:none!important;filter:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn svg{
+ width:29px!important;height:29px!important;stroke:#fff!important;
+ stroke-width:2!important;fill:none!important;filter:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn .cart-count{display:none!important}
+@media(max-width:700px){
+ #app .ab-home-brands{margin-top:-6px!important}
+ #app .ab-category{margin-top:-6px!important}
+ #app > .hdr .hdr-row > .hdr-tools > .cartbtn{width:44px!important;height:44px!important;border-radius:14px!important}
+}
