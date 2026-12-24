@@ -11770,3 +11770,29 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 #app .ab-home-brands .ab-home-brand-rail{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:flex-start!important;width:100%!important;gap:14px!important;overflow-x:auto!important;overflow-y:hidden!important;padding:0 4px 10px!important;box-sizing:border-box!important;scroll-snap-type:x mandatory!important}
 #app .ab-home-brands .ab-home-brand{flex:0 0 150px!important;width:150px!important;min-width:150px!important;max-width:150px!important}
 @media(max-width:650px){#app .ab-home-brands{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important}#app .ab-home-brands .ab-home-brand-rail{justify-content:flex-start!important;gap:10px!important}#app .ab-home-brands .ab-home-brand{flex-basis:112px!important;width:112px!important;min-width:112px!important;max-width:112px!important}}
+
+
+/* AVENUE GLOBAL — calm lime navigation and simple cart */
+:root{--avenue-soft-lime:#9bc84a}
+html body header.hdr .hdr-links a,
+html body header.hdr .nav a,
+html body .hdr .hdr-links a,
+html body .hdr .nav a{
+ color:#9bc84a!important;
+}
+html body header.hdr .cartbtn,
+html body .hdr .cartbtn{
+ color:#9bc84a!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ filter:none!important;
+}
+html body header.hdr .cartbtn svg,
+html body .hdr .cartbtn svg{
+ stroke:#9bc84a!important;
+ filter:none!important;
+}
+html body header.hdr .cart-count,
+html body .hdr .cart-count{
+ display:none!important;
+}
