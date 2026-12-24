@@ -188,7 +188,8 @@
       const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
       if (rate > 0) return Math.round(Number(entry.price) * rate);
     }
-    if (p.source === "pont") return p.price;
+    // If PONT exposes no exact variant price, fall through to the size-based
+    // estimate below instead of freezing every size at the base product price.
     if (z && p.sizeCny && p.sizeCny[z] > 0) {
       let v = retailPrice(p.category, p.sizeCny[z]);
       if (v && p.salePct) v = Math.ceil(v * (1 - p.salePct / 100) / CFG.roundTo) * CFG.roundTo;
@@ -1921,7 +1922,7 @@
           <div class="pdp-editorial-label">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")} <span>${sel ? esc(sizeLabel(sel)) : ""}</span></div>
           <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
             ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
-            : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}${p.sizePrices && p.sizePrices[z] && Number(p.sizePrices[z].price) > 0 ? `<small>${money(priceAt(p, z))}</small>` : ""}</button>`).join("")}</div>
+            : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}${hasSizePrices(p) ? `<small>${money(priceAt(p, z))}</small>` : ""}</button>`).join("")}</div>
         </div>
         <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
         <div class="pdp-editorial-buy">
