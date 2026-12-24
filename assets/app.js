@@ -1908,7 +1908,7 @@
         </div>
         <div class="pdp-editorial-price" id="pdpPrice">${priceText}</div>
         <div class="pdp-pont-meta">
-          <div class="pdp-pont-tags"><span class="pdp-pont-original">✓ <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-tag">${esc(catName(p.category))}</span></div>
+          <div class="pdp-pont-tags"><span class="pdp-pont-original"><span class="pdp-checkmark" aria-hidden="true">✓</span> <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-tag">${esc(catName(p.category))}</span></div>
           <div class="pdp-pont-breadcrumb">${state.lang === "ru" ? "Главная" : "Home"} › ${state.lang === "ru" ? "Бренды" : "Brands"} › ${esc(p.brand)} › ${esc(p.name)}</div>
           <div class="pdp-pont-specs">
             <div><b>${state.lang === "ru" ? "Артикул" : "Article"}</b><span>${esc(p.article || p.sku || p.id.replace(/^pont-/, ""))}</span></div>
