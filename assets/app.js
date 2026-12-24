@@ -402,7 +402,7 @@
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
         ${!p.price ? `<span class="card-price card-ask">${state.lang === "ru" ? "Цена — на странице товара" : "Price on the product page"}</span>` : ""}
         <span class="card-price${p.oldPrice ? " is-sale" : ""}"${!p.price ? " hidden" : ""}>${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
-        <span class="card-days">${ICON_GEM}${t("days_short", { days: CFG.deliveryDays })}</span>
+        <span class="card-days"><span class="card-original-bottom"><span>✓</span> Оригинал</span></span>
       </a>
     </div>`;
   }
@@ -416,7 +416,7 @@
         <div class="card-art-wrap listing-art-wrap">${media(p, "card-art")}<span class="card-original"><span>✓</span> Оригинал</span>${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag">${flag}</span>` : ""}${favBtn(p)}</div>
         <span class="card-price${p.oldPrice ? " is-sale" : ""}">${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
-        <span class="card-days">${ICON_GEM}${t("days_short", { days: CFG.deliveryDays })}</span>
+        <span class="card-days"><span class="card-original-bottom"><span>✓</span> Оригинал</span></span>
       </a>
     </div>`;
   }
