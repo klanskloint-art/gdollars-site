@@ -11903,3 +11903,17 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
   #app .ab-home-brands .ab-home-brand>span:last-child{font-size:9px!important}
   #app .ab-home-brands .ab-brand-prev,#app .ab-home-brands .ab-brand-next{top:16px!important}
 }
+
+
+/* AVENUE GLOBAL — slimmer search field, longer horizontal span */
+#app .hdr-row>.search,#app .hdr .search{
+ flex:1 1 560px!important;width:min(720px,100%)!important;max-width:720px!important;
+ min-height:42px!important;height:42px!important;padding:0 8px 0 22px!important;
+ border-radius:999px!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important;
+}
+#app .hdr-row>.search input,#app .hdr .search input{height:38px!important;min-height:38px!important}
+#app .hdr-row>.search button,#app .hdr .search button{width:34px!important;height:34px!important;flex:0 0 34px!important}
+@media(max-width:640px){
+ #app .hdr-row>.search,#app .hdr .search{width:100%!important;max-width:none!important;flex-basis:100%!important;height:44px!important;min-height:44px!important;padding-left:18px!important}
+ #app .hdr-row>.search input,#app .hdr .search input{height:40px!important;min-height:40px!important}
+}
