@@ -12214,3 +12214,11 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
    text-shadow:0 1px 1px rgba(0,0,0,.12)!important;
  }
 }
+
+/* Premium white "show more" control with a lime loading indicator. */
+#srMore.srch-more{display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;width:min(100%,320px)!important;min-height:58px!important;margin:28px auto 34px!important;padding:0 24px!important;border:1px solid #e7e7e7!important;border-radius:18px!important;background:#fff!important;color:#171717!important;font-size:15px!important;font-weight:700!important;letter-spacing:.035em!important;box-shadow:0 3px 14px rgba(0,0,0,.045)!important;transition:background .18s ease,transform .18s ease!important}
+#srMore.srch-more:active{transform:scale(.985)!important}
+#srMore.srch-more:disabled{opacity:1!important;cursor:wait!important;background:#fff!important;color:#777!important}
+#srMore.srch-more.is-loading{border-color:#dff5a4!important;background:#fff!important}
+.srch-more-spinner{display:inline-block;width:17px;height:17px;border:2px solid #e5e5e5;border-top-color:#a9ed22;border-radius:50%;animation:srchMoreSpin .7s linear infinite}
+@keyframes srchMoreSpin{to{transform:rotate(360deg)}}
