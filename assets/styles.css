@@ -11729,3 +11729,36 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
  .srch-cards .listing-card .card-name { margin:0 14px!important; font-size:14px!important; }
  .srch-cards .listing-card .card-days { margin:12px 14px 0!important; font-size:13px!important; }
 }
+
+
+/* AVENUE GLOBAL — center the home-page brand section and its tiles */
+#app .ab-home-brands {
+  width: min(100% - 32px, 1180px) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+#app .ab-home-brands > .ab-category-head {
+  justify-content: center !important;
+  text-align: center !important;
+}
+#app .ab-home-brands > .ab-category-head h2 { text-align: center !important; }
+#app .ab-home-brands .ab-home-brand-rail {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  gap: 14px !important;
+}
+#app .ab-home-brands .ab-home-brand {
+  flex: 0 1 150px !important;
+  width: 150px !important;
+}
+#app .ab-home-brands .ab-home-brand-logo { width: 100% !important; }
+@media (max-width: 650px) {
+  #app .ab-home-brands { width: calc(100% - 24px) !important; }
+  #app .ab-home-brands .ab-home-brand-rail { gap: 10px !important; }
+  #app .ab-home-brands .ab-home-brand {
+    flex-basis: calc((100% - 20px) / 3) !important;
+    width: calc((100% - 20px) / 3) !important;
+  }
+}
