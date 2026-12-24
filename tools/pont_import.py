@@ -175,6 +175,13 @@ def product_is_complete(item):
     # Optional fields may be absent on PONT; keep the product and preserve missing values.
     return bool(item.get("category") and item.get("name") and item.get("basePrice") and item.get("images"))
 
+
+def existing_product_needs_refresh(item):
+    """Revisit known product pages only when size data is still missing."""
+    category = str(item.get("category") or "").lower()
+    size_categories = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks"}
+    return category in size_categories and not item.get("sizes")
+
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
     found = []
@@ -413,11 +420,19 @@ def main():
         if item.get("category") in {"", None, "accessories"}:
             item["category"] = category_for({}, title + " " + str(item.get("description", "")))
     existing_pont_ids = {key for key, value in previous_by_id.items() if value.get("source") == "pont"}
+    existing_by_url = {str(value.get("sourceUrl")): value for value in previous_by_id.values() if value.get("sourceUrl")}
+    skipped_complete = 0
     scanned = 0
     for url in product_urls:
         if len(rows) >= BATCH_SIZE:
             break
         scanned += 1
+        known = existing_by_url.get(url)
+        if known and not existing_product_needs_refresh(known):
+            skipped_complete += 1
+            if scanned % 20 == 0:
+                print(f"Checked {scanned}/{total_urls} pages; found {len(rows)}/{BATCH_SIZE} new products; skipped {skipped_complete} already-complete products")
+            continue
         try:
             raw, kind = fetch(url)
             if "html" not in kind:
@@ -454,7 +469,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write("// Generated from permitted public PONT product pages. Review before publishing.\n")
         handle.write("window.GD_FEED = " + json.dumps(final_rows, ensure_ascii=False, indent=2) + ";\n")
-    print(f"Exported/retained {len(final_rows)} products; added {len(rows)} new products; scanned {scanned} pages of {total_urls}.")
+    print(f"Exported/retained {len(final_rows)} products; added {len(rows)} new products; skipped {skipped_complete} already-complete product pages; scanned {scanned} pages of {total_urls}.")
 
 if __name__ == "__main__":
     main()
