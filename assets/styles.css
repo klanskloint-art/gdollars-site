@@ -12115,3 +12115,18 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
   overflow:hidden!important;
 }
 .srch-cards .listing-card{padding-bottom:12px!important}
+
+
+/* Catalog "View all": match the smaller home product-card proportions. */
+.srch-cards{gap:18px 10px!important;align-items:stretch!important}
+.srch-cards .listing-card{min-width:0!important;border:1px solid #e8e8e8!important;border-radius:18px!important;background:#fff!important;box-shadow:0 1px 4px rgba(0,0,0,.045)!important;overflow:hidden!important;padding:0 0 10px!important}
+.srch-cards .listing-card .card-link{height:100%!important}
+.srch-cards .listing-card .card-brand{padding:0 12px!important;margin:10px 0 2px!important;font-size:11px!important}
+.srch-cards .listing-card .listing-art-wrap{height:auto!important;aspect-ratio:1.45/1!important;padding:8px!important;box-sizing:border-box!important;overflow:hidden!important}
+.srch-cards .listing-card .card-art{height:100%!important}
+.srch-cards .listing-card .card-price{margin:9px 12px 6px!important;font-size:15px!important}
+.srch-cards .listing-card .card-name{margin:0 12px!important;font-size:13px!important;line-height:1.3!important;min-height:2.6em!important}
+.srch-cards .listing-card .card-days{order:4!important;display:flex!important;justify-content:flex-start!important;align-items:center!important;margin:12px 12px 4px!important;padding:0!important;font-size:12px!important;line-height:1.2!important}
+.srch-cards .listing-card .card-days .card-original{margin:0!important;padding:4px 7px!important;gap:4px!important;font-size:11px!important;line-height:1.1!important;background:#fff!important;border-radius:999px!important}
+.srch-cards .listing-card .card-days .card-original span{width:12px!important;height:12px!important;font-size:8px!important}
+@media(max-width:900px){.srch-cards{gap:14px 9px!important}.srch-cards .listing-card .listing-art-wrap{height:auto!important;aspect-ratio:1.45/1!important}.srch-cards .listing-card .card-price{margin:8px 11px 5px!important;font-size:14px!important}.srch-cards .listing-card .card-name{margin:0 11px!important;font-size:12.5px!important}.srch-cards .listing-card .card-days{margin:11px 11px 4px!important}}
