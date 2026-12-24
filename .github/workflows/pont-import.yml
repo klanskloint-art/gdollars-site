@@ -67,7 +67,7 @@ jobs:
           remote_text = subprocess.check_output(
               ["git", "show", "origin/main:data/feed.js"], text=True
           )
-          pattern = r"window\\.GD_FEED\\s*=\\s*(\\[.*\\])\\s*;?"
+          pattern = r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?"
           def load(text):
               match = re.search(pattern, text, re.S)
               if not match:
@@ -96,8 +96,8 @@ jobs:
                               combined[key] = value
                   merged[item["id"]] = combined
           path.write_text(
-              "// Merged from permitted public PONT product pages.\\n"
-              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\\n",
+              "// Merged from permitted public PONT product pages.\n"
+              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\n",
               encoding="utf-8"
           )
           print(f"Merged catalog contains {len(merged)} unique products.")
