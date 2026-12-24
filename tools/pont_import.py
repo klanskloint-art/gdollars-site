@@ -383,11 +383,17 @@ def parse_page(parser, page_url):
         item = parse_product(obj, page_url, parser.images)
         if item:
             # Product variants may be represented as nested public JSON rather than JSON-LD fields.
-            sizes = extract_sizes(obj)
-            if not sizes:
-                sizes = [x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
+            # JSON-LD can describe only the currently selected variant while
+            # the public product page exposes the complete size selector as buttons.
+            # Merge both sources instead of letting a single JSON-LD size hide the
+            # full list visible on the product page.
+            button_sizes = [
+                x.strip() for x in parser.button_labels
+                if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)
+            ]
+            sizes = list(dict.fromkeys(extract_sizes(obj) + button_sizes))
             if sizes:
-                item["sizes"] = list(dict.fromkeys(sizes))
+                item["sizes"] = sizes
             size_prices = extract_size_prices(obj)
             if size_prices:
                 item["sizePrices"] = size_prices
