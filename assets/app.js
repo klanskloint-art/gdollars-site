@@ -1909,7 +1909,8 @@
         </div>
         <div class="pdp-editorial-price" id="pdpPrice">${priceText}</div>
         <div class="pdp-pont-meta">
-          <div class="pdp-pont-tags"><span class="pdp-pont-original"><span class="pdp-checkmark" aria-hidden="true">✓</span> <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-tag">${esc(catName(p.category))}</span></div>
+          <div class="pdp-pont-tags"><span class="pdp-pont-original"><span class="pdp-checkmark" aria-hidden="true">✓</span> <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-tag">${esc(catName(p.category))}</span><span class="pdp-pont-fav">${favBtn(p)}</span></div>
+          <div class="pdp-pont-chips"><span>${esc(catName(p.category))}</span><span>${esc(p.gender === "men" ? "Мужское" : p.gender === "women" ? "Женское" : "Унисекс")}</span>${p.category === "shoes" ? "<span>Обувь для спорта</span>" : ""}</div>
           <div class="pdp-pont-breadcrumb">${state.lang === "ru" ? "Главная" : "Home"} › ${state.lang === "ru" ? "Бренды" : "Brands"} › ${esc(p.brand)} › ${esc(p.name)}</div>
           <div class="pdp-pont-specs">
             <div><b>${state.lang === "ru" ? "Артикул" : "Article"}</b><span>${esc(p.article || p.sku || p.id.replace(/^pont-/, ""))}</span></div>
@@ -1938,12 +1939,15 @@
           <p><span class="pdp-pont-gem">◇</span> ${state.lang === "ru" ? "Этот товар можно вернуть, если он вам не подойдёт." : "You can return this item if it does not fit."} <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите условия возврата товара: " + p.brand + " " + p.name : "Please explain the return policy for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></p>
           <a href="${esc(tgUrl(state.lang === "ru" ? "Здравствуйте! Вопрос по товару: " + p.brand + " " + p.name : "Hello! Question about product: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">◯ ${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</a>
         </div>
+        <div class="pdp-delivery-card"><strong>Доставка</strong><b>${esc(CFG.deliveryDays || "14–21 дней")}</b><p>Ориентировочный срок доставки</p><div>◇ Бонусы за заказ начисляются после доставки</div></div><p class="pdp-delivery-note">Срок доставки может зависеть от оформления заказа и таможенного оформления.</p>
         <div class="pdp-editorial-description">
           <details open><summary>${t("pd_desc")}</summary><p>${esc(describe(p))}</p></details>
           <details><summary>${t("pd_care_caps")}</summary><p>${t("composition_note")}</p><p>${t("care_" + careKey)}</p></details>
         </div>
       </div>
     </section>`;
+    const stickyBuy = `<div class="pdp-sticky-buy"><div class="pdp-sticky-hint">${sel ? "" : (state.lang === "ru" ? "Выберите размер" : "Choose a size")}</div><button type="button" data-action="add" data-id="${esc(p.id)}"><strong>${priceText}</strong><span>${state.lang === "ru" ? "В корзину" : "Add to cart"}</span></button></div>`;
+    html = html.replace("</section>`;", stickyBuy + "</section>`");
     return { html, title: p.brand + " " + p.name };
   }
 
