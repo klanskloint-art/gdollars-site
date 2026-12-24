@@ -151,6 +151,10 @@ def brand_from_name(name):
         candidate = brand.casefold()
         if folded == candidate or folded.startswith(candidate + " ") or folded.startswith(candidate + "-"):
             return brand
+    # Some catalogue titles start with a model or product type; match a whole brand token anywhere.
+    for brand in sorted(known, key=len, reverse=True):
+        if re.search(r"(?<![a-z0-9])" + re.escape(brand) + r"(?![a-z0-9])", title, re.I):
+            return brand
     return "Unknown"
 
 def unique_images(values):
@@ -329,7 +333,7 @@ def parse_product(obj, page_url, page_images=None):
     return {
         "id": "pont-" + ident[:70],
         "source": "pont",
-        "category": category_for(obj, name),
+        "category": category_for(obj, name + " " + str(scalar(obj.get("description")))),
         "brand": brand or "Unknown",
         "name": name,
         "article": sku,
@@ -401,7 +405,7 @@ def main():
         if not item.get("brand") or str(item.get("brand")).casefold() in {"unknown", "n/a"}:
             item["brand"] = brand_from_name(title)
         if item.get("category") in {"", None, "accessories"}:
-            item["category"] = category_for({}, title)
+            item["category"] = category_for({}, title + " " + str(item.get("description", "")))
     existing_pont_ids = {key for key, value in previous_by_id.items() if value.get("source") == "pont"}
     scanned = 0
     for url in product_urls:
