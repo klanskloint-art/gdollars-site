@@ -951,7 +951,7 @@
         <span class="ab-home-brand-logo">${brandLogo(name, "", i < 16)}</span><span>${esc(name)}</span>
       </a>`).join("")}</div><button class="ab-brand-prev" type="button" aria-label="${L("Предыдущие бренды","Previous brands")}">‹</button><button class="ab-brand-next" type="button" aria-label="${L("Следующие бренды","Next brands")}">›</button></div>
     </section>` : "";
-    const html = categorySections + brandsSection;
+    const html = brandsSection + categorySections;
 
     return {
       html,
