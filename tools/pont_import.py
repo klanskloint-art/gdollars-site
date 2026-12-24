@@ -179,10 +179,19 @@ def product_is_complete(item):
 
 
 def existing_product_needs_refresh(item):
-    """Revisit known products when exact public size-to-price data is missing."""
+    """Revisit known products until every listed size has an explicit public PONT price."""
     category = str(item.get("category") or "").lower()
     size_categories = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks"}
-    return category in size_categories and (not item.get("sizes") or not item.get("sizePrices"))
+    if category not in size_categories:
+        return False
+    sizes = [str(size).strip() for size in (item.get("sizes") or [])]
+    prices = item.get("sizePrices") or {}
+    return not sizes or any(
+        not isinstance(prices.get(size), dict)
+        or not prices[size].get("price")
+        or float(prices[size].get("price") or 0) <= 0
+        for size in sizes
+    )
 
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
