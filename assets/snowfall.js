@@ -25,7 +25,7 @@
       flake.className = "ag-snowflake";
       flake.textContent = glyphs[i % glyphs.length];
       flake.style.setProperty("--x", (Math.random() * 100).toFixed(2) + "%");
-      flake.style.setProperty("--size", (6 + Math.random() * 10).toFixed(1) + "px");
+      flake.style.setProperty("--size", (9 + Math.random() * 10).toFixed(1) + "px");
       flake.style.setProperty("--duration", (10 + Math.random() * 12).toFixed(1) + "s");
       flake.style.setProperty("--delay", (-Math.random() * 22).toFixed(1) + "s");
       flake.style.setProperty("--drift", ((Math.random() - .5) * 90).toFixed(0) + "px");
