@@ -1945,9 +1945,8 @@
           <details><summary>${t("pd_care_caps")}</summary><p>${t("composition_note")}</p><p>${t("care_" + careKey)}</p></details>
         </div>
       </div>
+      <div class="pdp-sticky-buy"><div class="pdp-sticky-hint">${sel ? "" : (state.lang === "ru" ? "Выберите размер" : "Choose a size")}</div><button type="button" data-action="add" data-id="${esc(p.id)}"><strong>${priceText}</strong><span>${state.lang === "ru" ? "В корзину" : "Add to cart"}</span></button></div>
     </section>`;
-    const stickyBuy = `<div class="pdp-sticky-buy"><div class="pdp-sticky-hint">${sel ? "" : (state.lang === "ru" ? "Выберите размер" : "Choose a size")}</div><button type="button" data-action="add" data-id="${esc(p.id)}"><strong>${priceText}</strong><span>${state.lang === "ru" ? "В корзину" : "Add to cart"}</span></button></div>`;
-    html = html.replace("</section>`;", stickyBuy + "</section>`");
     return { html, title: p.brand + " " + p.name };
   }
 
