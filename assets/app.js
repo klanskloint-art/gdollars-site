@@ -396,7 +396,7 @@
     const flag = p.tags.includes("new") ? t("flag_new") : "";
     return `<div class="card">
       <a class="card-link" href="#p-${esc(p.id)}">
-        <div class="card-art-wrap">${media(p, "card-art")}<span class="card-original"><span>✓</span> Оригинал</span>${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}${favBtn(p)}</div>
+        <div class="card-art-wrap">${media(p, "card-art")}<span class="card-original"><span>✓</span> Оригинал</span>${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}</div>
         ${flag ? `<span class="card-label">${flag}</span>` : ""}
         <span class="card-brand">${esc(p.brand)}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
@@ -413,7 +413,7 @@
     return `<div class="card listing-card">
       <a class="card-link" href="#p-${esc(p.id)}">
         <span class="card-brand">${esc(p.brand)}</span>
-        <div class="card-art-wrap listing-art-wrap">${media(p, "card-art")}<span class="card-original"><span>✓</span> Оригинал</span>${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag">${flag}</span>` : ""}${favBtn(p)}</div>
+        <div class="card-art-wrap listing-art-wrap">${media(p, "card-art")}<span class="card-original"><span>✓</span> Оригинал</span>${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag">${flag}</span>` : ""}</div>
         <span class="card-price${p.oldPrice ? " is-sale" : ""}">${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
         <span class="card-days"><span class="card-original-bottom"><span>✓</span> Оригинал</span></span>
@@ -1909,7 +1909,7 @@
         </div>
         <div class="pdp-editorial-price" id="pdpPrice">${priceText}</div>
         <div class="pdp-pont-meta">
-          <div class="pdp-pont-tags"><span class="pdp-pont-original"><span class="pdp-checkmark" aria-hidden="true">✓</span> <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-fav">${favBtn(p)}</span></div>
+          <div class="pdp-pont-tags"><span class="pdp-pont-original"><span class="pdp-checkmark" aria-hidden="true">✓</span> <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-fav"></span></div>
           <div class="pdp-pont-chips"><span>${esc(p.gender === "men" ? "Мужское" : p.gender === "women" ? "Женское" : "Унисекс")}</span>${p.category === "shoes" ? "<span>Обувь для спорта</span>" : ""}</div>
           <div class="pdp-pont-breadcrumb">${state.lang === "ru" ? "Главная" : "Home"} › ${state.lang === "ru" ? "Бренды" : "Brands"} › ${esc(p.brand)} › ${esc(p.name)}</div>
           <div class="pdp-pont-specs">
@@ -2151,7 +2151,7 @@
     const lines = state.cart.map((l, i) => {
       const p = byId[l.id];
       return `<div class="cl">
-        <div class="cl-left">${favBtn(p)}<a href="#p-${esc(p.id)}" tabindex="-1" aria-hidden="true">${media(p, "cl-art")}</a></div>
+        <div class="cl-left"><a href="#p-${esc(p.id)}" tabindex="-1" aria-hidden="true">${media(p, "cl-art")}</a></div>
         <div class="cl-meta">
           <a class="cl-name" href="#p-${esc(p.id)}"><b>${esc(p.brand)}</b> ${esc(p.name)}</a>
           <span class="cl-size">${p.category === "shoes" ? "EU " : ""}${esc(sizeLabel(l.size))}</span>
