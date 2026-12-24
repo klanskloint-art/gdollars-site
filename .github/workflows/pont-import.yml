@@ -55,5 +55,7 @@ jobs:
             echo "No catalog changes to commit."
           else
             git commit -m "Sync public PONT catalog batch"
+            # Integrate commits made to main while the long import was running.
+            git pull --rebase origin main
             git push
           fi
