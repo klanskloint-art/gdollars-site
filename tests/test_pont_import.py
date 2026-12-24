@@ -50,6 +50,22 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(result["38"]["price"], 500000)
         self.assertEqual(result["39"]["price"], 550000)
 
+    def test_nested_variant_sizes_and_prices(self):
+        product = {
+            "productData": {
+                "attributes": {
+                    "skuVariants": [
+                        {"sizeValue": "38", "offers": {"price": "500000", "priceCurrency": "UZS"}},
+                        {"sizeValue": "39", "offers": {"price": "550000", "priceCurrency": "UZS"}}
+                    ]
+                }
+            }
+        }
+        self.assertEqual(pont.extract_sizes(product), ["38", "39"])
+        prices = pont.extract_size_prices(product)
+        self.assertEqual(prices["38"]["price"], 500000)
+        self.assertEqual(prices["39"]["price"], 550000)
+
 
 if __name__ == "__main__":
     unittest.main()
