@@ -201,7 +201,7 @@
   }
   // Sizes not available on Poizon right now: product field soldOut: ["36", "45"] or config.soldOut: { "s1": ["36"] }.
   const isSoldOut = (p, z) => !!((p.soldOut && p.soldOut.map(String).includes(String(z))) || ((CFG.soldOut || {})[p.id] || []).map(String).includes(String(z)));
-  const hasSizePrices = p => p.sizes && p.sizes.some(z => priceAt(p, z) !== p.price);
+  const hasSizePrices = p => !!(p && p.sizes && p.sizes.some(z => { const entry = p.sizePrices && p.sizePrices[String(z)]; return entry && Number(entry.price) > 0; }));
 
   const COLOR_GROUPS = [
     ["black", "#1E1E1E", /^(чёрн|черн)/], ["white", "#F7F7F2", /^(бел)/], ["grey", "#9A9D9B", /^(сер)/],
