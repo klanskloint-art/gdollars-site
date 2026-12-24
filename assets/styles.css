@@ -11704,3 +11704,28 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 @media(min-width:761px){
   .ab-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:24px 18px!important}
 }
+
+
+/* Catalog listing cards: airy two-column product layout matching the supplied reference. */
+.srch-cards { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:42px 18px!important; }
+.srch-cards .listing-card { min-width:0!important; background:#fff!important; border:0!important; box-shadow:none!important; border-radius:0!important; }
+.srch-cards .listing-card .card-link { display:flex!important; flex-direction:column!important; align-items:stretch!important; gap:0!important; text-decoration:none!important; }
+.srch-cards .listing-card .card-brand { display:block!important; order:0!important; margin:0 0 4px!important; padding:0 18px!important; font:500 14px/1.3 Inter,Arial,sans-serif!important; letter-spacing:.12em!important; color:#858585!important; }
+.srch-cards .listing-card .listing-art-wrap { order:1!important; position:relative!important; height:270px!important; margin:0!important; padding:0!important; background:#fff!important; overflow:visible!important; }
+.srch-cards .listing-card .card-art { width:100%!important; height:100%!important; aspect-ratio:auto!important; max-width:none!important; border-radius:0!important; overflow:hidden!important; background:#fff!important; }
+.srch-cards .listing-card .card-art img { width:100%!important; height:100%!important; object-fit:contain!important; mix-blend-mode:multiply!important; background:#fff!important; }
+.srch-cards .listing-card .fav { position:absolute!important; top:8px!important; left:12px!important; right:auto!important; width:42px!important; height:42px!important; z-index:3!important; background:transparent!important; box-shadow:none!important; }
+.srch-cards .listing-card .flag,.srch-cards .listing-card .sale-badge { top:8px!important; right:10px!important; left:auto!important; }
+.srch-cards .listing-card .card-price { order:2!important; display:block!important; margin:14px 18px 8px!important; font:700 17px/1.25 Inter,Arial,sans-serif!important; color:#111!important; }
+.srch-cards .listing-card .card-name { order:3!important; display:-webkit-box!important; margin:0 18px!important; min-height:2.6em!important; font:400 15px/1.35 Inter,Arial,sans-serif!important; color:#252525!important; -webkit-line-clamp:2!important; }
+.srch-cards .listing-card .card-days { order:4!important; margin:14px 18px 0!important; font:400 14px/1.3 Inter,Arial,sans-serif!important; color:#858585!important; }
+.srch-cards .listing-card .card-days svg { color:#1670d8!important; }
+@media(max-width:900px) {
+ .srch-cards { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:34px 10px!important; }
+ .srch-cards .listing-card .card-brand { padding:0 14px!important; font-size:13px!important; }
+ .srch-cards .listing-card .listing-art-wrap { height:230px!important; }
+ .srch-cards .listing-card .fav { left:10px!important; top:6px!important; }
+ .srch-cards .listing-card .card-price { margin:12px 14px 8px!important; font-size:16px!important; }
+ .srch-cards .listing-card .card-name { margin:0 14px!important; font-size:14px!important; }
+ .srch-cards .listing-card .card-days { margin:12px 14px 0!important; font-size:13px!important; }
+}
