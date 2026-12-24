@@ -12003,3 +12003,33 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
  #app .ab-category{margin-top:-6px!important}
  #app > .hdr .hdr-row > .hdr-tools > .cartbtn{width:44px!important;height:44px!important;border-radius:14px!important}
 }
+
+
+/* HEADER COLOR MATCH — hamburger lime, white search lens, clean bag icon */
+#app > .hdr .hdr-row > .hdr-links a,
+#app > .hdr .hdr-row > .hdr-links a:first-child,
+#app > .hdr > .nav a{color:#b7ff00!important}
+#app > .hdr .hdr-row > form#searchForm.search{
+ border-color:#b7ff00!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search:focus-within{
+ border-color:#b7ff00!important;outline:2px solid rgba(183,255,0,.13)!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"]{
+ background:#b7ff00!important;color:#fff!important;border:0!important;
+ box-shadow:none!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg,
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg *{
+ stroke:#fff!important;color:#fff!important;fill:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn{
+ width:44px!important;height:44px!important;padding:0!important;
+ border:0!important;border-radius:0!important;background:transparent!important;
+ color:#b7ff00!important;box-shadow:none!important;filter:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn svg{
+ width:34px!important;height:34px!important;stroke:#b7ff00!important;
+ stroke-width:1.8!important;fill:none!important;filter:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn .cart-count{display:none!important}
