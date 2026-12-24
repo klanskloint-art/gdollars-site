@@ -11253,3 +11253,30 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   #app .ab-home-brands .ab-home-brand-logo {height:88px!important;min-height:88px!important;padding:10px!important;border-radius:14px!important}
   #app .ab-home-brands .ab-home-brand>span:last-child {font-size:11px!important}
 }
+
+/* Restore the original brand directory grid proportions. */
+#app .br-grid2 {
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  align-items:start!important;
+  gap:18px 14px!important;
+}
+#app .br-grid2 .br-entry { min-width:0!important; gap:8px!important; }
+#app .br-grid2 .br-entry .br-card {
+  width:100%!important;
+  aspect-ratio:1/.78!important;
+  min-height:0!important;
+  padding:10px!important;
+}
+#app .br-grid2 .br-entry .br-card-name {
+  display:block!important;
+  margin:0!important;
+  padding:0 3px!important;
+  text-align:center!important;
+}
+@media (min-width:720px) {
+  #app .br-grid2 {grid-template-columns:repeat(5,minmax(0,1fr))!important}
+}
+@media (min-width:1100px) {
+  #app .br-grid2 {grid-template-columns:repeat(7,minmax(0,1fr))!important}
+}
