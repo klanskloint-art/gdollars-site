@@ -1,0 +1,55 @@
+import importlib.util
+import unittest
+from pathlib import Path
+
+MODULE_PATH = Path(__file__).resolve().parents[1] / "tools" / "pont_import.py"
+SPEC = importlib.util.spec_from_file_location("pont_import", MODULE_PATH)
+pont = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(pont)
+
+
+class ImporterTests(unittest.TestCase):
+    def test_brand_detection(self):
+        self.assertEqual(pont.brand_from_name("Nike Air Force 1 '07"), "Nike")
+        self.assertEqual(pont.brand_from_name("New Balance 530 Grey"), "New Balance")
+        self.assertEqual(pont.brand_from_name("Adidas Samba OG"), "Adidas")
+
+    def test_category_detection(self):
+        self.assertEqual(pont.category_for({}, "Nike Air Force 1 '07"), "shoes")
+        self.assertEqual(pont.category_for({}, "Nike Heritage backpack"), "bags")
+        self.assertEqual(pont.category_for({}, "Cotton hoodie"), "hoodies")
+
+    def test_price_and_discount_extraction(self):
+        item = pont.parse_product({
+            "@type": "Product",
+            "name": "Nike Air Force 1",
+            "sku": "TEST-001",
+            "image": ["https://images.example.test/shoe.jpg"],
+            "offers": {
+                "@type": "AggregateOffer",
+                "price": "800000",
+                "highPrice": "1000000",
+                "priceCurrency": "UZS"
+            },
+            "description": "Test shoe"
+        }, "https://pont.uz/product/test")
+        self.assertIsNotNone(item)
+        self.assertEqual(item["brand"], "Nike")
+        self.assertEqual(item["category"], "shoes")
+        self.assertEqual(item["basePrice"], 800000)
+        self.assertEqual(item["originalPrice"], 1000000)
+        self.assertEqual(item["discountPercent"], 20)
+
+    def test_size_price_mapping(self):
+        result = pont.extract_size_prices({
+            "variants": [
+                {"size": "38", "offers": {"price": "500000", "priceCurrency": "UZS"}},
+                {"size": "39", "offers": {"price": "550000", "priceCurrency": "UZS"}}
+            ]
+        })
+        self.assertEqual(result["38"]["price"], 500000)
+        self.assertEqual(result["39"]["price"], 550000)
+
+
+if __name__ == "__main__":
+    unittest.main()
