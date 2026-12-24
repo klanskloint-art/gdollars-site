@@ -1315,7 +1315,15 @@
           if (e.target.closest("[data-dept-more]")) { sf.showMoreDepts = !sf.showMoreDepts; draw(); return; }
           const d = e.target.closest(".srch-dept"); if (d) { sf.dept = sf.dept === d.dataset.dept ? "all" : d.dataset.dept; sf.sizes = []; sf.shown = 100; draw(); return; }
           const sy = e.target.closest(".srch-sys button"); if (sy) { sf.sys = sy.dataset.sys; draw(); return; }
-          if (e.target.closest("#srMore")) { sf.shown += 100; draw(); return; }
+          if (e.target.closest("#srMore")) {
+            const more = $("#srMore", root);
+            if (more.disabled) return;
+            more.disabled = true;
+            more.classList.add("is-loading");
+            more.innerHTML = '<span class="srch-more-spinner" aria-hidden="true"></span><span>Загружаем товары…</span>';
+            setTimeout(() => { sf.shown += 100; draw(); }, 420);
+            return;
+          }
           const op = e.target.closest("[data-open]"); if (op) { openSheet(op.dataset.open); return; }
           if (e.target.closest("#srClose") || e.target.closest("#srBack") || e.target.closest("#srApply")) { closeSheet(); return; }
           if (e.target.closest("#srReset")) { Object.assign(sf, { dept: "all", min: "", max: "", sizes: [], brands: [], bq: "", shown: 100 }); if ($("#srBq", root)) $("#srBq", root).value = ""; $("#srMin", root).value = ""; $("#srMax", root).value = ""; draw(); }
