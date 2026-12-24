@@ -11372,3 +11372,24 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   #app .ab-home-brands .ab-home-brand>span:last-child {font-size:10px!important}
   #app .ab-home-brands .ab-brand-prev,#app .ab-home-brands .ab-brand-next {top:18px!important}
 }
+
+/* Home products: move the first category slightly upward and widen mobile cards. */
+@media (max-width:760px) {
+  #app .ab-home-brands {
+    margin-bottom:12px!important;
+  }
+  #app .ab-category {
+    padding-left:5px!important;
+    padding-right:5px!important;
+  }
+  #app .ab-category .ab-category-head {
+    margin-bottom:10px!important;
+  }
+  #app .ab-category-grid {
+    gap:10px 6px!important;
+  }
+  #app .ab-category-grid>.card {
+    width:auto!important;
+    max-width:none!important;
+  }
+}
