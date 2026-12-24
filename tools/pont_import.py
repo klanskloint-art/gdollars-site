@@ -181,16 +181,35 @@ def product_is_complete(item):
     return bool(item.get("category") and item.get("name") and item.get("basePrice") and item.get("images"))
 
 
+def apply_shared_public_size_price(item):
+    """Apply the one public product price to listed sizes when PONT exposes no variant prices.
+
+    This is explicitly marked as a shared product price, not a claim that PONT
+    publishes different prices for each size. Never overwrite exact variant prices.
+    """
+    sizes = [str(size).strip() for size in (item.get("sizes") or []) if str(size).strip()]
+    if not sizes or item.get("sizePrices"):
+        return False
+    try:
+        price = float(item.get("basePrice") or 0)
+    except (TypeError, ValueError):
+        return False
+    if price <= 0:
+        return False
+    currency = str(item.get("currency") or "UZS").upper()
+    item["sizePrices"] = {size: {"price": price, "currency": currency} for size in sizes}
+    item["sizePriceMode"] = "shared_public_price"
+    return True
+
+
 def existing_product_needs_refresh(item):
-    """Revisit known products until every listed size has an explicit public PONT price."""
+    """Retry only when a listed size has no known public price at all."""
     category = str(item.get("category") or "").lower()
     size_categories = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks"}
     if category not in size_categories:
         return False
     sizes = [str(size).strip() for size in (item.get("sizes") or []) if str(size).strip()]
-    # If the public page exposes no size options, there is nothing reliable to
-    # price by size; do not retry this same product on every scheduled run.
-    if not sizes:
+    if not sizes or item.get("sizePriceMode") == "shared_public_price":
         return False
     prices = item.get("sizePrices") or {}
     return any(
@@ -372,6 +391,9 @@ def parse_page(parser, page_url):
             size_prices = extract_size_prices(obj)
             if size_prices:
                 item["sizePrices"] = size_prices
+                item["sizePriceMode"] = "exact_variant"
+            else:
+                apply_shared_public_size_price(item)
             if product_is_complete(item):
                 return item
     meta = parser.meta
@@ -400,6 +422,8 @@ def parse_page(parser, page_url):
         "basePrice": price, "currency": currency, "images": images[:30],
         "sizes": list(dict.fromkeys(x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I))), "description": description[:3000], "sourceUrl": page_url
     }
+    if item.get("sizes"):
+        apply_shared_public_size_price(item)
     return item if product_is_complete(item) else None
 
 def parse_product(obj, page_url, page_images=None):
@@ -500,8 +524,12 @@ def main():
         except Exception as exc:
             print("Could not read previous feed:", exc)
     previous_by_id = {item.get("id"): item for item in existing if isinstance(item, dict) and item.get("id")}
-    # Repair missing brand/category labels in the already imported catalogue without dropping products.
+    # Repair labels and migrate products with one public PONT price plus size options.
+    # The same published price is attached to each size and explicitly marked shared;
+    # we do not fabricate size-specific price differences.
     for item in previous_by_id.values():
+        if item.get("source") == "pont" and not item.get("sizePrices"):
+            apply_shared_public_size_price(item)
         title = item.get("name", "")
         if not item.get("brand") or str(item.get("brand")).casefold() in {"unknown", "n/a"}:
             item["brand"] = brand_from_name(title)
