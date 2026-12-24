@@ -11163,21 +11163,93 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 }
 
 
-/* Restore the previous logo-only brand tiles: hide captions and prioritize the actual mark. */
-#app .ab-home-brands .ab-home-brand { gap: 0 !important; }
-#app .ab-home-brands .ab-home-brand > span:last-child { display: none !important; }
+/* Brand directory: match the supplied reference — real marks in outlined tiles, names below. */
+#app .ab-home-brands .ab-home-brand-rail {
+  display:grid!important;
+  grid-auto-flow:row!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  grid-auto-columns:auto!important;
+  grid-template-rows:none!important;
+  gap:14px!important;
+  overflow:visible!important;
+  padding:0 2px 8px!important;
+  scroll-snap-type:none!important;
+}
+#app .ab-home-brands .ab-home-brand {
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:7px!important;
+  width:auto!important;
+  min-width:0!important;
+  max-width:none!important;
+}
 #app .ab-home-brands .ab-home-brand-logo {
-  width: 76px !important; height: 76px !important; min-height: 76px !important;
-  padding: 8px !important; border-radius: 16px !important;
-  background: #fff !important; border: 1px solid #e9e9e9 !important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  height:132px!important;
+  min-height:132px!important;
+  padding:14px!important;
+  border:1px solid #e7e7e7!important;
+  border-radius:18px!important;
+  background:#fff!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
 }
-#app .ab-home-brands .ab-home-brand-logo img.blogo {
-  width: 100% !important; height: 100% !important;
-  max-width: 100% !important; max-height: 100% !important;
-  border: 0 !important; border-radius: 0 !important;
-  background: transparent !important; box-shadow: none !important;
-  filter: none !important; object-fit: contain !important;
+#app .ab-home-brands .ab-home-brand-logo img,
+#app .ab-home-brands .ab-home-brand-logo img.blogo,
+#app .ab-home-brands .ab-home-brand-logo svg {
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  filter:none!important;
+  clip-path:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  mix-blend-mode:multiply!important;
 }
-@media (max-width: 650px) {
-  #app .ab-home-brands .ab-home-brand-logo { width: 68px !important; height: 68px !important; min-height: 68px !important; }
+#app .ab-home-brands .ab-home-brand>span:last-child {
+  display:block!important;
+  width:100%!important;
+  color:#333!important;
+  font-size:13px!important;
+  line-height:1.2!important;
+  font-weight:500!important;
+  text-align:center!important;
+  white-space:normal!important;
+  overflow:visible!important;
+  text-overflow:clip!important;
+}
+@media (min-width:861px) {
+  #app .ab-home-brands .ab-home-brand-rail {grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:16px!important}
+  #app .ab-home-brands .ab-home-brand-logo {height:150px!important;min-height:150px!important;padding:18px!important}
+  #app .ab-home-brands .ab-home-brand>span:last-child {font-size:14px!important}
+}
+@media (min-width:651px) and (max-width:860px) {
+  #app .ab-home-brands .ab-home-brand-rail {grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+  #app .ab-home-brands .ab-home-brand-logo {height:110px!important;min-height:110px!important}
+}
+@media (max-width:650px) {
+  #app .ab-home-brands {padding:0 12px!important}
+  #app .ab-home-brands .ab-home-brand-rail {
+    display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:10px!important;
+    padding:0 0 8px!important;
+    overflow:visible!important;
+  }
+  #app .ab-home-brands .ab-home-brand {width:auto!important;min-width:0!important;max-width:none!important;gap:5px!important}
+  #app .ab-home-brands .ab-home-brand-logo {height:88px!important;min-height:88px!important;padding:10px!important;border-radius:14px!important}
+  #app .ab-home-brands .ab-home-brand>span:last-child {font-size:11px!important}
 }
