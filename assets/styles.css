@@ -11437,3 +11437,62 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   color:#111!important;
   stroke:#111!important;
 }
+
+/* Final mobile tuning: lift products, make cards broader and less tall, vivid lime search. */
+@media(max-width:760px) {
+  #app .ab-home-brands {
+    margin-bottom:-5px!important;
+  }
+  #app .ab-category {
+    margin-top:0!important;
+    padding-left:1px!important;
+    padding-right:1px!important;
+  }
+  #app .ab-category .ab-category-head {
+    margin-bottom:7px!important;
+  }
+  #app .ab-category-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px 5px!important;
+    width:100%!important;
+  }
+  #app .ab-category-grid>.card {
+    min-width:0!important;
+    width:100%!important;
+    max-width:none!important;
+    border-radius:11px!important;
+  }
+  #app .ab-category-grid>.card .card-art-wrap {
+    aspect-ratio:1.28/1!important;
+  }
+  #app .ab-category-grid>.card .card-art img {
+    padding:4px!important;
+  }
+  #app .ab-category-grid>.card .card-brand {
+    margin-left:7px!important;
+    margin-right:7px!important;
+  }
+  #app .ab-category-grid>.card .card-name,
+  #app .ab-category-grid>.card .card-price,
+  #app .ab-category-grid>.card .card-split,
+  #app .ab-category-grid>.card .card-days {
+    margin-left:7px!important;
+    margin-right:7px!important;
+  }
+}
+#app > .hdr .hdr-row > form#searchForm.search {
+  border:3px solid #b7ff00!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search:focus-within {
+  border-color:#b7ff00!important;
+  outline:3px solid rgba(183,255,0,.2)!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] {
+  background:#b7ff00!important;
+  color:#111!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg,
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg * {
+  color:#111!important;
+  stroke:#111!important;
+}
