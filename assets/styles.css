@@ -12088,3 +12088,30 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 /* Slightly smaller check and restore the white pill behind the Original badge. */
 .card-days .card-original{padding:5px 9px!important;background:#fff!important;border-radius:999px!important;box-shadow:0 1px 5px #00000012!important;gap:5px!important}
 .card-days .card-original span{width:16px!important;height:16px!important;font-size:10px!important}
+
+
+/* AVENUE GLOBAL: consistent badge and framed product cards in every catalog view. */
+.card-days .card-original{
+  margin-top:5px!important;
+  padding:5px 8px!important;
+  gap:4px!important;
+  font-size:13px!important;
+  line-height:1.15!important;
+}
+.card-days .card-original span{
+  width:14px!important;
+  height:14px!important;
+  font-size:9px!important;
+}
+.srch-cards .listing-card,
+.pont-listing #grid>.card,
+#grid>.card,
+.ab-category-grid>.card,
+.ab-new-rail>.card{
+  border:1px solid #e8e8e8!important;
+  border-radius:18px!important;
+  background:#fff!important;
+  box-shadow:0 1px 4px rgba(0,0,0,.045)!important;
+  overflow:hidden!important;
+}
+.srch-cards .listing-card{padding-bottom:12px!important}
