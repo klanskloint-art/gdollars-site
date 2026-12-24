@@ -12130,3 +12130,44 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 .srch-cards .listing-card .card-days .card-original{margin:0!important;padding:4px 7px!important;gap:4px!important;font-size:11px!important;line-height:1.1!important;background:#fff!important;border-radius:999px!important}
 .srch-cards .listing-card .card-days .card-original span{width:12px!important;height:12px!important;font-size:8px!important}
 @media(max-width:900px){.srch-cards{gap:14px 9px!important}.srch-cards .listing-card .listing-art-wrap{height:auto!important;aspect-ratio:1.45/1!important}.srch-cards .listing-card .card-price{margin:8px 11px 5px!important;font-size:14px!important}.srch-cards .listing-card .card-name{margin:0 11px!important;font-size:12.5px!important}.srch-cards .listing-card .card-days{margin:11px 11px 4px!important}}
+
+
+/* FINAL FIX: make "Купить / Смотреть все" cards the same compact size as home cards.
+   Override the global 4:5 image rule with the actual home-card image proportion. */
+#app .srch-cards .listing-card{
+  display:flex!important;flex-direction:column!important;
+  height:auto!important;min-height:0!important;
+  border:1px solid #e8e8e8!important;border-radius:18px!important;
+  background:#fff!important;overflow:hidden!important;
+}
+#app .srch-cards .listing-card .card-link{
+  display:flex!important;flex-direction:column!important;height:auto!important;flex:1 1 auto!important;
+}
+#app .srch-cards .listing-card .listing-art-wrap{
+  flex:0 0 auto!important;width:100%!important;
+  aspect-ratio:1.45/1!important;height:auto!important;max-height:none!important;
+  padding:8px!important;box-sizing:border-box!important;overflow:hidden!important;
+  background:#fff!important;
+}
+#app .srch-cards .listing-card .card-art,
+#app .srch-cards .listing-card .card-art img{
+  width:100%!important;height:100%!important;aspect-ratio:auto!important;
+  object-fit:contain!important;padding:0!important;background:#fff!important;
+}
+#app .srch-cards .listing-card .card-days{
+  margin:10px 12px 12px!important;padding:0!important;
+  display:flex!important;align-items:center!important;
+}
+#app .srch-cards .listing-card .card-days .card-original{
+  padding:3px 6px!important;font-size:10px!important;gap:3px!important;
+}
+#app .srch-cards .listing-card .card-days .card-original span{
+  width:11px!important;height:11px!important;font-size:7px!important;
+}
+@media(max-width:760px){
+ #app .srch-cards{gap:14px 10px!important}
+ #app .srch-cards .listing-card .listing-art-wrap{aspect-ratio:1.45/1!important;height:auto!important}
+ #app .srch-cards .listing-card .card-brand{margin:9px 11px 2px!important;padding:0!important;font-size:11px!important}
+ #app .srch-cards .listing-card .card-price{margin:8px 11px 5px!important;font-size:14px!important}
+ #app .srch-cards .listing-card .card-name{margin:0 11px!important;font-size:12.5px!important}
+}
