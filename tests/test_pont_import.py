@@ -64,6 +64,9 @@ class ImporterTests(unittest.TestCase):
         self.assertTrue(pont.existing_product_needs_refresh({
             "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}
         }))
+        self.assertFalse(pont.existing_product_needs_refresh({
+            "category": "hoodies", "sizes": [], "sizePrices": {}
+        }))
         self.assertTrue(pont.existing_product_needs_refresh({
             "category": "hoodies", "sizes": ["S", "M"],
             "sizePrices": {"S": {"price": 100, "currency": "UZS"}}
