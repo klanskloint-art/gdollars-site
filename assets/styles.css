@@ -12054,3 +12054,8 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 .tl-now .tl-dot { border-color: #2563EB !important; }
 .tl-now::after { background: linear-gradient(#2563EB, #93C5FD) !important; }
 .pill-ok { color: #2563EB !important; }
+
+
+/* Force every visible confirmation/checkmark to blue, including native controls */
+#app input[type="checkbox"], #app input[type="radio"] { accent-color: #2563EB !important; }
+.owner-paid::first-letter, .pdp-pont-original .pdp-checkmark, .tl-item .tl-check, .checkmark, .check-icon, .icon-check { color: #2563EB !important; }
