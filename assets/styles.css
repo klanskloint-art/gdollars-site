@@ -12079,3 +12079,8 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 /* Bottom original marker replaces the former delivery crystal row. */
 .card-original-bottom{display:inline-flex;align-items:center;gap:6px;color:#2563EB;font-size:14px;font-weight:700;line-height:1.2}
 .card-original-bottom>span{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#2563EB;color:#fff;font-size:12px;font-weight:800;flex:none}
+
+
+/* Keep the single Original badge in the card's bottom metadata row, never over the photo. */
+.card-days .card-original{position:static!important;left:auto!important;top:auto!important;z-index:auto!important;display:inline-flex!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;font-size:14px!important;line-height:1.2!important;gap:6px!important}
+.card-days .card-original span{width:18px!important;height:18px!important;font-size:12px!important;flex:none!important}
