@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Conservative PONT.uz public-catalog exporter for G&Dllars.
 
+Push-triggered catalog batches are limited to 1000 new unique products.
+
 This tool only reads pages that PONT publicly exposes and permits in robots.txt.
 It does not bypass login, CAPTCHA, bot checks, rate limits, or private APIs.
 It exports Product JSON-LD fields to data/feed.js. Missing fields are not guessed.
