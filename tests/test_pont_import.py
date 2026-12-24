@@ -60,6 +60,26 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(result["M"]["price"], 1330600)
         self.assertEqual(result["XL"]["price"], 1350950)
 
+    def test_shared_public_product_price_is_applied_to_each_listed_size(self):
+        item = {"basePrice": 2464540, "currency": "UZS", "sizes": ["38", "39", "40"]}
+        self.assertTrue(pont.apply_shared_public_size_price(item))
+        self.assertEqual(item["sizePriceMode"], "shared_public_price")
+        self.assertEqual(item["sizePrices"]["38"]["price"], 2464540)
+        self.assertEqual(item["sizePrices"]["39"]["price"], 2464540)
+        self.assertEqual(item["sizePrices"]["40"]["currency"], "UZS")
+        self.assertFalse(pont.existing_product_needs_refresh({
+            "category": "shoes", "sizes": ["38", "39", "40"],
+            "sizePrices": item["sizePrices"], "sizePriceMode": "shared_public_price"
+        }))
+
+    def test_exact_variant_prices_are_never_overwritten(self):
+        item = {
+            "basePrice": 2464540, "currency": "UZS", "sizes": ["38", "39"],
+            "sizePrices": {"38": {"price": 2400000, "currency": "UZS"}}
+        }
+        self.assertFalse(pont.apply_shared_public_size_price(item))
+        self.assertEqual(item["sizePrices"]["38"]["price"], 2400000)
+
     def test_existing_product_refreshes_until_every_size_has_exact_price(self):
         self.assertTrue(pont.existing_product_needs_refresh({
             "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}
