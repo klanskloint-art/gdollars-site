@@ -1091,7 +1091,7 @@
   const APPROVED_BRANDS = new Set([
     "lacoste","levi's","levis","puma","adidas","adidas originals","nike","gucci","prada","asics","armani","emporio armani","armani exchange",
     "burberry","louis vuitton","chanel","dior","versace","balenciaga","calvin klein","tommy hilfiger","ralph lauren","polo ralph lauren",
-    "the north face","new balance","reebok","converse","vans","timberland","jordan","salomon","under armour","new era","stone island",
+    "the north face","new balance","361°","361 degrees","reebok","converse","vans","timberland","jordan","salomon","under armour","new era","stone island",
     "carhartt wip","uniqlo","coach","michael kors","fendi","givenchy","hermes","hermès","moncler","hugo boss","boss","diesel","guess",
     "fila","skechers","on running","on","hoka","crocs","oakley","ray-ban","rayban","swatch","casio","tissot","seiko","rolex","omega",
     "new balance numeric","asics tiger","onitsuka tiger","mizuno","brooks","saucony","altra","merrell","columbia","patagonia","arc'teryx",
