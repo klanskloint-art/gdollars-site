@@ -1318,10 +1318,18 @@
           if (e.target.closest("#srMore")) {
             const more = $("#srMore", root);
             if (more.disabled) return;
+            const firstNewIndex = sf.shown;
             more.disabled = true;
             more.classList.add("is-loading");
-            more.innerHTML = '<span class="srch-more-spinner" aria-hidden="true"></span><span>Загружаем товары…</span>';
-            setTimeout(() => { sf.shown += 100; draw(); }, 420);
+            more.innerHTML = '<span class="srch-more-spinner" aria-hidden="true"></span><span>Загружаем…</span>';
+            setTimeout(() => {
+              sf.shown += 60;
+              draw();
+              requestAnimationFrame(() => {
+                const cards = $(".srch-cards .listing-card", root);
+                if (cards[firstNewIndex]) cards[firstNewIndex].scrollIntoView({behavior:"smooth", block:"start"});
+              });
+            }, 100);
             return;
           }
           const op = e.target.closest("[data-open]"); if (op) { openSheet(op.dataset.open); return; }
