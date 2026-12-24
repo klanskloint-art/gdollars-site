@@ -2754,7 +2754,7 @@
       html: `<section class="wrap page">
         <div class="page-head"><h1>${t("tab_shop")}</h1></div>
         <div class="mlist">
-          ${row("#catalog", t("nav_catalog"), plural(PRODUCTS.filter(p => WEAR(p.category)).length, "items"), art("shoes", "#F4F4EF"))}
+          ${row("#catalog", t("nav_catalog"), plural(PRODUCTS.filter(p => p.source === "pont").length, "items"), art("shoes", "#F4F4EF"))}
           ${row("#brands", t("nav_brands"), plural(BRANDS.length, "brcount").replace(/товар\w*|items?/, t("brands_word")), art("accessories", "#BDFF14"))}
         </div>
         <h2 class="h-sm mlist-h">${t("dept_wear")}</h2>
