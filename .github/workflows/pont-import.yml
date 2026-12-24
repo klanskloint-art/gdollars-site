@@ -53,12 +53,59 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The import can run for hours. Another completed batch may update
+          # data/feed.js while this job is scanning, so merge both feeds by ID
+          # instead of rebasing two independently generated JSON snapshots.
+          git fetch origin main
+          git reset --mixed origin/main
+          python - <<'PY'
+          import json, re, subprocess
+          from pathlib import Path
+
+          path = Path("data/feed.js")
+          local_text = path.read_text(encoding="utf-8")
+          remote_text = subprocess.check_output(
+              ["git", "show", "origin/main:data/feed.js"], text=True
+          )
+          pattern = r"window\\.GD_FEED\\s*=\\s*(\\[.*\\])\\s*;?"
+          def load(text):
+              match = re.search(pattern, text, re.S)
+              if not match:
+                  raise SystemExit("Could not parse GD_FEED; refusing to overwrite catalog")
+              value = json.loads(match.group(1))
+              if not isinstance(value, list):
+                  raise SystemExit("GD_FEED is not a list; refusing to overwrite catalog")
+              return value
+          merged = {}
+          for item in load(remote_text):
+              if isinstance(item, dict) and item.get("id"):
+                  merged[item["id"]] = item
+          for item in load(local_text):
+              if isinstance(item, dict) and item.get("id"):
+                  prior = merged.get(item["id"], {})
+                  combined = dict(prior)
+                  for key, value in item.items():
+                      if value not in (None, "", [], {}):
+                          if key == "images":
+                              combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
+                          elif key == "sizes":
+                              combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))
+                          elif key == "sizePrices":
+                              combined[key] = {**(prior.get(key) or {}), **value}
+                          else:
+                              combined[key] = value
+                  merged[item["id"]] = combined
+          path.write_text(
+              "// Merged from permitted public PONT product pages.\\n"
+              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\\n",
+              encoding="utf-8"
+          )
+          print(f"Merged catalog contains {len(merged)} unique products.")
+          PY
           git add data/feed.js
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
             git commit -m "Sync public PONT catalog batch"
-            # Integrate commits made to main while the long import was running.
-            git pull --rebase origin main
-            git push
+            git push origin HEAD:main
           fi
