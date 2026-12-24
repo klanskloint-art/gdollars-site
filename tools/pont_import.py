@@ -232,32 +232,101 @@ def extract_sizes(obj):
     return result
 
 def extract_size_prices(obj):
-    """Extract size-to-price pairs only when public structured data explicitly links them."""
+    """Extract explicit size/price pairs from public product and variant JSON.
+
+    PONT can expose variants in several shapes: size + offers.price, sizeValue +
+    price, or named size/price fields. Only objects that contain both a
+    recognizable size and an explicit numeric price are accepted.
+    """
     result = {}
+    size_keys = {
+        "size", "sizevalue", "size_value", "sizename", "size_name",
+        "sizelabel", "size_label", "variantname", "variant_name"
+    }
+    price_keys = {
+        "price", "saleprice", "sale_price", "finalprice", "final_price",
+        "currentprice", "current_price", "discountprice", "discount_price"
+    }
+    currency_keys = {"pricecurrency", "price_currency", "currency"}
+    def clean_size(value):
+        if isinstance(value, dict):
+            value = value.get("name") or value.get("value") or value.get("@value")
+        if not isinstance(value, (str, int, float)):
+            return ""
+        value = re.sub(r"\\s+", " ", str(value)).strip()
+        if not value or len(value) > 24 or value.lower() in {
+            "one size", "onesize", "универсальный", "размер"
+        }:
+            return ""
+        return value
+    def numeric_price(value):
+        if isinstance(value, dict):
+            value = value.get("amount") or value.get("value")
+        if value is None or isinstance(value, bool):
+            return None
+        try:
+            parsed = float(re.sub(r"[^0-9.]", "", str(value)))
+            return parsed if parsed > 0 else None
+        except Exception:
+            return None
     def walk(node):
         if isinstance(node, list):
             for child in node:
                 walk(child)
-        elif isinstance(node, dict):
-            size = node.get("size") or node.get("sizeValue") or node.get("size_value")
-            offers = node.get("offers") or node.get("offer") or {}
-            offer_list = offers if isinstance(offers, list) else [offers]
-            if size is not None:
-                for offer in offer_list:
-                    if not isinstance(offer, dict):
-                        continue
-                    raw = offer.get("price") or offer.get("lowPrice")
-                    if raw is None:
-                        continue
-                    try:
-                        price = float(re.sub(r"[^0-9.]", "", str(raw)))
-                        currency = str(offer.get("priceCurrency") or "UZS").upper()
-                        result[str(size).strip()] = {"price": price, "currency": currency}
-                    except Exception:
-                        pass
-            for key, value in node.items():
-                if key not in {"offers", "offer"}:
-                    walk(value)
+            return
+        if not isinstance(node, dict):
+            return
+        normalized = {re.sub(r"[^a-z_]", "", str(k).lower()): v for k, v in node.items()}
+        size = ""
+        for key in size_keys:
+            if key in normalized:
+                size = clean_size(normalized[key])
+                if size:
+                    break
+        offers = node.get("offers") or node.get("offer") or node.get("priceSpecification") or {}
+        offer_list = offers if isinstance(offers, list) else [offers]
+        for offer in offer_list:
+            if not isinstance(offer, dict):
+                continue
+            offer_norm = {re.sub(r"[^a-z_]", "", str(k).lower()): v for k, v in offer.items()}
+            offer_size = size
+            if not offer_size:
+                for key in size_keys:
+                    if key in offer_norm:
+                        offer_size = clean_size(offer_norm[key])
+                        if offer_size:
+                            break
+            raw_price = None
+            for key in price_keys:
+                if key in offer_norm:
+                    raw_price = offer_norm[key]
+                    if raw_price is not None:
+                        break
+            price = numeric_price(raw_price)
+            if offer_size and price:
+                currency = "UZS"
+                for key in currency_keys:
+                    if offer_norm.get(key):
+                        currency = str(offer_norm[key]).upper()
+                        break
+                result[offer_size] = {"price": price, "currency": currency}
+        # Some frontends store size and price side-by-side on each variant.
+        if size:
+            raw_price = None
+            for key in price_keys:
+                if key in normalized:
+                    raw_price = normalized[key]
+                    if raw_price is not None:
+                        break
+            price = numeric_price(raw_price)
+            if price:
+                currency = next(
+                    (str(normalized[k]).upper() for k in currency_keys if normalized.get(k)),
+                    "UZS"
+                )
+                result[size] = {"price": price, "currency": currency}
+        for value in node.values():
+            walk(value)
     walk(obj)
     return result
 
