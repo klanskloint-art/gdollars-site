@@ -147,12 +147,14 @@ def category_for(obj, name):
 def brand_from_name(name):
     known = [
         "New Balance", "Adidas Originals", "The North Face", "Under Armour",
+        "U.S. Polo Assn.", "US Polo Assn", "Polo Ralph Lauren", "Ralph Lauren",
+        "Hugo Boss", "Armani Exchange", "Emporio Armani", "Gant", "Tommy Jeans",
         "Tommy Hilfiger", "Calvin Klein", "Michael Kors", "A BATHING APE",
         "Stone Island", "Carhartt WIP", "Louis Vuitton", "Ralph Lauren",
         "Dr. Martens", "Birkenstock", "Timberland", "On Running",
         "Nike", "Jordan", "Adidas", "Puma", "Salomon", "Asics", "Skechers",
         "ANTA", "Converse", "Vans", "Reebok", "Zara", "Lacoste", "Levi's",
-        "Guess", "Gucci", "Prada", "Coach", "New Era", "Uniqlo",
+        "Guess", "Gucci", "Prada", "Coach", "New Era", "Uniqlo", "Loro Piana", "Versace", "Burberry", "Diesel", "Lacoste",
     ]
     title = re.sub(r"^[\W_]+", "", str(name or "").strip(), flags=re.UNICODE)
     folded = title.casefold()
