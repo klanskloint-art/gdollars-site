@@ -12180,3 +12180,25 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 .pdp-editorial .psz-row .psz-b[aria-pressed=true]{background:#fff!important;color:#171717!important;border:1px solid #dededb!important;box-shadow:0 1px 3px rgba(0,0,0,.05)!important;font-weight:700!important}
 .pdp-editorial .psz-row .psz-b.is-out{color:#999!important;background:transparent!important;text-decoration:line-through!important;text-decoration-thickness:1.5px!important}
 .pdp-editorial .psz-row .psz-b small{display:none!important}
+
+
+/* Fix catalog image crop: reset the global portrait ratio inside search/listing cards. */
+#app .srch-cards .listing-card .listing-art-wrap{
+  display:block!important;width:100%!important;height:190px!important;
+  min-height:190px!important;max-height:190px!important;
+  aspect-ratio:auto!important;overflow:hidden!important;padding:8px!important;
+}
+#app .srch-cards .listing-card .card-art{
+  display:block!important;width:100%!important;height:100%!important;
+  min-height:0!important;max-height:none!important;aspect-ratio:auto!important;
+  overflow:visible!important;background:#fff!important;
+}
+#app .srch-cards .listing-card .card-art img{
+  display:block!important;width:100%!important;height:100%!important;
+  min-height:0!important;max-height:none!important;aspect-ratio:auto!important;
+  object-fit:contain!important;object-position:center center!important;
+  padding:0!important;mix-blend-mode:normal!important;background:#fff!important;
+}
+@media(max-width:760px){
+ #app .srch-cards .listing-card .listing-art-wrap{height:170px!important;min-height:170px!important;max-height:170px!important}
+}
