@@ -11,7 +11,7 @@ on:
       batch_size:
         description: "Maximum number of new products to add in this run"
         required: true
-        default: "10000"
+        default: "4000"
         type: string
   schedule:
     - cron: "17 3 * * *"
@@ -35,7 +35,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate importer syntax
-        run: python -m py_compile tools/pont_import.py
+        run: |
+          python -m py_compile tools/pont_import.py
+          python -m unittest discover -s tests -v
       - name: Import permitted public PONT product data
         env:
           # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
