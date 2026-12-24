@@ -50,6 +50,16 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(result["38"]["price"], 500000)
         self.assertEqual(result["39"]["price"], 550000)
 
+    def test_size_price_mapping_supports_frontend_variant_field_names(self):
+        result = pont.extract_size_prices({
+            "variants": [
+                {"size_name": "M", "finalPrice": "1330600", "currency": "UZS"},
+                {"sizeLabel": "XL", "sale_price": "1350950", "currency": "UZS"}
+            ]
+        })
+        self.assertEqual(result["M"]["price"], 1330600)
+        self.assertEqual(result["XL"]["price"], 1350950)
+
     def test_existing_product_refreshes_until_every_size_has_exact_price(self):
         self.assertTrue(pont.existing_product_needs_refresh({
             "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}
