@@ -11,7 +11,7 @@
   top: -12vh;
   left: var(--x);
   display: block;
-  color: rgba(155, 170, 160, .72);
+  color: rgba(190, 205, 198, .95);
   font-family: Arial, sans-serif;
   font-size: var(--size);
   line-height: 1;
