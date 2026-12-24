@@ -257,7 +257,7 @@ def extract_size_prices(obj):
             value = value.get("name") or value.get("value") or value.get("@value")
         if not isinstance(value, (str, int, float)):
             return ""
-        value = re.sub(r"\\s+", " ", str(value)).strip()
+        value = re.sub(r"\s+", " ", str(value)).strip()
         if not value or len(value) > 24 or value.lower() in {
             "one size", "onesize", "универсальный", "размер"
         }:
