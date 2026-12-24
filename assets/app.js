@@ -1089,15 +1089,27 @@
   }
 
   const APPROVED_BRANDS = new Set([
-    "lacoste","levi's","levis","puma","adidas","adidas originals","nike","gucci","prada","asics",
-    "armani","emporio armani","armani exchange","burberry","louis vuitton","chanel","dior","versace",
-    "balenciaga","burberry","calvin klein","tommy hilfiger","ralph lauren","polo ralph lauren",
-    "the north face","new balance","reebok","converse","vans","timberland","jordan","asics",
-    "salomon","under armour","new era","stone island","carhartt wip","uniqlo","coach","michael kors",
-    "fendi","givenchy","hermes","hermès","moncler","hugo boss","boss","diesel","guess","fila",
-    "skechers","on running","on","hoka","crocs","oakley","ray-ban","rayban","swatch","casio",
-    "tissot","seiko","rolex","omega","woolrich","wolverine","women'secret","women secret"
-  ]);
+    "lacoste","levi's","levis","puma","adidas","adidas originals","nike","gucci","prada","asics","armani","emporio armani","armani exchange",
+    "burberry","louis vuitton","chanel","dior","versace","balenciaga","calvin klein","tommy hilfiger","ralph lauren","polo ralph lauren",
+    "the north face","new balance","reebok","converse","vans","timberland","jordan","salomon","under armour","new era","stone island",
+    "carhartt wip","uniqlo","coach","michael kors","fendi","givenchy","hermes","hermès","moncler","hugo boss","boss","diesel","guess",
+    "fila","skechers","on running","on","hoka","crocs","oakley","ray-ban","rayban","swatch","casio","tissot","seiko","rolex","omega",
+    "new balance numeric","asics tiger","onitsuka tiger","mizuno","brooks","saucony","altra","merrell","columbia","patagonia","arc'teryx",
+    "arcteryx","salomon advanced","helly hansen","mammut","peak performance","napapijri","canada goose","moose knuckles","woolrich",
+    "ralph lauren purple label","polo","tom ford","loewe","celine","bottega veneta","saint laurent","ysl","valentino","alexander mcqueen",
+    "alexander wang","maison margiela","maison kitsune","ami paris","jacquemus","mcm","vivienne westwood","off-white","오프화이트",
+    "fear of god","essentials","supreme","stussy","bape","a bathing ape","human made","kith","represent","rhude","gallery dept",
+    "chrome hearts","diesel","g-star raw","lee","wrangler","mango","zara","cos","massimo dutti","arket","weekday","& other stories",
+    "h&m","gap","old navy","banana republic","abercrombie & fitch","hollister","superdry","selected homme","ted baker","reiss",
+    "allsaints","barbour","fred perry","ben sherman","pretty green","gant","brooks brothers","j.crew","jcrew","lululemon","alo yoga",
+    "gymshark","under armour","champion","kappa","umbro","diadora","ellesse","hummel","joma","asics","hoka one one","on running",
+    "birkenstock","dr. martens","dr martens","clarks","ugg","timberland","ecco","geox","skechers","crocs","new era","mitchell & ness",
+    "oakley","ray-ban","rayban","polaroid","tommy jeans","calvin klein jeans","guess jeans","lee cooper","diesel","ganni","sandro",
+    "maje","ba&sh","sezane","reformation","coach","kate spade","tory burch","longchamp","furla","marc jacobs"," michael kors",
+    "tumi","samsonite","rimowa","patek philippe","audemars piguet","richard mille","cartier","tag heuer","longines","breitling",
+    "iwc","hublot","tudor","panerai","zenith","grand seiko","citizen","orient","fossil","garmin","apple","swarovski","pandora",
+    "swarovski","tiffany & co","tiffany","boucheron","chaumet","bulgari","bvlgari","harry winston","piaget","chopard"
+  ]);;
   const brandAllowed = name => APPROVED_BRANDS.has(String(name || "").trim().toLowerCase());
   function brandsFor(cat) {
     return Array.from(new Set(PRODUCTS.filter(p => brandAllowed(p.brand) && (cat === "all" || p.category === cat)).map(p => p.brand)))
