@@ -11594,3 +11594,113 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
 .ab-category-grid .flag{left:12px!important;right:auto!important;top:14px!important;z-index:2!important}
 .ab-category-grid .card-price[hidden]{display:none!important}
 .ab-category-grid .card-ask{display:block!important}
+
+
+/* FINAL HOME CARD LAYOUT — match the supplied two-column reference */
+.ab-home-brands{display:block!important}
+.ab-category-grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  gap:18px 14px!important;
+  overflow:visible!important;
+  padding:0!important;
+  margin:0!important;
+}
+.ab-category-grid .card{
+  display:flex!important;
+  min-width:0!important;
+  width:auto!important;
+  flex-direction:column!important;
+  gap:0!important;
+  overflow:hidden!important;
+  background:#fff!important;
+  border:1px solid #e7e7e7!important;
+  border-radius:20px!important;
+  box-shadow:0 1px 3px rgba(0,0,0,.025)!important;
+}
+.ab-category-grid .card-link{
+  display:flex!important;
+  flex-direction:column!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  height:100%!important;
+  gap:0!important;
+  text-decoration:none!important;
+}
+.ab-category-grid .card-art-wrap{
+  position:relative!important;
+  width:100%!important;
+  aspect-ratio:1.45/1!important;
+  padding:10px!important;
+  box-sizing:border-box!important;
+  background:#fff!important;
+  border:0!important;
+  border-radius:0!important;
+  overflow:hidden!important;
+}
+.ab-category-grid .card-art{
+  display:grid!important;
+  width:100%!important;
+  height:100%!important;
+  aspect-ratio:auto!important;
+  place-items:center!important;
+  background:#fff!important;
+  border:0!important;
+  border-radius:0!important;
+}
+.ab-category-grid .card-art img{
+  width:100%!important;height:100%!important;
+  object-fit:contain!important;
+  mix-blend-mode:normal!important;
+}
+.ab-category-grid .card-brand{
+  display:block!important;order:1!important;
+  margin:12px 18px 0!important;
+  font-size:12px!important;line-height:1.2!important;
+  letter-spacing:.06em!important;color:#777!important;
+}
+.ab-category-grid .card-name{
+  display:-webkit-box!important;order:2!important;
+  margin:7px 18px 0!important;
+  min-height:2.5em!important;max-height:2.5em!important;
+  overflow:hidden!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;
+  font-size:15px!important;line-height:1.25!important;font-weight:600!important;
+}
+.ab-category-grid .card-price{
+  display:block!important;order:3!important;
+  margin:12px 18px 0!important;
+  font-size:17px!important;line-height:1.2!important;font-weight:750!important;
+}
+.ab-category-grid .card-price[hidden]{display:none!important}
+.ab-category-grid .card-ask{display:block!important}
+.ab-category-grid .card-days{
+  display:flex!important;order:4!important;
+  align-items:center!important;gap:7px!important;
+  margin:18px 18px 20px!important;
+  font-size:13px!important;color:#777!important;
+}
+.ab-category-grid .fav{
+  position:absolute!important;top:12px!important;right:12px!important;left:auto!important;
+  z-index:4!important;width:42px!important;height:42px!important;
+  display:grid!important;place-items:center!important;
+  border:1px solid #ededed!important;border-radius:50%!important;
+  background:#fff!important;color:#111!important;
+  box-shadow:0 2px 8px rgba(0,0,0,.08)!important;
+}
+.ab-category-grid .flag,.ab-category-grid .sale-badge{
+  position:absolute!important;top:14px!important;left:14px!important;right:auto!important;
+  z-index:3!important;border-radius:999px!important;
+}
+@media(max-width:760px){
+  .ab-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 10px!important}
+  .ab-category-grid .card{border-radius:20px!important}
+  .ab-category-grid .card-art-wrap{aspect-ratio:1.45/1!important;padding:9px!important}
+  .ab-category-grid .card-brand{margin:12px 14px 0!important;font-size:11px!important}
+  .ab-category-grid .card-name{margin:7px 14px 0!important;font-size:14px!important}
+  .ab-category-grid .card-price{margin:12px 14px 0!important;font-size:16px!important}
+  .ab-category-grid .card-days{margin:18px 14px 18px!important;font-size:12px!important}
+}
+@media(min-width:761px){
+  .ab-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:24px 18px!important}
+}
