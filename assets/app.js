@@ -155,9 +155,11 @@
         console.warn("[AVENUE GLOBAL] Temporarily hidden PONT product without a valid price:", p.id);
         return false;
       }
-      if (p.noPrice && p.price === null) { p.price = 0; return true; }   // non-PONT item, price asked live on its page
-      if (p.price === null) console.warn("[AVENUE GLOBAL] Hidden product (unknown category or missing price):", p.id);
-      return p.price !== null;
+      if (!(Number(p.price) > 0)) {
+        console.warn("[AVENUE GLOBAL] Temporarily hidden product without a positive price:", p.id);
+        return false;
+      }
+      return true;
     })
     .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (src.trim().startsWith("https://") || src.trim().startsWith("http://"))));
   const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
@@ -1247,7 +1249,15 @@
           if (sf.sort === "asc") list = list.slice().sort((a, b) => a.price - b.price);
           else if (sf.sort === "desc") list = list.slice().sort((a, b) => b.price - a.price);
           else if (sf.sort === "new") list = list.slice().sort((a, b) => (b.tags.includes("new") - a.tags.includes("new")) || a.order - b.order);
-          else list = list.slice().sort((a, b) => (b.images.length > 0) - (a.images.length > 0) || (b.tags.includes("hit") - a.tags.includes("hit")) || a.order - b.order);
+          else list = list.slice().sort((a, b) => {
+            if (String(cfg.key || "").startsWith("c:shoes:")) {
+              const featured = ["pont-601597137", "pont-604051193", "pont-601596868", "pont-600457903"];
+              const ai = featured.indexOf(a.id), bi = featured.indexOf(b.id);
+              const ar = ai < 0 ? 999 : ai, br = bi < 0 ? 999 : bi;
+              if (ar !== br) return ar - br;
+            }
+            return (b.images.length > 0) - (a.images.length > 0) || (b.tags.includes("hit") - a.tags.includes("hit")) || a.order - b.order;
+          });
           if (sf.mq) { const ws = sf.mq.toLowerCase().split(/\s+/).filter(Boolean); list = list.filter(p => ws.every(w => (p.brand + " " + p.name + " " + (p.article || "")).toLowerCase().includes(w))); }
           $("#srCount", root).textContent = plural(list.length, "items");
           const nf = (sf.dept !== "all" ? 1 : 0) + sf.sizes.length + sf.brands.length + (sf.min || sf.max ? 1 : 0);
