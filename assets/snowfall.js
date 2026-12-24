@@ -7,11 +7,8 @@
   const glyphs = ["❄", "❅", "✧", "·"];
 
   function isHomeScreen() {
-    const root = document.getElementById("app");
-    if (!root) return false;
-    // The storefront home is rendered dynamically; watch the actual home sections
-    // rather than a guessed promo selector.
-    return !!root.querySelector(".ab-home-brands, .ab-category, .ab-home, [data-page='home']");
+    // Keep snowfall active across every storefront route, not only the homepage.
+    return !!document.getElementById("app");
   }
 
   function createLayer() {
