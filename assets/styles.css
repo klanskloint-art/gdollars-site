@@ -11496,3 +11496,67 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
   color:#111!important;
   stroke:#111!important;
 }
+
+
+/* AVENUE GLOBAL home product shelves — clean white cards matching the supplied reference */
+.ab-category-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  overflow:visible!important;
+  gap:34px 14px!important;
+  padding:0!important;
+  margin:0!important;
+  scrollbar-width:none!important;
+}
+.ab-category-grid .card{
+  flex:initial!important;
+  width:auto!important;
+  min-width:0!important;
+  background:#fff!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.ab-category-grid .card-link{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:7px!important;
+}
+.ab-category-grid .card-art-wrap{
+  width:100%!important;
+  aspect-ratio:1/1!important;
+  background:#fff!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+}
+.ab-category-grid .card-art{
+  width:100%!important;
+  height:100%!important;
+  aspect-ratio:1/1!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.ab-category-grid .card-art img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  mix-blend-mode:multiply;
+}
+.ab-category-grid .card-price{order:1!important;font-size:15px!important;font-weight:750!important;margin-top:8px!important}
+.ab-category-grid .card-name{order:2!important;font-size:13px!important;line-height:1.35!important;min-height:2.7em!important;max-height:2.7em!important}
+.ab-category-grid .card-days{order:3!important;font-size:12px!important;color:#777!important}
+.ab-category-grid .card-brand{display:block!important;order:4!important;font-size:11px!important;letter-spacing:.12em!important;color:#777!important;margin-top:22px!important}
+.ab-category-grid .fav{top:8px!important;left:5px!important;width:36px!important;height:36px!important;background:transparent!important;box-shadow:none!important}
+.ab-category-grid .flag,.ab-category-grid .sale-badge{border-radius:999px!important}
+@media(min-width:761px){
+  .ab-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:36px 20px!important}
+}
+@media(max-width:380px){
+  .ab-category-grid{gap:28px 10px!important}
+  .ab-category-grid .card-name{font-size:12px!important}
+}
