@@ -179,10 +179,10 @@ def product_is_complete(item):
 
 
 def existing_product_needs_refresh(item):
-    """Revisit known product pages only when size data is still missing."""
+    """Revisit known products when exact public size-to-price data is missing."""
     category = str(item.get("category") or "").lower()
     size_categories = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks"}
-    return category in size_categories and not item.get("sizes")
+    return category in size_categories and (not item.get("sizes") or not item.get("sizePrices"))
 
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
@@ -442,7 +442,9 @@ def main():
             parser = JsonLdScripts()
             parser.feed(raw.decode("utf-8", "replace"))
             item = parse_page(parser, url)
-            if item and item["id"] not in seen_ids and item["id"] not in previous_by_id:
+            # Include both new products and known products explicitly selected for
+            # refresh (currently missing public size-to-price mappings).
+            if item and item["id"] not in seen_ids and (item["id"] not in previous_by_id or known):
                 rows.append(item)
                 seen_ids.add(item["id"])
             if scanned % 20 == 0:
