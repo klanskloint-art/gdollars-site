@@ -1309,29 +1309,38 @@
           $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(listingCard).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
           $("#srMore", root).hidden = list.length <= sf.shown;
           $$(".srch-dept", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dept === sf.dept)));
-          $$(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
+          $(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
+          const more = $("#srMore", root);
+          if (more && list.length > sf.shown) {
+            more.hidden = false;
+            more.disabled = false;
+            more.classList.remove("is-loading");
+            more.innerHTML = '<span class="srch-more-spinner" aria-hidden="true"></span><span>Прокрутите — загрузим ещё</span>';
+            if (moreObserver) moreObserver.observe(more);
+          }
         };
+        let loadingMore = false;
+        const loadMore = () => {
+          const more = $("#srMore", root);
+          if (loadingMore || !more || more.hidden || sf.shown >= all.length) return;
+          loadingMore = true;
+          more.disabled = true;
+          more.classList.add("is-loading");
+          more.innerHTML = '<span class="srch-more-spinner" aria-hidden="true"></span><span>Загружаем…</span>';
+          setTimeout(() => {
+            sf.shown += 60;
+            loadingMore = false;
+            draw();
+          }, 500);
+        };
+        const moreObserver = ("IntersectionObserver" in window) ? new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) loadMore();
+        }, { rootMargin: "120px 0px", threshold: 0.01 }) : null;
         root.addEventListener("click", e => {
           if (e.target.closest("[data-dept-more]")) { sf.showMoreDepts = !sf.showMoreDepts; draw(); return; }
           const d = e.target.closest(".srch-dept"); if (d) { sf.dept = sf.dept === d.dataset.dept ? "all" : d.dataset.dept; sf.sizes = []; sf.shown = 100; draw(); return; }
           const sy = e.target.closest(".srch-sys button"); if (sy) { sf.sys = sy.dataset.sys; draw(); return; }
-          if (e.target.closest("#srMore")) {
-            const more = $("#srMore", root);
-            if (more.disabled) return;
-            const firstNewIndex = sf.shown;
-            more.disabled = true;
-            more.classList.add("is-loading");
-            more.innerHTML = '<span class="srch-more-spinner" aria-hidden="true"></span><span>Загружаем…</span>';
-            setTimeout(() => {
-              sf.shown += 60;
-              draw();
-              requestAnimationFrame(() => {
-                const cards = $(".srch-cards .listing-card", root);
-                if (cards[firstNewIndex]) cards[firstNewIndex].scrollIntoView({behavior:"smooth", block:"start"});
-              });
-            }, 100);
-            return;
-          }
+          if (e.target.closest("#srMore")) { loadMore(); return; }
           const op = e.target.closest("[data-open]"); if (op) { openSheet(op.dataset.open); return; }
           if (e.target.closest("#srClose") || e.target.closest("#srBack") || e.target.closest("#srApply")) { closeSheet(); return; }
           if (e.target.closest("#srReset")) { Object.assign(sf, { dept: "all", min: "", max: "", sizes: [], brands: [], bq: "", shown: 100 }); if ($("#srBq", root)) $("#srBq", root).value = ""; $("#srMin", root).value = ""; $("#srMax", root).value = ""; draw(); }
