@@ -28,7 +28,8 @@ BASE = "https://pont.uz"
 OUT = "data/feed.js"
 UA = "GDollars-PublicCatalogImporter/1.0"
 DELAY = float(os.getenv("PONT_DELAY", "0.35"))
-BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "4000")))
+BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "1000")))
+REFRESH_EXISTING_ONLY = os.getenv("PONT_REFRESH_EXISTING_ONLY", "1").lower() in {"1", "true", "yes"}
 BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
 MIN_PRODUCT_IMAGES = 1
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
@@ -411,7 +412,8 @@ def main():
     total_urls = len(product_urls)
     if BATCH_OFFSET:
         product_urls = product_urls[BATCH_OFFSET:]
-    print(f"Permitted product URLs found: {total_urls}; starting at offset {BATCH_OFFSET}; target: {BATCH_SIZE} NEW unique products")
+    mode = "EXISTING products to refresh" if REFRESH_EXISTING_ONLY else "NEW unique products"
+    print(f"Permitted product URLs found: {total_urls}; starting at offset {BATCH_OFFSET}; target: {BATCH_SIZE} {mode}")
     rows, seen_ids = [], set()
     existing = []
     if os.path.exists(OUT):
@@ -431,14 +433,19 @@ def main():
         if item.get("category") in {"", None, "accessories"}:
             item["category"] = category_for({}, title + " " + str(item.get("description", "")))
     existing_pont_ids = {key for key, value in previous_by_id.items() if value.get("source") == "pont"}
-    existing_by_url = {str(value.get("sourceUrl")): value for value in previous_by_id.values() if value.get("sourceUrl")}
+    def canonical_url(value):
+        parsed = urlparse(str(value or ""))
+        return (parsed.netloc.lower(), parsed.path.rstrip("/")) if parsed.netloc and parsed.path else None
+    existing_by_url = {canonical_url(value.get("sourceUrl")): value for value in previous_by_id.values() if canonical_url(value.get("sourceUrl"))}
     skipped_complete = 0
     scanned = 0
     for url in product_urls:
         if len(rows) >= BATCH_SIZE:
             break
         scanned += 1
-        known = existing_by_url.get(url)
+        known = existing_by_url.get(canonical_url(url))
+        if REFRESH_EXISTING_ONLY and not known:
+            continue
         if known and not existing_product_needs_refresh(known):
             skipped_complete += 1
             if scanned % 20 == 0:
@@ -453,7 +460,13 @@ def main():
             item = parse_page(parser, url)
             # Include both new products and known products explicitly selected for
             # refresh (currently missing public size-to-price mappings).
-            if item and item["id"] not in seen_ids and (item["id"] not in previous_by_id or known):
+            if item and known and existing_product_needs_refresh(known):
+                # Keep the original catalogue ID; a PONT page SKU may have changed.
+                item["id"] = known["id"]
+                if item["id"] not in seen_ids:
+                    rows.append(item)
+                    seen_ids.add(item["id"])
+            elif item and not REFRESH_EXISTING_ONLY and item["id"] not in previous_by_id and item["id"] not in seen_ids:
                 rows.append(item)
                 seen_ids.add(item["id"])
             if scanned % 20 == 0:
@@ -482,7 +495,9 @@ def main():
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write("// Generated from permitted public PONT product pages. Review before publishing.\n")
         handle.write("window.GD_FEED = " + json.dumps(final_rows, ensure_ascii=False, indent=2) + ";\n")
-    print(f"Exported/retained {len(final_rows)} products; added {len(rows)} new products; skipped {skipped_complete} already-complete product pages; scanned {scanned} pages of {total_urls}.")
+    refreshed = sum(1 for item in rows if item.get("id") in previous_by_id)
+    added = len(rows) - refreshed
+    print(f"Exported/retained {len(final_rows)} products; refreshed {refreshed} existing products; added {added} new products; skipped {skipped_complete} already-complete product pages; scanned {scanned} pages of {total_urls}.")
 
 if __name__ == "__main__":
     main()
