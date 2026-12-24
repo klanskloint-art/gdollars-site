@@ -423,7 +423,7 @@ def main():
             parser = JsonLdScripts()
             parser.feed(raw.decode("utf-8", "replace"))
             item = parse_page(parser, url)
-            if item and item["id"] not in seen_ids:
+            if item and item["id"] not in seen_ids and item["id"] not in previous_by_id:
                 rows.append(item)
                 seen_ids.add(item["id"])
             if scanned % 20 == 0:
