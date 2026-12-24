@@ -147298,7 +147298,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "UNDEFEATED x Air Jordan 37 Military Green, размер 38",
     "article": "615080406",
-    "basePrice": 1409140.0,
+    "basePrice": 1568340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/19f6abc42deb4bbf91cb8eadae4461df.jpg"
@@ -147331,7 +147331,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3391025",
     "sizePrices": {
       "38": {
-        "price": 1409140.0,
+        "price": 1568340.0,
         "currency": "UZS"
       }
     },
@@ -333085,7 +333085,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland ботинки (арт. A1P3LW), размер 40",
     "article": "607395187",
-    "basePrice": 1299940.0,
+    "basePrice": 1307220.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/fc4ab317130e49798bfc7203c5b33d89.jpg"
@@ -333105,7 +333105,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1299940.0,
+        "price": 1307220.0,
         "currency": "UZS"
       }
     },
