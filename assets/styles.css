@@ -11393,3 +11393,47 @@ html, body, #app, #app > main, main, .app-shell, .app, .shell,
     max-width:none!important;
   }
 }
+
+/* Mobile home refinement: tighten brand-to-products spacing, shorter/wider cards, lime search. */
+@media(max-width:760px) {
+  #app .ab-home-brands {
+    margin-bottom:2px!important;
+  }
+  #app .ab-category {
+    margin-top:0!important;
+    padding-left:4px!important;
+    padding-right:4px!important;
+  }
+  #app .ab-category .ab-category-head {
+    margin-top:0!important;
+    margin-bottom:8px!important;
+  }
+  #app .ab-category-grid {
+    gap:9px 6px!important;
+  }
+  #app .ab-category-grid>.card {
+    border-radius:12px!important;
+  }
+  #app .ab-category-grid>.card .card-art-wrap {
+    aspect-ratio:1.16/1!important;
+  }
+  #app .ab-category-grid>.card .card-art img {
+    padding:5px!important;
+  }
+}
+#app > .hdr .hdr-row > form#searchForm.search {
+  border:3px solid #baff00!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search:focus-within {
+  border-color:#baff00!important;
+  outline:3px solid rgba(186,255,0,.16)!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] {
+  background:#baff00!important;
+  color:#111!important;
+}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg,
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg * {
+  color:#111!important;
+  stroke:#111!important;
+}
