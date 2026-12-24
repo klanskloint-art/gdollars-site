@@ -11968,3 +11968,17 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
   height:40px!important;min-height:40px!important;
  }
 }
+
+
+/* AUTHORITATIVE HEADER OVERRIDE — soft lime, slim wide search, refined bag */
+#app > .hdr .hdr-row > form#searchForm.search{flex:0 1 760px!important;width:min(760px,78vw)!important;max-width:760px!important;min-width:320px!important;height:42px!important;min-height:42px!important;margin:22px auto 0!important;padding:0 6px 0 22px!important;border:2px solid #9bc84a!important;border-radius:999px!important;background:#fff!important;box-shadow:none!important;box-sizing:border-box!important}
+#app > .hdr .hdr-row > form#searchForm.search:focus-within{border-color:#9bc84a!important;outline:2px solid rgba(155,200,74,.14)!important}
+#app > .hdr .hdr-row > form#searchForm.search input#q{height:38px!important;min-height:38px!important;font-size:16px!important;color:#222!important}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"]{width:32px!important;height:32px!important;min-width:32px!important;flex:0 0 32px!important;border-radius:50%!important;background:#9bc84a!important;color:#17210c!important}
+#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg,#app > .hdr .hdr-row > form#searchForm.search button[type="submit"] svg *{stroke:#17210c!important;color:#17210c!important}
+#app > .hdr .hdr-row > .hdr-links a,#app > .hdr > .nav a{color:#8fbd43!important}
+#app > .hdr .hdr-row > .hdr-links a:hover,#app > .hdr > .nav a:hover{color:#6f9e2c!important}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn{display:flex!important;align-items:center!important;justify-content:center!important;width:48px!important;height:48px!important;border-radius:16px!important;color:#8fbd43!important;background:#f3f8e9!important;border:1px solid #e4efcf!important;box-shadow:none!important;filter:none!important}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn svg{width:29px!important;height:29px!important;stroke:#8fbd43!important;stroke-width:1.65!important;filter:none!important}
+#app > .hdr .hdr-row > .hdr-tools > .cartbtn .cart-count{display:none!important}
+@media(max-width:700px){#app > .hdr .hdr-row > form#searchForm.search{flex:1 1 100%!important;width:100%!important;max-width:none!important;min-width:0!important;height:44px!important;min-height:44px!important;margin:0!important;padding-left:18px!important}#app > .hdr .hdr-row > form#searchForm.search input#q{height:40px!important;min-height:40px!important}#app > .hdr .hdr-row > .hdr-tools > .cartbtn{width:44px!important;height:44px!important;border-radius:14px!important}}
