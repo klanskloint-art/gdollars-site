@@ -872,7 +872,7 @@
     const hits = pool.filter(p => p.tags.includes("hit"));
     const fresh = pool.filter(p => p.tags.includes("new"));
     const heroItems = (hits.length >= 3 ? hits : pool).slice(0, 3);
-    const brands = Array.from(new Set(pool.map(p => p.brand))).sort((a, b) => a.localeCompare(b));
+    const brands = Array.from(new Set(pool.map(p => p.brand).filter(brandAllowed))).sort((a, b) => a.localeCompare(b));
     const cats = CATS.filter(c => pool.some(p => p.category === c));
     const spans = mosaicSpans(cats.length);
     const minPrice = c => Math.min.apply(null, pool.filter(p => p.category === c).map(p => p.price));
@@ -1088,8 +1088,19 @@
     };
   }
 
+  const APPROVED_BRANDS = new Set([
+    "lacoste","levi's","levis","puma","adidas","adidas originals","nike","gucci","prada","asics",
+    "armani","emporio armani","armani exchange","burberry","louis vuitton","chanel","dior","versace",
+    "balenciaga","burberry","calvin klein","tommy hilfiger","ralph lauren","polo ralph lauren",
+    "the north face","new balance","reebok","converse","vans","timberland","jordan","asics",
+    "salomon","under armour","new era","stone island","carhartt wip","uniqlo","coach","michael kors",
+    "fendi","givenchy","hermes","hermès","moncler","hugo boss","boss","diesel","guess","fila",
+    "skechers","on running","on","hoka","crocs","oakley","ray-ban","rayban","swatch","casio",
+    "tissot","seiko","rolex","omega","woolrich","wolverine","women'secret","women secret"
+  ]);
+  const brandAllowed = name => APPROVED_BRANDS.has(String(name || "").trim().toLowerCase());
   function brandsFor(cat) {
-    return Array.from(new Set(PRODUCTS.filter(p => cat === "all" || p.category === cat).map(p => p.brand)))
+    return Array.from(new Set(PRODUCTS.filter(p => brandAllowed(p.brand) && (cat === "all" || p.category === cat)).map(p => p.brand)))
       .sort((a, b) => a.localeCompare(b));
   }
 
@@ -1103,7 +1114,7 @@
     const sum = {}; PRODUCTS.forEach(p => { sum[p.brand] = (sum[p.brand] || 0) + p.price; });
     list.forEach(b => { b.budget = !b.premium && b.count > 0 && sum[b.name] / b.count < 1300000; });
     // Keep the complete brand directory visible; product counts update from imported catalog data.
-    return list.sort((a, b) => a.name.localeCompare(b.name, "en"));
+    return list.filter(b => brandAllowed(b.name)).sort((a, b) => a.name.localeCompare(b.name, "en"));
   })();
   const brandLetter = name => {
     const ch = name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").charAt(0).toUpperCase();
