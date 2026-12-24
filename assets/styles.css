@@ -12074,3 +12074,8 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 .pdp-pont-chips span{background:#f2f2f0!important;color:#171717!important}
 .pdp-editorial .psz-b[aria-pressed=true]{background:#fff!important;color:#171717!important;border:1px solid #e2e2df!important;box-shadow:0 1px 5px #00000012!important}
 .pdp-editorial .psz-b[aria-pressed=true] small{color:#777!important}
+
+
+/* Bottom original marker replaces the former delivery crystal row. */
+.card-original-bottom{display:inline-flex;align-items:center;gap:6px;color:#2563EB;font-size:14px;font-weight:700;line-height:1.2}
+.card-original-bottom>span{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#2563EB;color:#fff;font-size:12px;font-weight:800;flex:none}
