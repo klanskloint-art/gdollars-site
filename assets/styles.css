@@ -11843,3 +11843,11 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
  #app .ab-home-brands .ab-home-brand-rail{justify-content:flex-start!important;gap:10px!important}
  #app .ab-home-brands .ab-home-brand{flex-basis:112px!important;width:112px!important;min-width:112px!important;max-width:112px!important}
 }
+
+
+/* AVENUE GLOBAL — full product framing, no image crop */
+#app .grid .card-art-wrap,#app .rail .card-art-wrap,#app .ab-category-grid .card-art-wrap,#app .ab-new-rail .card-art-wrap,#app .card-art-wrap{aspect-ratio:4/5!important;height:auto!important;background:#fff!important;overflow:hidden!important}
+#app .grid .card-art-wrap img,#app .rail .card-art-wrap img,#app .ab-category-grid .card-art-wrap img,#app .ab-new-rail .card-art-wrap img,#app .card-art-wrap img,#app .card-art img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center center!important;padding:5%!important;background:#fff!important;mix-blend-mode:normal!important}
+#app .card-art{aspect-ratio:4/5!important;background:#fff!important;overflow:hidden!important}
+#app .pdp-media{aspect-ratio:4/5!important;background:#fff!important}
+#app .pdp-media img{object-fit:contain!important;object-position:center center!important;background:#fff!important;mix-blend-mode:normal!important;padding:5%!important}
