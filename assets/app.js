@@ -1092,13 +1092,11 @@
     const dom = (window.GD_BRAND_DOMAINS || {})[name];
     const tok = CFG.logoDevToken;
     const ldev = tok && dom ? `https://img.logo.dev/${encodeURIComponent(dom)}?token=${encodeURIComponent(tok)}&size=256&format=png&retina=true&fallback=404` : "";
-    const bfSymbol = CFG.brandfetchClientId && dom ? `https://cdn.brandfetch.io/domain/${encodeURIComponent(dom)}/theme/dark/symbol.svg?c=${encodeURIComponent(CFG.brandfetchClientId)}` : "";
     const bf = CFG.brandfetchClientId && dom ? `https://cdn.brandfetch.io/domain/${encodeURIComponent(dom)}/h/240/w/480/theme/dark/fallback/404/logo.png?c=${encodeURIComponent(CFG.brandfetchClientId)}` : "";
-    // Prefer a clean, transparent brand symbol on the white tile; use other logo sources only as fallbacks.
-    const src = local || bfSymbol || ldev || bf;
+    // Restore the original full brand logos; keep the existing carousel and tile layout unchanged.
+    const src = local || ldev || bf;
     if (!src) return '<span class="brand-mark-empty" aria-hidden="true"></span>';
-    const fallbackUrls = local ? [] : [ldev, bf].filter(Boolean);
-    const fallback = fallbackUrls.map((url, i) => `if(!this.dataset.f${i}){this.dataset.f${i}="1";this.src="${url}";return;}`).join("");
+    const fallback = !local && ldev && bf ? `if(!this.dataset.f){this.dataset.f="1";this.src="${bf}";return;}` : "";
     return `<img class="blogo ${cls || ""}" src="${esc(src)}" alt="" aria-hidden="true" referrerpolicy="strict-origin-when-cross-origin" ${eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" width="80" height="80" onerror="${esc(fallback)}this.hidden=true">`;
   }
   function wordmark(name) {
