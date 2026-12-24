@@ -970,7 +970,8 @@
         <div class="ab-category-grid">${items.map(card).join("")}</div>
       </section>`;
     }).join("");
-    const brandOrder = BRAND_RANK.concat(brands.filter(b => !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
+    const brandPriority = ["Lacoste", "Levi's", "Timberland"];
+    const brandOrder = brandPriority.concat(BRAND_RANK.filter(b => !brandPriority.includes(b)), brands.filter(b => !brandPriority.includes(b) && !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
     const brandTiles = brandOrder.filter(name => brands.includes(name) && !/^(unknown|неизвестно|undefined|null)$/i.test(String(name).trim()));
     const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
       <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
