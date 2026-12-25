@@ -3888,7 +3888,7 @@
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
       if (!(pv > 0)) { toast(state.lang === "ru" ? "Для этого размера нет подтверждённой цены" : "No verified price for this size"); return; }
       state.sizes[el.dataset.id] = el.dataset.size;
-      $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      $$(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       const pe = $("#pdpPrice");
       if (pe) { pe.innerHTML = money(pv) + (pp.oldPrice ? ` <s>${money(Math.ceil(pp.oldPrice * sizeFactor(pp, el.dataset.size) / CFG.roundTo) * CFG.roundTo)}</s> <em class="sale-pct">−${pp.salePct}%</em>` : ""); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
       const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
