@@ -153,11 +153,28 @@
       return Object.assign(p, { oldPrice: p.price, salePct: pct, price: Math.ceil(p.price * (1 - pct / 100) / CFG.roundTo) * CFG.roundTo });
     })
     .map(p => {
-      // These products must use fresh size/price pairs from PONT, not stale one-size feed data.
-      if (["pont-612174944", "pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"].includes(p.id)) {
-        p.sizePrices = {};
+      // Seed these four test cards with the latest browser-verified PONT pairs.
+      // The product detail page still refreshes them from the live PONT API.
+      const pontOverride = (window.GD_PONT_VARIANT_OVERRIDES || {})[p.id];
+      if (["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"].includes(p.id)) {
+        if (pontOverride && Array.isArray(pontOverride.variants)) {
+          p.sizePrices = {};
+          pontOverride.variants.forEach(v => {
+            if (v && v.verified === true && Number(v.price) > 0) {
+              p.sizePrices[String(v.size)] = { price: Number(v.price), currency: "UZS", verified: true };
+            }
+          });
+          p.sizes = pontOverride.variants.map(v => String(v.size));
+          p.sizePriceMode = "exact_variant";
+          p.defaultSize = String(pontOverride.defaultSize || p.sizes[0] || "");
+          p.pontVerifiedCount = pontOverride.variants.length;
+          const defaultPrice = p.sizePrices[p.defaultSize];
+          if (defaultPrice) p.price = defaultPrice.price;
+        } else {
+          p.sizePrices = {};
+          p.pontVerifiedCount = 0;
+        }
         p.pontVariantsLoaded = false;
-        p.pontVerifiedCount = 0;
         p.pontVariantError = false;
         delete p.oldPrice;
         delete p.salePct;
@@ -241,7 +258,7 @@
     const factor = Number(CFG.pontPriceFactor);
     if (!(factor > 0)) throw new Error("Invalid PONT price factor");
 
-    const map = {};
+    const map = Object.assign({}, p.sizePrices || {});
     const normalized = [];
     variants.forEach(v => {
       const size = String(v.size).trim().replace(",", ".");
@@ -268,7 +285,12 @@
 
     if (normalized.length) {
       const cheapest = normalized.slice().sort((a, b) => a.sourcePrice - b.sourcePrice)[0];
-      p.price = cheapest.sourcePrice;
+      const defaultVariant = p.defaultSize
+        ? normalized.find(v => String(v.size) === String(p.defaultSize))
+        : null;
+      // Keep the card's starting price tied to its displayed default size,
+      // while each selectable size still uses its own exact PONT price.
+      p.price = (defaultVariant || cheapest).sourcePrice;
       p.oldPrice = null;
       delete p.salePct;
     }
@@ -287,7 +309,7 @@
       return;
     }
 
-    const cacheKey = "gd_pont_variants_v2_" + productId;
+    const cacheKey = "gd_pont_variants_v3_" + productId;
     if (!p._pontCacheChecked) {
       p._pontCacheChecked = true;
       const cached = storage.get(cacheKey, null);
@@ -2062,6 +2084,9 @@
     const p = byId[id];
     if (!p) return viewNotFound();
     if (p.source === "pont") preparePontVariantData(p);
+    if (!state.sizes[id] && p.defaultSize && p.sizes.map(String).includes(String(p.defaultSize))) {
+      state.sizes[id] = String(p.defaultSize);
+    }
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
     const gallery = p.images.length > 1
