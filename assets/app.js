@@ -180,17 +180,25 @@
     }
     return 1;
   }
+  function isPoizonPriced(p) {
+    return !!(p && (p.spuId || p.sizeCny || p.source === "poizon" || p.source === "Poizon"));
+  }
   function priceAt(p, z) {
-    if (!p) return 0;
-    if (p.source === "pont" && z && p.sizePrices && p.sizePrices[z] && Number(p.sizePrices[z].price) > 0) {
-      const entry = p.sizePrices[z];
+    if (!p) return null;
+    if (p.source === "pont") {
+      const entry = z && p.sizePrices && p.sizePrices[String(z)];
+      if (!entry || !(Number(entry.price) > 0)) return null;
       const currency = String(entry.currency || p.currency || "UZS").toUpperCase();
       const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
-      if (rate > 0) return Math.round(Number(entry.price) * rate);
+      return rate > 0 ? Math.ceil((Number(entry.price) * rate * 1.5) / CFG.roundTo) * CFG.roundTo : null;
     }
-    // PONT prices must come from the selected public variant. Never estimate
-    // a PONT size price from a generic size multiplier.
-    if (p.source === "pont") return p.price;
+    if (isPoizonPriced(p)) {
+      const cost = z && p.sizeCny && Number(p.sizeCny[String(z)]);
+      if (!(cost > 0)) return null;
+      let v = retailPrice(p.category, cost);
+      if (v && p.salePct) v = Math.ceil(v * (1 - p.salePct / 100) / CFG.roundTo) * CFG.roundTo;
+      return v || null;
+    }
     if (z && p.sizeCny && p.sizeCny[z] > 0) {
       let v = retailPrice(p.category, p.sizeCny[z]);
       if (v && p.salePct) v = Math.ceil(v * (1 - p.salePct / 100) / CFG.roundTo) * CFG.roundTo;
@@ -1918,7 +1926,8 @@
       ? `<div class="pdp-gallery-dots" aria-label="Фотографии товара">${p.images.map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(imgUrl(src, 180))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`
       : "";
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
-    const priceText = p.price ? money(priceAt(p, sel)) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
+    const selectedPrice = sel ? priceAt(p, sel) : p.price;
+    const priceText = selectedPrice !== null && selectedPrice > 0 ? money(selectedPrice) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
     const html = `<section class="wrap page pdp-page pdp-editorial">
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
       <div class="pdp-editorial-gallery">
@@ -1944,7 +1953,7 @@
         </div>
         <div class="pdp-editorial-size">
           <div class="pdp-editorial-label">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")} <span>${sel ? esc(sizeLabel(sel)) : ""}</span></div>
-          <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
+          <div class="psz-row" id="pszRow">${p.sizes.map(z => (isSoldOut(p, z) || priceAt(p, z) === null)
             ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
             : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
         </div>
@@ -3638,7 +3647,7 @@
       if (first) first.focus();
       return;
     }
-    if (byId[id] && !byId[id].price) { toast(state.lang === "ru" ? "Цена ещё загружается — подождите пару секунд" : "Price is still loading"); return; }
+    if (byId[id] && !(priceAt(byId[id], size) > 0)) { toast(state.lang === "ru" ? "Для этого размера нет подтверждённой цены Poizon — заказ недоступен" : "No verified Poizon price for this size — ordering is disabled"); return; }
     if (byId[id] && isSoldOut(byId[id], size)) { toast(state.lang === "ru" ? "Этого размера сейчас нет" : "Size sold out"); return; }
     const qtyInput = $("#pdpQty");
     const qty = Math.max(1, Math.min(99, Math.floor(Number(qtyInput && qtyInput.value) || 1)));
@@ -3873,9 +3882,10 @@
     } else if (action === "size-out") {
       toast(state.lang === "ru" ? "Этого размера сейчас нет на Poizon" : "This size is sold out on Poizon");
     } else if (action === "size") {
-      state.sizes[el.dataset.id] = el.dataset.size;
-      $$(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
+      if (!(pv > 0)) { toast(state.lang === "ru" ? "Для этого размера нет подтверждённой цены" : "No verified price for this size"); return; }
+      state.sizes[el.dataset.id] = el.dataset.size;
+      $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       const pe = $("#pdpPrice");
       if (pe) { pe.innerHTML = money(pv) + (pp.oldPrice ? ` <s>${money(Math.ceil(pp.oldPrice * sizeFactor(pp, el.dataset.size) / CFG.roundTo) * CFG.roundTo)}</s> <em class="sale-pct">−${pp.salePct}%</em>` : ""); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
       const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
