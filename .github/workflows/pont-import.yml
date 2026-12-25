@@ -13,9 +13,9 @@ on:
         default: "0"
         type: string
       batch_size:
-        description: "Maximum number of existing PONT products to refresh in this run"
+        description: "Maximum number of new public PONT products to add in this run"
         required: true
-        default: "50000"
+        default: "5000"
         type: string
   schedule:
     - cron: "17 3 * * *"
@@ -46,9 +46,9 @@ jobs:
         env:
           # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
           PONT_DELAY: "0.3"
-          PONT_BATCH_SIZE: ${{ inputs.batch_size || '50000' }}
+          PONT_BATCH_SIZE: ${{ inputs.batch_size || '5000' }}
           PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
-          PONT_REFRESH_EXISTING_ONLY: "1"
+          PONT_REFRESH_EXISTING_ONLY: "0"
       # Keep PONT size availability refresh enabled for the catalogue.
           PONT_FULL_SYNC: "0"
         run: python tools/pont_import.py
