@@ -190,7 +190,8 @@
       if (!entry || !(Number(entry.price) > 0)) return null;
       const currency = String(entry.currency || p.currency || "UZS").toUpperCase();
       const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
-      return rate > 0 ? Math.ceil((Number(entry.price) * rate * 1.5) / CFG.roundTo) * CFG.roundTo : null;
+      const factor = Number(CFG.pontPriceFactor);
+      return rate > 0 && factor > 0 ? Math.ceil((Number(entry.price) * rate * factor) / CFG.roundTo) * CFG.roundTo : null;
     }
     if (isPoizonPriced(p)) {
       const cost = z && p.sizeCny && Number(p.sizeCny[String(z)]);
