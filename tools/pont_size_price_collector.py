@@ -57,12 +57,17 @@ async def main():
                 b={x["path"]:x for x in before}; a={x["path"]:x for x in after}
                 changed=[{"path":k,"before":b[k]["text"],"after":a[k]["text"],"font":a[k]["font"],"y":a[k]["y"]}
                          for k in b.keys() & a.keys() if b[k]["text"]!=a[k]["text"]]
-                if len(changed)==1:
-                    report["verified_size_prices"].append({"size":label,"price_text":changed[0]["after"],
-                       "evidence":"one stable visible price node changed after selecting this size"})
+                # PONT renders the selected-variant price in multiple product-summary nodes.
+                # Accept only synchronized changes where at least two nodes agree exactly.
+                pairs={(x["before"],x["after"]) for x in changed}
+                if len(changed)>=2 and len(pairs)==1:
+                    before_text, after_text=next(iter(pairs))
+                    report["verified_size_prices"].append({"size":label,"price_text":after_text,
+                       "evidence":"multiple synchronized PONT price nodes changed to the same value after selecting this size",
+                       "before_price_text":before_text,"changed_nodes":len(changed)})
                 else:
                     report["ambiguous"].append({"size":label,"changed_price_nodes":changed,
-                       "reason":"expected exactly one stable price node to change"})
+                       "reason":"price nodes did not provide at least two synchronized matching changes"})
             except Exception as e:
                 report["errors"].append({"control_index":i,"error":type(e).__name__})
         report["summary"]={"size_controls":len(seen),"verified_pairs":len(report["verified_size_prices"]),
