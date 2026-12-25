@@ -12333,3 +12333,30 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
 @media(max-width:430px){#app .pdp-pont-layout{width:100%!important}#app .pdp-pont-layout .pdp-pont-price-card{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;gap:7px!important;padding:14px!important}#app .pdp-pont-layout .pdp-pont-bonus{font-size:12px!important;gap:6px!important}#app .pdp-pont-layout .pdp-sticky-buy{padding-left:22px!important;padding-right:22px!important}#app .pdp-pont-layout .pdp-sticky-buy button{min-height:76px!important;gap:10px!important}}
 @media(min-width:701px){#app .pdp-pont-layout .pdp-pont-price-card{min-height:130px!important}#app .pdp-pont-layout .pdp-sticky-buy button{min-height:68px!important}}
 :root{--madison-neutral:#D5D5D5;--madison-blue:#586BC6}
+
+
+/* Madison & Co: final silver wordmark and consistent pure-white product photo canvases. */
+.hdr .logo-word,
+.hdr .logo,
+.hdr .brand-search-title{
+  color:#D5D5D5!important;
+  -webkit-text-fill-color:#D5D5D5!important;
+  background:none!important;
+  -webkit-background-clip:border-box!important;
+  text-shadow:none!important;
+}
+#app .ab-new-rail .card-art-wrap,
+#app .ab-new-rail .card-art,
+#app .ab-category-grid .card-art-wrap,
+#app .ab-category-grid .card-art,
+#app .pont-rec-rail .card-art-wrap,
+#app .pont-rec-rail .card-art{
+  background:#fff!important;
+  background-color:#fff!important;
+}
+#app .ab-new-rail .card-art img,
+#app .ab-category-grid .card-art img,
+#app .pont-rec-rail .card-art img{
+  object-fit:contain!important;
+  background:transparent!important;
+}
