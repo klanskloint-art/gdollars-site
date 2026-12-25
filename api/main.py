@@ -83,8 +83,8 @@ def selected_state(state: dict[str, str]) -> bool:
     if any(str(state.get(k, "")).lower() in {"true", "selected", "checked", "active", "on"}
            for k in ("ariaPressed", "ariaSelected", "ariaChecked", "dataState", "dataSelected")):
         return True
-    return bool(re.search(r"(?:^|[\\s_-])(active|selected|checked|is-active|is-selected)(?:$|[\\s_-])",
-                          str(state.get("className", "")).lower()))
+    classes = re.split("[ _-]+", str(state.get("className", "")).lower())
+    return any(token in {"active", "selected", "checked"} for token in classes)
 
 
 async def block_heavy_assets(route):
