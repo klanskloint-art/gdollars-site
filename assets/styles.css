@@ -12222,3 +12222,45 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 #app #srMore.srch-more::after{content:"";display:block;width:8px;height:8px;border-right:2px solid #171717;border-bottom:2px solid #171717;transform:rotate(45deg) translateY(-2px);transition:transform .18s ease!important}
 #app #srMore.srch-more:active{transform:scale(.97)!important;background:#f5ffe3!important;box-shadow:0 2px 8px rgba(155,220,48,.12)!important}
 #app #srMore.srch-more:focus-visible{outline:3px solid rgba(173,239,45,.35)!important;outline-offset:3px!important}
+
+
+/* AVENUE GLOBAL — pure white product gallery and lime pagination dots */
+#app .pdp-editorial-gallery .pdp-media,
+#app .pdp-editorial-gallery .pdp-media img {
+  background:#fff!important;
+}
+#app .pdp-editorial-gallery .pdp-media img {
+  mix-blend-mode:normal!important;
+  object-fit:contain!important;
+}
+#app .pdp-editorial-gallery .pdp-gallery-dots {
+  display:flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+  gap:8px!important;
+  overflow:visible!important;
+  padding:12px 0 8px!important;
+  scrollbar-width:none!important;
+}
+#app .pdp-editorial-gallery .pdp-gallery-dots .pdp-dot {
+  flex:0 0 7px!important;
+  width:7px!important;
+  min-width:7px!important;
+  height:7px!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:50%!important;
+  background:#d9d9d9!important;
+  opacity:1!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+  transform:none!important;
+}
+#app .pdp-editorial-gallery .pdp-gallery-dots .pdp-dot img {display:none!important}
+#app .pdp-editorial-gallery .pdp-gallery-dots .pdp-dot[aria-pressed=true] {
+  width:9px!important;
+  height:9px!important;
+  flex-basis:9px!important;
+  background:#B7FF00!important;
+  box-shadow:0 0 0 3px rgba(183,255,0,.16)!important;
+}
