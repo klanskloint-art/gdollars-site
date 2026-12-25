@@ -226,10 +226,10 @@
 
   function pontSourceProductId(p) {
     const url = String((p && p.sourceUrl) || "");
-    const match = url.match(/\\/product\\/(\\d+)(?:[/?#]|$)/i);
+    const match = url.match(/\/product\/(\d+)(?:[/?#]|$)/i);
     if (match) return match[1];
     const article = String((p && (p.article || p.sku)) || "");
-    return /^\\d{4,12}$/.test(article) ? article : "";
+    return /^\d{4,12}$/.test(article) ? article : "";
   }
 
   function applyPontVariantData(p, data) {
