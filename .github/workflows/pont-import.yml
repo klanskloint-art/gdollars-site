@@ -87,16 +87,20 @@ jobs:
               if isinstance(item, dict) and item.get("id"):
                   prior = merged.get(item["id"], {})
                   combined = dict(prior)
+                  verified_sizes = bool(item.get("sizeDataVerified"))
                   for key, value in item.items():
                       if value not in (None, "", [], {}):
                           if key == "images":
                               combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
                           elif key == "sizes":
-                              combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))
+                              combined[key] = list(dict.fromkeys(value)) if verified_sizes else list(dict.fromkeys((prior.get(key) or []) + value))
                           elif key == "sizePrices":
-                              combined[key] = {**(prior.get(key) or {}), **value}
+                              combined[key] = dict(value) if verified_sizes else {**(prior.get(key) or {}), **value}
+                          elif key == "soldOut":
+                              combined[key] = list(dict.fromkeys(str(x) for x in value))
                           else:
                               combined[key] = value
+                  combined.pop("sizeDataVerified", None)
                   merged[item["id"]] = combined
           path.write_text(
               "// Merged from permitted public PONT product pages.\n"
