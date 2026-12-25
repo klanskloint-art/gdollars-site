@@ -1,0 +1,51 @@
+name: Audit PONT size prices in batches
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_offset:
+        description: "Starting product offset (0, 5000, ...)"
+        required: true
+        default: "0"
+        type: string
+      batch_size:
+        description: "Number of existing PONT products to inspect (max 5000)"
+        required: true
+        default: "5000"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-pont-catalog-import
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate probe
+        run: python -m py_compile tools/pont_variant_probe.py
+      - name: Inspect public PONT size prices
+        env:
+          PONT_PROBE_BATCH_OFFSET: ${{ inputs.batch_offset }}
+          PONT_PROBE_BATCH_SIZE: ${{ inputs.batch_size }}
+          PONT_PROBE_DELAY: "0.5"
+        run: python tools/pont_variant_probe.py
+      - name: Commit exact size-price mappings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.js data/pont_variant_probe.json
+          if git diff --cached --quiet; then
+            echo "No exact size-price mappings found in this batch."
+          else
+            git commit -m "Refresh exact PONT prices by size"
+            git push origin HEAD:main
+          fi
