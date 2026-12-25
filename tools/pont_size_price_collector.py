@@ -52,7 +52,12 @@ async def main():
                 seen.add(label)
                 before=await snapshot(page)
                 await el.click(timeout=3000)
-                await page.wait_for_timeout(1000)
+                await page.wait_for_timeout(2500)
+                stable_a = await snapshot(page)
+                await page.wait_for_timeout(1200)
+                stable_b = await snapshot(page)
+                if stable_a != stable_b:
+                    await page.wait_for_timeout(1800)
                 after=await snapshot(page)
                 b={x["path"]:x for x in before}; a={x["path"]:x for x in after}
                 changed=[{"path":k,"before":b[k]["text"],"after":a[k]["text"],"font":a[k]["font"],"y":a[k]["y"]}
