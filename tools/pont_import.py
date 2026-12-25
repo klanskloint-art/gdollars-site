@@ -409,7 +409,7 @@ def parse_page(parser, page_url):
             sizes = list(dict.fromkeys(extract_sizes(obj) + button_sizes))
             if sizes:
                 item["sizes"] = sizes
-            sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\\d{1,3}(?:[.,]\\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
+            sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
             if sold_out:
                 item["soldOut"] = list(dict.fromkeys(sold_out))
             size_prices = extract_size_prices(obj)
@@ -448,7 +448,7 @@ def parse_page(parser, page_url):
     }
     if item.get("sizes"):
         apply_shared_public_size_price(item)
-    sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\\d{1,3}(?:[.,]\\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
+    sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
     if sold_out:
         item["soldOut"] = list(dict.fromkeys(sold_out))
     return item if product_is_complete(item) else None
