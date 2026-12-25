@@ -1,6 +1,10 @@
 name: Audit PONT size prices in batches
 
 on:
+  push:
+    paths:
+      - 'tools/pont_variant_probe.py'
+      - '.github/workflows/pont-variant-audit.yml'
   workflow_dispatch:
     inputs:
       batch_offset:
