@@ -12280,7 +12280,7 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
 }
 
 /* Madison & Co — PONT-inspired product detail. */
-.hdr .logo-word{color:#B5B5B5!important;font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(23px,3.4vw,34px)!important;font-weight:600!important;letter-spacing:-.045em!important;text-transform:none!important}
+.hdr .logo-word{color:#D5D5D5!important;font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(23px,3.4vw,34px)!important;font-weight:600!important;letter-spacing:-.045em!important;text-transform:none!important}
 #app .pdp-pont-layout{width:min(100% - 44px,760px)!important;max-width:760px!important;margin:0 auto!important;padding:10px 0 150px!important;color:#171717!important;background:#fff!important}
 #app .pdp-pont-layout>.back{display:none!important}
 #app .pdp-pont-layout .pdp-editorial-heading{margin:10px 22px 18px!important;padding:0!important}
