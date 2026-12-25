@@ -18,6 +18,8 @@ window.GD_CONFIG = {
   // Update them regularly; prices on the site are recalculated automatically.
   rates: { CNY: 1750, USD: 12055.90, EUR: 13572.53, UZS: 1 },
   roundTo: 1000,
+  // PONT retail price factor: 0.70 means 30% below the public PONT price.
+  pontPriceFactor: 0.70,
 
   // retail = Poizon/Dewu price × (1 + markup) × cnyToUzs, rounded up to roundTo
   // Единая наценка 50% на подтверждённую закупочную цену каждого размера Poizon.
