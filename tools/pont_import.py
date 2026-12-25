@@ -3,7 +3,7 @@
 
 Catalog commits are merged by product ID to preserve concurrent updates.
 
-Push-triggered catalog batches are limited to 1000 new unique products.
+The workflow can import up to 5000 new unique products per run.
 
 This tool only reads pages that PONT publicly exposes and permits in robots.txt.
 It does not bypass login, CAPTCHA, bot checks, rate limits, or private APIs.
@@ -569,6 +569,10 @@ def main():
             break
         scanned += 1
         known = existing_by_url.get(canonical_url(url))
+        # In new-product mode, skip known PONT URLs before fetching them.
+        # This keeps the batch target reserved for genuinely new catalog IDs.
+        if not REFRESH_EXISTING_ONLY and known:
+            continue
         if REFRESH_EXISTING_ONLY and not known:
             continue
         if known and not existing_product_needs_refresh(known):
