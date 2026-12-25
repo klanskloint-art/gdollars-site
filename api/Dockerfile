@@ -1,4 +1,4 @@
-FROM python:3.12-bookworm-slim
+FROM python:3.12-slim-bookworm
 WORKDIR /app
 
 # Install Chromium runtime libraries explicitly. Avoid Playwright's --with-deps
