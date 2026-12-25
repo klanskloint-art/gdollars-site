@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: avenue-pont-price-api
+    runtime: docker
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: CACHE_TTL_SECONDS
+        value: "300"
