@@ -26,7 +26,7 @@
       flake.style.setProperty("--duration", (10 + Math.random() * 12).toFixed(1) + "s");
       flake.style.setProperty("--delay", (-Math.random() * 22).toFixed(1) + "s");
       flake.style.setProperty("--drift", ((Math.random() - .5) * 90).toFixed(0) + "px");
-      flake.style.setProperty("--opacity", (.35 + Math.random() * .42).toFixed(2));
+      flake.style.setProperty("--opacity", (.42 + Math.random() * .40).toFixed(2));
       layer.appendChild(flake);
     }
     document.body.appendChild(layer);
