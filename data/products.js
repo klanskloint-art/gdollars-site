@@ -12,7 +12,7 @@ const SHM = ["40", "41", "42", "43", "44", "45", "46"];
 const APPAREL = ["XS", "S", "M", "L", "XL", "XXL"];
 
 window.GD_PRODUCTS = [
-  { id: "s1", brand: "Nike", name: "Air Force 1 '07", category: "shoes", gender: "unisex", color: "#F4F4EF", colorName: { ru: "Белый", en: "White" }, sizes: EU_SHOES, dewuCny: 689, retailUsd: 115, tags: ["hit"], images: ["https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b7d9211c-26e7-431a-ac24-b0540fb3c00f/AIR+FORCE+1+%2707.png"] },
+  { id: "s1", brand: "Nike", name: "Air Force 1 '07", category: "shoes", gender: "unisex", color: "#F4F4EF", colorName: { ru: "Белый", en: "White" }, sizes: EU_SHOES, dewuCny: 689, retailUsd: 115, tags: ["hit"], images: ["https://cdn.poizon.com/pro-img/origin-img/20230721/f1213edb65e24a37b39eeeb1b3f7420f.jpg"] },
   { id: "s2", brand: "New Balance", name: "530", category: "shoes", gender: "unisex", color: "#D9DCDD", colorName: { ru: "Серебристый", en: "Silver" }, sizes: EU_SHOES, dewuCny: 459, retailUsd: 100, tags: ["hit"] },
   { id: "s3", brand: "Adidas", name: "Samba OG", category: "shoes", gender: "unisex", color: "#F2F0EA", colorName: { ru: "Белый с чёрным", en: "White / black" }, sizes: EU_SHOES, dewuCny: 629, retailUsd: 100, tags: ["new"] },
   { id: "s4", brand: "Nike", name: "Dunk Low Retro", category: "shoes", gender: "unisex", color: "#2A2A2A", colorName: { ru: "Чёрный с белым", en: "Black / white" }, sizes: EU_SHOES, dewuCny: 599, retailUsd: 115, tags: ["hit"] },
