@@ -220,19 +220,8 @@ def existing_product_needs_refresh(item):
     # Revisit records with no sizes as well as single-size records.
     # Missing options in stored JSON-LD do not prove the public page lacks
     # a selector; the page parser may discover the complete size range.
-    if not sizes:
-        return True
-    if len(sizes) == 1:
-        return True
-    if item.get("sizePriceMode") == "shared_public_price":
-        return False
-    prices = item.get("sizePrices") or {}
-    return any(
-        not isinstance(prices.get(size), dict)
-        or not prices[size].get("price")
-        or float(prices[size].get("price") or 0) <= 0
-        for size in sizes
-    )
+    # Refresh every size-category PONT product against its current public page.
+    return True
 
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
@@ -409,9 +398,12 @@ def parse_page(parser, page_url):
             sizes = list(dict.fromkeys(extract_sizes(obj) + button_sizes))
             if sizes:
                 item["sizes"] = sizes
+                item["sizeDataVerified"] = True
             sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
             if sold_out:
                 item["soldOut"] = list(dict.fromkeys(sold_out))
+            elif sizes:
+                item["soldOut"] = []
             size_prices = extract_size_prices(obj)
             if size_prices:
                 item["sizePrices"] = size_prices
@@ -447,10 +439,13 @@ def parse_page(parser, page_url):
         "sizes": list(dict.fromkeys(x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I))), "description": description[:3000], "sourceUrl": page_url
     }
     if item.get("sizes"):
+        item["sizeDataVerified"] = True
         apply_shared_public_size_price(item)
     sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
     if sold_out:
         item["soldOut"] = list(dict.fromkeys(sold_out))
+    elif item.get("sizeDataVerified"):
+        item["soldOut"] = []
     return item if product_is_complete(item) else None
 
 def parse_product(obj, page_url, page_images=None):
@@ -614,14 +609,14 @@ def main():
                 if key == "images":
                     combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
                 elif key == "sizes":
-                    combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))
+                    combined[key] = list(dict.fromkeys(value)) if item.get("sizeDataVerified") else list(dict.fromkeys((prior.get(key) or []) + value)
                 elif key == "sizePrices":
-                    combined[key] = {**(prior.get(key) or {}), **value}
+                    combined[key] = dict(value) if item.get("sizeDataVerified") else {**(prior.get(key) or {}), **value}
                 elif key == "soldOut":
-                    # Availability is a live snapshot: replace it, never accumulate stale sold-out sizes.
                     combined[key] = list(dict.fromkeys(str(x) for x in value))
                 else:
                     combined[key] = value
+        combined.pop("sizeDataVerified", None)
         merged[item["id"]] = combined
     final_rows = list(merged.values())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
