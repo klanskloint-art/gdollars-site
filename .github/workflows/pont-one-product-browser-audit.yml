@@ -1,0 +1,41 @@
+name: Test one PONT product size prices in browser
+
+on:
+  push:
+    paths:
+      - 'tools/pont_one_product_browser_audit.py'
+      - '.github/workflows/pont-one-product-browser-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pont-one-product-browser-audit
+  cancel-in-progress: false
+
+jobs:
+  test-one-product:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser automation
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test one public PONT product
+        env:
+          PONT_TEST_URL: https://pont.uz/product/1237506
+          PONT_TEST_OUT: pont_one_product_browser_audit.json
+        run: python tools/pont_one_product_browser_audit.py
+      - name: Upload audit result
+        uses: actions/upload-artifact@v4
+        with:
+          name: pont-one-product-browser-audit
+          path: pont_one_product_browser_audit.json
+          if-no-files-found: error
