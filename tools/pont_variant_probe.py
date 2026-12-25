@@ -197,24 +197,63 @@ def inspect(url, rp):
     }
 
 def main():
+    feed_path = "data/feed.js"
+    if os.path.exists(feed_path):
+        with open(feed_path, encoding="utf-8") as handle:
+            feed_text = handle.read()
+        match = re.search(r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?", feed_text, re.S)
+        if not match:
+            raise SystemExit("Could not parse data/feed.js; refusing to modify catalogue")
+        feed = json.loads(match.group(1))
+    else:
+        feed = []
     urls = [x.strip() for x in os.getenv("PONT_PROBE_URLS", "").split(",") if x.strip()]
+    batch_size = min(5000, max(1, int(os.getenv("PONT_PROBE_BATCH_SIZE", "5000"))))
+    batch_offset = max(0, int(os.getenv("PONT_PROBE_BATCH_OFFSET", "0")))
     if not urls:
-        raise SystemExit("Set PONT_PROBE_URLS to one or more public PONT product URLs.")
+        urls = list(dict.fromkeys(str(item.get("sourceUrl")) for item in feed
+            if isinstance(item, dict) and item.get("source") == "pont" and item.get("sourceUrl")))
+        urls = urls[batch_offset:batch_offset + batch_size]
+    else:
+        urls = urls[:batch_size]
+    if not urls:
+        raise SystemExit("No PONT product URLs found for this batch.")
     rp = robots_parser()
-    results = []
-    for index, url in enumerate(urls[:LIMIT]):
+    results, exact_pairs_total, updated_products = [], 0, 0
+    by_url = {str(item.get("sourceUrl")): item for item in feed if isinstance(item, dict)}
+    for index, url in enumerate(urls):
         try:
-            results.append(inspect(url, rp))
+            result = inspect(url, rp)
+            results.append(result)
+            pairs = result.get("exact_variant_pairs", [])
+            exact_pairs_total += len(pairs)
+            item = by_url.get(url)
+            if item is not None:
+                listed_sizes = {str(x).strip() for x in item.get("sizes", [])}
+                exact = {pair["size"]: {"price": pair["price"], "currency": pair.get("currency", "UZS")}
+                         for pair in pairs if pair.get("size") in listed_sizes}
+                item.pop("sizePrices", None)
+                item.pop("sizePriceMode", None)
+                if exact:
+                    item["sizePrices"] = exact
+                    item["sizePriceMode"] = "exact_variant"
+                    updated_products += 1
         except Exception as exc:
             results.append({"url": url, "error": f"{type(exc).__name__}: {exc}"})
-        if index + 1 < min(len(urls), LIMIT):
+        if index + 1 < len(urls):
             time.sleep(DELAY)
-        print(f"Inspected {index + 1}/{min(len(urls), LIMIT)}: {url}")
+        if (index + 1) % 100 == 0:
+            print(f"Inspected {index + 1}/{len(urls)}; exact size-price pairs: {exact_pairs_total}")
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as handle:
-        json.dump({"source": "public PONT pages", "products": results}, handle, ensure_ascii=False, indent=2)
-    found = sum(len(x.get("exact_variant_pairs", [])) for x in results)
-    print(f"Saved {len(results)} product audits to {OUT}; exact size-price pairs found: {found}")
+        json.dump({"source": "public PONT pages", "batch_offset": batch_offset,
+                   "products": results}, handle, ensure_ascii=False, indent=2)
+    if feed:
+        with open(feed_path, "w", encoding="utf-8") as handle:
+            handle.write("// Updated from exact per-variant prices observed on permitted public PONT pages.\n")
+            handle.write("window.GD_FEED = " + json.dumps(feed, ensure_ascii=False, indent=2) + ";\n")
+    print(f"Audited {len(results)} products; exact pairs found: {exact_pairs_total}; products with exact mappings: {updated_products}.")
+    print("Unverified sizes are left without an individual price; no price is fabricated.")
 
 if __name__ == "__main__":
     main()
