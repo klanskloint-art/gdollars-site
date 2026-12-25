@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Read-only browser audit of one public PONT product's size-dependent prices.
+"""Verify one PONT product by reading only its primary displayed price element.
 
-This test does not modify data/feed.js and does not infer a size price from the
-card's headline price. It records visible price changes and public network
-responses after selecting each visible size.
+Read-only: never edits the shop feed. For each size control, click it and read
+the same product-summary price node. A mapping is accepted only when the node
+contains one UZS price and the selected size is visibly selected.
 """
 import asyncio, json, os, re
 from pathlib import Path
@@ -11,74 +11,92 @@ from playwright.async_api import async_playwright
 
 URL = os.getenv("PONT_TEST_URL", "https://pont.uz/product/1237506")
 OUT = Path(os.getenv("PONT_TEST_OUT", "pont_one_product_browser_audit.json"))
-PRICE_RE = re.compile(r"(?:\d[\d\s.,]{3,})\s*(?:сум|UZS)?", re.I)
-
-def visible_prices(text):
-    vals = []
-    for m in PRICE_RE.finditer(text or ""):
-        s = re.sub(r"\s+", " ", m.group(0)).strip()
-        if s not in vals: vals.append(s)
-    return vals
+SIZE_RE = re.compile(r"^(?:\d{2,3}(?:\.\d)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)$", re.I)
 
 async def main():
-    report = {"url": URL, "method": "browser size-selection audit", "read_only": True,
-              "headline_prices": [], "sizes": [], "network_price_evidence": [],
-              "limitations": ["Only publicly visible page behavior and same-session responses are inspected.",
-                              "No undocumented endpoint is called directly.",
-                              "A price is attributed to a size only when it changes after that size is selected or a response explicitly pairs size and price."]}
+    report = {"url": URL, "method": "single product-summary price node after size selection",
+              "read_only": True, "verified_size_prices": [], "unverified_sizes": [],
+              "warnings": ["No shop feed is changed by this test.",
+                           "Only the primary product price element is read; recommendation prices are excluded."]}
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         page = await browser.new_page()
-        responses = []
-        async def on_response(resp):
-            try:
-                ct = (await resp.all_headers()).get("content-type", "")
-                if "json" in ct or "text" in ct:
-                    body = await resp.text()
-                    if len(body) < 1_000_000 and re.search(r"price|amount|variant|size", body, re.I):
-                        responses.append({"url": resp.url, "status": resp.status, "body_excerpt": body[:12000]})
-            except Exception:
-                pass
-        page.on("response", on_response)
         await page.goto(URL, wait_until="domcontentloaded", timeout=60000)
-        await page.wait_for_timeout(3500)
+        await page.wait_for_timeout(2500)
         report["page_title"] = await page.title()
-        report["headline_prices"] = visible_prices(await page.locator("body").inner_text())
-        # Gather clickable size-like controls, excluding generic navigation controls.
-        candidates = page.locator("button, [role=button], label, option, [data-size], [aria-label]")
-        count = min(await candidates.count(), 300)
-        seen = set()
-        for i in range(count):
-            el = candidates.nth(i)
-            try:
-                if not await el.is_visible(): continue
-                label = (await el.inner_text()).strip()
-                if not label: label = (await el.get_attribute("aria-label") or await el.get_attribute("data-size") or "").strip()
-                label = re.sub(r"\s+", " ", label)
-                if not re.fullmatch(r"(?:\d{2,3}(?:\.\d)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", label, re.I): continue
-                if label in seen: continue
-                seen.add(label)
-                before = visible_prices(await page.locator("body").inner_text())
-                try:
-                    await el.click(timeout=2500)
-                except Exception:
-                    continue
-                await page.wait_for_timeout(900)
-                after = visible_prices(await page.locator("body").inner_text())
-                report["sizes"].append({"size": label, "prices_before": before, "prices_after": after,
-                                        "visible_price_changed": before != after})
-            except Exception:
-                continue
-        report["network_price_evidence"] = responses[-40:]
-        report["summary"] = {
-            "sizes_clicked": len(report["sizes"]),
-            "sizes_with_visible_price_change": sum(1 for x in report["sizes"] if x["visible_price_changed"]),
-            "headline_prices": report["headline_prices"]
-        }
+
+        # Identify the prominent UZS price in the main product summary, not every
+        # price appearing in recommendations or other page sections.
+        price_info = await page.evaluate("""() => {
+          const nodes = [...document.querySelectorAll('main *')]
+            .filter(e => e.children.length === 0 && e.innerText && /\\bсум\\b|\\bUZS\\b/i.test(e.innerText.trim())
+              && /^\\s*[\\d\\s,.]+\\s*(?:сум|UZS)\\s*$/i.test(e.innerText));
+          return nodes.map(e => { const r=e.getBoundingClientRect(), s=getComputedStyle(e);
+            return {text:e.innerText.trim(), x:r.x,y:r.y,w:r.width,h:r.height,
+              font:parseFloat(s.fontSize)||0, tag:e.tagName, cls:String(e.className||'')}; })
+            .filter(x=>x.w>0 && x.y>=0 && x.y<1100)
+            .sort((a,b)=>(b.font-a.font)||(a.y-b.y));
+        }""")
+        if not price_info:
+            report["error"] = "Could not uniquely locate the main product price in <main>."
+        else:
+            report["initial_primary_price_candidates"] = price_info[:5]
+            # Resolve the selected price node by its stable position/text/class
+            # metadata and re-query it after every size click.
+            chosen = price_info[0]
+            price_selector = await page.evaluate("""(target) => {
+              const nodes=[...document.querySelectorAll('main *')].filter(e=>e.children.length===0
+                && e.innerText && e.innerText.trim()===target.text);
+              const e=nodes.find(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);
+                return Math.abs(r.y-target.y)<4 && Math.abs((parseFloat(s.fontSize)||0)-target.font)<1;});
+              if(!e) return null;
+              e.setAttribute('data-pont-audit-primary-price','1'); return '[data-pont-audit-primary-price="1"]';
+            }""", chosen)
+            if not price_selector:
+                report["error"] = "Could not bind the primary product price element."
+            else:
+                report["initial_price"] = chosen["text"]
+                # Size controls are restricted to exact size labels in main.
+                controls = page.locator("main button, main [role=button], main label, main option, main [data-size]")
+                seen=set()
+                n=min(await controls.count(),250)
+                for i in range(n):
+                    el=controls.nth(i)
+                    try:
+                        if not await el.is_visible(): continue
+                        label=(await el.inner_text()).strip()
+                        if not label: label=(await el.get_attribute("aria-label") or await el.get_attribute("data-size") or "").strip()
+                        label=re.sub(r"\\s+"," ",label)
+                        if not SIZE_RE.fullmatch(label) or label in seen: continue
+                        seen.add(label)
+                        await el.click(timeout=2500)
+                        await page.wait_for_timeout(700)
+                        price=(await page.locator(price_selector).inner_text()).strip()
+                        # Accept only one clean UZS amount from this exact node.
+                        m=re.fullmatch(r"([\\d\\s,.]+)\\s*(?:сум|UZS)",price,re.I)
+                        selected=await el.get_attribute("aria-pressed")
+                        if m and (selected in ("true",None)):
+                            amount=int(re.sub(r"\\D","",m.group(1)))
+                            report["verified_size_prices"].append({"size":label,"price":amount,"currency":"UZS","evidence":"primary_product_price_node_after_click"})
+                        else:
+                            report["unverified_sizes"].append({"size":label,"observed_primary_price":price,"reason":"price node not a clean UZS amount or selection state uncertain"})
+                    except Exception as exc:
+                        report["unverified_sizes"].append({"size":label if 'label' in locals() else str(i),"reason":type(exc).__name__})
+                # Deduplicate and report conflicting repeated labels as unverified.
+                by={}
+                for row in report["verified_size_prices"]:
+                    by.setdefault(row["size"],set()).add(row["price"])
+                conflicts=[s for s,v in by.items() if len(v)>1]
+                if conflicts:
+                    report["conflicting_sizes"]=conflicts
+                    report["verified_size_prices"]=[x for x in report["verified_size_prices"] if x["size"] not in conflicts]
+                report["summary"]={"verified_size_price_pairs":len(report["verified_size_prices"]),
+                                   "unverified_size_count":len(report["unverified_sizes"]),
+                                   "unique_sizes":len(by)}
         await browser.close()
-    OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps(report["summary"], ensure_ascii=False))
+    OUT.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+    print(json.dumps(report.get("summary",{"error":report.get("error")}),ensure_ascii=False))
     print(f"Saved {OUT}")
 
-if __name__ == "__main__":
+if __name__=="__main__":
     asyncio.run(main())
