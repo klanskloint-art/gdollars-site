@@ -45,6 +45,7 @@ jobs:
                       "retail_if_factor_0_70":(math.ceil((float(match["price"])*0.70)/1000)*1000) if match else None,
                   }
                   print(json.dumps(summary, ensure_ascii=False), flush=True)
+                  print("variant_price_pairs:", json.dumps([{ "size": v.get("size"), "price": v.get("price"), "currency": v.get("currency"), "verified": v.get("verified") } for v in variants], ensure_ascii=False), flush=True)
                   if not match:
                       print("TARGET_SIZE_NOT_VERIFIED", flush=True)
               except Exception as e:
