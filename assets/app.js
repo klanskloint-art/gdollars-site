@@ -1954,9 +1954,11 @@
         </div>
         <div class="pdp-editorial-size">
           <div class="pdp-editorial-label">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")} <span>${sel ? esc(sizeLabel(sel)) : ""}</span></div>
-          <div class="psz-row" id="pszRow">${p.sizes.map(z => (isSoldOut(p, z) || priceAt(p, z) === null)
+          <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
             ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
-            : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
+            : priceAt(p, z) === null
+              ? `<button type="button" class="psz-b sz is-price-pending" disabled aria-disabled="true" title="${state.lang === "ru" ? "Цена PONT для этого размера не подтверждена" : "PONT price for this size is not confirmed"}">${esc(sizeLabel(z))} · ${state.lang === "ru" ? "уточняется" : "pending"}</button>`
+              : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
         </div>
         <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
         <div class="pdp-editorial-buy">
