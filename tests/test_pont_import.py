@@ -84,7 +84,9 @@ class ImporterTests(unittest.TestCase):
         self.assertTrue(pont.existing_product_needs_refresh({
             "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}
         }))
-        self.assertFalse(pont.existing_product_needs_refresh({
+        # Missing size options must be revisited: PONT may expose the full
+        # selector only on the public product page, not in the stored feed.
+        self.assertTrue(pont.existing_product_needs_refresh({
             "category": "hoodies", "sizes": [], "sizePrices": {}
         }))
         self.assertTrue(pont.existing_product_needs_refresh({
