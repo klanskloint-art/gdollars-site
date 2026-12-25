@@ -2125,6 +2125,7 @@
     </div>`;
     const deliveryLabel = String(CFG.deliveryDays || "14–21").match(/дн/i) ? String(CFG.deliveryDays) : String(CFG.deliveryDays || "14–21") + " дней";
     const html = `<section class="wrap page pdp-page pdp-editorial pdp-pont-layout">
+      ${gallery}
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
       <div class="pdp-editorial-heading"><div class="pdp-editorial-brand">${esc(p.brand)}</div><h1 class="pdp-title">${esc(p.name)}</h1></div>
       <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => `<span>${esc(label)}</span>`).join("")}</div>
@@ -2138,7 +2139,6 @@
       </div>
       <div class="pdp-pont-price-card"><div class="pdp-pont-price-main"><strong id="pdpPrice">${priceText}</strong><span>${esc(deliveryLabel)}</span></div><div class="pdp-pont-bonus"><span class="pdp-pont-bonus-icon">◇</span><span>${state.lang === "ru" ? "Бонусы за заказ — после доставки" : "Order bonuses after delivery"}</span></div></div>
       <p class="pdp-delivery-note">${state.lang === "ru" ? "Обратите внимание: срок доставки указан ориентировочно до прибытия товара в Ташкент. Фактическая дата может зависеть от оформления заказа и таможенных процедур." : "Please note: delivery timing is an estimate to Tashkent and may depend on order processing and customs."} <a href="#delivery">${state.lang === "ru" ? "Подробнее." : "More details."}</a></p>
-      ${gallery}
       <div class="pdp-editorial-description"><details open><summary>${t("pd_desc")}</summary><p>${esc(describe(p))}</p></details><details><summary>${t("pd_care_caps")}</summary><p>${t("composition_note")}</p><p>${t("care_" + careKey)}</p></details></div>
       <div class="pdp-editorial-buy"><label for="pdpQty">${state.lang === "ru" ? "Количество" : "Quantity"}</label><div class="pdp-qty"><button type="button" data-action="qty-down" aria-label="−">−</button><input id="pdpQty" type="number" min="1" max="99" value="1" inputmode="numeric"><button type="button" data-action="qty-up" aria-label="+">+</button></div><button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button></div>
       <div class="pdp-sticky-buy"><div class="pdp-sticky-hint">${sel ? "" : (state.lang === "ru" ? "Выберите размер" : "Choose a size")}</div><button type="button" data-action="add" data-id="${esc(p.id)}"><strong>${priceText}</strong><span>${state.lang === "ru" ? "В корзину" : "Add to cart"}</span></button></div>
