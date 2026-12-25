@@ -39,3 +39,52 @@ jobs:
           name: pont-one-product-size-price-collection
           path: pont_one_product_browser_audit.json
           if-no-files-found: error
+
+  verify-four-catalog-products:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check the live AVENUE PONT API for the four store products
+        shell: bash
+        run: |
+          set -u
+          echo "Checking API health..."
+          curl -sS --retry 3 --retry-all-errors --retry-delay 5 --connect-timeout 30 --max-time 180 \
+            "https://avenue-pont-price-api.onrender.com/health" || true
+          echo
+          for item in "26085:36" "5617590:40" "7550247:40.5" "5430405:40"; do
+            id="${item%%:*}"
+            target="${item##*:}"
+            out="/tmp/pont-${id}.json"
+            echo "===== PONT product ${id}, store size ${target} ====="
+            code="$(curl -sS --location --retry 2 --retry-all-errors --retry-delay 5 \
+              --connect-timeout 30 --max-time 300 -o "${out}" -w "%{http_code}" \
+              "https://avenue-pont-price-api.onrender.com/api/products/${id}/variants?refresh=true" || true)"
+            echo "HTTP ${code:-request_failed}"
+            if [ -s "${out}" ]; then
+              python - "${out}" "${target}" <<'PY'
+          import json, sys
+          path, target = sys.argv[1], sys.argv[2]
+          try:
+              data = json.load(open(path, encoding="utf-8"))
+              print("title:", data.get("title"))
+              print("summary:", data.get("summary"))
+              variants = data.get("variants") or []
+              matches = [v for v in variants if str(v.get("size")) == target]
+              print("target_size:", matches if matches else "NOT VERIFIED")
+              print("verified_variants:", variants)
+              print("unverified:", data.get("unverified") or [])
+              if not variants:
+                  print("RESULT: FAIL — no verified prices")
+              elif not matches:
+                  print("RESULT: PARTIAL — some prices verified, target size not verified")
+              else:
+                  print("RESULT: TARGET SIZE VERIFIED")
+          except Exception as exc:
+              print("JSON_PARSE_ERROR:", repr(exc))
+              print(open(path, encoding="utf-8", errors="replace").read()[:3000])
+          PY
+            else
+              echo "RESULT: FAIL — API returned no response body"
+            fi
+          done
