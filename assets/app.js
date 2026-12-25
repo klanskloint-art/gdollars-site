@@ -500,9 +500,9 @@
     else box.remove();
   }, true);
 
-  const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#BDFF14">GD</text></svg>';
+  const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#D5D5D5">MC</text></svg>';
   function logoHtml() {
-    return `<span class="logo-word">AVENUE GLOBAL</span>`;
+    return `<span class="logo-word">${esc(CFG.brand || "Madison & Co")}</span>`;
   }
 
   const ICON_HEART = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 20.3c-.3 0-.6-.1-.8-.3C7.6 17 3 13.4 3 9.1 3 6.3 5.1 4.2 7.7 4.2c1.8 0 3.3.9 4.3 2.4 1-1.5 2.5-2.4 4.3-2.4 2.6 0 4.7 2.1 4.7 4.9 0 4.3-4.6 7.9-8.2 10.9-.2.2-.5.3-.8.3Z"/></svg>';
@@ -2084,75 +2084,79 @@
     const p = byId[id];
     if (!p) return viewNotFound();
     if (p.source === "pont") preparePontVariantData(p);
-    if (!state.sizes[id] && p.defaultSize && p.sizes.map(String).includes(String(p.defaultSize))) {
-      state.sizes[id] = String(p.defaultSize);
-    }
+    if (!state.sizes[id] && p.defaultSize && p.sizes.map(String).includes(String(p.defaultSize))) state.sizes[id] = String(p.defaultSize);
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
-    const gallery = p.images.length > 1
-      ? `<div class="pdp-gallery-dots" aria-label="Фотографии товара">${p.images.map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(imgUrl(src, 180))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`
-      : "";
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
     const selectedPrice = sel ? priceAt(p, sel) : (p.source === "pont" && !p.pontVariantsLoaded ? null : p.price);
     const priceText = selectedPrice !== null && selectedPrice > 0 ? priceMarkup(p, sel, selectedPrice) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
-    const html = `<section class="wrap page pdp-page pdp-editorial">
+    const textValue = value => {
+      if (value == null) return "";
+      if (Array.isArray(value)) return value.map(textValue).filter(Boolean).join(", ");
+      if (typeof value === "object") return textValue(value.ru || value.en || value.name || "");
+      return String(value).trim();
+    };
+    const genderLabel = p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : p.gender === "unisex" ? (state.lang === "ru" ? "Унисекс" : "Unisex") : "";
+    const chips = [catName(p.category), textValue(p.subcategory || p.productType), genderLabel].filter(Boolean);
+    const article = p.article || p.sku || p.id.replace(/^pont-/, "");
+    const specs = [
+      [state.lang === "ru" ? "Артикул" : "Article", article],
+      [state.lang === "ru" ? "Посадка" : "Fit", textValue(p.fit) || genderLabel],
+      [state.lang === "ru" ? "Сезон" : "Season", textValue(p.season || p.seasons)],
+      [state.lang === "ru" ? "Верх" : "Upper", textValue(p.upperMaterial || p.upper || p.material)],
+      [state.lang === "ru" ? "Подошва" : "Sole", textValue(p.sole || p.soleMaterial)],
+      [state.lang === "ru" ? "Носок" : "Toe", textValue(p.toeShape || p.toe)],
+      [state.lang === "ru" ? "Высота верха" : "Shaft height", textValue(p.shaftHeight || p.height)],
+      [state.lang === "ru" ? "Застёжка" : "Closure", textValue(p.closure)],
+      [state.lang === "ru" ? "Подбор цветов" : "Colorway", textValue(p.colorName)]
+    ].filter(item => item[1]);
+    const sizesHtml = p.sizes.map(z => isSoldOut(p, z)
+      ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
+      : priceAt(p, z) === null
+        ? `<button type="button" class="psz-b sz is-price-pending" disabled aria-disabled="true" title="${state.lang === "ru" ? "Цена для этого размера ещё не подтверждена" : "Price for this size is not verified"}">${esc(sizeLabel(z))}</button>`
+        : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`
+    ).join("");
+    const statusHtml = p.source === "pont" && (!p.pontVariantsLoaded || p.pontVariantError)
+      ? `<p class="small muted" id="pontVariantStatus">${p.pontVariantError ? (state.lang === "ru" ? "PONT пока не подтвердил цену выбранного размера." : "PONT has not confirmed the selected size price yet.") : (state.lang === "ru" ? "Проверяем размеры и цены на PONT…" : "Checking sizes and prices on PONT…")}</p>` : "";
+    const gallery = `<div class="pdp-editorial-gallery">
+      ${media(p, "pdp-media", true)}
+      ${p.images.length > 1 ? `<button type="button" class="pdp-gallery-arrow pdp-gallery-prev" data-action="gallery-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="pdp-gallery-arrow pdp-gallery-next" data-action="gallery-next" aria-label="Следующее фото">›</button>` : ""}
+      ${p.images.length > 1 ? `<div class="pdp-gallery-dots" aria-label="Фотографии товара">${p.images.map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(imgUrl(src, 180))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>` : ""}
+    </div>`;
+    const deliveryLabel = String(CFG.deliveryDays || "14–21").match(/дн/i) ? String(CFG.deliveryDays) : String(CFG.deliveryDays || "14–21") + " дней";
+    const html = `<section class="wrap page pdp-page pdp-editorial pdp-pont-layout">
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
-      <div class="pdp-editorial-gallery">
-        ${media(p, "pdp-media", true)}
-        ${p.images.length > 1 ? `<button type="button" class="pdp-gallery-arrow pdp-gallery-prev" data-action="gallery-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="pdp-gallery-arrow pdp-gallery-next" data-action="gallery-next" aria-label="Следующее фото">›</button>` : ""}
-        ${gallery}
+      <div class="pdp-editorial-heading"><div class="pdp-editorial-brand">${esc(p.brand)}</div><h1 class="pdp-title">${esc(p.name)}</h1></div>
+      <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => `<span>${esc(label)}</span>`).join("")}</div>
+      <div class="pdp-pont-spec-wrap"><div class="pdp-pont-specs" id="pdpSpecsTrack">${specs.map(([label,value]) => `<div><b>${esc(label)}</b><span>${esc(value)}</span></div>`).join("")}</div><div class="pdp-pont-progress" aria-hidden="true"><span></span></div></div>
+      <div class="pdp-pont-size-area"><div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>${statusHtml}</div>
+      <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
+      <div class="pdp-pont-help">
+        <a class="pdp-help-row" href="${esc(tgUrl(state.lang === "ru" ? "Подскажите, как определить размер для товара: " + p.brand + " " + p.name : "Please help me choose a size for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (p.category === "shoes" ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></a>
+        <div class="pdp-help-row"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 12 3l9 5.5-9 12-9-12Z"/><path d="M3 8.5h18M9 8.5l3 5 3-5"/></svg><span>${state.lang === "ru" ? "Этот товар можно вернуть, если размер не подойдёт." : "You can return this item if the size does not fit."} <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите условия возврата товара: " + p.brand + " " + p.name : "Please explain the return policy for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></span></div>
+        <a class="pdp-help-row" href="${esc(tgUrl(state.lang === "ru" ? "Здравствуйте! Вопрос по товару: " + p.brand + " " + p.name : "Hello! Question about product: " + p.brand + " " + p.name))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg><span>${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</span></a>
       </div>
-      <div class="pdp-editorial-body">
-        <div class="pdp-editorial-heading">
-          <div class="pdp-editorial-brand">${esc(p.brand)}</div>
-          <h1 class="pdp-title">${esc(p.name)}</h1>
-        </div>
-        <div class="pdp-editorial-price" id="pdpPrice">${priceText}</div>
-        <div class="pdp-pont-meta">
-          <div class="pdp-pont-tags"><span class="pdp-pont-original"><span class="pdp-checkmark" aria-hidden="true">✓</span> <b>${state.lang === "ru" ? "Оригинал" : "Authentic"}</b></span><span class="pdp-pont-fav"></span></div>
-          <div class="pdp-pont-chips"><span>${esc(p.gender === "men" ? "Мужское" : p.gender === "women" ? "Женское" : "Унисекс")}</span>${p.category === "shoes" ? "<span>Обувь для спорта</span>" : ""}</div>
-          <div class="pdp-pont-breadcrumb">${state.lang === "ru" ? "Главная" : "Home"} › ${state.lang === "ru" ? "Бренды" : "Brands"} › ${esc(p.brand)} › ${esc(p.name)}</div>
-          <div class="pdp-pont-specs">
-            <div><b>${state.lang === "ru" ? "Артикул" : "Article"}</b><span>${esc(p.article || p.sku || p.id.replace(/^pont-/, ""))}</span></div>
-            <div><b>${state.lang === "ru" ? "Посадка" : "Fit"}</b><span>${esc(p.fit || (p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : (state.lang === "ru" ? "Унисекс" : "Unisex")))}</span></div>
-            <div><b>${state.lang === "ru" ? "Сезон" : "Season"}</b><span>${esc(p.season || p.seasons || (p.category === "shoes" ? (state.lang === "ru" ? "весна, лето, осень, зима" : "Spring, summer, autumn, winter") : (state.lang === "ru" ? "всесезонный" : "All season")))}</span></div>
-          </div>
-        </div>
-        <div class="pdp-editorial-size">
-          <div class="pdp-editorial-label">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")} <span>${sel ? esc(sizeLabel(sel)) : ""}</span></div>
-          <div class="psz-row" id="pszRow">${p.sizes.map(z => isSoldOut(p, z)
-            ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
-            : priceAt(p, z) === null
-              ? `<button type="button" class="psz-b sz is-price-pending" disabled aria-disabled="true" title="${state.lang === "ru" ? "Цена PONT для этого размера не подтверждена" : "PONT price for this size is not confirmed"}">${esc(sizeLabel(z))} · ${state.lang === "ru" ? "уточняется" : "pending"}</button>`
-              : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
-          ${p.source === "pont" ? '<p class="small muted" id="pontVariantStatus">' + (p.pontVerifiedCount > 0 ? (state.lang === "ru" ? "Подтверждены цены: " : "Verified prices: ") + p.pontVerifiedCount + " / " + p.sizes.length : (p.sizes.length > 1 ? (state.lang === "ru" ? "Список размеров получен с PONT; цены проверяются…" : "PONT sizes received; checking prices…") : (state.lang === "ru" ? (p.pontVariantError ? "PONT пока не подтвердил цены." : "Проверяем размеры и цены на PONT…") : (p.pontVariantError ? "PONT prices are not confirmed yet." : "Checking sizes and prices on PONT…")))) + '</p>' : ""}
-        </div>
-        <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
-        <div class="pdp-editorial-buy">
-          <label for="pdpQty">${state.lang === "ru" ? "Количество" : "Quantity"}</label>
-          <div class="pdp-qty">
-            <button type="button" data-action="qty-down" aria-label="−">−</button>
-            <input id="pdpQty" type="number" min="1" max="99" value="1" inputmode="numeric">
-            <button type="button" data-action="qty-up" aria-label="+">+</button>
-          </div>
-          <button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button>
-        </div>
-        <div class="pdp-pont-help">
-          <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите, как определить размер для товара: " + p.brand + " " + p.name : "Please help me choose a size for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "⌁  Как определить размер" : "⌁  Size guide"}</a>
-          <p><span class="pdp-pont-gem">◇</span> ${state.lang === "ru" ? "Этот товар можно вернуть, если он вам не подойдёт." : "You can return this item if it does not fit."} <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите условия возврата товара: " + p.brand + " " + p.name : "Please explain the return policy for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></p>
-          <a href="${esc(tgUrl(state.lang === "ru" ? "Здравствуйте! Вопрос по товару: " + p.brand + " " + p.name : "Hello! Question about product: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">◯ ${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</a>
-        </div>
-        <div class="pdp-delivery-card"><strong>Доставка</strong><b>${esc(CFG.deliveryDays || "14–21 дней")}</b><p>Ориентировочный срок доставки</p><div>◇ Бонусы за заказ начисляются после доставки</div></div><p class="pdp-delivery-note">Срок доставки может зависеть от оформления заказа и таможенного оформления.</p>
-        <div class="pdp-editorial-description">
-          <details open><summary>${t("pd_desc")}</summary><p>${esc(describe(p))}</p></details>
-          <details><summary>${t("pd_care_caps")}</summary><p>${t("composition_note")}</p><p>${t("care_" + careKey)}</p></details>
-        </div>
-      </div>
+      <div class="pdp-pont-price-card"><div class="pdp-pont-price-main"><strong id="pdpPrice">${priceText}</strong><span>${esc(deliveryLabel)}</span></div><div class="pdp-pont-bonus"><span class="pdp-pont-bonus-icon">◇</span><span>${state.lang === "ru" ? "Бонусы за заказ — после доставки" : "Order bonuses after delivery"}</span></div></div>
+      <p class="pdp-delivery-note">${state.lang === "ru" ? "Обратите внимание: срок доставки указан ориентировочно до прибытия товара в Ташкент. Фактическая дата может зависеть от оформления заказа и таможенных процедур." : "Please note: delivery timing is an estimate to Tashkent and may depend on order processing and customs."} <a href="#delivery">${state.lang === "ru" ? "Подробнее." : "More details."}</a></p>
+      ${gallery}
+      <div class="pdp-editorial-description"><details open><summary>${t("pd_desc")}</summary><p>${esc(describe(p))}</p></details><details><summary>${t("pd_care_caps")}</summary><p>${t("composition_note")}</p><p>${t("care_" + careKey)}</p></details></div>
+      <div class="pdp-editorial-buy"><label for="pdpQty">${state.lang === "ru" ? "Количество" : "Quantity"}</label><div class="pdp-qty"><button type="button" data-action="qty-down" aria-label="−">−</button><input id="pdpQty" type="number" min="1" max="99" value="1" inputmode="numeric"><button type="button" data-action="qty-up" aria-label="+">+</button></div><button class="btn pbuy" type="button" data-action="add" data-id="${esc(p.id)}"><span>${t("buy_short")}</span></button></div>
       <div class="pdp-sticky-buy"><div class="pdp-sticky-hint">${sel ? "" : (state.lang === "ru" ? "Выберите размер" : "Choose a size")}</div><button type="button" data-action="add" data-id="${esc(p.id)}"><strong>${priceText}</strong><span>${state.lang === "ru" ? "В корзину" : "Add to cart"}</span></button></div>
     </section>`;
-    return { html, title: p.brand + " " + p.name };
+    return { html, title: p.brand + " " + p.name, mount(root) {
+      const track = $("#pdpSpecsTrack", root), progress = $(".pdp-pont-progress span", root);
+      if (!track || !progress) return;
+      const updateProgress = () => {
+        const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+        const visible = track.scrollWidth ? Math.min(1, track.clientWidth / track.scrollWidth) : 1;
+        progress.style.width = Math.max(22, visible * 100) + "%";
+        const travel = Math.max(0, progress.parentElement.clientWidth - progress.offsetWidth);
+        progress.style.transform = `translateX(${maxScroll ? track.scrollLeft / maxScroll * travel : 0}px)`;
+      };
+      track.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+    }};
   }
-
   const ICO_PICKUP = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="m4 7 8 4 8-4M12 11v10M8 5l8 4"/></svg>`;
   const ICO_COURIER = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg>`;
 
@@ -4065,6 +4069,12 @@
       $$(".pbuy-price").forEach(x => { x.textContent = money(pv); });
       const err = $("#sizeErr");
       if (err) err.hidden = true;
+    } else if (action === "size-more") {
+      const sizeBar = $("#pdpSizeBar");
+      if (sizeBar) {
+        const expanded = sizeBar.classList.toggle("is-expanded");
+        el.setAttribute("aria-expanded", String(expanded));
+      }
     } else if (action === "addr-rm") {
       state.addrs.splice(Number(el.dataset.i), 1);
       state.addrSel = state.addrs.length ? 0 : -1;
