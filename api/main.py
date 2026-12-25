@@ -3,6 +3,7 @@ import os
 import re
 import time
 from typing import Any
+from collections import Counter
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -32,13 +33,13 @@ def amount(text: str) -> int | None:
 
 
 async def snapshot_prices(page):
-    """Read visible UZS price nodes together with stable DOM paths."""
+    """Read visible, non-struck UZS price nodes with stable DOM paths."""
     return await page.evaluate("""() => {
-      const priceRe = /^\\s*[\\d\\s.,  ]+\\s*(?:сум|UZS)\\s*$/i;
+      const priceRe = /^\\s*(?:от\\s*)?[\\d\\s.,]+\\s*(?:сум|UZS)\\s*$/i;
       const pathFor = (e) => {
         const path = [];
         let node = e;
-        for (let depth = 0; node && depth < 6; depth++, node = node.parentElement) {
+        for (let depth = 0; node && depth < 7; depth++, node = node.parentElement) {
           let nth = 1;
           let prev = node;
           while ((prev = prev.previousElementSibling)) {
@@ -52,16 +53,38 @@ async def snapshot_prices(page):
         .filter(e => e.children.length === 0 && e.innerText && priceRe.test(e.innerText.trim()))
         .map(e => {
           const r = e.getBoundingClientRect();
+          let node = e, struck = !!e.closest('s,del');
+          while (node && !struck) {
+            if (getComputedStyle(node).textDecorationLine.includes('line-through')) struck = true;
+            node = node.parentElement;
+          }
           return {
             text: e.innerText.trim(),
             path: pathFor(e),
-            x: Math.round(r.x), y: Math.round(r.y),
-            w: Math.round(r.width), h: Math.round(r.height),
+            struck,
             visible: r.width > 0 && r.height > 0
           };
         })
-        .filter(x => x.visible);
+        .filter(x => x.visible && !x.struck);
     }""")
+
+async def control_state(el):
+    return await el.evaluate("""e => ({
+      ariaPressed: e.getAttribute('aria-pressed') || '',
+      ariaSelected: e.getAttribute('aria-selected') || '',
+      ariaChecked: e.getAttribute('aria-checked') || '',
+      dataState: e.getAttribute('data-state') || '',
+      dataSelected: e.getAttribute('data-selected') || '',
+      className: typeof e.className === 'string' ? e.className : '',
+      style: e.getAttribute('style') || ''
+    })""")
+
+def selected_state(state: dict[str, str]) -> bool:
+    if any(str(state.get(k, "")).lower() in {"true", "selected", "checked", "active", "on"}
+           for k in ("ariaPressed", "ariaSelected", "ariaChecked", "dataState", "dataSelected")):
+        return True
+    return bool(re.search(r"(?:^|[\\s_-])(active|selected|checked|is-active|is-selected)(?:$|[\\s_-])",
+                          str(state.get("className", "")).lower()))
 
 
 async def block_heavy_assets(route):
@@ -78,8 +101,10 @@ async def scrape_product(product_id: str):
         "product_id": product_id,
         "source_url": url,
         "currency": "UZS",
+        "sizes": [],
         "variants": [],
         "unverified": [],
+        "complete": False,
         "updated_at": int(time.time()),
     }
 
@@ -92,8 +117,8 @@ async def scrape_product(product_id: str):
                 "--disable-gpu",
             ]
         )
-        page = await browser.new_page(viewport={"width": 1440, "height": 1100})
-        page.set_default_timeout(6000)
+        page = await browser.new_page(viewport={"width": 1440, "height": 1600})
+        page.set_default_timeout(7000)
         await page.route("**/*", block_heavy_assets)
         try:
             await page.goto(url, wait_until="domcontentloaded", timeout=60000)
@@ -102,6 +127,7 @@ async def scrape_product(product_id: str):
 
             controls = page.locator("button,[role=button],label,[data-size],option")
             seen: set[str] = set()
+            size_order: list[str] = []
             control_count = min(await controls.count(), 500)
 
             for i in range(control_count):
@@ -119,73 +145,81 @@ async def scrape_product(product_id: str):
                             or ""
                         ).strip()
                     label = re.sub(r"\s+", " ", label).replace(",", ".")
-                    if not SIZE_RE.fullmatch(label):
+                    if not SIZE_RE.fullmatch(label) or label in seen:
                         continue
-                    if label in seen:
-                        continue
-                    seen.add(label)
 
+                    seen.add(label)
+                    size_order.append(label)
+                    before_state = await control_state(el)
                     before = await snapshot_prices(page)
+
                     await el.click(timeout=5000)
-                    await page.wait_for_timeout(2500)
+                    await page.wait_for_timeout(2200)
                     stable_a = await snapshot_prices(page)
-                    await page.wait_for_timeout(1200)
+                    await page.wait_for_timeout(1000)
                     stable_b = await snapshot_prices(page)
                     if stable_a != stable_b:
                         await page.wait_for_timeout(1800)
-                    after = await snapshot_prices(page)
+                        stable_b = await snapshot_prices(page)
+                    after_state = await control_state(el)
 
                     old_nodes = {x["path"]: x for x in before}
-                    new_nodes = {x["path"]: x for x in after}
+                    new_nodes = {x["path"]: x for x in stable_b}
                     changed = [
-                        {
-                            "path": path,
-                            "before": old_nodes[path]["text"],
-                            "after": new_nodes[path]["text"],
-                        }
+                        {"path": path, "before": old_nodes[path]["text"], "after": new_nodes[path]["text"]}
                         for path in old_nodes.keys() & new_nodes.keys()
                         if old_nodes[path]["text"] != new_nodes[path]["text"]
                     ]
-                    pairs = {(x["before"], x["after"]) for x in changed}
+                    state_changed = before_state != after_state
+                    selection_confirmed = selected_state(after_state) or state_changed or bool(changed)
 
-                    # Accept only the same price change repeated in at least two
-                    # visible PONT price nodes after selecting this exact size.
-                    if len(changed) >= 2 and len(pairs) == 1:
-                        before_text, price_text = next(iter(pairs))
-                        price = amount(price_text)
-                        if price and price > 0:
-                            result["variants"].append(
-                                {
-                                    "size": label,
-                                    "price": price,
-                                    "currency": "UZS",
-                                    "verified": True,
-                                    "price_text": price_text,
-                                    "before_price_text": before_text,
-                                    "changed_nodes": len(changed),
-                                    "evidence": "multiple synchronized PONT price nodes changed after selecting this size",
-                                }
-                            )
-                            continue
+                    values = [amount(x["text"]) for x in stable_b if amount(x["text"]) and amount(x["text"]) > 0]
+                    counts = Counter(values)
+                    price = None
+                    if counts:
+                        most_common = counts.most_common()
+                        if len(most_common) == 1 or most_common[0][1] > most_common[1][1]:
+                            price = most_common[0][0]
+                        elif changed:
+                            changed_values = [amount(x["after"]) for x in changed if amount(x["after"])]
+                            changed_counts = Counter(changed_values)
+                            if changed_counts:
+                                changed_common = changed_counts.most_common()
+                                if len(changed_common) == 1 or changed_common[0][1] > changed_common[1][1]:
+                                    price = changed_common[0][0]
 
-                    result["unverified"].append(
-                        {
+                    if price and selection_confirmed and stable_a == stable_b:
+                        result["variants"].append({
                             "size": label,
-                            "reason": "PONT did not show two synchronized price updates for this size",
-                            "changed_price_nodes": changed,
-                        }
-                    )
+                            "price": price,
+                            "currency": "UZS",
+                            "verified": True,
+                            "price_text": next((x["text"] for x in stable_b if amount(x["text"]) == price), str(price)),
+                            "selected_confirmed": True,
+                            "changed_price_nodes": len(changed),
+                        })
+                    else:
+                        result["unverified"].append({
+                            "size": label,
+                            "reason": "PONT did not provide a stable, size-confirmed price",
+                            "selected_confirmed": selection_confirmed,
+                            "visible_price_nodes": len(stable_b),
+                            "changed_price_nodes": len(changed),
+                        })
                 except Exception as exc:
-                    result["unverified"].append(
-                        {"size": label, "reason": type(exc).__name__}
-                    )
+                    result["unverified"].append({"size": label, "reason": type(exc).__name__})
 
+            result["sizes"] = size_order
+            verified_sizes = {str(v["size"]) for v in result["variants"]}
+            result["complete"] = bool(size_order) and len(verified_sizes) == len(size_order)
             result["summary"] = {
-                "size_controls": len(seen),
+                "size_controls": len(size_order),
                 "verified": len(result["variants"]),
                 "unverified": len(result["unverified"]),
+                "complete": result["complete"],
             }
-            if not seen:
+            print("PONT_VARIANT_CHECK", product_id, result["summary"])
+            if not size_order:
                 raise HTTPException(
                     status_code=502,
                     detail="No public size controls detected on the PONT product page",
@@ -218,6 +252,6 @@ async def variants(product_id: str, refresh: bool = False):
         data = await scrape_product(product_id)
         # Do not cache a completely unverified response: a later request may
         # succeed after a temporary PONT page or network issue.
-        if data["variants"]:
+        if data["complete"]:
             _cache[product_id] = (time.time(), data)
         return {**data, "cached": False}
