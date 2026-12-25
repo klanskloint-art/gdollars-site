@@ -609,7 +609,7 @@ def main():
                 if key == "images":
                     combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
                 elif key == "sizes":
-                    combined[key] = list(dict.fromkeys(value)) if item.get("sizeDataVerified") else list(dict.fromkeys((prior.get(key) or []) + value)
+                    combined[key] = list(dict.fromkeys(value)) if item.get("sizeDataVerified") else list(dict.fromkeys((prior.get(key) or []) + value))
                 elif key == "sizePrices":
                     combined[key] = dict(value) if item.get("sizeDataVerified") else {**(prior.get(key) or {}), **value}
                 elif key == "soldOut":
