@@ -1,0 +1,51 @@
+name: Temporary PONT variant verification
+on:
+  push:
+    paths:
+      - ".github/workflows/test-pont-variants.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Fetch live PONT size prices
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, math, urllib.request, urllib.parse, time
+          products = [
+              {"id":"26085","name":"Nike Blazer 77 Vintage White Black","size":"36","avenue":2282540},
+              {"id":"5617590","name":"Nike Alpha Wave Grey Blue","size":"40","avenue":3108720},
+              {"id":"7550247","name":"Nike Air Zoom G.T. Jump 2 Grey Blue","size":"40.5","avenue":2646540},
+              {"id":"5430405","name":"Nike LeBron 21 EP Akoya","size":"40","avenue":1728500},
+          ]
+          for p in products:
+              url = "https://avenue-pont-price-api.onrender.com/api/products/" + p["id"] + "/variants?refresh=true"
+              print("\\n=== " + p["name"] + " | PONT " + p["id"] + " | size " + p["size"] + " ===", flush=True)
+              req = urllib.request.Request(url, headers={"User-Agent":"AVENUE-PONT-Verification/1.0","Accept":"application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=240) as r:
+                      data = json.loads(r.read().decode("utf-8"))
+                  variants = data.get("variants", [])
+                  match = next((v for v in variants if str(v.get("size","")).replace(",",".") == p["size"] and v.get("verified") is True), None)
+                  summary = {
+                      "http":"200",
+                      "title":data.get("title"),
+                      "summary":data.get("summary"),
+                      "verified_sizes":len(variants),
+                      "unverified_sizes":len(data.get("unverified",[])),
+                      "target_size":p["size"],
+                      "live_pont_price":match.get("price") if match else None,
+                      "avenue_feed_source_price":p["avenue"],
+                      "exact_match":bool(match and int(match.get("price",0)) == p["avenue"]),
+                      "retail_if_factor_0_70":(math.ceil((float(match["price"])*0.70)/1000)*1000) if match else None,
+                  }
+                  print(json.dumps(summary, ensure_ascii=False), flush=True)
+                  if not match:
+                      print("TARGET_SIZE_NOT_VERIFIED", flush=True)
+              except Exception as e:
+                  print(json.dumps({"http":"ERROR","error":type(e).__name__+": "+str(e)}, ensure_ascii=False), flush=True)
+          PY
