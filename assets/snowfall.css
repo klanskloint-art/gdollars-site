@@ -16,7 +16,7 @@
   font-size: var(--size);
   line-height: 1;
   opacity: 0;
-  text-shadow: 0 0 6px rgba(111, 132, 206, .62), 0 0 13px rgba(190, 204, 255, .98), 0 1px 5px rgba(255,255,255,.98);
+  text-shadow: 0 0 8px rgba(111, 132, 206, .82), 0 0 18px rgba(190, 204, 255, 1), 0 1px 7px rgba(255,255,255,1);
   animation: ag-snow-fall var(--duration) linear var(--delay) infinite;
   will-change: transform, opacity;
 }
