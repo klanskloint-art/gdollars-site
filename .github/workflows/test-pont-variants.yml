@@ -1,4 +1,5 @@
-name: Temporary PONT variant verification
+name: AVENUE four PONT product variant verification
+# Triggered for the four requested AVENUE test products.
 on:
   push:
     paths:
