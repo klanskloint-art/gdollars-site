@@ -51,6 +51,7 @@ class JsonLdScripts(HTMLParser):
         self.button_active = False
         self.button_parts = []
         self.button_labels = []
+        self.sold_out_labels = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         tag = tag.lower()
@@ -79,6 +80,11 @@ class JsonLdScripts(HTMLParser):
                         self.images.append(url)
         if tag == "button":
             self.button_active, self.button_parts = True, []
+            self.button_is_sold_out = (
+                "disabled" in attrs
+                or str(attrs.get("aria-disabled", "")).lower() == "true"
+                or bool(re.search(r"(?:sold[-_ ]?out|out[-_ ]?of[-_ ]?stock|unavailable|disabled)", attrs.get("class", ""), re.I))
+            )
             for key in ("aria-label", "title", "data-size", "value"):
                 value = attrs.get(key, "")
                 if value:
@@ -97,6 +103,8 @@ class JsonLdScripts(HTMLParser):
             value = " ".join(x for x in self.button_parts if x).strip()
             if value:
                 self.button_labels.append(value)
+                if getattr(self, "button_is_sold_out", False):
+                    self.sold_out_labels.append(value)
             self.button_active = False
         if tag.lower() == "script" and self.active:
             value = "".join(self.parts).strip()
@@ -401,6 +409,9 @@ def parse_page(parser, page_url):
             sizes = list(dict.fromkeys(extract_sizes(obj) + button_sizes))
             if sizes:
                 item["sizes"] = sizes
+            sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\\d{1,3}(?:[.,]\\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
+            if sold_out:
+                item["soldOut"] = list(dict.fromkeys(sold_out))
             size_prices = extract_size_prices(obj)
             if size_prices:
                 item["sizePrices"] = size_prices
@@ -437,6 +448,9 @@ def parse_page(parser, page_url):
     }
     if item.get("sizes"):
         apply_shared_public_size_price(item)
+    sold_out = [x for x in parser.sold_out_labels if re.fullmatch(r"(?:\\d{1,3}(?:[.,]\\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I)]
+    if sold_out:
+        item["soldOut"] = list(dict.fromkeys(sold_out))
     return item if product_is_complete(item) else None
 
 def parse_product(obj, page_url, page_images=None):
@@ -603,6 +617,9 @@ def main():
                     combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))
                 elif key == "sizePrices":
                     combined[key] = {**(prior.get(key) or {}), **value}
+                elif key == "soldOut":
+                    # Availability is a live snapshot: replace it, never accumulate stale sold-out sizes.
+                    combined[key] = list(dict.fromkeys(str(x) for x in value))
                 else:
                     combined[key] = value
         merged[item["id"]] = combined
