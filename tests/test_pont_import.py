@@ -21,16 +21,10 @@ class ImporterTests(unittest.TestCase):
 
     def test_price_and_discount_extraction(self):
         item = pont.parse_product({
-            "@type": "Product",
-            "name": "Nike Air Force 1",
-            "sku": "TEST-001",
+            "@type": "Product", "name": "Nike Air Force 1", "sku": "TEST-001",
             "image": ["https://images.example.test/shoe.jpg"],
-            "offers": {
-                "@type": "AggregateOffer",
-                "price": "800000",
-                "highPrice": "1000000",
-                "priceCurrency": "UZS"
-            },
+            "offers": {"@type": "AggregateOffer", "price": "800000",
+                       "highPrice": "1000000", "priceCurrency": "UZS"},
             "description": "Test shoe"
         }, "https://pont.uz/product/test")
         self.assertIsNotNone(item)
@@ -41,22 +35,18 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(item["discountPercent"], 20)
 
     def test_size_price_mapping(self):
-        result = pont.extract_size_prices({
-            "variants": [
-                {"size": "38", "offers": {"price": "500000", "priceCurrency": "UZS"}},
-                {"size": "39", "offers": {"price": "550000", "priceCurrency": "UZS"}}
-            ]
-        })
+        result = pont.extract_size_prices({"variants": [
+            {"size": "38", "offers": {"price": "500000", "priceCurrency": "UZS"}},
+            {"size": "39", "offers": {"price": "550000", "priceCurrency": "UZS"}}
+        ]})
         self.assertEqual(result["38"]["price"], 500000)
         self.assertEqual(result["39"]["price"], 550000)
 
     def test_size_price_mapping_supports_frontend_variant_field_names(self):
-        result = pont.extract_size_prices({
-            "variants": [
-                {"size_name": "M", "finalPrice": "1330600", "currency": "UZS"},
-                {"sizeLabel": "XL", "sale_price": "1350950", "currency": "UZS"}
-            ]
-        })
+        result = pont.extract_size_prices({"variants": [
+            {"size_name": "M", "finalPrice": "1330600", "currency": "UZS"},
+            {"sizeLabel": "XL", "sale_price": "1350950", "currency": "UZS"}
+        ]})
         self.assertEqual(result["M"]["price"], 1330600)
         self.assertEqual(result["XL"]["price"], 1350950)
 
@@ -67,49 +57,43 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(item["sizePrices"]["38"]["price"], 2464540)
         self.assertEqual(item["sizePrices"]["39"]["price"], 2464540)
         self.assertEqual(item["sizePrices"]["40"]["currency"], "UZS")
-        self.assertFalse(pont.existing_product_needs_refresh({
+        # Even a shared product price must be rechecked against the live PONT page.
+        self.assertTrue(pont.existing_product_needs_refresh({
             "category": "shoes", "sizes": ["38", "39", "40"],
             "sizePrices": item["sizePrices"], "sizePriceMode": "shared_public_price"
         }))
 
     def test_exact_variant_prices_are_never_overwritten(self):
-        item = {
-            "basePrice": 2464540, "currency": "UZS", "sizes": ["38", "39"],
-            "sizePrices": {"38": {"price": 2400000, "currency": "UZS"}}
-        }
+        item = {"basePrice": 2464540, "currency": "UZS", "sizes": ["38", "39"],
+                "sizePrices": {"38": {"price": 2400000, "currency": "UZS"}}}
         self.assertFalse(pont.apply_shared_public_size_price(item))
         self.assertEqual(item["sizePrices"]["38"]["price"], 2400000)
 
-    def test_existing_product_refreshes_until_every_size_has_exact_price(self):
-        self.assertTrue(pont.existing_product_needs_refresh({
-            "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}
-        }))
-        # Missing size options must be revisited: PONT may expose the full
-        # selector only on the public product page, not in the stored feed.
-        self.assertTrue(pont.existing_product_needs_refresh({
-            "category": "hoodies", "sizes": [], "sizePrices": {}
-        }))
-        self.assertTrue(pont.existing_product_needs_refresh({
-            "category": "hoodies", "sizes": ["S", "M"],
-            "sizePrices": {"S": {"price": 100, "currency": "UZS"}}
-        }))
+    def test_existing_product_refreshes_all_size_categories(self):
+        cases = [
+            {"category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}},
+            {"category": "hoodies", "sizes": [], "sizePrices": {}},
+            {"category": "hoodies", "sizes": ["S", "M"],
+             "sizePrices": {"S": {"price": 100, "currency": "UZS"}}},
+            {"category": "hoodies", "sizes": ["S", "M"],
+             "sizePrices": {"S": {"price": 100, "currency": "UZS"},
+                            "M": {"price": 120, "currency": "UZS"}}},
+            {"category": "shoes", "sizes": ["38", "39"],
+             "sizePrices": {"38": {"price": 1}, "39": {"price": 2}},
+             "sizePriceMode": "shared_public_price"}
+        ]
+        for item in cases:
+            with self.subTest(item=item):
+                self.assertTrue(pont.existing_product_needs_refresh(item))
         self.assertFalse(pont.existing_product_needs_refresh({
-            "category": "hoodies", "sizes": ["S", "M"],
-            "sizePrices": {"S": {"price": 100, "currency": "UZS"},
-                           "M": {"price": 120, "currency": "UZS"}}
+            "category": "bags", "sizes": ["One size"], "sizePrices": {}
         }))
 
     def test_nested_variant_sizes_and_prices(self):
-        product = {
-            "productData": {
-                "attributes": {
-                    "skuVariants": [
-                        {"sizeValue": "38", "offers": {"price": "500000", "priceCurrency": "UZS"}},
-                        {"sizeValue": "39", "offers": {"price": "550000", "priceCurrency": "UZS"}}
-                    ]
-                }
-            }
-        }
+        product = {"productData": {"attributes": {"skuVariants": [
+            {"sizeValue": "38", "offers": {"price": "500000", "priceCurrency": "UZS"}},
+            {"sizeValue": "39", "offers": {"price": "550000", "priceCurrency": "UZS"}}
+        ]}}}
         self.assertEqual(pont.extract_sizes(product), ["38", "39"])
         prices = pont.extract_size_prices(product)
         self.assertEqual(prices["38"]["price"], 500000)
