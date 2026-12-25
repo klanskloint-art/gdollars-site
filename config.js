@@ -20,24 +20,13 @@ window.GD_CONFIG = {
   roundTo: 1000,
 
   // retail = Poizon/Dewu price × (1 + markup) × cnyToUzs, rounded up to roundTo
+  // Единая наценка 50% на подтверждённую закупочную цену каждого размера Poizon.
   markups: {
-    // шапки, кепки и трусы +70%
-    beanies: 0.70, caps: 0.70, underwear: 0.70,
-    // обувь и футболки +65%
-    shoes: 0.65, tshirts: 0.65,
-    // кофты/худи и носки +62%
-    hoodies: 0.62, socks: 0.62,
-    // куртки и шорты +61% (пальто считаем как куртки)
-    jackets: 0.61, coats: 0.61, shorts: 0.61,
-    // штаны +57%
-    pants: 0.57,
-    // очки +53%
-    eyewear: 0.53,
-    // часы +40%
-    watches: 0.40,
-    // не указано — прежние значения: бра/топы, сумки, ремни, чемоданы и прочие аксессуары
-    bras: 0.47,
-    accessories: 0.50
+    beanies: 0.50, caps: 0.50, underwear: 0.50,
+    shoes: 0.50, tshirts: 0.50, hoodies: 0.50, socks: 0.50,
+    jackets: 0.50, coats: 0.50, shorts: 0.50, pants: 0.50,
+    eyewear: 0.50, watches: 0.50, bras: 0.50, accessories: 0.50,
+    bags: 0.50, belts: 0.50, luggage: 0.50
   },
 
   // Address of your G&Dllars API server (the backend). Leave empty until it is running:
