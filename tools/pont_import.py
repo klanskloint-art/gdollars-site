@@ -217,9 +217,9 @@ def existing_product_needs_refresh(item):
     if category not in size_categories:
         return False
     sizes = [str(size).strip() for size in (item.get("sizes") or []) if str(size).strip()]
-    # Revisit records with no sizes as well as single-size records:
-    # PONT JSON-LD can omit the selector entirely or expose only the selected
-    # variant while the public product page contains the complete size range.
+    # Revisit records with no sizes as well as single-size records.
+    # Missing options in stored JSON-LD do not prove the public page lacks
+    # a selector; the page parser may discover the complete size range.
     if not sizes:
         return True
     if len(sizes) == 1:
