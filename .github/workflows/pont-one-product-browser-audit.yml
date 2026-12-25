@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: pont-one-product-browser-audit
@@ -28,11 +28,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install playwright
           python -m playwright install --with-deps chromium
-      - name: Test one public PONT product
+      - name: Test one public PONT product and merge only verified prices
         env:
           PONT_TEST_URL: https://pont.uz/product/1237506
           PONT_TEST_OUT: pont_one_product_browser_audit.json
         run: python tools/pont_one_product_browser_audit.py
+      - name: Commit one-product verified size prices
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.js
+          if git diff --cached --quiet; then
+            echo "No verified size-price changes; feed remains unchanged."
+          else
+            git commit -m "Add verified PONT size prices for one test product"
+            git push origin HEAD:main
+          fi
       - name: Upload audit result
         uses: actions/upload-artifact@v4
         with:
