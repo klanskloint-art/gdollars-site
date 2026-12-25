@@ -45,8 +45,8 @@ async def scrape_product(product_id: str):
                     label=(await el.inner_text()).strip()
                     if not label:
                         label=(await el.get_attribute("data-size") or await el.get_attribute("aria-label") or "").strip()
-                    label=re.sub(r"\\s+"," ",label)
-                    if not re.fullmatch(r"(?:\\d{2,3}(?:\\.\\d)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)",label,re.I) or label in seen: continue
+                    label=re.sub(r"\s+"," ",label)
+                    if not re.fullmatch(r"(?:\d{2,3}(?:\.\d)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)",label,re.I) or label in seen: continue
                     seen.add(label)
                     before=await visible_prices(page)
                     await el.click(timeout=4000)
@@ -82,7 +82,7 @@ async def health():
 
 @app.get("/api/products/{product_id}/variants")
 async def variants(product_id: str, refresh: bool = False):
-    if not re.fullmatch(r"\\d{4,12}", product_id):
+    if not re.fullmatch(r"\d{4,12}", product_id):
         raise HTTPException(400,"Invalid PONT product id")
     async with _lock:
         cached=_cache.get(product_id)
