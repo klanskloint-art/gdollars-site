@@ -5,11 +5,11 @@ window.GD_CONFIG = {
   demo: true,
 
   // internal price-check page at #pricing; set false before launch so customers can't see markups
-  pricingPage: true,
+  pricingPage: false,
 
   // demo admin panel at #admin (manager, buyer, warehouse, logist); set false before launch
-  adminPage: true,
-  adminEmails: ["klausklouns@gmail.com", "klanskloint@gmail.com", "lukasvinston@gmail.com"],
+  adminPage: false,
+  adminEmails: [],
 
   // 1 ¥ (CNY) in сум; update to the current rate
   cnyToUzs: 1750,
