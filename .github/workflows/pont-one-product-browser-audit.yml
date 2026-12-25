@@ -3,19 +3,19 @@ name: Test one PONT product size prices in browser
 on:
   push:
     paths:
-      - 'tools/pont_one_product_browser_audit.py'
+      - 'tools/pont_size_price_collector.py'
       - '.github/workflows/pont-one-product-browser-audit.yml'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: pont-one-product-browser-audit
   cancel-in-progress: false
 
 jobs:
-  test-one-product:
+  collect-one-product:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -28,25 +28,14 @@ jobs:
           python -m pip install --upgrade pip
           pip install playwright
           python -m playwright install --with-deps chromium
-      - name: Test one public PONT product and merge only verified prices
+      - name: Collect size-price pairs from one PONT product
         env:
           PONT_TEST_URL: https://pont.uz/product/1237506
           PONT_TEST_OUT: pont_one_product_browser_audit.json
-        run: python tools/pont_one_product_browser_audit.py
-      - name: Commit one-product verified size prices
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/feed.js
-          if git diff --cached --quiet; then
-            echo "No verified size-price changes; feed remains unchanged."
-          else
-            git commit -m "Add verified PONT size prices for one test product"
-            git push origin HEAD:main
-          fi
-      - name: Upload audit result
+        run: python tools/pont_size_price_collector.py
+      - name: Upload one-product collection
         uses: actions/upload-artifact@v4
         with:
-          name: pont-one-product-browser-audit
+          name: pont-one-product-size-price-collection
           path: pont_one_product_browser_audit.json
           if-no-files-found: error
