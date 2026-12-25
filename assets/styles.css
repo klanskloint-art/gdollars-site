@@ -12264,3 +12264,17 @@ html body header.hdr .cart-count,html body .hdr .cart-count{display:none!importa
   background:#B7FF00!important;
   box-shadow:0 0 0 3px rgba(183,255,0,.16)!important;
 }
+
+
+/* AVENUE GLOBAL — round only the square brand-logo images like the Vans mark. */
+.ab-home-brand-logo img.blogo{
+  width:48px!important;
+  height:48px!important;
+  max-width:48px!important;
+  max-height:48px!important;
+  min-width:48px!important;
+  min-height:48px!important;
+  border-radius:50%!important;
+  object-fit:contain!important;
+  overflow:hidden!important;
+}
