@@ -5,6 +5,9 @@
   const I18N = window.GD_I18N;
   const art = window.GD_ART;
   const CATS = ["shoes", "watches", "bags", "caps", "beanies", "eyewear", "belts", "luggage", "accessories", "hoodies", "tshirts", "pants", "shorts", "jackets", "coats", "beanies", "socks", "underwear", "bras"];
+  const PONT_VARIANT_API = "https://avenue-pont-price-api.onrender.com";
+  const PONT_VARIANT_CACHE_MS = 30 * 60 * 1000;
+  const PONT_VARIANT_REQUESTS = new Map();
   const ACC = ["watches", "bags", "caps", "beanies", "eyewear", "belts", "luggage", "accessories"];          // separate "Аксессуары" department
   const WEAR = c => !ACC.includes(c);
   const CAT_COLORS = {
@@ -149,6 +152,15 @@
       if (!(pct > 0 && pct < 90) || p.price === null) return p;
       return Object.assign(p, { oldPrice: p.price, salePct: pct, price: Math.ceil(p.price * (1 - pct / 100) / CFG.roundTo) * CFG.roundTo });
     })
+    .map(p => {
+      // Sandy Bodecker is the first live-API verification card. Never trust its
+      // partial one-size feed snapshot as a complete size-price table.
+      if (p.id === "pont-612174944") {
+        p.sizePrices = {};
+        p.pontVariantsLoaded = false;
+      }
+      return p;
+    })
     .filter(p => {
       // Temporarily hide PONT products until a real positive public price is available.
       if (p.source === "pont" && !(Number(p.price) > 0)) {
@@ -211,6 +223,133 @@
   // Sizes not available on Poizon right now: product field soldOut: ["36", "45"] or config.soldOut: { "s1": ["36"] }.
   const isSoldOut = (p, z) => !!((p.soldOut && p.soldOut.map(String).includes(String(z))) || ((CFG.soldOut || {})[p.id] || []).map(String).includes(String(z)));
   const hasSizePrices = p => !!(p && p.sizes && p.sizes.some(z => { const entry = p.sizePrices && p.sizePrices[String(z)]; return entry && Number(entry.price) > 0; }));
+
+  function pontSourceProductId(p) {
+    const url = String((p && p.sourceUrl) || "");
+    const match = url.match(/\\/product\\/(\\d+)(?:[/?#]|$)/i);
+    if (match) return match[1];
+    const article = String((p && (p.article || p.sku)) || "");
+    return /^\\d{4,12}$/.test(article) ? article : "";
+  }
+
+  function applyPontVariantData(p, data) {
+    const variants = (Array.isArray(data && data.variants) ? data.variants : [])
+      .filter(v => v && v.verified === true && String(v.size || "").trim() && Number(v.price) > 0);
+    const factor = Number(CFG.pontPriceFactor);
+    const roundTo = Number(CFG.roundTo) || 1000;
+    if (!variants.length || !(factor > 0)) throw new Error("No verified PONT size prices");
+
+    const map = {};
+    const normalized = [];
+    variants.forEach(v => {
+      const size = String(v.size).trim().replace(",", ".");
+      const currency = String(v.currency || data.currency || "UZS").toUpperCase();
+      const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
+      const sourcePrice = Number(v.price) * rate;
+      if (!(sourcePrice > 0) || !(rate > 0)) return;
+      map[size] = { price: sourcePrice, currency: "UZS", verified: true };
+      normalized.push({
+        size: size,
+        sourcePrice: sourcePrice,
+        retailPrice: Math.ceil((sourcePrice * factor) / roundTo) * roundTo
+      });
+    });
+    if (!normalized.length) throw new Error("PONT prices could not be normalized");
+
+    p.sizePrices = map;
+    p.sizes = normalized.map(v => v.size);
+    p.sizePriceMode = "exact_variant";
+    p.pontVariantsLoaded = true;
+    p.pontVerifiedCount = normalized.length;
+
+    const cheapest = normalized.slice().sort((a, b) => a.retailPrice - b.retailPrice)[0];
+    p.price = cheapest.retailPrice;
+    p.oldPrice = cheapest.sourcePrice > cheapest.retailPrice ? cheapest.sourcePrice : null;
+    const discount = Math.round((1 - factor) * 100);
+    if (p.oldPrice && discount > 0) p.salePct = discount;
+    else { delete p.oldPrice; delete p.salePct; }
+
+    if (state.sizes && state.sizes[p.id] && !map[String(state.sizes[p.id])]) {
+      delete state.sizes[p.id];
+    }
+    return normalized.length;
+  }
+
+  function preparePontVariantData(p) {
+    if (!p || p.source !== "pont" || p.pontVariantsLoaded) return;
+    const productId = pontSourceProductId(p);
+    if (!productId) {
+      p.pontVariantError = true;
+      return;
+    }
+
+    const cacheKey = "gd_pont_variants_v1_" + productId;
+    if (!p._pontCacheChecked) {
+      p._pontCacheChecked = true;
+      const cached = storage.get(cacheKey, null);
+      if (cached && cached.data && Number(cached.savedAt) > Date.now() - PONT_VARIANT_CACHE_MS) {
+        try {
+          applyPontVariantData(p, cached.data);
+          return;
+        } catch (e) { /* discard stale or malformed cache and ask PONT again */ }
+      }
+    }
+
+    if (p._pontFetchStarted || PONT_VARIANT_REQUESTS.has(productId)) return;
+    p._pontFetchStarted = true;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 110000);
+    const request = fetch(PONT_VARIANT_API + "/api/products/" + encodeURIComponent(productId) + "/variants", {
+      method: "GET",
+      cache: "no-store",
+      mode: "cors",
+      signal: controller.signal
+    })
+      .then(response => {
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        return response.json();
+      })
+      .then(data => {
+        const count = applyPontVariantData(p, data);
+        storage.set(cacheKey, { savedAt: Date.now(), data: data });
+        p.pontVariantError = false;
+        if (location.hash === "#p-" + p.id) rerender();
+        return count;
+      })
+      .catch(error => {
+        p.pontVariantError = true;
+        const status = $("#pontVariantStatus");
+        if (status) status.textContent = state.lang === "ru"
+          ? "PONT пока не подтвердил цены. Размеры временно недоступны."
+          : "PONT has not confirmed the prices yet. Sizes are temporarily unavailable.";
+      })
+      .finally(() => {
+        clearTimeout(timeout);
+        PONT_VARIANT_REQUESTS.delete(productId);
+      });
+    PONT_VARIANT_REQUESTS.set(productId, request);
+  }
+
+  function priceMarkup(p, size, retail) {
+    if (!(Number(retail) > 0)) return state.lang === "ru" ? "Цена уточняется" : "Price on request";
+    let original = 0;
+    let discount = 0;
+    if (p && p.source === "pont") {
+      let entry = size != null ? p.sizePrices && p.sizePrices[String(size)] : null;
+      if (!entry && p.sizePrices) {
+        entry = Object.values(p.sizePrices).sort((a, b) => Number(a.price) - Number(b.price))[0];
+      }
+      original = Number(entry && entry.price) || 0;
+      const factor = Number(CFG.pontPriceFactor);
+      discount = factor > 0 && factor < 1 ? Math.round((1 - factor) * 100) : 0;
+    } else if (p && Number(p.oldPrice) > 0) {
+      original = Math.ceil((Number(p.oldPrice) * sizeFactor(p, size)) / CFG.roundTo) * CFG.roundTo;
+      discount = Number(p.salePct) || 0;
+    }
+    return money(retail) + (original > retail
+      ? " <s>" + money(original) + "</s>" + (discount > 0 ? ' <em class="sale-pct">−' + discount + '%</em>' : "")
+      : "");
+  }
 
   const COLOR_GROUPS = [
     ["black", "#1E1E1E", /^(чёрн|черн)/], ["white", "#F7F7F2", /^(бел)/], ["grey", "#9A9D9B", /^(сер)/],
@@ -1921,14 +2060,15 @@
   function viewProduct(id) {
     const p = byId[id];
     if (!p) return viewNotFound();
+    if (p.source === "pont") preparePontVariantData(p);
     if (p.sizes.length === 1 && !state.sizes[id]) state.sizes[id] = p.sizes[0];
     const sel = state.sizes[id];
     const gallery = p.images.length > 1
       ? `<div class="pdp-gallery-dots" aria-label="Фотографии товара">${p.images.map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(imgUrl(src, 180))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`
       : "";
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
-    const selectedPrice = sel ? priceAt(p, sel) : p.price;
-    const priceText = selectedPrice !== null && selectedPrice > 0 ? money(selectedPrice) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
+    const selectedPrice = sel ? priceAt(p, sel) : (p.source === "pont" && !p.pontVariantsLoaded ? null : p.price);
+    const priceText = selectedPrice !== null && selectedPrice > 0 ? priceMarkup(p, sel, selectedPrice) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
     const html = `<section class="wrap page pdp-page pdp-editorial">
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
       <div class="pdp-editorial-gallery">
@@ -1959,6 +2099,7 @@
             : priceAt(p, z) === null
               ? `<button type="button" class="psz-b sz is-price-pending" disabled aria-disabled="true" title="${state.lang === "ru" ? "Цена PONT для этого размера не подтверждена" : "PONT price for this size is not confirmed"}">${esc(sizeLabel(z))} · ${state.lang === "ru" ? "уточняется" : "pending"}</button>`
               : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
+          ${p.source === "pont" ? '<p class="small muted" id="pontVariantStatus">' + (p.pontVariantsLoaded ? (state.lang === "ru" ? "Подтверждено размеров: " : "Verified sizes: ") + p.pontVerifiedCount : (state.lang === "ru" ? (p.pontVariantError ? "PONT пока не подтвердил цены." : "Проверяем размеры и цены на PONT…") : (p.pontVariantError ? "PONT prices are not confirmed yet." : "Checking sizes and prices on PONT…"))) + '</p>' : ""}
         </div>
         <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
         <div class="pdp-editorial-buy">
@@ -3890,7 +4031,9 @@
       state.sizes[el.dataset.id] = el.dataset.size;
       $$(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       const pe = $("#pdpPrice");
-      if (pe) { pe.innerHTML = money(pv) + (pp.oldPrice ? ` <s>${money(Math.ceil(pp.oldPrice * sizeFactor(pp, el.dataset.size) / CFG.roundTo) * CFG.roundTo)}</s> <em class="sale-pct">−${pp.salePct}%</em>` : ""); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
+      if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
+      const stickyPrice = $(".pdp-sticky-buy strong");
+      if (stickyPrice) stickyPrice.innerHTML = priceMarkup(pp, el.dataset.size, pv);
       const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
       const pb = $("#buyPrice"); if (pb) pb.textContent = money(pv);
       $$(".pbuy-price").forEach(x => { x.textContent = money(pv); });
