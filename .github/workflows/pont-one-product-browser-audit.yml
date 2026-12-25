@@ -30,7 +30,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Collect size-price pairs from one PONT product
         env:
-          PONT_TEST_URL: https://pont.uz/product/1237506
+          PONT_TEST_URL: https://pont.uz/product/2942282
           PONT_TEST_OUT: pont_one_product_browser_audit.json
         run: python tools/pont_size_price_collector.py
       - name: Upload one-product collection
