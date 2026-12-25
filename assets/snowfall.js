@@ -22,11 +22,11 @@
       flake.className = "ag-snowflake";
       flake.textContent = glyphs[i % glyphs.length];
       flake.style.setProperty("--x", (Math.random() * 100).toFixed(2) + "%");
-      flake.style.setProperty("--size", (9 + Math.random() * 10).toFixed(1) + "px");
+      flake.style.setProperty("--size", (10 + Math.random() * 12).toFixed(1) + "px");
       flake.style.setProperty("--duration", (10 + Math.random() * 12).toFixed(1) + "s");
       flake.style.setProperty("--delay", (-Math.random() * 22).toFixed(1) + "s");
       flake.style.setProperty("--drift", ((Math.random() - .5) * 90).toFixed(0) + "px");
-      flake.style.setProperty("--opacity", (.56 + Math.random() * .38).toFixed(2));
+      flake.style.setProperty("--opacity", (.68 + Math.random() * .30).toFixed(2));
       layer.appendChild(flake);
     }
     document.body.appendChild(layer);
