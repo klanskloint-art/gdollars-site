@@ -48,7 +48,7 @@ jobs:
           PONT_DELAY: "0.3"
           PONT_BATCH_SIZE: ${{ inputs.batch_size || '50000' }}
           PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
-          PONT_REFRESH_EXISTING_ONLY: "0"
+          PONT_REFRESH_EXISTING_ONLY: "1"
           PONT_FULL_SYNC: "0"
         run: python tools/pont_import.py
       - name: Commit catalog update
