@@ -153,11 +153,14 @@
       return Object.assign(p, { oldPrice: p.price, salePct: pct, price: Math.ceil(p.price * (1 - pct / 100) / CFG.roundTo) * CFG.roundTo });
     })
     .map(p => {
-      // Sandy Bodecker is the first live-API verification card. Never trust its
-      // partial one-size feed snapshot as a complete size-price table.
-      if (p.id === "pont-612174944") {
+      // These products must use fresh size/price pairs from PONT, not stale one-size feed data.
+      if (["pont-612174944", "pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"].includes(p.id)) {
         p.sizePrices = {};
         p.pontVariantsLoaded = false;
+        p.pontVerifiedCount = 0;
+        p.pontVariantError = false;
+        delete p.oldPrice;
+        delete p.salePct;
       }
       return p;
     })
@@ -202,8 +205,8 @@
       if (!entry || !(Number(entry.price) > 0)) return null;
       const currency = String(entry.currency || p.currency || "UZS").toUpperCase();
       const rate = currency === "UZS" ? 1 : Number((CFG.rates || {})[currency] || 0);
-      const factor = Number(CFG.pontPriceFactor);
-      return rate > 0 && factor > 0 ? Math.ceil((Number(entry.price) * rate * factor) / CFG.roundTo) * CFG.roundTo : null;
+      // PONT already returns final UZS prices. Do not apply retail markup or rounding.
+      return rate > 0 ? Number(entry.price) * rate : null;
     }
     if (isPoizonPriced(p)) {
       const cost = z && p.sizeCny && Number(p.sizeCny[String(z)]);
@@ -236,8 +239,7 @@
     const variants = (Array.isArray(data && data.variants) ? data.variants : [])
       .filter(v => v && v.verified === true && String(v.size || "").trim() && Number(v.price) > 0);
     const factor = Number(CFG.pontPriceFactor);
-    const roundTo = Number(CFG.roundTo) || 1000;
-    if (!variants.length || !(factor > 0)) throw new Error("No verified PONT size prices");
+    if (!(factor > 0)) throw new Error("Invalid PONT price factor");
 
     const map = {};
     const normalized = [];
@@ -248,28 +250,30 @@
       const sourcePrice = Number(v.price) * rate;
       if (!(sourcePrice > 0) || !(rate > 0)) return;
       map[size] = { price: sourcePrice, currency: "UZS", verified: true };
-      normalized.push({
-        size: size,
-        sourcePrice: sourcePrice,
-        retailPrice: Math.ceil((sourcePrice * factor) / roundTo) * roundTo
-      });
+      normalized.push({ size: size, sourcePrice: sourcePrice, retailPrice: sourcePrice });
     });
-    if (!normalized.length) throw new Error("PONT prices could not be normalized");
+
+    const sourceSizes = (Array.isArray(data && data.sizes) ? data.sizes : [])
+      .map(z => String(z).trim().replace(",", "."))
+      .filter(z => z && /^(?:\d{2,3}(?:\.\d)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)$/i.test(z));
+    const allSizes = Array.from(new Set(sourceSizes.concat(normalized.map(v => v.size))));
+    if (!normalized.length && !allSizes.length) throw new Error("PONT returned neither verified prices nor size list");
 
     p.sizePrices = map;
-    p.sizes = normalized.map(v => v.size);
+    p.sizes = allSizes;
     p.sizePriceMode = "exact_variant";
-    p.pontVariantsLoaded = true;
     p.pontVerifiedCount = normalized.length;
+    p.pontVariantsLoaded = !!(data && data.complete === true && normalized.length > 0);
+    p.pontVariantError = normalized.length === 0;
 
-    const cheapest = normalized.slice().sort((a, b) => a.retailPrice - b.retailPrice)[0];
-    p.price = cheapest.retailPrice;
-    p.oldPrice = cheapest.sourcePrice > cheapest.retailPrice ? cheapest.sourcePrice : null;
-    const discount = Math.round((1 - factor) * 100);
-    if (p.oldPrice && discount > 0) p.salePct = discount;
-    else { delete p.oldPrice; delete p.salePct; }
+    if (normalized.length) {
+      const cheapest = normalized.slice().sort((a, b) => a.sourcePrice - b.sourcePrice)[0];
+      p.price = cheapest.sourcePrice;
+      p.oldPrice = null;
+      delete p.salePct;
+    }
 
-    if (state.sizes && state.sizes[p.id] && !map[String(state.sizes[p.id])]) {
+    if (state.sizes && state.sizes[p.id] && !allSizes.includes(String(state.sizes[p.id]))) {
       delete state.sizes[p.id];
     }
     return normalized.length;
@@ -283,7 +287,7 @@
       return;
     }
 
-    const cacheKey = "gd_pont_variants_v1_" + productId;
+    const cacheKey = "gd_pont_variants_v2_" + productId;
     if (!p._pontCacheChecked) {
       p._pontCacheChecked = true;
       const cached = storage.get(cacheKey, null);
@@ -311,8 +315,10 @@
       })
       .then(data => {
         const count = applyPontVariantData(p, data);
-        storage.set(cacheKey, { savedAt: Date.now(), data: data });
-        p.pontVariantError = false;
+        if (data && data.complete === true) {
+          storage.set(cacheKey, { savedAt: Date.now(), data: data });
+        }
+        p.pontVariantError = !p.pontVariantsLoaded;
         if (location.hash === "#p-" + p.id) rerender();
         return count;
       })
@@ -325,6 +331,7 @@
       })
       .finally(() => {
         clearTimeout(timeout);
+        p._pontFetchStarted = false;
         PONT_VARIANT_REQUESTS.delete(productId);
       });
     PONT_VARIANT_REQUESTS.set(productId, request);
@@ -332,17 +339,11 @@
 
   function priceMarkup(p, size, retail) {
     if (!(Number(retail) > 0)) return state.lang === "ru" ? "Цена уточняется" : "Price on request";
+    // PONT prices are displayed exactly as supplied by PONT: no crossed-out price or artificial discount.
+    if (p && p.source === "pont") return money(retail);
     let original = 0;
     let discount = 0;
-    if (p && p.source === "pont") {
-      let entry = size != null ? p.sizePrices && p.sizePrices[String(size)] : null;
-      if (!entry && p.sizePrices) {
-        entry = Object.values(p.sizePrices).sort((a, b) => Number(a.price) - Number(b.price))[0];
-      }
-      original = Number(entry && entry.price) || 0;
-      const factor = Number(CFG.pontPriceFactor);
-      discount = factor > 0 && factor < 1 ? Math.round((1 - factor) * 100) : 0;
-    } else if (p && Number(p.oldPrice) > 0) {
+    if (p && Number(p.oldPrice) > 0) {
       original = Math.ceil((Number(p.oldPrice) * sizeFactor(p, size)) / CFG.roundTo) * CFG.roundTo;
       discount = Number(p.salePct) || 0;
     }
@@ -2099,7 +2100,7 @@
             : priceAt(p, z) === null
               ? `<button type="button" class="psz-b sz is-price-pending" disabled aria-disabled="true" title="${state.lang === "ru" ? "Цена PONT для этого размера не подтверждена" : "PONT price for this size is not confirmed"}">${esc(sizeLabel(z))} · ${state.lang === "ru" ? "уточняется" : "pending"}</button>`
               : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`).join("")}</div>
-          ${p.source === "pont" ? '<p class="small muted" id="pontVariantStatus">' + (p.pontVariantsLoaded ? (state.lang === "ru" ? "Подтверждено размеров: " : "Verified sizes: ") + p.pontVerifiedCount : (state.lang === "ru" ? (p.pontVariantError ? "PONT пока не подтвердил цены." : "Проверяем размеры и цены на PONT…") : (p.pontVariantError ? "PONT prices are not confirmed yet." : "Checking sizes and prices on PONT…"))) + '</p>' : ""}
+          ${p.source === "pont" ? '<p class="small muted" id="pontVariantStatus">' + (p.pontVerifiedCount > 0 ? (state.lang === "ru" ? "Подтверждены цены: " : "Verified prices: ") + p.pontVerifiedCount + " / " + p.sizes.length : (p.sizes.length > 1 ? (state.lang === "ru" ? "Список размеров получен с PONT; цены проверяются…" : "PONT sizes received; checking prices…") : (state.lang === "ru" ? (p.pontVariantError ? "PONT пока не подтвердил цены." : "Проверяем размеры и цены на PONT…") : (p.pontVariantError ? "PONT prices are not confirmed yet." : "Checking sizes and prices on PONT…")))) + '</p>' : ""}
         </div>
         <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
         <div class="pdp-editorial-buy">
