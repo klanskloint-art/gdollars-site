@@ -184,11 +184,11 @@
     .filter(p => {
       // Temporarily hide PONT products until a real positive public price is available.
       if (p.source === "pont" && !(Number(p.price) > 0)) {
-        console.warn("[AVENUE GLOBAL] Temporarily hidden PONT product without a valid price:", p.id);
+        console.warn("[Madison & Co] Temporarily hidden PONT product without a valid price:", p.id);
         return false;
       }
       if (!(Number(p.price) > 0)) {
-        console.warn("[AVENUE GLOBAL] Temporarily hidden product without a positive price:", p.id);
+        console.warn("[Madison & Co] Temporarily hidden product without a positive price:", p.id);
         return false;
       }
       return true;
@@ -3147,12 +3147,12 @@
       html: `<section class="wrap page prof">
         <div class="page-head"><h1>${state.lang === "ru" ? "Мой профиль" : "My profile"}</h1></div>
         ${profTabs("settings")}
-        <p class="prof-lead">${state.lang === "ru" ? "Ваша личная информация и всё необходимое для покупок в AVENUE GLOBAL." : "Your personal information and everything you need at AVENUE GLOBAL."}</p>
+        <p class="prof-lead">${state.lang === "ru" ? "Ваша личная информация и всё необходимое для покупок в Madison & Co." : "Your personal information and everything you need at Madison & Co."}</p>
         ${logged ? `        <div class="pcard">
           <div class="pcard-top"><h2>${state.lang === "ru" ? "Профиль" : "Profile"}</h2><button type="button" class="pedit" id="profEditBtn">${state.lang === "ru" ? "Редактировать" : "Edit profile"}</button></div>
           <div class="pwho">
             <span class="pav${initials ? " has" : ""}${pr.photo ? " ph" : ""}" aria-hidden="true">${pr.photo ? `<img src="${esc(pr.photo)}" alt="">` : initials ? esc(initials) : ""}</span>
-            <span class="pwho-t"><b>${esc(pr.name || (pr.tg ? "@" + pr.tg : t("prof_guest")))}</b><span>${state.lang === "ru" ? "Добро пожаловать в AVENUE GLOBAL" : "Welcome to AVENUE GLOBAL"}</span></span>
+            <span class="pwho-t"><b>${esc(pr.name || (pr.tg ? "@" + pr.tg : t("prof_guest")))}</b><span>${state.lang === "ru" ? "Добро пожаловать в Madison & Co" : "Welcome to Madison & Co"}</span></span>
           </div>
           <dl class="prows" id="profRows">
             <div><dt>${t("f_name")}</dt><dd>${esc(pr.name || "—")}</dd></div>
@@ -3492,7 +3492,7 @@
     return {
       title: "Панель администрации",
       html: `<section class="wrap page admin-dashboard">
-        <div class="admin-hero"><div><span class="admin-eyebrow">AVENUE GLOBAL · CONTROL CENTER</span><h1>Панель администрации</h1><p>Управление магазином и обзор показателей</p></div><span class="admin-secure">OWNER ACCESS</span></div>
+        <div class="admin-hero"><div><span class="admin-eyebrow">Madison & Co · CONTROL CENTER</span><h1>Панель администрации</h1><p>Управление магазином и обзор показателей</p></div><span class="admin-secure">OWNER ACCESS</span></div>
         <div class="admin-section-head"><h2>Обзор магазина</h2><span>Текущие данные</span></div>
         <div class="adm-metrics">
           <article class="adm-metric"><span>Заказы</span><strong>${orders.length}</strong><small>Всего заказов</small></article>
