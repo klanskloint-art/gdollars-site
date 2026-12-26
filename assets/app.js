@@ -2066,19 +2066,34 @@
     const crumb = $("#catCrumb"); if (crumb) crumb.textContent = $("#catTitle").textContent;
     const rail = $("#pontCategoryRail");
     if (rail && !rail.dataset.ready) {
-      // Keep the same cross-category navigation on every catalog page.
+      // Shoe catalog: show the leading sneaker brands as quick filters.
+      const shoeBrands = ["Adidas","Nike","Puma","New Balance","Calvin Klein","ASICS","Reebok","Converse","Vans","Jordan","Under Armour"];
+      const isShoes = f.cat === "shoes";
       const categoryOrder = ["jackets","hoodies","tshirts","shoes","pants","shorts","coats","socks","underwear","bras","bags","caps","watches"];
-      const tiles = categoryOrder.map(key => {
-        const product = PRODUCTS.find(p => p.category === key && p.images && p.images.length);
-        return product ? { key, name: catName(key), product } : null;
-      }).filter(Boolean);
+      const tiles = isShoes
+        ? shoeBrands.map(name => {
+            const product = PRODUCTS.find(p => p.category === "shoes" && p.brand && String(p.brand).toLowerCase().includes(name.toLowerCase()) && p.images && p.images.length);
+            return product ? { key:name, name, product } : null;
+          }).filter(Boolean)
+        : categoryOrder.map(key => {
+            const product = PRODUCTS.find(p => p.category === key && p.images && p.images.length);
+            return product ? { key, name: catName(key), product } : null;
+          }).filter(Boolean);
       const drawTiles = expanded => {
         const visible = expanded ? tiles : tiles.slice(0, 11);
-        rail.innerHTML = visible.map(x => `<a class="pont-cat-tile" href="#catalog-${x.key}"><span>${media(x.product,"pont-cat-photo",false)}</span><b>${esc(x.name)}</b></a>`).join("")
+        rail.innerHTML = visible.map(x => isShoes
+          ? `<button type="button" class="pont-cat-tile pont-brand-tile" data-rail-brand="${esc(x.key)}" aria-pressed="${f.brand === x.key}"><span>${media(x.product,"pont-cat-photo",false)}</span><b>${esc(x.name)}</b></button>`
+          : `<a class="pont-cat-tile" href="#catalog-${x.key}"><span>${media(x.product,"pont-cat-photo",false)}</span><b>${esc(x.name)}</b></a>`).join("")
           + (tiles.length > 11 ? `<button type="button" class="pont-cat-tile pont-cat-more" data-rail-more="1"><span><b>${expanded ? (state.lang === "ru" ? "Скрыть" : "Less") : (state.lang === "ru" ? "Ещё " + (tiles.length - 11) : "More " + (tiles.length - 11))}</b><i>⌄</i></span></button>` : "");
       };
       drawTiles(false);
       rail.addEventListener("click", e => {
+        const brandButton = e.target.closest("[data-rail-brand]");
+        if (brandButton) {
+          f.brand = f.brand === brandButton.dataset.railBrand ? "all" : brandButton.dataset.railBrand;
+          updateCatalog();
+          return;
+        }
         if (e.target.closest("[data-rail-more]")) {
           const expanded = rail.dataset.expanded !== "1";
           rail.dataset.expanded = expanded ? "1" : "0";
