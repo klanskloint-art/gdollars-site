@@ -1612,8 +1612,11 @@
     const productGender = p => {
       if (p.gender === "men" || p.gender === "women") return p.gender;
       const details = [p.name, p.description, p.subcategory, p.productType, p.category].filter(Boolean).join(" ").toLowerCase();
-      if (p.category === "bras" || /\b(women|woman|female|ladies|girls?)\b|женск|девочк/i.test(details)) return "women";
-      if (/\b(men|man|male|gentlemen|boys?)\b|мужск|мальчик/i.test(details)) return "men";
+      const womenTagged = /\b(womens?|woman|female|ladies|girls?)\b|женск|девочк/i.test(details) || p.category === "bras";
+      const menTagged = /\b(mens?|man|male|gentlemen|boys?)\b|мужск|мальчик/i.test(details);
+      if (womenTagged && menTagged) return "unisex";
+      if (womenTagged) return "women";
+      if (menTagged) return "men";
       return "unisex";
     };
     const gOk = p => !g || productGender(p) === g || productGender(p) === "unisex";
