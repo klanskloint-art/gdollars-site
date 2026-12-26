@@ -1893,7 +1893,7 @@
       <div class="pont-breadcrumb"><a href="#home">${(state.lang === "ru" ? "Главная" : "Home")}</a><span>›</span><a href="#catalog">${t("nav_catalog")}</a><span>›</span><b id="catCrumb"></b></div>
       <div class="pont-title-search">
         <div class="page-head" id="catHead"><h1 id="catTitle"></h1><p class="muted" id="catCount"></p></div>
-        <label class="pont-search"><input id="pontSearch" type="search" placeholder="${(state.lang === "ru" ? "Поиск товаров, брендов, категорий" : "Search products, brands, categories")}" aria-label="${L("Поиск","Search")}" value="${esc(f.q)}"><span aria-hidden="true">${ICON.search}</span></label>
+        <label class="pont-search pont-search-rotating"><input id="pontSearch" type="search" placeholder=" " aria-label="${L("Поиск товаров, брендов, категорий","Search products, brands, categories")}" value="${esc(f.q)}"><span class="pont-search-hints" aria-hidden="true"><span>Поиск товаров</span><span>Бренд или модель</span><span>Чёрные кроссовки</span><span>Фиолетовая кофта</span><span>Рюкзак или сумка</span></span><span class="pont-search-icon" aria-hidden="true">${ICON.search}</span></label>
       </div>
       <div class="pont-category-rail" id="pontCategoryRail"></div>
       <div class="pont-toolbar">
