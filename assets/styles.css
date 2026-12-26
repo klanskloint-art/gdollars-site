@@ -13035,3 +13035,35 @@ html body #app > .hdr > .nav a[aria-current="page"]{
  body.is-catalog-route #app .pont-listing .pont-toolbar,
  body.is-catalog-route #app .pont-listing .pont-quick {width:100%!important;max-width:none!important}
 }
+
+
+/* AVENUE GLOBAL desktop catalog: target the actual .pont-results .grid element. */
+@media screen and (min-width: 901px) {
+  html body.is-catalog-route #app section.pont-listing .pont-results-layout,
+  html body.is-catalog-route #app section.pont-listing .pont-results {
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    box-sizing:border-box!important;
+  }
+  html body.is-catalog-route #app section.pont-listing .pont-results .grid,
+  html body.is-catalog-route #app section.pont-listing .pont-results #grid,
+  html body.is-catalog-route #app section.pont-listing #grid.grid {
+    display:grid!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    column-gap:20px!important;
+    row-gap:24px!important;
+    box-sizing:border-box!important;
+  }
+  html body.is-catalog-route #app section.pont-listing .pont-results .grid > *,
+  html body.is-catalog-route #app section.pont-listing .pont-results #grid > * {
+    min-width:0!important;
+    width:auto!important;
+    max-width:none!important;
+  }
+}
