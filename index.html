@@ -451,15 +451,24 @@ html body #app .pdp-pont-help > button.pdp-help-row span {color:#858585!importan
 @media screen and (min-width:601px) {
   html body #app .ab-category-shoes .ab-category-grid > :nth-child(n+21) { display:none!important; }
 }
-/* Tablet portrait: three products across. Tablet landscape: four across. */
+/* Tablet portrait: homepage and catalogue both use three columns. */
 @media screen and (pointer:coarse) and (min-width:600px) and (max-width:1023px) and (orientation:portrait) {
+  html body #app .ab-category-grid,
+  html body #app .ab-new-rail,
   html body #app section.pont-listing #grid.grid {
+    display:grid!important;
     grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
   }
 }
+/* Tablet landscape: homepage and catalogue both use four columns. */
 @media screen and (pointer:coarse) and (min-width:600px) and (orientation:landscape) and (min-height:600px) {
+  html body #app .ab-category-grid,
+  html body #app .ab-new-rail,
   html body #app section.pont-listing #grid.grid {
+    display:grid!important;
     grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
   }
 }
 </style>
