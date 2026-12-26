@@ -92,7 +92,7 @@
     if (p.brand && p.brand !== "Unknown") return p.brand;
     const n = [p.name, p.description, p.article, p.sourceUrl].filter(Boolean).join(" ");
     const rules = [
-      ["New Balance", /new balance|\bNB\\s?(?:530|550|574|2002|1906|9060|990|991|993|327|480)\b/i],
+      ["New Balance", /new balance|\bNB\s?(?:530|550|574|2002|1906|9060|990|991|993|327|480)\b/i],
       ["adidas Originals", /adidas originals|samba|gazelle|campus(?: 00s)?|spezial|handball spezial/i],
       ["Adidas", /\badidas\b|ultraboost|superstar|stan smith|forum low/i],
       ["Nike", /\bnike\b|air force 1|af1|dunk low|dunk high|air max|p-6000|vomero|cortez|tech fleece|heritage 20l/i],
@@ -794,7 +794,7 @@
     const searchMatch = p => {
       const raw = (p.brand + " " + p.name + " " + (p.category || "")).toLowerCase();
       const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "очки": "glasses eyewear" };
-      const tokens = v.split(/\\s+/).filter(Boolean);
+      const tokens = v.split(/\s+/).filter(Boolean);
       return tokens.every(token => raw.includes(token) || (aliases[token] && aliases[token].split(" ").some(a => raw.includes(a))));
     };
     const CLOCK = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>`;
@@ -2024,7 +2024,7 @@
     const matchesQuery = p => {
       const colorName = typeof p.colorName === "string" ? p.colorName : (p.colorName ? [p.colorName.ru, p.colorName.en, p.colorName[state.lang]].filter(Boolean).join(" ") : "");
       const raw = norm([p.brand, p.name, p.category, colorName, p.colorGroup].filter(Boolean).join(" "));
-      const tokens = norm(q).split(/\\s+/).filter(Boolean);
+      const tokens = norm(q).split(/\s+/).filter(Boolean);
       return tokens.every(token => {
         const variants = (aliases[token] || token).split(" ");
         return variants.some(v => raw.includes(norm(v)) || raw.split(/[^a-zа-я0-9]+/i).some(word => word.startsWith(norm(v)) || norm(v).startsWith(word) && word.length >= 4));
@@ -2210,12 +2210,12 @@
     const article = p.article || p.sku || p.id.replace(/^pont-/, "");
     const rawDescription = textValue(p.description);
     const featureParts = rawDescription
-      .split(/(?:^|\\s)[•·]\\s*|\\s+-\\s+|\\n+/)
-      .map(x => x.replace(/^[-•·\\s]+/, "").trim())
+      .split(/(?:^|\s)[•·]\s*|\s+-\s+|\n+/)
+      .map(x => x.replace(/^[-•·\s]+/, "").trim())
       .filter(x => x.length > 24 && !/^https?:/i.test(x));
     const titleParts = String(p.name || "").split(",").map(x => x.trim());
     const colorValue = titleParts.length > 1
-      ? titleParts.slice(1).filter(x => !/^(размер|size)\\b/i.test(x)).pop() || ""
+      ? titleParts.slice(1).filter(x => !/^(размер|size)\b/i.test(x)).pop() || ""
       : "";
     const L = (ru, en) => state.lang === "ru" ? ru : en;
     const specs = [
@@ -3752,7 +3752,7 @@
         let pcItems = (window.GD_PZCAT || []).slice();
         const cleanTitle = (t, brand) => {
           let x = String(t || "").replace(/【[^】]*】|\[[^\]]*\]|（[^）]*）|\([^)]*\)/g, " ").replace(/[\u3000-\u9fff\uff00-\uffef]+/g, " ").replace(/\s+/g, " ").trim();
-          x = x.replace(new RegExp("^" + brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*", "i"), "").trim();
+          x = x.replace(new RegExp("^" + brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\s*", "i"), "").trim();
           return (x.match(/[A-Za-z]/g) || []).length >= 3 ? x.slice(0, 80) : "";
         };
         $("#pcRun", root).addEventListener("click", async () => {
