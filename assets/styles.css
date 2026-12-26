@@ -12463,3 +12463,6 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
   box-shadow:0 0 0 3px rgba(189,255,20,.22);
 }
 
+
+/* Restore the original Madison & Co pale wordmark in the mobile header. */
+@media (max-width: 760px){.hdr .logo-word{color:#c7c7c7!important;-webkit-text-fill-color:#c7c7c7!important;text-shadow:none!important}}
