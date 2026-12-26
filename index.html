@@ -52,6 +52,54 @@ html body #app .cartbtn, html body #app a.cartbtn, html body #app button.cartbtn
 }
 html body #app .cartbtn svg { color:#171717!important; stroke:#171717!important; }
 </style>
+
+<style id="avenue-center-rail-final">
+@media (min-width:600px) {
+ html body #pontCategoryRail {
+  display:flex!important;
+  flex-flow:row nowrap!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0 auto 56px!important;
+  padding:0 8px 14px!important;
+  gap:clamp(5px,1vw,12px)!important;
+  overflow-x:auto!important;
+  overflow-y:hidden!important;
+  position:relative!important;
+  inset-inline:auto!important;
+  transform:none!important;
+  box-sizing:border-box!important;
+ }
+ html body #pontCategoryRail > .pont-cat-tile {
+  display:flex!important;
+  flex:0 0 clamp(48px,6.6vw,76px)!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  width:clamp(48px,6.6vw,76px)!important;
+  min-width:0!important;
+  max-width:76px!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+ }
+ html body #pontCategoryRail > .pont-cat-tile > span {
+  display:block!important;width:100%!important;
+  height:clamp(48px,6.6vw,76px)!important;
+  margin:0 0 6px!important;box-sizing:border-box!important;
+ }
+ html body #pontCategoryRail > .pont-cat-tile > b {
+  display:block!important;width:100%!important;text-align:center!important;
+  font-size:clamp(9px,.9vw,12px)!important;line-height:1.15!important;
+ }
+}
+html body .cartbtn,html body a.cartbtn,html body button.cartbtn {
+ background:#fff!important;background-color:#fff!important;color:#171717!important;
+ border:1px solid #e5e5e5!important;box-shadow:none!important;
+}
+html body .cartbtn svg {color:#171717!important;stroke:#171717!important;}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
