@@ -12890,3 +12890,11 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
  body.is-catalog-route #app .pont-listing label.pont-search input#pontSearch:not(:placeholder-shown)~.pont-search-hints{display:none!important}
  body.is-catalog-route #app .pont-listing label.pont-search .pont-search-icon{position:relative!important;z-index:5!important;flex:0 0 25px!important}
 }
+
+
+/* Final stacking fix: keep rotating hints above the empty input. */
+#app .pont-search.pont-search-rotating{width:88%!important;max-width:620px!important;margin-left:auto!important;margin-right:auto!important;overflow:hidden!important}
+#app .pont-search.pont-search-rotating input#pontSearch{position:relative!important;z-index:2!important;background:transparent!important}
+#app .pont-search.pont-search-rotating input#pontSearch:placeholder-shown{color:transparent!important;-webkit-text-fill-color:transparent!important}
+#app .pont-search.pont-search-rotating .pont-search-hints{display:block!important;position:absolute!important;z-index:4!important;left:22px!important;right:58px!important;top:50%!important;transform:translateY(-50%)!important;pointer-events:none!important}
+#app .pont-search.pont-search-rotating input#pontSearch:not(:placeholder-shown)~.pont-search-hints{display:none!important}
