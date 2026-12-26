@@ -1962,10 +1962,18 @@
   function filtered() {
     const f = state.filters;
     const q = f.q.toLowerCase();
-    const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "очки": "glasses eyewear" };
+    const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "очки": "glasses eyewear",
+      "зеленый": "green", "зеленая": "green", "зеленое": "green", "зеленые": "green", "зелёный": "green", "зелёная": "green", "зелёное": "green", "зелёные": "green", "зеленого": "green", "зелёного": "green",
+      "красный": "red", "красная": "red", "красное": "red", "красные": "red", "синий": "blue", "синяя": "blue", "синее": "blue", "синие": "blue", "голубой": "light blue", "голубая": "light blue", "черный": "black", "чёрный": "black", "белый": "white", "белая": "white", "розовый": "pink", "розовая": "pink", "желтый": "yellow", "жёлтый": "yellow", "оранжевый": "orange", "фиолетовый": "purple", "серый": "grey", "серебристый": "silver", "бежевый": "beige", "коричневый": "brown" };
+    const norm = value => String(value || "").toLowerCase().replace(/ё/g, "е");
     const matchesQuery = p => {
-      const raw = (p.brand + " " + p.name + " " + (p.category || "")).toLowerCase();
-      return q.split(/\\s+/).filter(Boolean).every(token => raw.includes(token) || (aliases[token] && aliases[token].split(" ").some(a => raw.includes(a))));
+      const colorName = typeof p.colorName === "string" ? p.colorName : (p.colorName && (p.colorName[state.lang] || p.colorName.ru || p.colorName.en)) || "";
+      const raw = norm([p.brand, p.name, p.category, colorName, p.colorGroup].filter(Boolean).join(" "));
+      const tokens = norm(q).split(/\\s+/).filter(Boolean);
+      return tokens.every(token => {
+        const variants = (aliases[token] || token).split(" ");
+        return variants.some(v => raw.includes(norm(v)) || raw.split(/[^a-zа-я0-9]+/i).some(word => word.startsWith(norm(v)) || norm(v).startsWith(word) && word.length >= 4));
+      });
     };
     const list = PRODUCTS.filter(p =>
       (q || (f.cat === "all" ? WEAR(p.category) : f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
