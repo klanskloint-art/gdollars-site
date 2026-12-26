@@ -12360,3 +12360,53 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
   object-fit:contain!important;
   background:transparent!important;
 }
+
+
+/* AVENUE GLOBAL: full product titles, steady browsing, consistent white image fields */
+#app .card-name,
+#app .listing-card .card-name,
+#app .pdp-editorial .pdp-title,
+#app .pdp-editorial-description p {
+  display: block !important;
+  -webkit-line-clamp: unset !important;
+  -webkit-box-orient: initial !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  height: auto !important;
+  max-height: none !important;
+}
+#app .card-link,
+#app .card-art-wrap,
+#app .card-art,
+#app .card-art img,
+#app .pdp-editorial-gallery,
+#app .pdp-editorial-gallery .pdp-media,
+#app .pdp-editorial-gallery .pdp-media img {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+  scale: none !important;
+}
+#app .card-link { touch-action: pan-y !important; }
+#app .card-art,
+#app .card-art-wrap,
+#app .pdp-editorial-gallery,
+#app .pdp-editorial-gallery .pdp-media,
+#app .pdp-editorial-gallery .pdp-media img {
+  background-color: #fff !important;
+}
+#app .card-art img,
+#app .pdp-editorial-gallery .pdp-media img {
+  object-fit: contain !important;
+  object-position: center !important;
+  mix-blend-mode: multiply !important;
+  filter: brightness(1.025) !important;
+}
+#app .card:hover .card-art img,
+#app .card:active .card-art img,
+#app .pdp-editorial-gallery .pdp-media img:active {
+  transform: none !important;
+  scale: none !important;
+}
