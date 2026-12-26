@@ -12600,3 +12600,25 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{wid
  #app:has(section.pont-listing)>.hdr .hdr-row,
  #app:has(section.srch)>.hdr .hdr-row{min-height:68px!important;padding-top:0!important;padding-bottom:0!important}
 }
+
+/* M&CO category refinement v399: compact department tiles, compact raised header, no duplicate top search icon. */
+#app:has(section.srch)>.hdr #searchForm,
+#app:has(section.pont-listing)>.hdr #searchForm{display:none!important;visibility:hidden!important;opacity:0!important;width:0!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important}
+#app:has(section.srch)>.hdr #searchForm *,
+#app:has(section.pont-listing)>.hdr #searchForm *{display:none!important}
+#app:has(section.srch)>.hdr .hdr-row,
+#app:has(section.pont-listing)>.hdr .hdr-row{min-height:62px!important;padding-top:0!important;padding-bottom:0!important}
+#app:has(section.srch)>.hdr .cartbtn,
+#app:has(section.pont-listing)>.hdr .cartbtn{color:#111!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#app:has(section.srch)>.hdr .cartbtn svg,
+#app:has(section.pont-listing)>.hdr .cartbtn svg{stroke:#111!important;color:#111!important}
+#app:has(section.srch) .srch-depts{gap:9px!important;margin:5px 0 14px!important}
+#app:has(section.srch) .srch-dept{flex:0 0 76px!important;width:76px!important;min-width:76px!important;max-width:76px!important;min-height:100px!important;padding:5px 4px 7px!important;gap:5px!important;font-size:10.5px!important;line-height:1.12!important}
+#app:has(section.srch) .srch-dept-pic{width:66px!important;height:62px!important;min-height:62px!important;border-radius:12px!important}
+#app:has(section.srch) .srch-dept-pic img{width:100%!important;height:100%!important;object-fit:contain!important}
+@media(max-width:760px){
+ #app:has(section.srch)>.hdr .hdr-row,#app:has(section.pont-listing)>.hdr .hdr-row{min-height:60px!important;padding:0 14px!important}
+ #app:has(section.srch) .srch-depts{gap:8px!important;margin:4px 0 12px!important}
+ #app:has(section.srch) .srch-dept{flex:0 0 76px!important;width:76px!important;min-width:76px!important;max-width:76px!important;min-height:96px!important}
+ #app:has(section.srch) .srch-dept-pic{width:66px!important;height:58px!important;min-height:58px!important}
+}
