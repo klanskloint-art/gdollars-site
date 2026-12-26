@@ -1,6 +1,6 @@
 // AVENUE GLOBAL service worker.
 // Keep cache versions isolated so stale CSS/JS from an older release cannot win.
-const CACHE = "madison-co-v100";
+const CACHE = "madison-co-v101";
 const PREFIX = "madison-co-v";
 
 self.addEventListener("install", event => {
