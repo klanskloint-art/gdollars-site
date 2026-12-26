@@ -18,7 +18,8 @@ on:
         default: "7000"
         type: string
   schedule:
-    - cron: "17 3 * * *"
+    # Resume the public PONT catalog refresh in four sequential daily batches.
+    - cron: "0 0,6,12,18 * * *"
 
 permissions:
   contents: write
@@ -47,9 +48,9 @@ jobs:
           # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
           PONT_DELAY: "0.3"
           PONT_BATCH_SIZE: ${{ inputs.batch_size || '7000' }}
-          PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
-          # This run adds new unique PONT products; existing records remain untouched.
-          PONT_REFRESH_EXISTING_ONLY: "0"
+          PONT_BATCH_OFFSET: auto
+          # Refresh existing products from public PONT pages; do not add or remove catalog items.
+          PONT_REFRESH_EXISTING_ONLY: "1"
           # Keep all existing catalog entries and verified size prices.
           PONT_FULL_SYNC: "0"
         run: python tools/pont_import.py
@@ -92,7 +93,9 @@ jobs:
                   for key, value in item.items():
                       if value not in (None, "", [], {}):
                           if key == "images":
-                              combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
+                              fresh_gallery = list(dict.fromkeys(value))
+                              old_gallery = list(dict.fromkeys(prior.get(key) or []))
+                              combined[key] = fresh_gallery[:30] if len(fresh_gallery) >= 3 else list(dict.fromkeys(fresh_gallery + old_gallery))[:30]
                           elif key == "sizes":
                               combined[key] = list(dict.fromkeys(value)) if verified_sizes else list(dict.fromkeys((prior.get(key) or []) + value))
                           elif key == "sizePrices":
@@ -110,7 +113,7 @@ jobs:
           )
           print(f"Merged catalog contains {len(merged)} unique products.")
           PY
-          git add data/feed.js
+          git add data/feed.js data/pont-refresh-state.json
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
