@@ -683,6 +683,48 @@ html body #app .ab-category .ab-category-head a {
   }
 }
 </style>
+<style id="avenue-catalog-gender-selector-layout">
+/* Centered Men / Women selector between sort and filters on all catalog pages. */
+html body #app section.pont-listing .pont-toolbar-gender {
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(280px,440px) minmax(0,1fr)!important;
+  align-items:center!important;
+  column-gap:18px!important;
+  width:100%!important;
+}
+html body #app section.pont-listing .pont-toolbar-gender > .pont-sort { justify-self:start!important; }
+html body #app section.pont-listing .pont-toolbar-gender > .pont-filter { justify-self:end!important; }
+html body #app section.pont-listing .pont-listing-gswitch {
+  display:flex!important; justify-content:center!important; align-items:center!important;
+  width:100%!important; min-width:0!important; margin:0!important; padding:0!important;
+}
+html body #app section.pont-listing .pont-listing-gswitch .seg {
+  display:grid!important; grid-template-columns:1fr 1fr!important;
+  width:100%!important; max-width:440px!important; min-width:0!important;
+  padding:5px!important; gap:4px!important; border:1px solid #e8e8e8!important;
+  border-radius:999px!important; background:#fff!important;
+}
+html body #app section.pont-listing .pont-listing-gswitch .seg button {
+  min-width:0!important; min-height:44px!important; padding:10px 16px!important;
+  border:0!important; border-radius:999px!important; background:transparent!important;
+  color:#777!important; font:600 16px/1.2 Inter,Arial,sans-serif!important; white-space:nowrap!important;
+}
+html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-pressed="true"] {
+  background:#f2f2f2!important; color:#111!important; box-shadow:0 1px 5px rgba(0,0,0,.08)!important;
+}
+@media screen and (max-width:760px) {
+  html body #app section.pont-listing .pont-toolbar-gender {
+    grid-template-columns:minmax(0,1fr) auto!important; row-gap:12px!important;
+  }
+  html body #app section.pont-listing .pont-toolbar-gender > .pont-listing-gswitch {
+    grid-column:1 / -1!important; grid-row:2!important;
+  }
+  html body #app section.pont-listing .pont-toolbar-gender > .pont-filter {
+    grid-column:2!important; grid-row:1!important;
+  }
+  html body #app section.pont-listing .pont-listing-gswitch .seg { max-width:100%!important; }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
@@ -736,7 +778,7 @@ html body #app .ab-category .ab-category-head a {
 <script defer src="assets/i18n.js?v=186"></script>
 <script defer src="assets/art.js?v=185"></script>
 <script defer src="assets/poparce.js?v=186"></script>
-<script defer src="assets/app.js?v=337"></script>
+<script defer src="assets/app.js?v=338"></script>
 <script defer src="assets/snowfall.js?v=7"></script>
 </body>
 </html>
