@@ -1034,6 +1034,23 @@
     return spans;
   }
 
+  // Prefer vivid, multi-colour products in discovery shelves; keep muted basics lower.
+  function vividProductScore(p) {
+    const raw = [p.name, p.description, p.color, p.colorway, p.title, ...(Array.isArray(p.tags) ? p.tags : [])].filter(Boolean).join(" ").toLowerCase();
+    const hues = ["red","scarlet","crimson","burgundy","wine","blue","navy","cobalt","royal blue","purple","violet","lavender","yellow","gold","mustard","orange","coral","pink","fuchsia","magenta","green","lime","emerald","teal","turquoise","cyan","multi","multicolor","multicolour"," разноцвет","красн","бордо","син","голуб","фиолет","желт","оранж","розов","зелен","изумруд","бирюз","многоцвет","разноцвет","цветн"];
+    let count = 0;
+    for (const hue of hues) if (raw.includes(hue)) count++;
+    const multi = /multi.?colou?r|color.?block| разноцвет|многоцвет|разноцвет|colorful|vibrant|ярк/i.test(raw);
+    const mutedOnly = /\b(black|white|grey|gray|beige|cream|черн|бел(ый|ая|ое)|сер(ый|ая)|бежев)\b/i.test(raw) && count <= 1;
+    return Math.min(count, 5) * 2 + (multi ? 5 : 0) - (mutedOnly ? 2 : 0);
+  }
+  function vividFirst(a, b) {
+    return vividProductScore(b) - vividProductScore(a)
+      || ((b.images && b.images.length > 0) - (a.images && a.images.length > 0))
+      || (b.tags.includes("hit") - a.tags.includes("hit"))
+      || a.order - b.order;
+  }
+
   // Popular first, like on Pont: items with photos and "hit" tags, top brands, then a mix of brands (max 2 per brand).
   function popularPick(list, n) {
     const rank = b => { const i = BRAND_RANK.indexOf(b); return i < 0 ? 999 : i; };
@@ -1141,9 +1158,10 @@
         if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
         return true;
       }).sort((a, b) => {
-        if (cat !== "shoes") return 0;
         const ai = HOME_REFERENCE_SHOES.indexOf(a.id), bi = HOME_REFERENCE_SHOES.indexOf(b.id);
-        return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
+        const ar = ai < 0 ? 99 : ai, br = bi < 0 ? 99 : bi;
+        if (cat === "shoes" && ar !== br) return ar - br;
+        return vividFirst(a, b);
       }).slice(0, 20);
       if (!items.length) return "";
       const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
@@ -1482,7 +1500,7 @@
               const ar = ai < 0 ? 999 : ai, br = bi < 0 ? 999 : bi;
               if (ar !== br) return ar - br;
             }
-            return (b.images.length > 0) - (a.images.length > 0) || (b.tags.includes("hit") - a.tags.includes("hit")) || a.order - b.order;
+            return vividFirst(a, b);
           });
           if (sf.mq) { const ws = sf.mq.toLowerCase().split(/\s+/).filter(Boolean); list = list.filter(p => ws.every(w => (p.brand + " " + p.name + " " + (p.article || "")).toLowerCase().includes(w))); }
           $("#srCount", root).textContent = plural(list.length, "items");
