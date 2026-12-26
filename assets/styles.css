@@ -12862,3 +12862,31 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
  }
  body.is-catalog-route #app .pont-search-hints{left:24px!important;font-size:18px!important}
 }
+
+
+/* Restore animated search prompts and make the catalog field visibly narrower. */
+@media(max-width:760px){
+ body.is-catalog-route #app .pont-listing .pont-title-search label.pont-search{
+  width:88%!important;max-width:620px!important;height:58px!important;min-height:58px!important;
+  margin:-5px auto 0!important;padding:0 17px 0 22px!important;
+  box-sizing:border-box!important;position:relative!important;overflow:hidden!important
+ }
+ body.is-catalog-route #app .pont-listing label.pont-search input#pontSearch{
+  position:relative!important;z-index:2!important;flex:1 1 auto!important;
+  width:100%!important;height:100%!important;min-width:0!important;
+  background:transparent!important;color:#171717!important;
+ }
+ body.is-catalog-route #app .pont-listing label.pont-search input#pontSearch:placeholder-shown{
+  color:transparent!important;-webkit-text-fill-color:transparent!important
+ }
+ body.is-catalog-route #app .pont-listing label.pont-search .pont-search-hints{
+  display:block!important;position:absolute!important;z-index:4!important;
+  left:22px!important;right:58px!important;top:50%!important;
+  transform:translateY(-50%)!important;height:1.35em!important;
+  overflow:hidden!important;pointer-events:none!important;color:#929292!important;
+  font-size:17px!important;line-height:1.35!important;white-space:nowrap!important
+ }
+ body.is-catalog-route #app .pont-listing label.pont-search input#pontSearch:focus~.pont-search-hints,
+ body.is-catalog-route #app .pont-listing label.pont-search input#pontSearch:not(:placeholder-shown)~.pont-search-hints{display:none!important}
+ body.is-catalog-route #app .pont-listing label.pont-search .pont-search-icon{position:relative!important;z-index:5!important;flex:0 0 25px!important}
+}
