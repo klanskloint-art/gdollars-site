@@ -13252,3 +13252,62 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     align-self:center!important;
   }
 }
+
+
+/* AVENUE GLOBAL: center the real Pont catalog cards on touch tablets.
+   Portrait tablets: 4 columns. Landscape tablets: 3 columns.
+   The centered max-width applies to the results block, not just its children. */
+@media screen and (hover:none) and (pointer:coarse) and (min-width:600px) {
+  html body #app section.pont-listing .pont-results-layout {
+    display:block!important;
+    width:100%!important;
+    max-width:1240px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding-left:clamp(12px,2vw,28px)!important;
+    padding-right:clamp(12px,2vw,28px)!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-results {
+    display:block!important;
+    width:100%!important;
+    max-width:1180px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-results #grid.grid,
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    width:100%!important;
+    max-width:1180px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    gap:22px 18px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #grid.grid > .card {
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+}
+@media screen and (hover:none) and (pointer:coarse) and (min-width:600px) and (orientation:landscape) {
+  html body #app section.pont-listing .pont-results-layout,
+  html body #app section.pont-listing .pont-results {
+    max-width:1180px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body #app section.pont-listing .pont-results #grid.grid,
+  html body #app section.pont-listing #grid.grid {
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    max-width:1180px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
