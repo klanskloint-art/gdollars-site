@@ -13719,3 +13719,20 @@ html body #app > .hdr > .nav a[aria-current="page"]{
   color:#FFFFFF!important;
   border:2px solid #FFFFFF!important;
 }
+
+
+/* AVENUE GLOBAL — clean white shopping-bag glyph and unobtrusive count. */
+#app > .hdr .hdr-row > .hdr-tools > a.cartbtn .cart-count,
+#app:has(section.pont-listing) > .hdr .hdr-tools > a.cartbtn .cart-count,
+#app:has(section.srch) > .hdr .hdr-tools > a.cartbtn .cart-count {
+  background:#FFFFFF!important;
+  color:#111111!important;
+  border:2px solid #B7FF00!important;
+  box-shadow:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > a.cartbtn svg,
+#app:has(section.pont-listing) > .hdr .hdr-tools > a.cartbtn svg,
+#app:has(section.srch) > .hdr .hdr-tools > a.cartbtn svg {
+  stroke:#FFFFFF!important;
+  color:#FFFFFF!important;
+}
