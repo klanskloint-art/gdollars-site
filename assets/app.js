@@ -2052,11 +2052,11 @@
     }
     const details = [p.name, p.description, p.subcategory, p.productType].filter(Boolean).join(" ").toLowerCase();
     const womenTagged =
-      /\\b(womens?|woman|female|ladies|girls?)\\b|женск|девочк/i.test(details) ||
-      /\\b(dress|dresses|skirt|skirts|bralette|bra|bikini|swimsuit|maternity)\\b|плать|юбк|лифчик|бюстгальтер|купальник/i.test(details);
+      /\b(womens?|woman|female|ladies|girls?)\b|женск|девочк/i.test(details) ||
+      /\b(dress|dresses|skirt|skirts|bralette|bra|bikini|swimsuit|maternity)\b|плать|юбк|лифчик|бюстгальтер|купальник/i.test(details);
     const menTagged =
-      /\\b(mens?|man|male|gentlemen|boys?)\\b|мужск|мальчик/i.test(details) ||
-      /\\b(boxer\\s*briefs?|boxers|trunks|jockstrap|mens underwear)\\b|мужские?\\s+(трусы|боксеры|белье)/i.test(details);
+      /\b(mens?|man|male|gentlemen|boys?)\b|мужск|мальчик/i.test(details) ||
+      /\b(boxer\s*briefs?|boxers|trunks|jockstrap|mens underwear)\b|мужские?\s+(трусы|боксеры|белье)/i.test(details);
     if (womenTagged && menTagged) return "unisex";
     if (womenTagged) return "women";
     if (menTagged) return "men";
