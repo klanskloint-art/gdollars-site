@@ -13,6 +13,17 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(pont.brand_from_name("Nike Air Force 1 '07"), "Nike")
         self.assertEqual(pont.brand_from_name("New Balance 530 Grey"), "New Balance")
         self.assertEqual(pont.brand_from_name("Adidas Samba OG"), "Adidas")
+        self.assertEqual(pont.brand_from_name("The North Face Nuptse Jacket"), "The North Face")
+        self.assertEqual(pont.brand_from_name("Stone Island Cotton Hoodie"), "Stone Island")
+
+    def test_distributed_product_urls_cover_full_catalog_and_are_unique(self):
+        urls = [f"https://pont.uz/product/{i}" for i in range(100)]
+        order = pont.distributed_product_urls(urls, start=17, batch_size=10)
+        self.assertEqual(len(order), len(urls))
+        self.assertEqual(len(set(order)), len(urls))
+        first_batch_indexes = [urls.index(url) for url in order[:10]]
+        self.assertGreater(max(first_batch_indexes) - min(first_batch_indexes), 70)
+        self.assertEqual(order, pont.distributed_product_urls(urls, start=17, batch_size=10))
 
     def test_category_detection(self):
         self.assertEqual(pont.category_for({}, "Nike Air Force 1 '07"), "shoes")
