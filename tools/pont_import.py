@@ -267,7 +267,7 @@ def apply_shared_public_size_price(item):
 
 
 def existing_product_needs_refresh(item):
-    """Refresh every PONT item so public gallery images, audience labels, prices, and product details stay current."""
+    """Refresh every PONT item so public gallery images, audience labels, prices, and product details and image galleries stay current."""
     return str(item.get("source") or "").lower() == "pont" and bool(item.get("sourceUrl"))
 
 def extract_sizes(obj):
