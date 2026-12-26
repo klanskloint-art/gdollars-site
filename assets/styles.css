@@ -13816,3 +13816,17 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     box-sizing:border-box!important;
   }
 }
+
+
+/* AVENUE GLOBAL — shift the shoe brand tiles rail to the right on tablet
+   and desktop, without moving the title, search, filters or product cards. */
+@media screen and (min-width: 600px) {
+  html body #app section.pont-listing .pont-category-rail {
+    position:relative!important;
+    left:clamp(48px, 7vw, 112px)!important;
+    width:calc(100% - clamp(48px, 7vw, 112px))!important;
+    max-width:calc(100% - clamp(48px, 7vw, 112px))!important;
+    margin-right:0!important;
+    box-sizing:border-box!important;
+  }
+}
