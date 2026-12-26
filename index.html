@@ -15,7 +15,7 @@
 <title>Madison &amp; Co</title>
 <link rel="icon" type="image/svg+xml" href="icons/mco-pwa-icon.svg?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=444">
+<link rel="stylesheet" href="assets/styles.css?v=445">
 <link rel="stylesheet" href="assets/snowfall.css?v=6">
 <style>
 #entry-splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#fff;opacity:1;visibility:visible;transition:opacity .22s ease,visibility .22s ease}
@@ -146,6 +146,89 @@ html body .cartbtn svg {color:#171717!important;stroke:#171717!important;}
 }
 </style>
 
+
+<style id="desktop-catalog-center-cart-fix">
+/* Desktop-only catalog alignment. Keep tablet and mobile layouts unchanged. */
+@media screen and (min-width:1024px) {
+  html body #app section.pont-listing {
+    width: min(calc(100% - 64px), 1440px) !important;
+    max-width: 1440px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  html body #app section.pont-listing #grid.grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    align-items: start !important;
+    justify-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    column-gap: 22px !important;
+    row-gap: 38px !important;
+    box-sizing: border-box !important;
+  }
+  html body #app section.pont-listing #grid.grid > .card {
+    width: 100% !important;
+    min-width: 0 !important;
+    align-self: start !important;
+  }
+  html body #app section.pont-listing #grid.grid .card-art-wrap,
+  html body #app section.pont-listing #grid.grid .card-art {
+    width: 100% !important;
+    aspect-ratio: 1 / .82 !important;
+    display: grid !important;
+    place-items: center !important;
+    overflow: hidden !important;
+  }
+  html body #app section.pont-listing #grid.grid .card-art img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+  /* Keep the cart in the desktop header, aligned beside the profile. */
+  html body #app > header.hdr .hdr-row .hdr-tools {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    order: 15 !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    margin-left: auto !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  html body #app > header.hdr .hdr-row .hdr-tools > a.cartbtn {
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    flex: 0 0 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+    place-items: center !important;
+    background: #fff !important;
+    color: #111 !important;
+    border: 1px solid #e5e5e5 !important;
+    border-radius: 50% !important;
+  }
+  html body #app > header.hdr .hdr-row .hdr-tools > a.cartbtn svg,
+  html body #app > header.hdr .hdr-row .hdr-tools > a.cartbtn svg * {
+    display: block !important;
+    color: #111 !important;
+    stroke: #111 !important;
+    fill: none !important;
+  }
+  html body #app > header.hdr .hdr-row > form.search {
+    order: 20 !important;
+    flex: 0 0 min(770px, 100%) !important;
+    width: min(770px, 100%) !important;
+    max-width: 770px !important;
+    margin: 0 auto !important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
