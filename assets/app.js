@@ -4045,13 +4045,16 @@
 
     if (action === "return-policy") {
       e.preventDefault();
+      // Switch dialogs cleanly: close the size guide before opening return details.
+      const sizeGuide = document.getElementById("sizeGuideHelpModal");
+      if (sizeGuide) sizeGuide.remove();
       openReturnPolicyModal();
       return;
     }
     if (action === "return-policy-close") {
       const modal = document.getElementById("returnPolicyModal");
       if (modal) modal.remove();
-      document.body.classList.remove("noscroll");
+      if (!document.querySelector("#sizeGuideHelpModal, #operatorContactModal")) document.body.classList.remove("noscroll");
       return;
     }
     if (action === "operator-open") {
