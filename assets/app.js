@@ -1594,6 +1594,19 @@
       all = PRODUCTS.filter(p => DEPT(p) === "wear" && gOk(p)); h1 = L("Одежда", "Clothing");
       tiles = CATS.filter(c => WEAR(c) && c !== "shoes").filter((c, i, a) => a.indexOf(c) === i).map(c => [c, catName(c), p => p.category === c]);
     }
+    // Give every individual product category the same compact brand tiles used by Shoes.
+    if (cat !== "all" && cat !== "wear" && cat !== "acc" && cat !== "shoes") {
+      const seenBrands = new Set();
+      const brandTiles = [];
+      all.forEach(p => {
+        const brand = String(p.brand || "").trim();
+        const key = brand.toLowerCase();
+        if (!brand || key === "unknown" || seenBrands.has(key)) return;
+        seenBrands.add(key);
+        brandTiles.push(["brand-" + key.replace(/[^a-z0-9]+/g, "-"), brand, x => String(x.brand || "").toLowerCase() === key]);
+      });
+      tiles = brandTiles.slice(0, 24);
+    }
     if (!all.length) return viewCatalog(hash);
     return viewListing({
       key: "c:" + cat + ":" + g + ":" + (f.sort || ""), all, sort: f.sort === "new" ? "new" : "rel", title: h1,
