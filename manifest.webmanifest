@@ -10,13 +10,13 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "icons/avenue-avatar.svg?v=3",
+      "src": "icons/avenue-avatar.svg?v=4",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icons/avenue-avatar.svg?v=3",
+      "src": "icons/avenue-avatar.svg?v=4",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"
