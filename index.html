@@ -20,29 +20,28 @@
 <style>
 #entry-splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#fff;opacity:1;visibility:visible;transition:opacity .22s ease,visibility .22s ease}
 #entry-splash.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-#entry-splash .entry-mark{width:clamp(100px,25vw,128px);height:auto;display:block}
-#entry-splash .entry-loader{position:absolute;left:50%;bottom:max(34px,env(safe-area-inset-bottom));transform:translateX(-50%);width:34%;max-width:150px;height:3px;border-radius:9px;background:#e4e4e4;overflow:hidden}
-#entry-splash .entry-loader:after{content:"";display:block;width:38%;height:100%;background:#111;border-radius:9px;animation:entry-progress 1s ease-in-out infinite alternate}
-@keyframes entry-progress{from{transform:translateX(0)}to{transform:translateX(165%)}} 
-@media(prefers-reduced-motion:reduce){#entry-splash .entry-loader:after{animation:none;width:55%}}
+#entry-splash .entry-mark{width:clamp(150px,42vw,190px);height:auto;display:block;shape-rendering:geometricPrecision;text-rendering:geometricPrecision}
+#entry-splash .entry-loader{position:absolute;left:50%;bottom:max(42px,env(safe-area-inset-bottom));transform:translateX(-50%);width:42%;max-width:190px;height:4px;border-radius:99px;background:#e5e5e5;overflow:hidden}
+#entry-splash .entry-loader:after{content:"";display:block;width:42%;height:100%;background:#111;border-radius:99px;animation:entry-progress .85s ease-in-out infinite alternate}
+@keyframes entry-progress{from{transform:translateX(0)}to{transform:translateX(138%)}} 
+@media(prefers-reduced-motion:reduce){#entry-splash .entry-loader:after{animation:none;width:60%}}
 </style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
-<svg class="entry-mark" viewBox="0 0 512 512" role="img" aria-label="M&CO"><text x="256" y="292" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="164" font-weight="700" letter-spacing="-8" fill="#000">M&amp;CO</text></svg>
+<svg class="entry-mark" viewBox="0 0 512 220" role="img" aria-label="M&CO"><text x="256" y="166" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="188" font-weight="700" letter-spacing="-7" fill="#000000">M&amp;CO</text></svg>
 <div class="entry-loader"></div></div>
 <div id="app"></div>
 <script>
 (function(){
- var splash=document.getElementById("entry-splash"), root=document.getElementById("app"), done=false, key="mco_entry_seen_v1";
- // Show the splash only on the first app entry in this browser session, never on refresh.
- try { if (sessionStorage.getItem(key)==="1") { splash&&splash.remove(); return; } sessionStorage.setItem(key,"1"); } catch(e) {}
- function hide(){if(done)return;done=true;splash&&splash.classList.add("is-hidden");setTimeout(function(){splash&&splash.remove()},300)}
+ var splash=document.getElementById("entry-splash"), root=document.getElementById("app"), done=false;
+ // Keep the splash for a fresh app entry, but skip it on an explicit page refresh.
+ try { var nav=performance.getEntriesByType("navigation")[0]; if(nav&&nav.type==="reload"){splash&&splash.remove();return;} } catch(e) {}
+ function hide(){if(done)return;done=true;splash&&splash.classList.add("is-hidden");setTimeout(function(){splash&&splash.remove()},260)}
  if(root&&window.MutationObserver){var mo=new MutationObserver(function(){if(root.querySelector("#main")){mo.disconnect();requestAnimationFrame(function(){requestAnimationFrame(hide)})}});mo.observe(root,{childList:true,subtree:true})}
  window.addEventListener("error",function(e){if(e&&e.message)hide()},true);
  window.addEventListener("unhandledrejection",hide);
- window.addEventListener("load",function(){setTimeout(hide,3500)},{once:true});
- setTimeout(hide,5000);
+ setTimeout(hide,12000);
 })();
 </script>
 <script>
