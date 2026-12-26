@@ -688734,7 +688734,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220520/32d0b80988c944d88571ad61ef2666fe.jpg",
       "https://cdn.poizon.com/node-common/8b51260e7d27afb0410d851effe318cf.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220520/5ee53eae075e471dbdef0b8ad73448dd.jpg",
-      "https://cdn.poizon.com/node-common/2b0743c0e33297e91bf11c74de27d447.jpg"
+      "https://cdn.poizon.com/node-common/2b0743c0e33297e91bf11c74de27d447.jpg",
+      "https://cdn.poizon.com/node-common/d8997a8d741ef4829824f3238235b52d.jpg"
     ],
     "sizes": [
       "XXL"
@@ -773199,6 +773200,2442 @@ window.GD_FEED = [
     },
     "description": "Dr.Martens обувь (арт. 31264001)",
     "sourceUrl": "https://pont.uz/product/5621818",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-10105001",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Dr.Martens",
+    "name": "Dr.Martens 1919 Black",
+    "article": "10105001",
+    "basePrice": 1048780.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20251213/061a9eaaafce49cfad4bb8f876acb8cd.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251213/7a2c2265f9f74a3d947e34732f9d4757.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121310/c2849c379ab7747ae09ee0d068fe4e9e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251213/0f77983479244f96bad916bf92881c35.jpg"
+    ],
+    "sizes": [
+      "36"
+    ],
+    "sizePrices": {
+      "36": {
+        "price": 1048780.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Dr.Martens 1919 Black",
+    "sourceUrl": "https://pont.uz/product/1270628",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-636883925",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Eqlz Equalizer Fault, размер 35, Спецназ воздушных сил",
+    "article": "636883925",
+    "basePrice": 966150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250630/b119abff531542e7a1c68af25400d1ba.jpg"
+    ],
+    "sizes": [
+      "35",
+      "35.5",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 966150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Eqlz Equalizer Fault",
+    "sourceUrl": "https://pont.uz/product/6794509",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-664697652",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Eqlz Oasis 0050, размер 34-35, Жёлтый гравий",
+    "article": "664697652",
+    "basePrice": 1154340.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240516/ed2a47588d8e4a36b3ec488c836b187c.jpg"
+    ],
+    "sizes": [
+      "34-35"
+    ],
+    "sizePrices": {
+      "34-35": {
+        "price": 1154340.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Eqlz Oasis 0050",
+    "sourceUrl": "https://pont.uz/product/10595717",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-755333811",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Eqlz EQUALIZER Fault, размер 35, 灯芯白/校园蓝",
+    "article": "755333811",
+    "basePrice": 994180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20241019/010f68abba0a471098cef4aa4901089f.jpg"
+    ],
+    "sizes": [
+      "35",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 994180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Eqlz EQUALIZER Fault",
+    "sourceUrl": "https://pont.uz/product/16901518",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-608621820",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "FILA обувь для спорта (арт. F12W216132FPS), размер 35.5, 浮石灰",
+    "article": "608621820",
+    "basePrice": 1292660.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20220212/8eed7faf5e7548acb143008b255ff54d.jpg"
+    ],
+    "sizes": [
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
+    ],
+    "sizePrices": {
+      "35.5": {
+        "price": 1292660.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA обувь для спорта (арт. F12W216132FPS)",
+    "sourceUrl": "https://pont.uz/product/2350155",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-802940936",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "FILA FUSION BIANCO, размер 35.5, 奶白薄雾灰",
+    "article": "802940936",
+    "basePrice": 1187100.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250218/27807bed91554784b141533d63d00920.jpg"
+    ],
+    "sizes": [
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
+    ],
+    "sizePrices": {
+      "35.5": {
+        "price": 1187100.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA FUSION BIANCO",
+    "sourceUrl": "https://pont.uz/product/19802172",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-630163095",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "FILA топы (арт. F11U349402F-DB), размер S, Глубокий тёмно-синий",
+    "article": "630163095",
+    "basePrice": 1919600.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250328/005aff36be1a4aaf9e85da6c0c9b2c09.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 1919600.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA топы (арт. F11U349402F-DB)",
+    "sourceUrl": "https://pont.uz/product/5893810",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-615166313",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "FILA FUSION Cheese, размер 38",
+    "article": "615166313",
+    "basePrice": 1978150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230801/4b8811dbbf9445018e0041dadcd5aee0.jpg"
+    ],
+    "sizes": [
+      "38",
+      "38.5"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 1978150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA FUSION Cheese",
+    "sourceUrl": "https://pont.uz/product/3402630",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-623470732",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "FILA Fluid 4, размер 39",
+    "article": "623470732",
+    "basePrice": 1974450.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230516/306692e6937849958dc05f0366c1796d.jpg"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "40.5"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 1974450.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA Fluid 4",
+    "sourceUrl": "https://pont.uz/product/4796801",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-629259740",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "FILA обувь для спорта (арт. F12M333103FMA), размер 39, Слоновая кость",
+    "article": "629259740",
+    "basePrice": 2646150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230810/1560bc5c46a346c282992f59905e47d1.jpg"
+    ],
+    "sizes": [
+      "39",
+      "42",
+      "43"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 2646150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA обувь для спорта (арт. F12M333103FMA)",
+    "sourceUrl": "https://pont.uz/product/5755126",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-614069361",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "FILA Fluid 4, размер 39",
+    "article": "614069361",
+    "basePrice": 1317650.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20220823/33781f11ef4642a8a782e24cd3535947.jpg"
+    ],
+    "sizes": [
+      "39",
+      "40.5",
+      "41",
+      "42.5"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 1317650.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA Fluid 4",
+    "sourceUrl": "https://pont.uz/product/3242651",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-F12W041419FWB",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "FILA",
+    "name": "FILA Jagger",
+    "article": "F12W041419FWB",
+    "basePrice": 1176180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/619bfe1709e24b67bac80dff7b14da92.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/538ebf866b054feb91f3466b8c0046ea.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121111/8cbeef7794a42e9b5d9d36089198ea08.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/cf40f7019b2440cf93da212d31e8c5c6.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/c864a416134f4d1fa2d97e62913026ca.jpg"
+    ],
+    "sizes": [
+      "38.5"
+    ],
+    "sizePrices": {
+      "38.5": {
+        "price": 1176180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "FILA Jagger",
+    "sourceUrl": "https://pont.uz/product/1175356",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-721434056",
+    "source": "pont",
+    "category": "tshirts",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials Jersey Crewneck Tee Military, размер XS, Вечнозеленый / военный",
+    "article": "721434056",
+    "basePrice": 1588360.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031610/5df356fe374767e5963f9700f7780de8.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XXL"
+    ],
+    "sizePrices": {
+      "XS": {
+        "price": 1588360.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials Jersey Crewneck Tee Military",
+    "sourceUrl": "https://pont.uz/product/14754763",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-605628691",
+    "source": "pont",
+    "category": "hoodies",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials Pullover Hoodie Pistachio, размер XXS, Фисташковый зеленый",
+    "article": "605628691",
+    "basePrice": 2446340.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031404/8d864863639ef84435b774b8f0b20c23.jpg"
+    ],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizePrices": {
+      "XXS": {
+        "price": 2446340.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials Pullover Hoodie Pistachio",
+    "sourceUrl": "https://pont.uz/product/1882927",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-759049700",
+    "source": "pont",
+    "category": "tshirts",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials FW24 Holiday Core Crewneck T-Shirt Deep Fog Grey, размер XS, Глубокий туман серый / heather gray",
+    "article": "759049700",
+    "basePrice": 1354540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031212/84c0c286e2a67d4223f6b7d254569658.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizePrices": {
+      "XS": {
+        "price": 1354540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials FW24 Holiday Core Crewneck T-Shirt Deep Fog Grey",
+    "sourceUrl": "https://pont.uz/product/17112606",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-876177117",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials Classic Fit Fleece Zip Up Timber, размер S, Древесный коричневый / timber",
+    "article": "876177117",
+    "basePrice": 3774740.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250611/8566ffd94de142e1a8f1488984b2db6f.jpg"
+    ],
+    "sizes": [
+      "S",
+      "XS",
+      "M",
+      "L"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 3774740.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials Classic Fit Fleece Zip Up Timber",
+    "sourceUrl": "https://pont.uz/product/24258076",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-672754841",
+    "source": "pont",
+    "category": "tshirts",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials S Tee Heather Grey, размер XS, Пепел растений / серо-голубой",
+    "article": "672754841",
+    "basePrice": 970520.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031420/4545745c26770dda639a639c6dfc3881.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizePrices": {
+      "XS": {
+        "price": 970520.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials S Tee Heather Grey",
+    "sourceUrl": "https://pont.uz/product/11233367",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-621071486",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials Drop2 SS23, размер S, Темно-серый",
+    "article": "621071486",
+    "basePrice": 723650.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031322/799c3bd42377cd3fa5457dc386de4402.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 723650.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials Drop2 SS23",
+    "sourceUrl": "https://pont.uz/product/4415295",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-619976724",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Fear Of God Essentials SS23 Nylon Track Pant, размер XXS, Темно-серый",
+    "article": "619976724",
+    "basePrice": 1184450.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025040604/372b6cb5300a8634794096210f6eae5a.jpg"
+    ],
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "sizePrices": {
+      "XXS": {
+        "price": 1184450.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials SS23 Nylon Track Pant",
+    "sourceUrl": "https://pont.uz/product/4247423",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-FOG-FW21-057",
+    "source": "pont",
+    "category": "tshirts",
+    "brand": "Fear Of God Essentials",
+    "name": "Fear Of God Essentials FW21 Kids S/S Tee Harvest",
+    "article": "FOG-FW21-057",
+    "basePrice": 972340.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250423/40573b0b68a9466caaaeb7a66e287116.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220523/4a36efa40570497b8903c4432892fca4.jpg",
+      "https://cdn.poizon.com/materialPicPath/6b065912726047c78a86556e7e69765b.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 972340.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials FW21 Kids S/S Tee Harvest",
+    "sourceUrl": "https://pont.uz/product/1884015",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-FOG-FW22-468",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Fear Of God Essentials",
+    "name": "Fear Of God Essentials Mockneck Vest Smoke",
+    "article": "FOG-FW22-468",
+    "basePrice": 1793150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250409/cb60e7883bfc48ea86cfcb5bfab4ddd6.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220826/431475eaa0f549e481b9394f427e7639.jpg",
+      "https://cdn.poizon.com/materialPicPath/08e630c2f37f4203bb78c4b97a122232.jpg",
+      "https://cdn.poizon.com/materialPicPath/e3a89df8d0ad46ebb3bf1804564d36ad.jpg",
+      "https://cdn.poizon.com/materialPicPath/756cfd8a56a74c7ebb9be164750814b4.jpg"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 1793150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Fear Of God Essentials Mockneck Vest Smoke",
+    "sourceUrl": "https://pont.uz/product/3274818",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-620435271",
+    "source": "pont",
+    "category": "hoodies",
+    "brand": "Unknown",
+    "name": "Gap худи (арт. 448293002), размер XL, Светло-серый",
+    "article": "620435271",
+    "basePrice": 1586540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250317/b326ba00efc14f7482bdc21fa413580d.jpg"
+    ],
+    "sizes": [
+      "XL",
+      "XS",
+      "M",
+      "L"
+    ],
+    "sizePrices": {
+      "XL": {
+        "price": 1586540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap худи (арт. 448293002)",
+    "sourceUrl": "https://pont.uz/product/4316783",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-621703634",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Gap одежда (арт. 606622), размер 31, Военно-зеленый",
+    "article": "621703634",
+    "basePrice": 1003150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250407/a479201edd1f4fa5a38d2ff07530b6e7.jpg"
+    ],
+    "sizes": [
+      "31",
+      "33",
+      "34"
+    ],
+    "sizePrices": {
+      "31": {
+        "price": 1003150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap одежда (арт. 606622)",
+    "sourceUrl": "https://pont.uz/product/4505992",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-680018935",
+    "source": "pont",
+    "category": "pants",
+    "brand": "Unknown",
+    "name": "Gap брюки (арт. 496391), размер 165/76A(S), Хаки",
+    "article": "680018935",
+    "basePrice": 662180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025040903/7aa12ef300ed8f8b738631b9436821d9.png"
+    ],
+    "sizes": [
+      "165/76A(S)"
+    ],
+    "sizePrices": {
+      "165/76A(S)": {
+        "price": 662180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap брюки (арт. 496391)",
+    "sourceUrl": "https://pont.uz/product/11786531",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-586555",
+    "source": "pont",
+    "category": "tshirts",
+    "brand": "Gap",
+    "name": "Gap футболка (арт. 586555)",
+    "article": "586555",
+    "basePrice": 723650.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250330/0e928b6106b0499da076f4aa1e16c4e5.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260205/bde5d88e10a0487aa8a9f3105031cd2b.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20260205/4de7de18fa13465f90e2c2f3db314502.jpg"
+    ],
+    "sizes": [
+      "XS"
+    ],
+    "sizePrices": {
+      "XS": {
+        "price": 723650.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap футболка (арт. 586555)",
+    "sourceUrl": "https://pont.uz/product/4723779",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-645900372",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Gap Polo T, размер XS/155, Розовый",
+    "article": "645900372",
+    "basePrice": 975980.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250412/1de5ea8c82b043a7a6215f261057a425.jpg"
+    ],
+    "sizes": [
+      "XS/155"
+    ],
+    "sizePrices": {
+      "XS/155": {
+        "price": 975980.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap Polo T",
+    "sourceUrl": "https://pont.uz/product/7910613",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-664529661",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Gap T, размер 165/84A(M), Серый",
+    "article": "664529661",
+    "basePrice": 1358180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250413/6cf246761c3c4d989321a1270924fab9.jpg"
+    ],
+    "sizes": [
+      "165/84A(M)"
+    ],
+    "sizePrices": {
+      "165/84A(M)": {
+        "price": 1358180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap T",
+    "sourceUrl": "https://pont.uz/product/10581998",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-428857",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Gap",
+    "name": "Gap топы (арт. 428857)",
+    "article": "428857",
+    "basePrice": 1099740.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250413/58eeaac5d1ff4a55ab4fa94f75882c21.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240912/4c90c685b581426ba6b5dcb3df17a26e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240805/9f27023ad4da4e20af8a8433f108d3b3.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240912/1d749264625f4ecc8d62703b49867222.jpg"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 1099740.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap топы (арт. 428857)",
+    "sourceUrl": "https://pont.uz/product/13320661",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-774146356",
+    "source": "pont",
+    "category": "tshirts",
+    "brand": "Unknown",
+    "name": "Gap Embroidered Logo Long Sleeve Tee, размер 165/84A(XS), Белый",
+    "article": "774146356",
+    "basePrice": 665820.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031222/6e769f9ed56ab7a1b232ec6b2ea3418a.jpg"
+    ],
+    "sizes": [
+      "165/84A(XS)"
+    ],
+    "sizePrices": {
+      "165/84A(XS)": {
+        "price": 665820.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gap Embroidered Logo Long Sleeve Tee",
+    "sourceUrl": "https://pont.uz/product/17989535",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-GWF00128.F002187.80185",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Golden Goose",
+    "name": "Golden Goose Stardan White Silver",
+    "article": "GWF00128.F002187.80185",
+    "basePrice": 6754540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/6e03036e1f0b4d169ce027f0d9047112.png",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121721/24355f0a1519cb4fcb8e9dbe20b670cc.png",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121721/87c7fabc6f0fb522ecad7d17678bbc8e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/e94799a9c4844baa82e5f533a2a4b575.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/51431b3b94fe48f1919a91ff15bc8ed8.jpg"
+    ],
+    "sizes": [
+      "35"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 6754540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Golden Goose Stardan White Silver",
+    "sourceUrl": "https://pont.uz/product/1853960",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-1079045487",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Golden Goose Marathon Speed, размер 36, Коричневый",
+    "article": "1079045487",
+    "basePrice": 12856300.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20260309/3b48fd1658bb41c897c2b784ecf57e7c.jpeg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38"
+    ],
+    "sizePrices": {
+      "36": {
+        "price": 12856300.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Golden Goose Marathon Speed",
+    "sourceUrl": "https://pont.uz/product/40682338",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-GOFYR8868",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Golfcross",
+    "name": "Golfcross одежда (арт. GOFYR8868)",
+    "article": "GOFYR8868",
+    "basePrice": 1045140.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250403/f364eb61a4134c98ab60da9a4738f578.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20231214/d078370cfb7c4ae3bb72fda3e031bcfe.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20231214/6b10f6fe3f4b4d03a87ad73e95578519.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1758361609/bcf669c206354bb04384ff08c1ecad06.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1758361609/c5690d653e77bfab5dc0c3538050c4c2.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1758361609/76f7d3b5346fb6de9e0050fe78d642ca.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1758361609/4799e07aa95a878ee0bd24007f057b37.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1758361609/22c6887a00659a2eb1c21c58c87e6d0c.jpg"
+    ],
+    "sizes": [
+      "XL"
+    ],
+    "sizePrices": {
+      "XL": {
+        "price": 1045140.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Golfcross одежда (арт. GOFYR8868)",
+    "sourceUrl": "https://pont.uz/product/7763281",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-660592941",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Golfcross T, размер S, Чёрный",
+    "article": "660592941",
+    "basePrice": 389180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031300/8fe896c3595a505b422b73dc773de021.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 389180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Golfcross T",
+    "sourceUrl": "https://pont.uz/product/9836116",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-625615-92TCG-9761",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Gucci",
+    "name": "Gucci Horsebit 1955",
+    "article": "625615-92TCG-9761",
+    "basePrice": 9438540.0,
+    "currency": "UZS",
+    "originalPrice": 10821740.0,
+    "discountPercent": 12.78,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240619/d02de512ec274d98b36b976e721ec502.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240619/4c8d2b06eef6470ba82fc54d1695aa91.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240619/544851ba76e047f4b22121f9b7eab39c.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240619/a60d69d402d14c8d8e320d223e918a04.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240619/2eb5c20f667a471ab4b9600acbfc9d76.jpg",
+      "https://cdn.poizon.com/materialPicPath/997db67d4cb1477abb034c1e83ea705b.png"
+    ],
+    "description": "Gucci Horsebit 1955",
+    "sourceUrl": "https://pont.uz/product/1420420"
+  },
+  {
+    "id": "pont-608175204",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Gucci",
+    "name": "Gucci обувь для спорта (арт. 623212 UKO00 2580), размер 35.5, Имеется оригинальная коробка для обуви",
+    "article": "608175204",
+    "basePrice": 9074540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230805/e8e2ef216373476fa82fa55f14e17648.jpg"
+    ],
+    "sizes": [
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41",
+      "41.5",
+      "42"
+    ],
+    "sizePrices": {
+      "35.5": {
+        "price": 9074540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gucci обувь для спорта (арт. 623212 UKO00 2580)",
+    "sourceUrl": "https://pont.uz/product/2261365",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-601818392",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Gucci",
+    "name": "Gucci GG Sneakers Black Blue, размер 40.5, Имеется оригинальная коробка для обуви",
+    "article": "601818392",
+    "basePrice": 11622540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250702/f8c9e594f55946b1be64c27d89a92cbd.jpeg"
+    ],
+    "sizes": [
+      "40.5",
+      "38.5",
+      "43",
+      "45.5"
+    ],
+    "sizePrices": {
+      "40.5": {
+        "price": 11622540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Сумка GUCCI G gg обладает следующими особенностями: - Разработана для любителей классического стиля с современным акцентом. - Изготовлена из высококачественной кожи, что обеспечивает долговечность и роскошный вид. - Оснащена уникальной металлической застежкой с логотипом GG, символизирующим бренд Gucci. - Предназначена для повседневного использования, сочетая в себе удобство и элегантность. - Цветовая гамма и дизайн делают её популярной среди молодёжи и зрелой аудитории. - Внутреннее пространство позволяет удобно разместить личные вещи, сохраняя их в порядке. - Плечевой ремень регулируется, что позволяет носить сумку на разной высоте. - Производство сумки соответствует экологическим стандартам, что подчёркивает заботу бренда о окружающей среде.",
+    "sourceUrl": "https://pont.uz/product/1274123",
+    "soldOut": [
+      "38.5"
+    ],
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-687229626",
+    "source": "pont",
+    "category": "belts",
+    "brand": "Gucci",
+    "name": "Gucci Belt Brown, размер 85",
+    "article": "687229626",
+    "basePrice": 2830260.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250110/55df06dfc51b497182b1553e571421ad.jpg"
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100",
+      "105"
+    ],
+    "sizePrices": {
+      "85": {
+        "price": 2830260.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gucci Belt Brown",
+    "sourceUrl": "https://pont.uz/product/12391043",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-604401787",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Gucci",
+    "name": "Gucci Icon 18K White Gold Ring, размер 11",
+    "article": "604401787",
+    "basePrice": 9658760.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250322/9661125d089649d4aa184c9cf77bf661.jpg"
+    ],
+    "sizes": [
+      "11",
+      "9",
+      "10",
+      "13",
+      "14",
+      "15",
+      "17",
+      "18",
+      "19"
+    ],
+    "sizePrices": {
+      "11": {
+        "price": 9658760.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gucci Icon 18K White Gold Ring",
+    "sourceUrl": "https://pont.uz/product/1700465",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-602922856",
+    "source": "pont",
+    "category": "hoodies",
+    "brand": "Gucci",
+    "name": "Gucci Hoodie Blue, размер XS, Синий",
+    "article": "602922856",
+    "basePrice": 4834540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250909/2a621df5df3948eda48b5524da34e1df.jpeg"
+    ],
+    "sizes": [
+      "XS",
+      "S"
+    ],
+    "sizePrices": {
+      "XS": {
+        "price": 4834540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gucci Hoodie Blue",
+    "sourceUrl": "https://pont.uz/product/1468019",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-772317-96IWG-8745",
+    "source": "pont",
+    "category": "bags",
+    "brand": "Gucci",
+    "name": "Gucci Ophidia Mini Bag",
+    "article": "772317-96IWG-8745",
+    "basePrice": 10861300.0,
+    "currency": "UZS",
+    "originalPrice": 11048150.0,
+    "discountPercent": 1.69,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250623/a36034b874174bbaa6f1134a567771b3.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20250623/e7043eccce194316a44b89407cdf25e7.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20250623/187b648a2cac40d5b8439aa67c7a86bb.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20250623/ed1dea2d50644daebadabfac4921739d.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20250623/6a96a9f6253144358974524742284cca.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20231226/95d355ec97ab456ba744eabd2a378b16.jpg"
+    ],
+    "description": "Gucci Ophidia Mini Bag",
+    "sourceUrl": "https://pont.uz/product/7982829"
+  },
+  {
+    "id": "pont-602204-92TCG-8561",
+    "source": "pont",
+    "category": "bags",
+    "brand": "Gucci",
+    "name": "Gucci Horsebit 1955 Saddle Bag",
+    "article": "602204-92TCG-8561",
+    "basePrice": 19144450.0,
+    "currency": "UZS",
+    "originalPrice": 20439450.0,
+    "discountPercent": 6.34,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/9322d890ef444409a04c6c692c227c1a.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/d851e63de1fb4520b4aa47588b207ad8.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20230110/34159cc0e5574c97ba66b3dd80dc8543.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/1f8d7f228982488f8cc00d4c9bd752ca.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/1cbe126271fc4e5989bed918ed43a79d.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/28eb1e75781f4983a703fe9f486d4ecc.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/b9ea2d930d9e4c7a830a9b50cca931bd.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240730/330bf56e1be14a60a607cc64b3a3e518.jpg"
+    ],
+    "description": "Gucci Horsebit 1955 Saddle Bag",
+    "sourceUrl": "https://pont.uz/product/72123"
+  },
+  {
+    "id": "pont-624501421",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Gucci",
+    "name": "Gucci Run Low Light Grey, размер 38.5",
+    "article": "624501421",
+    "basePrice": 10123150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240718/5d6a5bd5f19c49e78790d1b514c1a424.jpg"
+    ],
+    "sizes": [
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "38.5": {
+        "price": 10123150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Gucci Run Low Light Grey",
+    "sourceUrl": "https://pont.uz/product/4962357",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-606734001",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Harsh And Cruel одежда (арт. HX21470346), размер S, Черный",
+    "article": "606734001",
+    "basePrice": 698580.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025040508/b407a2aac2de35b3a3b492ab2e680eaa.jpg"
+    ],
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 698580.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Harsh And Cruel одежда (арт. HX21470346)",
+    "sourceUrl": "https://pont.uz/product/2039853",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-683626728",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Hermes Go, размер 37, Бежевый",
+    "article": "683626728",
+    "basePrice": 13960540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250725/5de286afee404c3aaeee50252238c7cf.jpg"
+    ],
+    "sizes": [
+      "37",
+      "37.5",
+      "38",
+      "39"
+    ],
+    "sizePrices": {
+      "37": {
+        "price": 13960540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hermes Go",
+    "sourceUrl": "https://pont.uz/product/12061914",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-H103587M02",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Hermes",
+    "name": "Hermes Bride-a-Brac CabrioleH",
+    "article": "H103587M02",
+    "basePrice": 11418150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20231115/93f7778dfbfb470c9fde833fc07bd23d.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20230706/c46c08c50f5442868c3d16ce18b5917e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20230706/c660ded48a994cdf99ba2861c28f5ec8.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20231115/35830d33dd3c43049912dbbd981b21e1.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20231115/f347fa4c53804cf68b7e74a1e6429c34.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20230706/ed6c29ec8f9b41cc8a1b39e77dc20513.jpg"
+    ],
+    "description": "Hermes Bride-a-Brac CabrioleH",
+    "sourceUrl": "https://pont.uz/product/5345866"
+  },
+  {
+    "id": "pont-H078852CC89黑金Noir",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Hermes",
+    "name": "Hermes O'Kelly Pendant Necklace Black Gold",
+    "article": "H078852CC89黑金Noir",
+    "basePrice": 6776380.0,
+    "currency": "UZS",
+    "originalPrice": 7512980.0,
+    "discountPercent": 9.8,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250704/5184231dcbc44053b6827eb2a09d74a3.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250704/45c34f30a60445f999f71889bb678b7c.jpg",
+      "https://cdn.poizon.com/materialPicPath/77ae7a9ce0f04e40bfa22a446b6165da.jpg"
+    ],
+    "description": "Hermes O'Kelly Pendant Necklace Black Gold",
+    "sourceUrl": "https://pont.uz/product/1018077"
+  },
+  {
+    "id": "pont-H082214CC18",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Hermes",
+    "name": "Hermes Constance Slim Etoupe",
+    "article": "H082214CC18",
+    "basePrice": 41459300.0,
+    "currency": "UZS",
+    "originalPrice": 47861300.0,
+    "discountPercent": 13.38,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240731/f63c69af5eba497fa3552148782c3e82.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240731/cfbf824ca030422fbf206d0039d8938b.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20230316/19eabad62dff4fbb9b6124635cbaaca0.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240731/26320aa3da5e4865836bff3fefb53fbc.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240731/50c9430488a347a2877b852039733cfd.jpg"
+    ],
+    "description": "Hermes Constance Slim Etoupe",
+    "sourceUrl": "https://pont.uz/product/4302086"
+  },
+  {
+    "id": "pont-882773209",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Hermes Chypre, размер 41.5, Имеется оригинальная коробка для обуви",
+    "article": "882773209",
+    "basePrice": 13414540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250629/323ae862a5ef4293b519b08ce6151559.jpg"
+    ],
+    "sizes": [
+      "41.5",
+      "42",
+      "43"
+    ],
+    "sizePrices": {
+      "41.5": {
+        "price": 13414540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hermes Chypre",
+    "sourceUrl": "https://pont.uz/product/24649937",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-776816850",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Hermes Bouncing Brown, размер 39, Имеется оригинальная коробка для обуви",
+    "article": "776816850",
+    "basePrice": 26299140.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20241202/ae2992c9c39f4f6c9fce77c1f8cb3c3b.jpeg"
+    ],
+    "sizes": [
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 26299140.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hermes Bouncing Brown",
+    "sourceUrl": "https://pont.uz/product/18144145",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-8301532",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Hermes",
+    "name": "Hermes Embroidered Logo Scarf Denim Blue",
+    "article": "8301532",
+    "basePrice": 7940150.0,
+    "currency": "UZS",
+    "originalPrice": 8032650.0,
+    "discountPercent": 1.15,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240114/af797611c6c4468fbca49dbf310aa6e4.png",
+      "https://cdn.poizon.com/trade/gondor/10605222/20240114-87b54f1e6895a794-w750h750.png"
+    ],
+    "description": "Hermes Embroidered Logo Scarf Denim Blue",
+    "sourceUrl": "https://pont.uz/product/8301532"
+  },
+  {
+    "id": "pont-H1E4509DJ90",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Hermes",
+    "name": "Hermes SS21 Parcours sans Faute",
+    "article": "H1E4509DJ90",
+    "basePrice": 13418180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250421/9645cbbcbcc04ecfb495b466c4e2d38e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260506/7e5feacbd62a47aa82b9a6a21f029106.jpg",
+      "https://cdn.poizon.com/trade/gondor/10686635/20250214-d11ab8a681e19eeb-w1000h1000.png",
+      "https://cdn.poizon.com/node-common/MjIyMTYyMzEyOTc2OTU1Mw==.jpg",
+      "https://cdn.poizon.com/trade/gondor/10686635/20250214-1b924ee9ce232414-w1000h1000.png"
+    ],
+    "sizes": [
+      "38"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 13418180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hermes SS21 Parcours sans Faute",
+    "sourceUrl": "https://pont.uz/product/1600183",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-615098466",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Hoka One One Anacapa Low, размер 40",
+    "article": "615098466",
+    "basePrice": 3392540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240718/774af62319154425875a60bc2f7d7b4b.jpg"
+    ],
+    "sizes": [
+      "40",
+      "42"
+    ],
+    "sizePrices": {
+      "40": {
+        "price": 3392540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "HOKA ONE ONE Anacapa Low обладает следующими особенностями: - Верх из нубуковой кожи, сертифицированной Leather Working Group, обеспечивает водонепроницаемость и долговечность. - Использование переработанного полиэстера в воротнике, сетке и шнурках способствует устойчивому производству. - Подошва Vibram® Megagrip предназначена для максимального сцепления на сложных поверхностях. - Промежуточная подошва из EVA обеспечивает улучшенную амортизацию и плавный ход. - GORE-TEX ткань с листовым ботинком содержит 45% переработанного материала по весу, что улучшает экологичность обуви. - Легкая конструкция делает обувь идеальной для длительных прогулок без утомления. - Рокерный дизайн, похожий на беговые кроссовки, помогает обуви продвигать вас вперед, делая каждый шаг более эффективным. - Уникальная конструкция обеспечивает стабильность даже при использовании мягкой промежуточной подошвы.",
+    "sourceUrl": "https://pont.uz/product/3395261",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-610059539",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Hoka One One Speedgoat 5, размер 40",
+    "article": "610059539",
+    "basePrice": 2910340.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240718/b45a9d9df27a494ab5e3ed5363a7a183.jpg"
+    ],
+    "sizes": [
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "sizePrices": {
+      "40": {
+        "price": 2910340.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Speedgoat 5",
+    "sourceUrl": "https://pont.uz/product/2610439",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-876861202",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Hoka One One Mafate Three 2 Red, размер 42, Красный",
+    "article": "876861202",
+    "basePrice": 2335320.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250602/d3c5df9a164845bbba3cb0f4a04292ad.png"
+    ],
+    "sizes": [
+      "42",
+      "44",
+      "46"
+    ],
+    "sizePrices": {
+      "42": {
+        "price": 2335320.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Mafate Three 2 Red",
+    "sourceUrl": "https://pont.uz/product/24310134",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-604375529",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Hoka One One Speedgoat 4, размер 41",
+    "article": "604375529",
+    "basePrice": 3074140.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240411/8c74eeac5d8d4d7ea52054f5b5bd30cf.jpg"
+    ],
+    "sizes": [
+      "41",
+      "42",
+      "42.5"
+    ],
+    "sizePrices": {
+      "41": {
+        "price": 3074140.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Speedgoat 4",
+    "sourceUrl": "https://pont.uz/product/1696369",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-613747010",
+    "source": "pont",
+    "category": "caps",
+    "brand": "Unknown",
+    "name": "Hoka One One Anacapa GTX, размер 40.5",
+    "article": "613747010",
+    "basePrice": 1974450.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20220815/ee4da8608d434a509230a22d6c88769f.jpg"
+    ],
+    "sizes": [
+      "40.5",
+      "41",
+      "44"
+    ],
+    "sizePrices": {
+      "40.5": {
+        "price": 1974450.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Anacapa GTX",
+    "sourceUrl": "https://pont.uz/product/3190435",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-655684230",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Hoka One One Ora Recover, размер 37⅓, Черный",
+    "article": "655684230",
+    "basePrice": 1140050.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240719/3371b2a4788e4cb6a78192b7ca97eb9f.jpg"
+    ],
+    "sizes": [
+      "37⅓",
+      "36"
+    ],
+    "sizePrices": {
+      "37⅓": {
+        "price": 1140050.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Ora Recover",
+    "sourceUrl": "https://pont.uz/product/9173995",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-1132210-DLL",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Hoka One One",
+    "name": "Hoka One One Clifton 9",
+    "article": "1132210-DLL",
+    "basePrice": 2464540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/fda08031eae14d29aaec35644bb690e1.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/aaf1a0cf0ab742249d9019711e94b1e1.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121008/0707a90c4bd5cedc0656801c45c67abd.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/11c4e2652a5f43f6a04972a8ba8d81a8.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121008/710359013e082295488107330fae8758.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/fe688b0a9eac4f5cbd39f11a9bace822.jpg"
+    ],
+    "sizes": [
+      "46"
+    ],
+    "sizePrices": {
+      "46": {
+        "price": 2464540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Clifton 9",
+    "sourceUrl": "https://pont.uz/product/10693080",
+    "sizePriceMode": "shared_public_price"
+  },
+  {
+    "id": "pont-965200791",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Hoka One One Kaha 3 GTX, размер 37, Красно-коричневый",
+    "article": "965200791",
+    "basePrice": 4406180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250916/65857133cf8e4dfb9fbbf90035cadb44.jpg"
+    ],
+    "sizes": [
+      "37",
+      "36",
+      "38",
+      "38.5",
+      "39"
+    ],
+    "sizePrices": {
+      "37": {
+        "price": 4406180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Hoka One One Kaha 3 GTX",
+    "sourceUrl": "https://pont.uz/product/17704629",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-765602456",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Jeep Snow Boots, размер 38, Черный",
+    "article": "765602456",
+    "basePrice": 1172540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20251022/4a04554271a24dc4a4e68a13a76092d6.jpg"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 1172540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep Snow Boots",
+    "sourceUrl": "https://pont.uz/product/17485042",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-605254170",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Jeep Outdoor High-Top Boots Black, размер 38",
+    "article": "605254170",
+    "basePrice": 1063340.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20220211/3cfec96c4ef2400fbb11a504407c5d6f.jpg"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 1063340.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep обладает следующими особенностями: - Разработан для активного отдыха и приключений на открытом воздухе. - Прочная конструкция подходит для езды по бездорожью. - Внедорожник предлагает высокий уровень комфорта и безопасности. - Технологии помогают водителю справляться с различными погодными условиями. - Экологические характеристики уменьшают воздействие на окружающую среду. - Современные системы помощи водителю улучшают общий опыт вождения. - Дизайн сочетает классические черты Jeep с современными элементами. - Подходит для семей, ищущих надежный и многофункциональный автомобиль. - Производительность и долговечность делают его популярным выбором среди любителей внедорожников.",
+    "sourceUrl": "https://pont.uz/product/1827035",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-P950NAF052-DM1",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Jeep",
+    "name": "Jeep Classic Tassel Scarf",
+    "article": "P950NAF052-DM1",
+    "basePrice": 443780.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250812/f8ca388733ce4b08b95f02b9419b8eba.png"
+    ],
+    "description": "Jeep Classic Tassel Scarf",
+    "sourceUrl": "https://pont.uz/product/27427660"
+  },
+  {
+    "id": "pont-747268713",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Jeep одежда (арт. P84JMWD062), размер M, Черный",
+    "article": "747268713",
+    "basePrice": 1564700.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025040605/9c3ba91085c4eb5b27cbaf63ce6eaaf0.jpg"
+    ],
+    "sizes": [
+      "M",
+      "S",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 1564700.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep одежда (арт. P84JMWD062)",
+    "sourceUrl": "https://pont.uz/product/16391675",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-857468334",
+    "source": "pont",
+    "category": "eyewear",
+    "brand": "Unknown",
+    "name": "Jeep тапочки (арт. P750M14704), размер 39, Черный",
+    "article": "857468334",
+    "basePrice": 589380.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250506/e4f6f60f16314b9580651b50cfb1ccdc.jpg"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 589380.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep тапочки (арт. P750M14704)",
+    "sourceUrl": "https://pont.uz/product/23073825",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-802787262",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Jeep обувь для спорта (арт. P651W16123), размер 35, Белый с коричневым",
+    "article": "802787262",
+    "basePrice": 1081540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250217/989c33a7436d4ace895adf85574c0cdd.jpg"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 1081540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep обувь для спорта (арт. P651W16123)",
+    "sourceUrl": "https://pont.uz/product/19784604",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-622036650",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Jeep обувь для спорта (арт. 4563057), размер 38, Серый",
+    "article": "622036650",
+    "basePrice": 749550.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250418/00676afe4447405aa6fb79774ee87d89.jpg"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 749550.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep обувь для спорта (арт. 4563057)",
+    "sourceUrl": "https://pont.uz/product/4563057",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-627132049",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Jeep обувь для спорта (арт. 5446615), размер 38, Чёрный",
+    "article": "627132049",
+    "basePrice": 1151150.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230714/437b022f496d4971a528b8bd6bece6d3.jpg"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 1151150.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep обувь для спорта (арт. 5446615)",
+    "sourceUrl": "https://pont.uz/product/5446615",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-632669693",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Jeep ботинки (арт. P03230111K), размер 38, Чёрный",
+    "article": "632669693",
+    "basePrice": 1169650.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230912/2bc8557ec4ae44618c86ab1b7ad7f318.jpg"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "38": {
+        "price": 1169650.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Jeep ботинки (арт. P03230111K)",
+    "sourceUrl": "https://pont.uz/product/6289435",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-632638115",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Kappa кроссовки (арт. K0DZ5CC31CJ-012A), размер 35, Белый с коричневым",
+    "article": "632638115",
+    "basePrice": 1295450.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230912/2a0666b8b39a4801b2d843179fe2c7b0.jpg"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "38",
+      "40"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 1295450.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa кроссовки (арт. K0DZ5CC31CJ-012A)",
+    "sourceUrl": "https://pont.uz/product/6287087",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-629883920",
+    "source": "pont",
+    "category": "hoodies",
+    "brand": "Unknown",
+    "name": "Kappa худи (арт. K0D52WT60D), размер M, 玻璃绿-3066",
+    "article": "629883920",
+    "basePrice": 1313950.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031515/835d986f48cdd0dd53594ce66ffd030a.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 1313950.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa худи (арт. K0D52WT60D)",
+    "sourceUrl": "https://pont.uz/product/5845250",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-600307532",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Kappa Low Canvas Shoes Black, размер 37",
+    "article": "600307532",
+    "basePrice": 1012380.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230801/11f759fe566441b9a7eebf9d4e06efcd.jpg"
+    ],
+    "sizes": [
+      "37",
+      "38"
+    ],
+    "sizePrices": {
+      "37": {
+        "price": 1012380.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa Low Canvas Shoes Black",
+    "sourceUrl": "https://pont.uz/product/1047166",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-674280960",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Kappa кроссовки (арт. K0EX5CC21-602), размер 41, серый хаки -602",
+    "article": "674280960",
+    "basePrice": 1358180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240428/3a7df416e9a84c8483acb9e6434f6cc2.jpg"
+    ],
+    "sizes": [
+      "41",
+      "43",
+      "45"
+    ],
+    "sizePrices": {
+      "41": {
+        "price": 1358180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa кроссовки (арт. K0EX5CC21-602)",
+    "sourceUrl": "https://pont.uz/product/11354664",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-733051390",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Kappa Dynamic Support Low Running Shoes Gray, размер 39, Майя рисовые зёрен/холодный серый",
+    "article": "733051390",
+    "basePrice": 1117940.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250401/30e5a47d0f2349ab9904e6d6c60edff5.jpg"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 1117940.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa Dynamic Support Low Running Shoes Gray",
+    "sourceUrl": "https://pont.uz/product/15448700",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-649401195",
+    "source": "pont",
+    "category": "hoodies",
+    "brand": "Unknown",
+    "name": "Kappa Retro Hoodie, размер M, Черный-990",
+    "article": "649401195",
+    "basePrice": 1358180.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250317/c9bd43a17340421caee16240dce34af9.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 1358180.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa Retro Hoodie",
+    "sourceUrl": "https://pont.uz/product/8286248",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-K0C48BD02AE-5306",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Kappa",
+    "name": "Kappa сумки (арт. K0C48BD02AE-5306)",
+    "article": "K0C48BD02AE-5306",
+    "basePrice": 1128950.0,
+    "currency": "UZS",
+    "originalPrice": 1184450.0,
+    "discountPercent": 4.69,
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250102/7fef662309424c11abf7f4ca7867b60e.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20250211/cd7fa80d645e491b856ae615274d3613.png",
+      "https://cdn.poizon.com/stark/stark-web/1642528559/fcda1ebc676defbf909b16c600adf796.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250211/f957402594324385a2c799408a10a50b.png",
+      "https://cdn.poizon.com/stark/stark-web/1642528559/3ec84f76c78155dc8b67d7f0260aa994.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1642528559/f7be554a1789bd71f4b4a4c44c69143e.jpg",
+      "https://cdn.poizon.com/stark/stark-web/1642528559/fa1a52912e34a822478265b9ed4333a5.jpg"
+    ],
+    "description": "Kappa сумки (арт. K0C48BD02AE-5306)",
+    "sourceUrl": "https://pont.uz/product/2963101"
+  },
+  {
+    "id": "pont-600643596",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Unknown",
+    "name": "Kappa кроссовки (арт. K0AW5VS01-318), размер 35",
+    "article": "600643596",
+    "basePrice": 607580.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20230721/f36d55174cb94e3c8670a778718c7d56.jpg"
+    ],
+    "sizes": [
+      "35",
+      "36"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 607580.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kappa кроссовки (арт. K0AW5VS01-318)",
+    "sourceUrl": "https://pont.uz/product/1091322",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-756330319",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki одежда (арт. KS-LMMY1107-YH240), размер M, Черный",
+    "article": "756330319",
+    "basePrice": 734980.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025040818/77b8888fe0f511e84b4f74e525ba6e03.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 734980.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki одежда (арт. KS-LMMY1107-YH240)",
+    "sourceUrl": "https://pont.uz/product/16955584",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-968128114",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki EVA, размер 35",
+    "article": "968128114",
+    "basePrice": 352780.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250920/6fd8a3fec51248c4b8f101662da3e97b.png"
+    ],
+    "sizes": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "sizePrices": {
+      "35": {
+        "price": 352780.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki EVA",
+    "sourceUrl": "https://pont.uz/product/29193002",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-650758448",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki одежда (арт. K1C02-B1956), размер M(165/84A), 微风蓝",
+    "article": "650758448",
+    "basePrice": 481300.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250412/ff5c2468dfa744b58d289e78930c251f.png"
+    ],
+    "sizes": [
+      "M(165/84A)"
+    ],
+    "sizePrices": {
+      "M(165/84A)": {
+        "price": 481300.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki одежда (арт. K1C02-B1956)",
+    "sourceUrl": "https://pont.uz/product/8473586",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-715603839",
+    "source": "pont",
+    "category": "jackets",
+    "brand": "Unknown",
+    "name": "Kawasaki Jacket, размер M, Темно-синий",
+    "article": "715603839",
+    "basePrice": 698580.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025040512/35055b96f4ccfea7a495674437bcb3a8.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 698580.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki Jacket",
+    "sourceUrl": "https://pont.uz/product/14440305",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-767095162",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki одежда (арт. KS-JSWZ0301-YH284), размер M, Черный",
+    "article": "767095162",
+    "basePrice": 1230780.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250401/e1d04a5d6c6c471bada26449649a5bfc.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 1230780.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki одежда (арт. KS-JSWZ0301-YH284)",
+    "sourceUrl": "https://pont.uz/product/17570156",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-809628008",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki logo, размер M, 雪花灰",
+    "article": "809628008",
+    "basePrice": 698580.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250401/b15170fc88334f649169f3af55928bd6.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 698580.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki logo",
+    "sourceUrl": "https://pont.uz/product/20491886",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-831671849",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki одежда (арт. LCK-DXQQ2781-LCK192), размер M, 黑色拼米白",
+    "article": "831671849",
+    "basePrice": 680380.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250330/f4cc72a7c350451d813a929978f5850a.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "sizePrices": {
+      "M": {
+        "price": 680380.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki одежда (арт. LCK-DXQQ2781-LCK192)",
+    "sourceUrl": "https://pont.uz/product/21605854",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-863486867",
+    "source": "pont",
+    "category": "accessories",
+    "brand": "Unknown",
+    "name": "Kawasaki Cleanfit, размер S, 黄泥染",
+    "article": "863486867",
+    "basePrice": 552980.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250514/ffc3962382b24ecb9c5d2cdd0080b12d.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 552980.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki Cleanfit",
+    "sourceUrl": "https://pont.uz/product/23468156",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-924955382",
+    "source": "pont",
+    "category": "jackets",
+    "brand": "Unknown",
+    "name": "Kawasaki куртка (арт. KS-LSMJK850-YH445), размер S, Черный",
+    "article": "924955382",
+    "basePrice": 687660.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250730/559bab8bcde842e8a87524ae0d4fc6f1.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "sizePrices": {
+      "S": {
+        "price": 687660.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Kawasaki куртка (арт. KS-LSMJK850-YH445)",
+    "sourceUrl": "https://pont.uz/product/26864028",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-706558789",
+    "source": "pont",
+    "category": "hoodies",
+    "brand": "Lacoste",
+    "name": "Lacoste Hoodie Grey, размер XS-2, Серый",
+    "article": "706558789",
+    "basePrice": 2928540.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/2025031613/f6194cad9a009f7970dbe0bf6e0f052c.jpg"
+    ],
+    "sizes": [
+      "XS-2"
+    ],
+    "sizePrices": {
+      "XS-2": {
+        "price": 2928540.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Lacoste Hoodie Grey",
+    "sourceUrl": "https://pont.uz/product/13873619",
+    "sizePriceMode": "exact_variant"
+  },
+  {
+    "id": "pont-729621451",
+    "source": "pont",
+    "category": "shoes",
+    "brand": "Lacoste",
+    "name": "Lacoste обувь для спорта (арт. 48CMA0014-7B8), размер 42, Серый",
+    "article": "729621451",
+    "basePrice": 1318140.0,
+    "currency": "UZS",
+    "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20240827/98ae25417816441299a0d6ae848dfe1b.jpg"
+    ],
+    "sizes": [
+      "42",
+      "43",
+      "44.5",
+      "46"
+    ],
+    "sizePrices": {
+      "42": {
+        "price": 1318140.0,
+        "currency": "UZS"
+      }
+    },
+    "description": "Lacoste обувь для спорта (арт. 48CMA0014-7B8)",
+    "sourceUrl": "https://pont.uz/product/15225928",
     "sizePriceMode": "exact_variant"
   }
 ];
