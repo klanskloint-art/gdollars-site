@@ -1967,7 +1967,7 @@
       "красный": "red", "красная": "red", "красное": "red", "красные": "red", "синий": "blue", "синяя": "blue", "синее": "blue", "синие": "blue", "голубой": "light blue", "голубая": "light blue", "черный": "black", "чёрный": "black", "белый": "white", "белая": "white", "розовый": "pink", "розовая": "pink", "желтый": "yellow", "жёлтый": "yellow", "оранжевый": "orange", "фиолетовый": "purple", "серый": "grey", "серебристый": "silver", "бежевый": "beige", "коричневый": "brown" };
     const norm = value => String(value || "").toLowerCase().replace(/ё/g, "е");
     const matchesQuery = p => {
-      const colorName = typeof p.colorName === "string" ? p.colorName : (p.colorName && (p.colorName[state.lang] || p.colorName.ru || p.colorName.en)) || "";
+      const colorName = typeof p.colorName === "string" ? p.colorName : (p.colorName ? [p.colorName.ru, p.colorName.en, p.colorName[state.lang]].filter(Boolean).join(" ") : "");
       const raw = norm([p.brand, p.name, p.category, colorName, p.colorGroup].filter(Boolean).join(" "));
       const tokens = norm(q).split(/\\s+/).filter(Boolean);
       return tokens.every(token => {
