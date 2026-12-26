@@ -2228,6 +2228,7 @@
     const statusHtml = p.source === "pont" && (!p.pontVariantsLoaded || p.pontVariantError)
       ? `<p class="small muted" id="pontVariantStatus">${p.pontVariantError ? (state.lang === "ru" ? "PONT пока не подтвердил цену выбранного размера." : "PONT has not confirmed the selected size price yet.") : (state.lang === "ru" ? "Проверяем размеры и цены на PONT…" : "Checking sizes and prices on PONT…")}</p>` : "";
     const gallery = `<div class="pdp-editorial-gallery">
+      <button type="button" class="pdp-photo-back" data-action="product-back" aria-label="${state.lang === "ru" ? "Назад к каталогу" : "Back to catalog"}"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
       ${media(p, "pdp-media", true)}
       ${p.images.length > 1 ? `<button type="button" class="pdp-gallery-arrow pdp-gallery-prev" data-action="gallery-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="pdp-gallery-arrow pdp-gallery-next" data-action="gallery-next" aria-label="Следующее фото">›</button>` : ""}
       ${p.images.length > 1 ? `<div class="pdp-gallery-dots" aria-label="Фотографии товара">${p.images.map((src, i) => `<button type="button" class="pdp-dot" data-action="gallery-dot" data-index="${i}" aria-label="Фото ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(imgUrl(src, 180))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>` : ""}
@@ -4003,7 +4004,7 @@
     modal.id = "returnPolicyModal";
     modal.className = "return-policy-overlay";
     const ru = state.lang === "ru";
-    modal.innerHTML = '<div class="return-policy-backdrop" data-action="return-policy-close"></div><section class="return-policy-card" role="dialog" aria-modal="true" aria-labelledby="returnPolicyTitle"><button class="return-policy-x" type="button" data-action="return-policy-close" aria-label="Закрыть">×</button><h2 id="returnPolicyTitle">' + (ru ? 'Товар можно вернуть, если не подойдёт размер или обнаружится брак' : 'You can return the item if the size does not fit or a defect is found') + '</h2><ol><li>' + (ru ? 'Не срывайте пломбы' : 'Do not remove the seals') + '</li><li>' + (ru ? 'В течение 2 дней после получения напишите в Telegram ' : 'Within 2 days after receiving the item, message us on Telegram ') + '<b>@MadisonSupport</b>' + (ru ? ', чтобы оформить возврат.' : ' to request a return.') + '</li><li>' + (ru ? 'Отправьте товар — поддержка подскажет, как это сделать быстро и удобно. Обратную доставку оплачиваем мы.' : 'Send the item — support will guide you through the process. We cover return shipping.') + '</li></ol><a class="return-policy-telegram" href="https://t.me/MadisonSupport" target="_blank" rel="noopener">' + (ru ? 'Открыть Telegram' : 'Open Telegram') + '</a></section>';
+    modal.innerHTML = '<div class="return-policy-backdrop" data-action="return-policy-close"></div><section class="return-policy-card" role="dialog" aria-modal="true" aria-labelledby="returnPolicyTitle"><button class="return-policy-x" type="button" data-action="return-policy-close" aria-label="Закрыть">×</button><h2 id="returnPolicyTitle">' + (ru ? 'Товар можно вернуть, если не подойдёт размер или обнаружится брак' : 'You can return the item if the size does not fit or a defect is found') + '</h2><ol><li>' + (ru ? 'Не срывайте пломбы' : 'Do not remove the seals') + '</li><li>' + (ru ? 'В течение 2 дней после получения напишите в Telegram ' : 'Within 2 days after receiving the item, message us on Telegram ') + '<b>@MadisonSupport</b>' + (ru ? ', чтобы оформить возврат.' : ' to request a return.') + '</li><li>' + (ru ? 'Отправьте товар — поддержка подскажет, как это сделать быстро и удобно. Обратную доставку оплачиваем мы.' : 'Send the item — support will guide you through the process. We cover return shipping.') + '</li></ol><a class="return-policy-telegram" href="https://t.me/MadisonSupport" target="_blank" rel="noopener">' + (ru ? 'Перейти' : 'Go to Telegram') + '</a></section>';
     document.body.appendChild(modal);
     document.body.classList.add("noscroll");
   }
@@ -4163,6 +4164,10 @@
         state.keepFilters = false;
         navigate(target.slice(1));
       }
+    } else if (action === "product-back") {
+      e.preventDefault();
+      const currentProduct = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
+      navigate("catalog-" + (currentProduct && currentProduct.category ? currentProduct.category : "shoes"));
     } else if (action === "gallery-dot" || action === "gallery-prev" || action === "gallery-next") {
       const p = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
       const img = $(".pdp-media img");
