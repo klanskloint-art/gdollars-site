@@ -13599,3 +13599,67 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     box-sizing:border-box!important;
   }
 }
+
+
+/* FIX: the live shoe catalog is Pont markup (.pont-listing), not .page.srch.
+   Center the real results column and its #grid on tablets. */
+@media screen and (min-width:600px) and (max-width:1400px) {
+  html body #app section.pont-listing {
+    display:block!important;
+    width:calc(100% - 32px)!important;
+    max-width:1240px!important;
+    min-width:0!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding-left:0!important;
+    padding-right:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-results-layout {
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-sidebar { display:none!important; }
+  html body #app section.pont-listing .pont-results {
+    display:block!important;
+    float:none!important;
+    position:static!important;
+    transform:none!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-results #grid.grid {
+    display:grid!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:20px!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #grid.grid > .card {
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    margin:0!important;
+    box-sizing:border-box!important;
+  }
+}
+@media screen and (min-width:900px) and (max-width:1400px) and (orientation:landscape) {
+  html body #app section.pont-listing .pont-results #grid.grid {
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+}
