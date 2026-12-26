@@ -26,6 +26,32 @@
 @keyframes entry-progress{from{transform:translateX(0)}to{transform:translateX(138%)}} 
 @media(prefers-reduced-motion:reduce){#entry-splash .entry-loader:after{animation:none;width:60%}}
 </style>
+
+<style id="avenue-final-layout-fix">
+/* Last-loaded hard override: desktop/tablet footwear brands centered and white cart. */
+@media screen and (min-width:600px) {
+ html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+  display:flex!important; flex-direction:row!important; flex-wrap:nowrap!important;
+  justify-content:center!important; align-items:flex-start!important;
+  gap:clamp(4px,.8vw,10px)!important; width:100%!important; max-width:1120px!important;
+  margin-left:auto!important; margin-right:auto!important; padding-left:8px!important;
+  padding-right:8px!important; overflow-x:auto!important; overflow-y:hidden!important;
+  position:static!important; left:auto!important; transform:none!important; box-sizing:border-box!important;
+ }
+ html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile {
+  flex:0 1 clamp(48px,7.8vw,90px)!important; width:auto!important; min-width:0!important;
+  max-width:90px!important; margin:0!important; box-sizing:border-box!important;
+ }
+ html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile > span {
+  width:100%!important; height:clamp(62px,7.5vw,90px)!important; box-sizing:border-box!important;
+ }
+}
+html body #app .cartbtn, html body #app a.cartbtn, html body #app button.cartbtn {
+ background:#fff!important; color:#171717!important; border:1px solid #e5e5e5!important;
+ box-shadow:none!important;
+}
+html body #app .cartbtn svg { color:#171717!important; stroke:#171717!important; }
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
