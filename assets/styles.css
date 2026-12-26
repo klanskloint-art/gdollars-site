@@ -12841,3 +12841,24 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
 #app .pont-search.pont-search-rotating input:not(:placeholder-shown)~.pont-search-hints{display:none!important}
 @keyframes avenuePontHint{0%,7%{opacity:0;transform:translateY(8px)}9%,17%{opacity:1;transform:translateY(0)}19%,100%{opacity:0;transform:translateY(-8px)}}
 @media(prefers-reduced-motion:reduce){#app .pont-search-hints>span{animation:none!important}#app .pont-search-hints>span:first-child{opacity:1!important}}
+
+
+/* Match the search field size and vertical position on every "View all" catalog page. */
+@media(max-width:760px){
+ body.is-catalog-route #app .page.srch .srch-topline{gap:10px!important;margin-top:8px!important;margin-bottom:14px!important}
+ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch{
+  width:calc(100% - 24px)!important;max-width:680px!important;
+  height:64px!important;min-height:64px!important;flex-basis:64px!important;
+  margin:-2px auto 0!important;padding:0 18px 0 24px!important;
+  border-radius:999px!important;box-sizing:border-box!important
+ }
+ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch input{font-size:18px!important}
+ body.is-catalog-route #app .page.srch .srch-topline .srch-ph-roll{left:24px!important;right:58px!important;font-size:18px!important}
+ body.is-catalog-route #app .pont-title-search{gap:10px!important;margin-top:8px!important;margin-bottom:14px!important}
+ body.is-catalog-route #app .pont-title-search .pont-search{
+  width:calc(100% - 24px)!important;max-width:680px!important;
+  height:64px!important;min-height:64px!important;flex-basis:64px!important;
+  margin:-2px auto 0!important;padding:0 18px 0 24px!important
+ }
+ body.is-catalog-route #app .pont-search-hints{left:24px!important;font-size:18px!important}
+}
