@@ -13761,3 +13761,58 @@ html body #app > .hdr > .nav a[aria-current="page"]{
 #app > header.hdr .hdr-row .hdr-tools > a.cartbtn > #cartCount[hidden] {
   display:none!important;
 }
+
+
+/* AVENUE GLOBAL — center the 3-column product layout on tablets and desktop.
+   Keep the same three-column rhythm in both landscape and portrait layouts. */
+@media screen and (min-width:600px) {
+  html body #app section.pont-listing .pont-results-layout {
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body #app section.pont-listing .pont-results {
+    display:block!important;
+    float:none!important;
+    width:100%!important;
+    max-width:1320px!important;
+    min-width:0!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding-left:0!important;
+    padding-right:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-results #grid.grid,
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    float:none!important;
+    position:static!important;
+    transform:none!important;
+    width:100%!important;
+    max-width:1320px!important;
+    min-width:0!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding:0!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    align-content:start!important;
+    gap:22px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #grid.grid > .card {
+    display:block!important;
+    float:none!important;
+    position:relative!important;
+    transform:none!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:none!important;
+    margin:0!important;
+    box-sizing:border-box!important;
+  }
+}
