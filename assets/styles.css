@@ -12475,3 +12475,27 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
 #app .pont-listing .pont-search input::placeholder{color:#929292!important;opacity:1!important}
 #app .pont-listing .pont-search svg{width:25px!important;height:25px!important;flex:0 0 25px!important;stroke:#111!important}
 @media(max-width:760px){#app .pont-listing .pont-search{height:56px!important;min-height:56px!important;margin:16px 0 24px!important;padding:0 18px!important;border-radius:30px!important}}
+
+/* Definitive Pont-like category search: override legacy lime styles. */
+#app:has(section.pont-listing) header.hdr form#searchForm,
+#app:has(.pont-listing) > header.hdr #searchForm{display:none!important}
+#app section.pont-listing label.pont-search,
+#app .pont-listing .pont-title-search label.pont-search{
+ display:flex!important;position:relative!important;align-items:center!important;
+ width:100%!important;height:58px!important;min-height:58px!important;
+ margin:18px 0 26px!important;padding:0 20px 0 24px!important;
+ box-sizing:border-box!important;border:1px solid #ededed!important;
+ border-radius:32px!important;background:#f5f5f5!important;
+ box-shadow:none!important;color:#111!important;gap:12px!important;
+}
+#app section.pont-listing label.pont-search input,
+#app .pont-listing .pont-title-search label.pont-search input{
+ display:block!important;flex:1 1 auto!important;width:100%!important;min-width:0!important;
+ height:100%!important;margin:0!important;padding:0!important;border:0!important;
+ outline:0!important;background:transparent!important;box-shadow:none!important;
+ color:#171717!important;font-size:17px!important;font-weight:400!important;
+}
+#app section.pont-listing label.pont-search input::placeholder{color:#999!important;opacity:1!important}
+#app section.pont-listing label.pont-search span{display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 26px!important;width:26px!important;height:26px!important;color:#111!important}
+#app section.pont-listing label.pont-search span svg{width:25px!important;height:25px!important;stroke:#111!important;fill:none!important}
+@media(max-width:760px){#app section.pont-listing label.pont-search{height:56px!important;min-height:56px!important;margin:16px 0 24px!important;padding:0 18px!important}}
