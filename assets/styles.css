@@ -14415,3 +14415,7 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .card .card-brand{display:inline-flex!important;align-items:center!important;gap:5px!important}
 #app .card .card-brand-check{display:inline-flex!important;flex:0 0 14px!important;align-items:center!important;justify-content:center!important;width:14px!important;height:14px!important;min-width:14px!important;max-width:14px!important;border-radius:50%!important;background:#1769ff!important;color:#fff!important;font-size:10px!important;font-weight:900!important;line-height:1!important;box-shadow:0 0 0 1px rgba(23,105,255,.12)!important}
 #app .card .card-original,#app .card .card-days{display:none!important}
+
+/* Fine tune: slightly smaller blue brand checks and lift the mobile search field. */
+#app .card .card-brand-check{flex-basis:12px!important;width:12px!important;height:12px!important;min-width:12px!important;max-width:12px!important;font-size:9px!important}
+@media(max-width:700px){#app > .hdr .hdr-row > form#searchForm.search{margin-top:-8px!important;transform:translateY(-4px)!important}}
