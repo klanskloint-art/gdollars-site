@@ -12650,3 +12650,24 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{wid
   min-width:0!important;
   font-size:17px!important;
 }
+
+/* Latest shoe catalog: black bag, narrower search and inset product cards. */
+#app>.hdr .cartbtn,#app>.hdr .cartbtn svg{color:#111!important;stroke:#111!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
+#app section.srch .srch-topline .srch-msearch{
+  width:calc(100% - 30px)!important;max-width:660px!important;
+  height:52px!important;min-height:52px!important;flex-basis:52px!important;
+  margin:0 auto!important;border-radius:28px!important;box-sizing:border-box!important
+}
+#app section.srch .srch-depts{gap:9px!important;margin:8px 0 14px!important}
+#app section.srch .srch-dept{flex:0 0 82px!important;width:82px!important;min-width:82px!important;max-width:82px!important}
+#app section.srch .srch-grid{width:100%!important}
+#app section.srch .srch-cards{
+  width:calc(100% - 16px)!important;max-width:760px!important;
+  margin-left:auto!important;margin-right:auto!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:12px!important
+}
+#app section.srch .srch-cards .listing-card{min-width:0!important;width:100%!important}
+#app section.srch .srch-cards .listing-card .listing-art-wrap{background:#fff!important}
+#app section.srch .srch-cards .listing-card .card-art,
+#app section.srch .srch-cards .listing-card .card-art img{background:#fff!important;object-fit:contain!important}
