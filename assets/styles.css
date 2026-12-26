@@ -12826,3 +12826,18 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
 #app section.srch .srch-msearch:has(input:focus) .srch-ph-roll,
 #app section.srch .srch-msearch:has(input:not(:placeholder-shown)) .srch-ph-roll{display:none!important}
 @media(prefers-reduced-motion:reduce){#app section.srch .srch-ph-roll span{animation:none!important}#app section.srch .srch-ph-roll span:first-child{opacity:1!important}}
+
+
+/* Catalog search: rotating placeholder suggestions (the actual #pontSearch field). */
+#app .pont-search.pont-search-rotating{position:relative!important;isolation:isolate!important}
+#app .pont-search.pont-search-rotating input{position:relative!important;z-index:2!important;background:transparent!important}
+#app .pont-search-hints{position:absolute!important;z-index:1!important;left:20px!important;right:54px!important;top:50%!important;transform:translateY(-50%)!important;height:1.35em!important;overflow:hidden!important;pointer-events:none!important;color:#929292!important;font-size:inherit!important;line-height:1.35!important;white-space:nowrap!important}
+#app .pont-search-hints>span{position:absolute!important;left:0!important;top:0!important;opacity:0!important;animation:avenuePontHint 12s infinite!important;white-space:nowrap!important}
+#app .pont-search-hints>span:nth-child(2){animation-delay:-9.6s!important}
+#app .pont-search-hints>span:nth-child(3){animation-delay:-7.2s!important}
+#app .pont-search-hints>span:nth-child(4){animation-delay:-4.8s!important}
+#app .pont-search-hints>span:nth-child(5){animation-delay:-2.4s!important}
+#app .pont-search.pont-search-rotating input:placeholder-shown~.pont-search-hints{display:block!important}
+#app .pont-search.pont-search-rotating input:not(:placeholder-shown)~.pont-search-hints{display:none!important}
+@keyframes avenuePontHint{0%,7%{opacity:0;transform:translateY(8px)}9%,17%{opacity:1;transform:translateY(0)}19%,100%{opacity:0;transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){#app .pont-search-hints>span{animation:none!important}#app .pont-search-hints>span:first-child{opacity:1!important}}
