@@ -12633,3 +12633,20 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{wid
 #app:has(section.srch) .srch-dept{flex:0 0 76px!important;width:76px!important;min-width:76px!important;max-width:76px!important;min-height:91px!important;padding:5px 4px 7px!important;gap:4px!important;font-size:11px!important;line-height:1.12!important}
 #app:has(section.srch) .srch-dept-pic{width:66px!important;height:55px!important;min-height:55px!important;border:0!important;border-radius:10px!important;background:#fff!important}
 #app:has(section.srch) .srch-dept-pic img{width:100%!important;height:100%!important;object-fit:contain!important}
+
+/* Search field sizing matched to the approved compact catalog reference. */
+#app section.srch .srch-topline .srch-msearch{
+  width:calc(100% - 16px)!important;
+  max-width:none!important;
+  height:54px!important;
+  min-height:54px!important;
+  flex:0 0 54px!important;
+  margin:0 auto!important;
+  padding:0 18px!important;
+  border-radius:28px!important;
+  box-sizing:border-box!important;
+}
+#app section.srch .srch-topline .srch-msearch input{
+  min-width:0!important;
+  font-size:17px!important;
+}
