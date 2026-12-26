@@ -12520,3 +12520,16 @@ body.is-catalog-route .pont-title-search .pont-search input::placeholder{color:#
 body.is-catalog-route .pont-title-search .pont-search span{display:flex!important;flex:0 0 26px!important;width:26px!important;height:26px!important;align-items:center!important;justify-content:center!important;color:#111!important}
 body.is-catalog-route .pont-title-search .pont-search span svg{width:25px!important;height:25px!important;stroke:#111!important;fill:none!important}
 @media(max-width:760px){body.is-catalog-route .pont-title-search{gap:12px!important;margin-bottom:16px!important}body.is-catalog-route .pont-title-search .page-head h1{font-size:30px!important}}
+
+/* FINAL CATEGORY LISTING OVERRIDE — match actual viewListing markup (.srch-topline/.srch-msearch). */
+body.is-catalog-route #app > .hdr #searchForm,
+body.is-catalog-route #app .hdr #searchForm{display:none!important;visibility:hidden!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important}
+body.is-catalog-route #app .page.srch .srch-topline{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:14px!important;width:100%!important;margin:14px 0 18px!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-head{display:block!important;flex:0 0 auto!important;width:100%!important;margin:0!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-head h1{margin:0!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-msearch{display:flex!important;position:relative!important;flex:0 0 56px!important;width:100%!important;max-width:none!important;height:56px!important;min-height:56px!important;box-sizing:border-box!important;margin:0!important;padding:0 18px 0 22px!important;align-items:center!important;gap:12px!important;border:1px solid #e8e8e8!important;border-radius:999px!important;background:#f5f5f5!important;color:#171717!important;box-shadow:none!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-msearch input{display:block!important;flex:1 1 auto!important;width:100%!important;min-width:0!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;outline:0!important;background:transparent!important;color:#171717!important;font:400 17px Inter,Arial,sans-serif!important;box-shadow:none!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-msearch input::placeholder{color:#929292!important;opacity:1!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button{display:flex!important;flex:0 0 28px!important;width:28px!important;height:28px!important;min-width:28px!important;margin:0!important;padding:0!important;align-items:center!important;justify-content:center!important;border:0!important;border-radius:0!important;background:transparent!important;color:#171717!important;box-shadow:none!important}
+body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{width:25px!important;height:25px!important;stroke:#171717!important}
+@media(max-width:760px){body.is-catalog-route #app .page.srch .srch-topline{gap:14px!important;margin:14px 0 18px!important}body.is-catalog-route #app .page.srch .srch-topline .srch-head h1{font-size:30px!important}}
