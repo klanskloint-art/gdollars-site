@@ -30,7 +30,10 @@ UA = "GDollars-PublicCatalogImporter/1.0"
 DELAY = float(os.getenv("PONT_DELAY", "0.35"))
 BATCH_SIZE = max(1, int(os.getenv("PONT_BATCH_SIZE", "1000")))
 REFRESH_EXISTING_ONLY = os.getenv("PONT_REFRESH_EXISTING_ONLY", "1").lower() in {"1", "true", "yes"}
-BATCH_OFFSET = max(0, int(os.getenv("PONT_BATCH_OFFSET", "0")))
+BATCH_OFFSET_RAW = os.getenv("PONT_BATCH_OFFSET", "0").strip().lower()
+AUTO_BATCH_OFFSET = BATCH_OFFSET_RAW == "auto"
+BATCH_OFFSET = 0 if AUTO_BATCH_OFFSET else max(0, int(BATCH_OFFSET_RAW))
+STATE_PATH = "data/pont-refresh-state.json"
 MIN_PRODUCT_IMAGES = 1
 HEADERS = {"User-Agent": UA, "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8"}
 
@@ -613,6 +616,11 @@ def main():
     for item in previous_by_id.values():
         if item.get("source") == "pont" and not item.get("sizePrices"):
             apply_shared_public_size_price(item)
+        if str(item.get("source") or "").lower() == "pont" and not item.get("gender"):
+            item["gender"] = gender_for(
+                {}, item.get("name", ""), item.get("description", ""),
+                item.get("category", ""), item.get("sizes") or []
+            )
         title = item.get("name", "")
         if not item.get("brand") or str(item.get("brand")).casefold() in {"unknown", "n/a"}:
             item["brand"] = brand_from_name(title)
@@ -672,7 +680,9 @@ def main():
         for key, value in item.items():
             if value not in (None, "", [], {}):
                 if key == "images":
-                    combined[key] = list(dict.fromkeys((prior.get(key) or []) + value))[:30]
+                    fresh_gallery = unique_images(value)
+                    old_gallery = unique_images(prior.get(key) or [])
+                    combined[key] = fresh_gallery[:30] if len(fresh_gallery) >= 3 else list(dict.fromkeys(fresh_gallery + old_gallery))[:30]
                 elif key == "sizes":
                     combined[key] = list(dict.fromkeys(value)) if item.get("sizeDataVerified") else list(dict.fromkeys((prior.get(key) or []) + value))
                 elif key == "sizePrices":
@@ -699,7 +709,26 @@ def main():
         category_counts[category] = category_counts.get(category, 0) + 1
     print(f"Batch brand distribution: {json.dumps(brand_counts, ensure_ascii=False, sort_keys=True)}")
     print(f"Batch category distribution: {json.dumps(category_counts, ensure_ascii=False, sort_keys=True)}")
+    gallery_3plus = sum(1 for item in final_rows if len(unique_images(item.get("images") or [])) >= 3)
+    gender_counts = {}
+    for item in final_rows:
+        gender = str(item.get("gender") or "missing")
+        gender_counts[gender] = gender_counts.get(gender, 0) + 1
+    if AUTO_BATCH_OFFSET:
+        import math
+        stride = max(1, total_urls // max(1, BATCH_SIZE))
+        while total_urls > 1 and math.gcd(stride, total_urls) != 1:
+            stride += 1
+        next_offset = 0 if scanned >= total_urls else (BATCH_OFFSET + BATCH_SIZE * stride) % max(1, total_urls)
+        os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+        with open(STATE_PATH, "w", encoding="utf-8") as handle:
+            json.dump({"total_urls": total_urls, "next_offset": next_offset,
+                       "last_scanned": scanned, "last_refreshed": refreshed,
+                       "gallery_3plus": gallery_3plus, "updated_at": int(time.time())},
+                      handle, ensure_ascii=False, indent=2)
+        print(f"PONT_REFRESH_CURSOR next_offset={next_offset} total_urls={total_urls}")
     print(f"Exported/retained {len(final_rows)} products; refreshed {refreshed} existing products; added {added} new products; skipped {skipped_complete} already-complete product pages; scanned {scanned} pages of {total_urls}.")
+    print(f"Products with 3+ distinct images: {gallery_3plus}/{len(final_rows)}; gender labels: {json.dumps(gender_counts, ensure_ascii=False, sort_keys=True)}")
 
 if __name__ == "__main__":
     main()
