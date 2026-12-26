@@ -893,7 +893,7 @@
       : (hash === "shop" || hash.startsWith("search=") || hash === "catalog" || hash.startsWith("catalog-") || hash.startsWith("p-") || hash === "brands" || hash === "sale" || hash.startsWith("brand-") || hash === "link") ? "shop"
       : hash === "favorites" ? "favorites"
       : (hash === "account" || hash === "addresses" || hash === "orders" || hash.startsWith("order-") || hash === "delivery" || hash === "contacts") ? "account" : "";
-    $$$(".tab").forEach(a => { a.classList.remove("is-pending"); if (a.dataset.tab === tabOf) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    $$(".tab").forEach(a => { a.classList.remove("is-pending"); if (a.dataset.tab === tabOf) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     document.body.classList.toggle("on-pdp2", hash.startsWith("p-"));
     const withSearch = hash.startsWith("search=") || hash === "home" || hash === "shop" || hash === "catalog" || hash.startsWith("catalog-") || hash.startsWith("brand-");
     document.body.classList.toggle("no-search", !withSearch);
@@ -4171,7 +4171,7 @@
   document.addEventListener("click", e => {
     const tab = e.target && e.target.closest ? e.target.closest(".tab[data-tab]") : null;
     if (!tab) return;
-    $$$(".tab[data-tab]").forEach(item => {
+    $$(".tab[data-tab]").forEach(item => {
       item.classList.remove("is-pending");
       if (item !== tab) item.removeAttribute("aria-current");
     });
