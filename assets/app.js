@@ -876,6 +876,8 @@
 
   let productReturnScrollY = 0;
   let restoreProductScroll = false;
+  // Secondary visual enhancements must never block the first paint after a tab switch.
+  let routeEnhanceToken = 0;
 
   function onRoute() {
     closeSearch();
@@ -947,7 +949,14 @@
     main.innerHTML = view.html;
     document.title = view.title ? view.title + " · " + CFG.brand : CFG.brand;
     if (view.mount) view.mount(main);
-    enhanceRails(main);
+    // Paint the requested screen first; rail controls and reveal effects are decorative
+    // and can be attached on the next frame without delaying navigation.
+    const enhanceToken = ++routeEnhanceToken;
+    requestAnimationFrame(() => {
+      if (enhanceToken !== routeEnhanceToken || !main.isConnected) return;
+      enhanceRails(main);
+      setupReveal(main);
+    });
     if (hash.startsWith("p-") && byId[hash.slice(2)]) liveProduct(byId[hash.slice(2)]);
     const ptOn = $(".ptab.is-on", main);
     if (ptOn) {
@@ -963,7 +972,6 @@
         main.classList.remove("tab-fade"); void main.offsetWidth; main.classList.add("tab-fade");
       } else { bar.scrollLeft = target; ind.classList.add("no-anim"); place(ptOn.offsetLeft, ptOn.offsetWidth); }
     }
-    setupReveal(main);
     if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
       requestAnimationFrame(() => window.scrollTo(0, 0));
     } else if (restoreProductScroll) {
