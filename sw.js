@@ -1,5 +1,5 @@
 // AVENUE GLOBAL: serve already-cached app assets immediately on repeat launches.
-const CACHE = "avenue-global-v95";
+const CACHE = "madison-co-v95";
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
