@@ -91,14 +91,14 @@ class ImporterTests(unittest.TestCase):
 
     def test_existing_product_refreshes_all_size_categories(self):
         cases = [
-            {"category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}},
-            {"category": "hoodies", "sizes": [], "sizePrices": {}},
-            {"category": "hoodies", "sizes": ["S", "M"],
+            {"source": "pont", "sourceUrl": "https://pont.uz/product/1", "category": "hoodies", "sizes": ["S", "M"], "sizePrices": {}},
+            {"source": "pont", "sourceUrl": "https://pont.uz/product/2", "category": "hoodies", "sizes": [], "sizePrices": {}},
+            {"source": "pont", "sourceUrl": "https://pont.uz/product/3", "category": "hoodies", "sizes": ["S", "M"],
              "sizePrices": {"S": {"price": 100, "currency": "UZS"}}},
-            {"category": "hoodies", "sizes": ["S", "M"],
+            {"source": "pont", "sourceUrl": "https://pont.uz/product/4", "category": "hoodies", "sizes": ["S", "M"],
              "sizePrices": {"S": {"price": 100, "currency": "UZS"},
                             "M": {"price": 120, "currency": "UZS"}}},
-            {"category": "shoes", "sizes": ["38", "39"],
+            {"source": "pont", "sourceUrl": "https://pont.uz/product/5", "category": "shoes", "sizes": ["38", "39"],
              "sizePrices": {"38": {"price": 1}, "39": {"price": 2}},
              "sizePriceMode": "shared_public_price"}
         ]
@@ -106,6 +106,7 @@ class ImporterTests(unittest.TestCase):
             with self.subTest(item=item):
                 self.assertTrue(pont.existing_product_needs_refresh(item))
         self.assertFalse(pont.existing_product_needs_refresh({
+            "source": "other", "sourceUrl": "https://example.test/product/1",
             "category": "bags", "sizes": ["One size"], "sizePrices": {}
         }))
 
