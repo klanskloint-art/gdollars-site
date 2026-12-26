@@ -14306,3 +14306,12 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .pdp-photo-back{position:absolute!important;top:16px!important;left:16px!important;z-index:12!important;width:44px!important;height:44px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;border:0!important;border-radius:50%!important;background:rgba(20,20,20,.28)!important;color:#fff!important;box-shadow:0 2px 9px rgba(0,0,0,.16)!important;cursor:pointer!important}
 #app .pdp-photo-back svg{display:block!important;stroke:#fff!important}
 #app .pdp-photo-back:active{transform:scale(.94)}
+
+
+/* PONT-style size selector: quiet grey tray and blue underline for the chosen size. */
+#app .pdp-pont-layout .psz-b{position:relative!important;min-width:48px!important;height:52px!important;padding:0 8px 5px!important;border:0!important;border-radius:0!important;background:transparent!important;color:#242424!important;font-size:18px!important;font-weight:500!important}
+#app .pdp-pont-layout .psz-b[aria-pressed=true]{border:0!important;border-radius:0!important;background:transparent!important;color:#171717!important;font-weight:750!important}
+#app .pdp-pont-layout .psz-b[aria-pressed=true]::after{content:"";position:absolute;left:7px;right:7px;bottom:1px;height:4px;border-radius:5px;background:#586BC6}
+#app .pdp-pont-layout .psz-b.is-out{color:#B8B8B8!important}
+#app .pdp-pont-layout .pdp-pont-specs>div{max-width:210px!important}
+#app .pdp-pont-layout .pdp-pont-specs span{line-height:1.2!important;overflow-wrap:anywhere!important}
