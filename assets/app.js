@@ -1515,26 +1515,36 @@
             return vividFirst(a, b);
           });
           if (sf.mq) {
-            const normalizeSearch = value => String(value || "").toLowerCase().replace(/ё/g, "е").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-            const colorAliases = [
-              [/\bфиолет(?:ов\w*|оват\w*)\b|\bлилов\w*\b|\bсиренев\w*\b/g, " purple violet lilac lavender"],
-              [/\bжелт\w*\b|\bзолотист\w*\b|\bгорчичн\w*\b/g, " yellow gold mustard"],
-              [/\bрозов\w*\b|\bмалинов\w*\b|\bфукси\w*\b/g, " pink magenta fuchsia"],
-              [/\bкрасн\w*\b|\bбордов\w*\b|\bал\w*\b/g, " red burgundy crimson"],
-              [/\bсин\w*\b|\bголуб\w*\b|\bбирюзов\w*\b|\bлазурн\w*\b/g, " blue navy sky turquoise teal"],
-              [/\bзелен\w*\b|\bзелён\w*\b|\bсалатов\w*\b|\bхаки\b/g, " green lime olive khaki"],
-              [/\bчерн\w*\b|\bчёрн\w*\b/g, " black"],
-              [/\bбел\w*\b|\bмолочн\w*\b|\bкремов\w*\b/g, " white cream ivory"],
-              [/\bсер\w*\b|\bграфитов\w*\b/g, " grey gray charcoal"],
-              [/\bкоричнев\w*\b|\bбежев\w*\b|\bпесочн\w*\b|\bкоричн\w*\b/g, " brown beige tan"]
+            const norm = v => String(v || "").toLowerCase().replace(/ё/g, "е").replace(/[^a-zа-я0-9]+/gi, " ").trim();
+            const q = norm(sf.mq), tokens = q.split(/\s+/).filter(Boolean);
+            const colors = [
+              [/фиолет|лилов|сиренев|purple|violet|lilac/i, ["фиолет","лилов","сирен","purple","violet","lilac"]],
+              [/желт|золот|горчич|yellow|gold/i, ["желт","золот","горчич","yellow","gold"]],
+              [/розов|малин|фукси|pink|magenta/i, ["розов","малин","фукси","pink","magenta"]],
+              [/красн|бордов|red|burgundy/i, ["красн","бордов","red","burgundy"]],
+              [/син|голуб|бирюз|blue|navy|teal/i, ["син","голуб","бирюз","blue","navy","teal"]],
+              [/зелен|салатов|хаки|green|lime/i, ["зелен","салатов","хаки","green","lime"]],
+              [/черн|black/i, ["черн","black"]],
+              [/бел|молочн|кремов|white|cream/i, ["бел","молочн","кремов","white","cream"]]
             ];
-            const q = normalizeSearch(sf.mq);
-            const expanded = colorAliases.reduce((v, [re, alias]) => v.replace(re, m => m + alias), q);
-            const ws = expanded.split(/\s+/).filter(Boolean);
+            const categories = [
+              [/кроссов|кед|sneaker|trainer/i, p => DEPT(p) === "shoes"],
+              [/куртк|пуховик|пальто|jacket|coat/i, p => /jacket|coat|outer|куртк|пальто/i.test(String(p.category)+" "+p.name)],
+              [/футболк|tshirt|tee/i, p => /shirt|tee|top|футболк/i.test(String(p.category)+" "+p.name)],
+              [/кофт|свитер|худи|свитшот|hoodie|sweater/i, p => /wear|hoodie|sweater|кофт|свитер|худи/i.test(String(p.category)+" "+p.name)],
+              [/рюкзак|backpack/i, p => /backpack|bag|рюкзак/i.test(String(p.category)+" "+p.name)],
+              [/сумк|bag|handbag/i, p => /bag|accessor|сумк/i.test(String(p.category)+" "+p.name)],
+              [/трус|underwear|brief/i, p => /underwear|brief|lingerie|трус/i.test(String(p.category)+" "+p.name)]
+            ];
+            const color = colors.find(([re]) => re.test(q));
+            const category = categories.find(([re]) => re.test(q));
+            const other = tokens.filter(w => !colors.some(([re]) => re.test(w)) && !categories.some(([re]) => re.test(w)));
             list = list.filter(p => {
-              const colors = p.colorName ? [p.colorName.ru, p.colorName.en] : [];
-              const hay = normalizeSearch([p.brand, p.name, p.article, p.category, catName(p.category), ...colors].join(" "));
-              return ws.every(w => hay.includes(w));
+              const colorText = norm([p.colorName?.ru,p.colorName?.en,p.name].join(" "));
+              const text = norm([p.brand,p.name,p.category,catName(p.category),p.subcategory,p.productType,p.colorName?.ru,p.colorName?.en].join(" "));
+              if (category && !category[1](p)) return false;
+              if (color && !color[1].some(alias => colorText.includes(alias))) return false;
+              return other.every(w => text.includes(w));
             });
           }
           $("#srCount", root).textContent = plural(list.length, "items");
