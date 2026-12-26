@@ -12462,3 +12462,6 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
   background:#BDFF14;
   box-shadow:0 0 0 3px rgba(189,255,20,.22);
 }
+
+/* M&CO wordmark: clean black typography, preserving the existing header sizing. */
+.hdr .logo-word{color:#111!important;-webkit-text-fill-color:#111!important;font-family:Inter,Arial,sans-serif!important;font-weight:800!important;letter-spacing:-1.1px!important;text-shadow:none!important}
