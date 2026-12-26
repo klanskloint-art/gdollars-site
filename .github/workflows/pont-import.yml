@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       batch_offset:
-        description: "Starting product page offset (0, 4000, 8000, ...)"
+        description: "Starting product page offset (continue after previous imported batch)"
         required: true
-        default: "0"
+        default: "15266"
         type: string
       batch_size:
         description: "Maximum number of new public PONT products to add in this run"
@@ -47,7 +47,7 @@ jobs:
           # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
           PONT_DELAY: "0.3"
           PONT_BATCH_SIZE: ${{ inputs.batch_size || '5000' }}
-          PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
+          PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '15266' }}
           # This run adds new unique PONT products; existing records remain untouched.
           PONT_REFRESH_EXISTING_ONLY: "0"
           # Keep all existing catalog entries and verified size prices.
