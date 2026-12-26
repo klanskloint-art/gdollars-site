@@ -577,7 +577,7 @@
       <a class="card-link" href="#p-${esc(p.id)}">
         <div class="card-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}</div>
         ${flag ? `<span class="card-label">${flag}</span>` : ""}
-        <span class="card-brand">${esc(p.brand)}</span>
+        <span class="card-brand">${esc(p.brand)}<span class="card-brand-check" aria-label="Проверено">✓</span></span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(shortCatalogName(p.name))}</span>
         ${!p.price ? `<span class="card-price card-ask">${state.lang === "ru" ? "Цена — на странице товара" : "Price on the product page"}</span>` : ""}
         <span class="card-price${p.oldPrice ? " is-sale" : ""}"${!p.price ? " hidden" : ""}>${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
@@ -593,7 +593,7 @@
     const flag = p.tags.includes("new") ? t("flag_new") : "";
     return `<div class="card listing-card">
       <a class="card-link" href="#p-${esc(p.id)}">
-        <span class="card-brand">${esc(p.brand)}</span>
+        <span class="card-brand">${esc(p.brand)}<span class="card-brand-check" aria-label="Проверено">✓</span></span>
         <div class="card-art-wrap listing-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag">${flag}</span>` : ""}</div>
         <span class="card-price${p.oldPrice ? " is-sale" : ""}">${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(compactListingName(p))}</span>
