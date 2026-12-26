@@ -12584,3 +12584,19 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{wid
 
 /* Header wordmark matches the soft silver-grey shade on the home screen. */
 #app>.hdr .logo-word{color:#c8c8c8!important}
+
+/* Category header refinement: remove the duplicate top search control, dark bag, lift the header. */
+#app:has(section.pont-listing)>.hdr #searchForm,
+#app:has(section.srch)>.hdr #searchForm{display:none!important;width:0!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;visibility:hidden!important;overflow:hidden!important}
+#app:has(section.pont-listing)>.hdr .hdr-row,
+#app:has(section.srch)>.hdr .hdr-row{padding-top:0!important;padding-bottom:0!important;min-height:72px!important;align-items:center!important}
+#app:has(section.pont-listing)>.hdr .cartbtn,
+#app:has(section.srch)>.hdr .cartbtn{color:#111!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#app:has(section.pont-listing)>.hdr .cartbtn svg,
+#app:has(section.srch)>.hdr .cartbtn svg{stroke:#111!important;color:#111!important}
+#app:has(section.pont-listing)>.hdr .logo,
+#app:has(section.srch)>.hdr .logo{transform:translateY(-3px)!important}
+@media(max-width:760px){
+ #app:has(section.pont-listing)>.hdr .hdr-row,
+ #app:has(section.srch)>.hdr .hdr-row{min-height:68px!important;padding-top:0!important;padding-bottom:0!important}
+}
