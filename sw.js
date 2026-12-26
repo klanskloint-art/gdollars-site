@@ -1,5 +1,5 @@
 // AVENUE GLOBAL: network-first cache so desktop and mobile always receive the same current storefront.
-const CACHE = "madison-co-v58";
+const CACHE = "madison-co-v59";
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
