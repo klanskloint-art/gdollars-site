@@ -12987,3 +12987,26 @@ html body #app > .hdr > .nav a[aria-current="page"]{
  color:#111!important;
  -webkit-text-fill-color:#111!important;
 }
+
+
+/* Desktop catalog: full width from item count to filters; four cards per row. */
+@media (min-width: 901px) {
+ html body.is-catalog-route #app .pont-listing.wrap {
+  width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;
+  padding-left:clamp(28px,3.2vw,64px)!important;padding-right:clamp(28px,3.2vw,64px)!important;
+  box-sizing:border-box!important;
+ }
+ html body.is-catalog-route #app .pont-listing .pont-results-layout,
+ html body.is-catalog-route #app .pont-listing .pont-results {
+  width:100%!important;max-width:none!important;min-width:0!important;
+ }
+ html body.is-catalog-route #app .pont-listing .pont-results .grid {
+  display:grid!important;width:100%!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:24px 20px!important;
+ }
+ html body.is-catalog-route #app .pont-listing .pont-category-rail {
+  width:100%!important;grid-template-columns:repeat(11,minmax(0,1fr))!important;gap:14px!important;
+ }
+ html body.is-catalog-route #app .pont-listing .pont-toolbar,
+ html body.is-catalog-route #app .pont-listing .pont-quick {width:100%!important;box-sizing:border-box!important}
+}
