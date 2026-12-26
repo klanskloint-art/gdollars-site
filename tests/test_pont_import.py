@@ -79,6 +79,7 @@ class ImporterTests(unittest.TestCase):
         self.assertEqual(item["sizePrices"]["40"]["currency"], "UZS")
         # Even a shared product price must be rechecked against the live PONT page.
         self.assertTrue(pont.existing_product_needs_refresh({
+            "source": "pont", "sourceUrl": "https://pont.uz/product/shared",
             "category": "shoes", "sizes": ["38", "39", "40"],
             "sizePrices": item["sizePrices"], "sizePriceMode": "shared_public_price"
         }))
