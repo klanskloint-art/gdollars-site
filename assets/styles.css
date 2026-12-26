@@ -12674,8 +12674,9 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
 
 /* Fine spacing requested from latest mobile catalog screenshot. */
 #app section.srch .srch-topline .srch-msearch{
-  width:calc(100% - 46px)!important;
-  max-width:620px!important;
+  width:calc(100% - 64px)!important;
+  max-width:600px!important;
+  height:62px!important;min-height:62px!important;flex-basis:62px!important;
   margin-left:auto!important;margin-right:auto!important;
 }
 #app section.srch .srch-depts{
