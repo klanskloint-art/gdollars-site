@@ -13966,3 +13966,40 @@ html body #app .cartbtn svg {
   color:#171717!important;
   stroke:#171717!important;
 }
+
+
+/* AVENUE GLOBAL: definitive desktop/tablet brand-rail alignment + white cart.
+   Keep this at the very end so it wins over the older .hdr .cartbtn theme rules. */
+@media screen and (min-width: 600px) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    max-width: 1120px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    gap: clamp(5px, 1vw, 12px) !important;
+    overflow-x: auto !important;
+    box-sizing: border-box !important;
+  }
+}
+html body #app .hdr .hdr-tools .cartbtn,
+html body #app .hdr .hdr-tools a.cartbtn,
+html body #app .hdr .hdr-tools button.cartbtn {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #171717 !important;
+  border: 1px solid #e5e5e5 !important;
+  box-shadow: none !important;
+}
+html body #app .hdr .hdr-tools .cartbtn svg,
+html body #app .hdr .hdr-tools a.cartbtn svg,
+html body #app .hdr .hdr-tools button.cartbtn svg {
+  color: #171717 !important;
+  stroke: #171717 !important;
+}
