@@ -1,6 +1,6 @@
 // AVENUE GLOBAL: serve cached static assets immediately, refresh them in the background.
 // This prevents the large product feed from being downloaded on every phone launch.
-const CACHE = "madison-co-v95";
+const CACHE = "madison-co-v96";
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil(self.clients.claim());
