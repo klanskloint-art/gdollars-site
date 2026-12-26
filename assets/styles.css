@@ -12914,3 +12914,12 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
  }
  #app section.srch .srch-topline{margin-top:-7px!important;transform:translateY(-5px)!important}
 }
+
+
+/* Raise the homepage search closer to the header. */
+@media(max-width:760px){
+ #app section.srch .srch-topline{
+  margin-top:-22px!important;
+  transform:translateY(-8px)!important
+ }
+}
