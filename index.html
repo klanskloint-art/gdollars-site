@@ -622,6 +622,44 @@ html body #app .ab-category .ab-category-head a {
   }
 }
 </style>
+<style id="avenue-center-widgets-only">
+/* Center existing catalogue widgets only; preserve their contents and sizing. */
+@media screen and (min-width:1024px),
+       screen and (min-width:700px) and (max-width:1400px) and (orientation:landscape) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    display:flex!important;
+    flex-flow:row nowrap!important;
+    justify-content:center!important;
+    align-items:flex-start!important;
+    width:max-content!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    overflow-x:auto!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-toolbar {
+    display:flex!important;
+    justify-content:center!important;
+    align-items:center!important;
+    width:fit-content!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body #app section.pont-listing .pont-quick {
+    justify-content:center!important;
+    width:fit-content!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body #app section.pont-listing .pont-results-layout {
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
