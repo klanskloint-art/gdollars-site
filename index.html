@@ -501,6 +501,60 @@ html body #app .ab-category .ab-category-head a {
   top:5px!important;
 }
 </style>
+<style id="avenue-catalog-center-tablet-desktop">
+/* Center the full catalogue content group on tablets and computers. */
+@media screen and (min-width:601px) {
+  html body #app section.pont-listing {
+    width:min(calc(100% - 40px),1440px)!important;
+    max-width:1440px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  html body #app section.pont-listing .pont-title-search,
+  html body #app section.pont-listing .pont-toolbar,
+  html body #app section.pont-listing .pont-quick,
+  html body #app section.pont-listing .pont-results-layout,
+  html body #app section.pont-listing .pont-results {
+    width:100%!important;
+    max-width:1320px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    width:min(100%,1120px)!important;
+    max-width:1120px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    justify-content:center!important;
+    justify-items:center!important;
+  }
+  html body #app section.pont-listing #grid.grid {
+    width:100%!important;
+    max-width:1320px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    box-sizing:border-box!important;
+  }
+}
+@media screen and (min-width:601px) and (max-width:1023px) and (orientation:portrait) {
+  html body #app section.pont-listing #grid.grid {
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+}
+@media screen and (min-width:700px) and (max-width:1400px) and (max-height:1100px) and (orientation:landscape) {
+  html body #app section.pont-listing #grid.grid {
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  }
+}
+@media screen and (min-width:1024px) {
+  html body #app section.pont-listing #grid.grid {
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
