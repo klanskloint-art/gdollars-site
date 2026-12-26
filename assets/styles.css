@@ -13830,3 +13830,39 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     box-sizing:border-box!important;
   }
 }
+
+
+/* AVENUE GLOBAL — center the complete footwear brand rail, not offset it.
+   Compact tiles so the whole set can sit centered on tablet and desktop. */
+@media screen and (min-width:600px) {
+  html body #app section.pont-listing .pont-category-rail {
+    position:static!important;
+    left:auto!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    justify-content:center!important;
+    align-items:flex-start!important;
+    gap:clamp(6px, .85vw, 12px)!important;
+    overflow-x:auto!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-category-rail .pont-cat-tile {
+    flex:0 1 clamp(58px, 7.4vw, 110px)!important;
+    min-width:0!important;
+    max-width:110px!important;
+    margin:0!important;
+  }
+  html body #app section.pont-listing .pont-category-rail .pont-cat-tile > span {
+    width:100%!important;
+    height:clamp(72px, 8.8vw, 130px)!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-category-rail .pont-cat-tile b {
+    font-size:clamp(10px, .95vw, 13px)!important;
+    overflow-wrap:anywhere!important;
+  }
+}
