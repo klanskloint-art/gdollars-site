@@ -1512,7 +1512,29 @@
             }
             return vividFirst(a, b);
           });
-          if (sf.mq) { const ws = sf.mq.toLowerCase().split(/\s+/).filter(Boolean); list = list.filter(p => ws.every(w => (p.brand + " " + p.name + " " + (p.article || "")).toLowerCase().includes(w))); }
+          if (sf.mq) {
+            const normalizeSearch = value => String(value || "").toLowerCase().replace(/ё/g, "е").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+            const colorAliases = [
+              [/\bфиолет(?:ов\w*|оват\w*)\b|\bлилов\w*\b|\bсиренев\w*\b/g, " purple violet lilac lavender"],
+              [/\bжелт\w*\b|\bзолотист\w*\b|\bгорчичн\w*\b/g, " yellow gold mustard"],
+              [/\bрозов\w*\b|\bмалинов\w*\b|\bфукси\w*\b/g, " pink magenta fuchsia"],
+              [/\bкрасн\w*\b|\bбордов\w*\b|\bал\w*\b/g, " red burgundy crimson"],
+              [/\bсин\w*\b|\bголуб\w*\b|\bбирюзов\w*\b|\bлазурн\w*\b/g, " blue navy sky turquoise teal"],
+              [/\bзелен\w*\b|\bзелён\w*\b|\bсалатов\w*\b|\bхаки\b/g, " green lime olive khaki"],
+              [/\bчерн\w*\b|\bчёрн\w*\b/g, " black"],
+              [/\bбел\w*\b|\bмолочн\w*\b|\bкремов\w*\b/g, " white cream ivory"],
+              [/\bсер\w*\b|\bграфитов\w*\b/g, " grey gray charcoal"],
+              [/\bкоричнев\w*\b|\bбежев\w*\b|\bпесочн\w*\b|\bкоричн\w*\b/g, " brown beige tan"]
+            ];
+            const q = normalizeSearch(sf.mq);
+            const expanded = colorAliases.reduce((v, [re, alias]) => v.replace(re, m => m + alias), q);
+            const ws = expanded.split(/\s+/).filter(Boolean);
+            list = list.filter(p => {
+              const colors = p.colorName ? [p.colorName.ru, p.colorName.en] : [];
+              const hay = normalizeSearch([p.brand, p.name, p.article, p.category, catName(p.category), ...colors].join(" "));
+              return ws.every(w => hay.includes(w));
+            });
+          }
           $("#srCount", root).textContent = plural(list.length, "items");
           const nf = (sf.dept !== "all" ? 1 : 0) + sf.sizes.length + sf.brands.length + (sf.min || sf.max ? 1 : 0);
           const fnb = $("#srFn", root); fnb.hidden = !nf; fnb.textContent = nf;
