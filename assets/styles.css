@@ -13736,3 +13736,28 @@ html body #app > .hdr > .nav a[aria-current="page"]{
   stroke:#FFFFFF!important;
   color:#FFFFFF!important;
 }
+
+
+/* AVENUE GLOBAL — final cart rules; keep the native hidden state working. */
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn {
+  background:#B7FF00!important;
+  background-color:#B7FF00!important;
+  color:#FFFFFF!important;
+  border:1px solid #A8E600!important;
+  border-radius:14px!important;
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > svg,
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > svg * {
+  color:#FFFFFF!important;
+  stroke:#FFFFFF!important;
+  fill:none!important;
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > #cartCount {
+  background:#FFFFFF!important;
+  color:#111111!important;
+  border:2px solid #B7FF00!important;
+  box-shadow:none!important;
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > #cartCount[hidden] {
+  display:none!important;
+}
