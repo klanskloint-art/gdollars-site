@@ -432,6 +432,17 @@ html body #app .pdp-pont-help > button.pdp-help-row span {color:#858585!importan
  html body #app .pdp-pont-help > button.pdp-help-row {font-size:17px!important;gap:16px!important;margin-top:16px!important}
 }
 </style>
+<style id="return-policy-modal-madison">
+.return-policy-overlay{position:fixed;inset:0;z-index:100510;display:grid;place-items:center;padding:22px;background:rgba(12,15,20,.48);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.return-policy-backdrop{position:absolute;inset:0}
+.return-policy-card{position:relative;z-index:1;width:min(100%,760px);padding:34px 38px 36px;border-radius:18px;background:#fff;color:#555;box-shadow:0 20px 70px rgba(0,0,0,.2)}
+.return-policy-card h2{margin:0 36px 28px 0;color:#4a4a4a;font:400 24px/1.38 Inter,Arial,sans-serif;letter-spacing:-.015em}
+.return-policy-card ol{margin:0;padding-left:25px;color:#858585;font:400 19px/1.65 Inter,Arial,sans-serif}
+.return-policy-card li{padding-left:5px;margin:0 0 3px}
+.return-policy-card a{color:#3156a8;text-decoration:none;font-weight:500}
+.return-policy-x{position:absolute;top:12px;right:15px;width:38px;height:38px;border:0;background:transparent;color:#888;font-size:32px;line-height:1;cursor:pointer}
+@media(max-width:640px){.return-policy-overlay{padding:16px}.return-policy-card{padding:28px 24px 30px;border-radius:18px}.return-policy-card h2{font-size:21px;line-height:1.4;margin-bottom:24px}.return-policy-card ol{font-size:16px;line-height:1.6;padding-left:22px}}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
@@ -485,7 +496,7 @@ html body #app .pdp-pont-help > button.pdp-help-row span {color:#858585!importan
 <script defer src="assets/i18n.js?v=186"></script>
 <script defer src="assets/art.js?v=185"></script>
 <script defer src="assets/poparce.js?v=186"></script>
-<script defer src="assets/app.js?v=318"></script>
+<script defer src="assets/app.js?v=319"></script>
 <script defer src="assets/snowfall.js?v=7"></script>
 </body>
 </html>
