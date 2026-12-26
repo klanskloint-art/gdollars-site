@@ -1191,7 +1191,17 @@
         <span class="ab-home-brand-logo">${brandLogo(name, "", i < 16)}</span><span>${esc(name)}</span>
       </a>`).join("")}</div><button class="ab-brand-prev" type="button" aria-label="${L("Предыдущие бренды","Previous brands")}">‹</button><button class="ab-brand-next" type="button" aria-label="${L("Следующие бренды","Next brands")}">›</button></div>
     </section>` : "";
-    const html = brandsSection + categorySections;
+    // Phone-only featured shelf: promote ten vivid sneakers already present in the live store.
+    // Tablet and desktop keep the existing homepage sections and ordering.
+    const mobileFeaturedShoes = pool.filter(p =>
+      Array.isArray(p.images) && p.images.length && homeCategory(p) === "shoes" &&
+      !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "")
+    ).sort(vividFirst).slice(0, 10);
+    const mobileFeaturedSection = mobileFeaturedShoes.length ? `<section class="ab-category ab-mobile-featured-shoes">
+      <div class="ab-category-head"><h2>${L("Яркие кроссовки", "Featured sneakers")}</h2><a href="#catalog-shoes">${L("Смотреть все", "View all")} <span>→</span></a></div>
+      <div class="ab-category-grid">${mobileFeaturedShoes.map(card).join("")}</div>
+    </section>` : "";
+    const html = mobileFeaturedSection + brandsSection + categorySections;
 
     const result = {
       html,
