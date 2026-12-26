@@ -2250,7 +2250,7 @@
       ${gallery}
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
       <div class="pdp-editorial-heading"><div class="pdp-editorial-brand">${esc(p.brand)}</div><h1 class="pdp-title">${esc(p.name)}</h1></div>
-      <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => `<span>${esc(label)}</span>`).join("")}</div>
+      <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => label === genderLabel && p.gender === "unisex" ? `<span class="pdp-unisex-chip">${esc(label)}<svg class="pdp-unisex-check" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>` : `<span>${esc(label)}</span>`).join("")}</div>
       <div class="pdp-pont-spec-wrap"><div class="pdp-pont-specs" id="pdpSpecsTrack">${specs.map(([label,value]) => `<div><b>${esc(label)}</b><span>${esc(value)}</span></div>`).join("")}</div><div class="pdp-pont-progress" aria-hidden="true"><span></span></div></div>
       <div class="pdp-pont-size-area"><div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>${statusHtml}</div>
       <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
