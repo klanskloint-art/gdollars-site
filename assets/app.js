@@ -1571,7 +1571,7 @@
     let all, h1, tiles;
     if (cat === "shoes") {
       all = PRODUCTS.filter(p => DEPT(p) === "shoes" && gOk(p)); h1 = L("Обувь", "Shoes");
-      tiles = [["snk", L("Кроссовки и кеды", "Sneakers"), p => !isBoot(p) && !isSlide(p) && !isSport(p)], ["sport", L("Обувь для спорта", "Sports shoes"), isSport], ["boots", L("Ботинки", "Boots"), isBoot], ["slides", L("Тапки и сандалии", "Slides & sandals"), isSlide]];
+      tiles = [["brand-adidas", "Adidas", p => /adidas/i.test(p.brand || "")], ["brand-nike", "Nike", p => /nike/i.test(p.brand || "")], ["brand-puma", "Puma", p => /puma/i.test(p.brand || "")], ["brand-new-balance", "New Balance", p => /new\\s*balance/i.test(p.brand || "")]];
     } else if (cat === "acc") {
       all = PRODUCTS.filter(p => ACC.includes(p.category) && gOk(p)); h1 = L("Аксессуары", "Accessories");
       tiles = ACC.map(c => [c, catName(c), p => p.category === c]);
@@ -4313,7 +4313,7 @@
   window.addEventListener("appinstalled", () => { installEvt = null; const b = $("#appbar"); if (b) b.hidden = true; toast(state.lang === "ru" ? "Приложение установлено ✓" : "App installed ✓"); });
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) { const b = $("#appbar"); if (b) b.hidden = true; }
   if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    navigator.serviceWorker.register("sw.js?v=11", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
+    navigator.serviceWorker.register("sw.js?v=12", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
   }
   document.addEventListener("wheel", e => {
     const n = e.target.closest && e.target.closest(".hdr-links");
