@@ -229,6 +229,139 @@ html body .cartbtn svg {color:#171717!important;stroke:#171717!important;}
   }
 }
 </style>
+
+<style id="desktop-catalog-center-cart-final">
+/* Final desktop-only correction: center the actual category rail and product area. */
+@media screen and (min-width:1024px) {
+  html body #app section.pont-listing {
+    display:block!important;
+    width:100%!important;
+    max-width:1540px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    padding-left:clamp(28px,3.2vw,56px)!important;
+    padding-right:clamp(28px,3.2vw,56px)!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-title-search,
+  html body #app section.pont-listing .pont-toolbar,
+  html body #app section.pont-listing .pont-quick,
+  html body #app section.pont-listing .pont-results-layout {
+    width:100%!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    display:flex!important;
+    flex-flow:row nowrap!important;
+    justify-content:center!important;
+    align-items:flex-start!important;
+    width:100%!important;
+    max-width:1180px!important;
+    margin:0 auto 42px!important;
+    padding:0 12px 14px!important;
+    gap:clamp(10px,1.25vw,20px)!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail > .pont-cat-tile {
+    display:flex!important;
+    flex:0 0 clamp(72px,7.2vw,96px)!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    width:clamp(72px,7.2vw,96px)!important;
+    max-width:96px!important;
+    min-width:0!important;
+    margin:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail > .pont-cat-tile > span {
+    width:100%!important;
+    height:clamp(72px,7.2vw,96px)!important;
+    margin:0 0 8px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail > .pont-cat-tile > b {
+    width:100%!important;
+    text-align:center!important;
+    font-size:12px!important;
+    line-height:1.2!important;
+  }
+  html body #app section.pont-listing .pont-results-layout {
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:0!important;
+  }
+  html body #app section.pont-listing .pont-sidebar { display:none!important; }
+  html body #app section.pont-listing .pont-results {
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0 auto!important;
+  }
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    align-items:start!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin:18px auto 0!important;
+    column-gap:clamp(16px,1.7vw,28px)!important;
+    row-gap:34px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #grid.grid > .card {
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+  }
+  html body #app section.pont-listing #grid.grid .card-art-wrap,
+  html body #app section.pont-listing #grid.grid .card-art {
+    width:100%!important;
+    aspect-ratio:1/0.9!important;
+    display:grid!important;
+    place-items:center!important;
+    overflow:hidden!important;
+  }
+  html body #app section.pont-listing #grid.grid .card-art-wrap img,
+  html body #app section.pont-listing #grid.grid .card-art img {
+    width:100%!important;
+    height:100%!important;
+    object-fit:contain!important;
+    object-position:center!important;
+  }
+  html body #app > header.hdr .hdr-row .hdr-tools > a.cartbtn {
+    display:grid!important;
+    visibility:visible!important;
+    opacity:1!important;
+    width:40px!important;
+    height:40px!important;
+    flex:0 0 40px!important;
+    place-items:center!important;
+    background:#fff!important;
+    background-color:#fff!important;
+    color:#111!important;
+    border:1px solid #e5e5e5!important;
+    border-radius:50%!important;
+    box-shadow:none!important;
+  }
+  html body #app > header.hdr .hdr-row .hdr-tools > a.cartbtn svg,
+  html body #app > header.hdr .hdr-row .hdr-tools > a.cartbtn svg * {
+    color:#111!important;
+    stroke:#111!important;
+    fill:none!important;
+  }
+}
+/* Hide the cart quantity badge completely on every screen. */
+html body #app a.cartbtn #cartCount,
+html body #app a.cartbtn .cart-count,
+html body #app #cartCount { display:none!important; }
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
