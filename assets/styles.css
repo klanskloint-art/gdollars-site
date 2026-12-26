@@ -13680,3 +13680,42 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     grid-template-columns:repeat(3,minmax(0,1fr))!important;
   }
 }
+
+
+/* AVENUE GLOBAL — FINAL cart accent.
+   Overrides older black catalog-header rules above this point. */
+#app > .hdr .hdr-row > .hdr-tools > a.cartbtn,
+#app:has(section.pont-listing) > .hdr .hdr-tools > a.cartbtn,
+#app:has(section.srch) > .hdr .hdr-tools > a.cartbtn {
+  display:grid!important;
+  place-items:center!important;
+  width:46px!important;
+  height:46px!important;
+  min-width:46px!important;
+  padding:0!important;
+  border:1px solid #A8E600!important;
+  border-radius:14px!important;
+  background:#B7FF00!important;
+  background-color:#B7FF00!important;
+  color:#FFFFFF!important;
+  box-shadow:none!important;
+  opacity:1!important;
+  filter:none!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > a.cartbtn svg,
+#app:has(section.pont-listing) > .hdr .hdr-tools > a.cartbtn svg,
+#app:has(section.srch) > .hdr .hdr-tools > a.cartbtn svg {
+  display:block!important;
+  width:27px!important;
+  height:27px!important;
+  stroke:#FFFFFF!important;
+  color:#FFFFFF!important;
+  fill:none!important;
+  opacity:1!important;
+}
+#app > .hdr .hdr-row > .hdr-tools > a.cartbtn .cart-count {
+  display:block!important;
+  background:#111111!important;
+  color:#FFFFFF!important;
+  border:2px solid #FFFFFF!important;
+}
