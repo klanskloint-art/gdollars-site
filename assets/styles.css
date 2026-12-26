@@ -14387,3 +14387,7 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 /* Verified unisex label, matching the original-status checkmark treatment. */
 #app .pdp-pont-layout .pdp-pont-chips .pdp-unisex-chip{display:inline-flex!important;align-items:center!important;gap:7px!important}
 #app .pdp-pont-layout .pdp-pont-chips .pdp-unisex-check{display:block!important;flex:0 0 19px!important;width:19px!important;height:19px!important;padding:3px!important;border-radius:50%!important;background:#55BD67!important;color:#fff!important}
+
+/* Explicit green verified badge beside the Unisex chip. */
+#app .pdp-pont-layout .pdp-pont-chips .pdp-unisex-chip{display:inline-flex!important;align-items:center!important;gap:7px!important}
+#app .pdp-pont-layout .pdp-pont-chips .pdp-unisex-chip .pdp-unisex-check{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:20px!important;height:20px!important;min-width:20px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#55BD67!important;color:#fff!important;font-size:15px!important;font-weight:800!important;line-height:20px!important}
