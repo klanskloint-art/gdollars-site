@@ -14419,3 +14419,52 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 /* Fine tune: slightly smaller blue brand checks and lift the mobile search field. */
 #app .card .card-brand-check{flex-basis:12px!important;width:12px!important;height:12px!important;min-width:12px!important;max-width:12px!important;font-size:9px!important}
 @media(max-width:700px){#app > .hdr .hdr-row > form#searchForm.search{margin-top:-8px!important;transform:translateY(-4px)!important}}
+
+
+/* AVENUE GLOBAL — centered Men / Women selector in every catalogue listing. */
+.page.srch .srch-mbar{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:14px!important;
+  width:100%!important;
+}
+.page.srch .srch-msort{flex:1 1 0!important;min-width:0!important}
+.page.srch .srch-mfbtn{flex:1 1 0!important;justify-content:flex-end!important;min-width:0!important}
+.page.srch .srch-gender-switch{
+  flex:0 0 auto!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:3px!important;
+  padding:5px!important;
+  border:1px solid #e8e8e8!important;
+  border-radius:999px!important;
+  background:#fafafa!important;
+  box-shadow:0 3px 12px rgba(0,0,0,.045)!important;
+}
+.page.srch .srch-gender-switch button{
+  min-height:42px!important;
+  padding:0 clamp(14px,2.4vw,34px)!important;
+  border:0!important;
+  border-radius:999px!important;
+  background:transparent!important;
+  color:#858585!important;
+  font:500 clamp(13px,1.25vw,17px)/1.1 Inter,Arial,sans-serif!important;
+  white-space:nowrap!important;
+  cursor:pointer!important;
+}
+.page.srch .srch-gender-switch button[aria-pressed="true"]{
+  background:#fff!important;
+  color:#111!important;
+  font-weight:700!important;
+  box-shadow:0 2px 10px rgba(0,0,0,.07)!important;
+}
+@media(max-width:650px){
+  .page.srch .srch-mbar{gap:6px!important}
+  .page.srch .srch-msort{flex:0 1 auto!important}
+  .page.srch .srch-msort select{max-width:112px!important;font-size:12px!important}
+  .page.srch .srch-mfbtn{flex:0 1 auto!important;padding:8px 9px!important;font-size:12px!important}
+  .page.srch .srch-gender-switch{gap:1px!important;padding:3px!important}
+  .page.srch .srch-gender-switch button{min-height:36px!important;padding:0 10px!important;font-size:12px!important}
+}
