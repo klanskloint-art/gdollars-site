@@ -2243,7 +2243,7 @@
       <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
       <div class="pdp-pont-help">
         <a class="pdp-help-row" href="${esc(tgUrl(state.lang === "ru" ? "Подскажите, как определить размер для товара: " + p.brand + " " + p.name : "Please help me choose a size for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (p.category === "shoes" ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></a>
-        <div class="pdp-help-row"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 12 3l9 5.5-9 12-9-12Z"/><path d="M3 8.5h18M9 8.5l3 5 3-5"/></svg><span>${state.lang === "ru" ? "Этот товар можно вернуть, если размер не подойдёт." : "You can return this item if the size does not fit."} <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите условия возврата товара: " + p.brand + " " + p.name : "Please explain the return policy for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></span></div>
+        <div class="pdp-help-row"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 12 3l9 5.5-9 12-9-12Z"/><path d="M3 8.5h18M9 8.5l3 5 3-5"/></svg><span>${state.lang === "ru" ? "Этот товар можно вернуть, если размер не подойдёт." : "You can return this item if the size does not fit."} <a href="#return-policy" data-action="return-policy">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></span></div>
         <button class="pdp-help-row" type="button" data-action="operator-open" data-message="${esc(state.lang === "ru" ? "Вопрос по товару: " + p.brand + " " + p.name + (article ? ", арт. " + article : "") + (sel ? ", размер " + sizeLabel(sel) : "") : "Product question: " + p.brand + " " + p.name + (article ? ", SKU " + article : "") + (sel ? ", size " + sizeLabel(sel) : ""))}"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg><span>${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</span></button>
       </div>
       <div class="pdp-pont-price-card"><div class="pdp-pont-price-main"><strong id="pdpPrice">${priceText}</strong><span>${esc(deliveryLabel)}</span></div><div class="pdp-pont-bonus"><span class="pdp-pont-bonus-icon">◇</span><span>${state.lang === "ru" ? "Бонусы за заказ — после доставки" : "Order bonuses after delivery"}</span></div></div>
@@ -3996,6 +3996,17 @@
     document.body.classList.add("noscroll");
   }
 
+  function openReturnPolicyModal() {
+    const old = document.getElementById("returnPolicyModal");
+    if (old) old.remove();
+    const modal = document.createElement("div");
+    modal.id = "returnPolicyModal";
+    modal.className = "return-policy-overlay";
+    const ru = state.lang === "ru";
+    modal.innerHTML = '<div class="return-policy-backdrop" data-action="return-policy-close"></div><section class="return-policy-card" role="dialog" aria-modal="true" aria-labelledby="returnPolicyTitle"><button class="return-policy-x" type="button" data-action="return-policy-close" aria-label="Закрыть">×</button><h2 id="returnPolicyTitle">' + (ru ? 'Товар можно вернуть, если не подойдёт размер или обнаружится брак' : 'You can return the item if the size does not fit or a defect is found') + '</h2><ol><li>' + (ru ? 'Не срывайте пломбы' : 'Do not remove the seals') + '</li><li>' + (ru ? 'В течение 2 дней после получения напишите в чат ' : 'Within 2 days after receiving the item, message ') + '<a href="https://t.me/MadisonSupport" target="_blank" rel="noopener">@MadisonSupport</a>' + (ru ? ', что хотите сделать возврат' : ' to request a return') + '</li><li>' + (ru ? 'Отправьте товар — поддержка подскажет, как это сделать быстро и удобно. Обратную доставку оплачиваем мы' : 'Send the item — support will guide you through the quick and easy process. We cover the return shipping') + '</li></ol></section>';
+    document.body.appendChild(modal);
+    document.body.classList.add("noscroll");
+  }
   function copyText(text, onDone, onFail) {
     try {
       navigator.clipboard.writeText(text).then(onDone, onFail);
@@ -4015,6 +4026,17 @@
     const action = el.dataset.action;
     const f = state.filters;
 
+    if (action === "return-policy") {
+      e.preventDefault();
+      openReturnPolicyModal();
+      return;
+    }
+    if (action === "return-policy-close") {
+      const modal = document.getElementById("returnPolicyModal");
+      if (modal) modal.remove();
+      document.body.classList.remove("noscroll");
+      return;
+    }
     if (action === "operator-open") {
       e.preventDefault();
       openOperatorModal(el.dataset.message || "");
