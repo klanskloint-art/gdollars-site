@@ -1610,10 +1610,17 @@
     const cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
     const f = state.filters, g = f.gender && f.gender !== "all" ? f.gender : "";
     const productGender = p => {
-      if (p.gender === "men" || p.gender === "women") return p.gender;
-      const details = [p.name, p.description, p.subcategory, p.productType, p.category].filter(Boolean).join(" ").toLowerCase();
-      const womenTagged = /\b(womens?|woman|female|ladies|girls?)\b|женск|девочк/i.test(details) || p.category === "bras";
-      const menTagged = /\b(mens?|man|male|gentlemen|boys?)\b|мужск|мальчик/i.test(details);
+      const rawGender = String(p.gender || p.audience || p.targetGender || "").toLowerCase();
+      if (/^(women|woman|female|ladies|f)$/i.test(rawGender)) return "women";
+      if (/^(men|man|male|gentlemen|m)$/i.test(rawGender)) return "men";
+      if (/^(unisex|all)$/i.test(rawGender)) return "unisex";
+      const details = [p.name, p.description, p.subcategory, p.productType, p.category, p.brand].filter(Boolean).join(" ").toLowerCase();
+      const womenTagged =
+        /\b(womens?|woman|female|ladies|girls?)\b|женск|девочк/i.test(details) ||
+        /\b(dress|dresses|skirt|skirts|bralette|bra|bikini|swimsuit|maternity)\b|плать|юбк|лифчик|бюстгальтер|купальник/i.test(details);
+      const menTagged =
+        /\b(mens?|man|male|gentlemen|boys?)\b|мужск|мальчик/i.test(details) ||
+        /\b(boxer briefs?|boxers|trunks|jockstrap|mens underwear)\b|мужские?\s+(трусы|боксеры|белье)/i.test(details);
       if (womenTagged && menTagged) return "unisex";
       if (womenTagged) return "women";
       if (menTagged) return "men";
