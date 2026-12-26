@@ -10,12 +10,12 @@ on:
       batch_offset:
         description: "Starting product page offset (continue after previous imported batch)"
         required: true
-        default: "15266"
+        default: "0"
         type: string
       batch_size:
         description: "Maximum number of new public PONT products to add in this run"
         required: true
-        default: "5000"
+        default: "7000"
         type: string
   schedule:
     - cron: "17 3 * * *"
@@ -46,8 +46,8 @@ jobs:
         env:
           # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
           PONT_DELAY: "0.3"
-          PONT_BATCH_SIZE: ${{ inputs.batch_size || '5000' }}
-          PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '15266' }}
+          PONT_BATCH_SIZE: ${{ inputs.batch_size || '7000' }}
+          PONT_BATCH_OFFSET: ${{ inputs.batch_offset || '0' }}
           # This run adds new unique PONT products; existing records remain untouched.
           PONT_REFRESH_EXISTING_ONLY: "0"
           # Keep all existing catalog entries and verified size prices.
