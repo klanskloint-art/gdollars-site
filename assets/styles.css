@@ -14166,3 +14166,37 @@ html body #app .hdr .cart-count {
   border:1px solid #d8d8d8!important;
   box-shadow:none!important;
 }
+
+
+/* AVENUE GLOBAL — small targeted adjustment: shift brand rail right;
+   make the cart control itself transparent, with no green tile/background. */
+@media screen and (min-width: 600px) {
+  html body #app #pontCategoryRail.pont-category-rail {
+    position: relative !important;
+    left: clamp(48px, 6vw, 100px) !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+html body #app > .hdr .hdr-row > .hdr-tools > a.cartbtn,
+html body #app:has(section.pont-listing) > .hdr .hdr-row > .hdr-tools > a.cartbtn,
+html body #app:has(section.srch) > .hdr .hdr-row > .hdr-tools > a.cartbtn {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+html body #app > .hdr .hdr-row > .hdr-tools > a.cartbtn::before,
+html body #app > .hdr .hdr-row > .hdr-tools > a.cartbtn::after {
+  content: none !important;
+  display: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html body #app > .hdr .hdr-row > .hdr-tools > a.cartbtn > svg,
+html body #app > .hdr .hdr-row > .hdr-tools > a.cartbtn > svg * {
+  stroke: #fff !important;
+  color: #fff !important;
+  fill: none !important;
+}
