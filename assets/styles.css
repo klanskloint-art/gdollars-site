@@ -13190,3 +13190,43 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     min-width:0!important;
   }
 }
+
+
+/* Tablet catalog layout: portrait = 4 cards, landscape = 3.
+   Keep the product grid centered instead of stretching to the screen edges. */
+@media screen and (hover: none) and (pointer: coarse) and (min-width: 600px) {
+  html body #app .srch .srch-grid {
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+  }
+  html body #app .srch .srch-main {
+    display:block!important;
+    width:100%!important;
+    max-width:1280px!important;
+    min-width:0!important;
+    margin-inline:auto!important;
+    padding-inline:clamp(14px,2.5vw,32px)!important;
+    box-sizing:border-box!important;
+  }
+  html body #app .srch .srch-cards {
+    display:grid!important;
+    width:100%!important;
+    max-width:1280px!important;
+    margin-inline:auto!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:22px 18px!important;
+    justify-content:center!important;
+    box-sizing:border-box!important;
+  }
+  html body #app .srch .srch-cards > .card {
+    width:auto!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+}
+@media screen and (hover: none) and (pointer: coarse) and (min-width: 600px) and (orientation: landscape) {
+  html body #app .srch .srch-cards {
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+}
