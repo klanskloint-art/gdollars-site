@@ -152,6 +152,56 @@ def category_for(obj, name):
             return category
     return "accessories"
 
+def gender_for(obj, name, description, category, sizes=None):
+    """Return a conservative audience label using PONT's public product metadata."""
+    candidates = []
+    if isinstance(obj, dict):
+        for key in ("gender", "audience", "targetGender", "target_gender",
+                    "suggestedGender", "suggested_gender", "ageGroup", "age_group"):
+            value = obj.get(key)
+            if isinstance(value, dict):
+                value = value.get("name") or value.get("value") or ""
+            if isinstance(value, (str, int, float)):
+                candidates.append(str(value))
+    raw = " ".join(candidates).strip().casefold()
+    if re.search(r"\b(women|woman|female|ladies|girls|女)\b|женск|для женщин", raw):
+        return "women"
+    if re.search(r"\b(men|man|male|gentlemen|boys|男)\b|мужск|для мужчин", raw):
+        return "men"
+    if re.search(r"\b(unisex|all genders|男女同款)\b|унисекс", raw):
+        return "unisex"
+
+    text = " ".join(str(x or "") for x in (name, description)).casefold()
+    if re.search(r"\b(both men and women|men and women|unisex)\b|для мужчин и женщин|подходят как для мужчин, так и для женщин", text):
+        return "unisex"
+    women = bool(
+        re.search(r"\b(womens?|woman|female|ladies|girls?)\b|женск|девочк", text)
+        or re.search(r"\b(dress|dresses|skirt|skirts|bralette|sports bra|bra|bikini|swimsuit|maternity)\b|плать|юбк|бюстгальтер|купальник", text)
+    )
+    men = bool(
+        re.search(r"\b(mens?|man|male|gentlemen|boys?)\b|мужск|мальчик", text)
+        or re.search(r"\b(boxer briefs?|boxers|trunks|jockstrap)\b|мужские?\s+(трусы|боксеры|белье)", text)
+    )
+    if women and men:
+        return "unisex"
+    if women:
+        return "women"
+    if men:
+        return "men"
+
+    # A selected EU size in PONT's footwear title is a useful, conservative clue.
+    # Do not classify overlapping sizes 40–41.5 by guess.
+    if category == "shoes":
+        match = re.search(r"размер\s*(\d{2}(?:[.,]\d)?)", str(name), re.I)
+        if match:
+            size = float(match.group(1).replace(",", "."))
+            if size <= 39:
+                return "women"
+            if size >= 42:
+                return "men"
+    return "unisex"
+
+
 def brand_from_name(name):
     known = [
         "New Balance", "Adidas Originals", "The North Face", "Under Armour",
@@ -211,17 +261,8 @@ def apply_shared_public_size_price(item):
 
 
 def existing_product_needs_refresh(item):
-    """Retry only when a listed size has no known public price at all."""
-    category = str(item.get("category") or "").lower()
-    size_categories = {"shoes", "hoodies", "tshirts", "jackets", "coats", "pants", "shorts", "socks"}
-    if category not in size_categories:
-        return False
-    sizes = [str(size).strip() for size in (item.get("sizes") or []) if str(size).strip()]
-    # Revisit records with no sizes as well as single-size records.
-    # Missing options in stored JSON-LD do not prove the public page lacks
-    # a selector; the page parser may discover the complete size range.
-    # Refresh every size-category PONT product against its current public page.
-    return True
+    """Refresh every PONT item so public gallery images and audience labels stay current."""
+    return str(item.get("source") or "").lower() == "pont" and bool(item.get("sourceUrl"))
 
 def extract_sizes(obj):
     """Collect explicit sizes from all nested public product variant data."""
@@ -434,6 +475,7 @@ def parse_page(parser, page_url):
     item = {
         "id": "pont-" + (article or re.sub(r"[^a-z0-9]+", "-", clean_name.lower()).strip("-"))[:70],
         "source": "pont", "category": category_for({}, clean_name),
+        "gender": gender_for({}, clean_name, description, category_for({}, clean_name)),
         "brand": brand_from_name(clean_name), "name": clean_name, "article": article,
         "basePrice": price, "currency": currency, "images": images[:30],
         "sizes": list(dict.fromkeys(x for x in parser.button_labels if re.fullmatch(r"(?:\d{1,3}(?:[.,]\d+)?|XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)", x.strip(), re.I))), "description": description[:3000], "sourceUrl": page_url
@@ -481,6 +523,7 @@ def parse_product(obj, page_url, page_images=None):
         "source": "pont",
         "category": category_for(obj, name + " " + str(scalar(obj.get("description")))),
         "brand": brand or "Unknown",
+        "gender": gender_for(obj, name, str(scalar(obj.get("description"))), category_for(obj, name + " " + str(scalar(obj.get("description")))), extract_sizes(obj)),
         "name": name,
         "article": sku,
         "basePrice": price,
