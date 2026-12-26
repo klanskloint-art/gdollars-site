@@ -14219,3 +14219,9 @@ html body #app .hdr .hdr-tools > a.cartbtn > svg * {
   stroke:#171717!important; color:#171717!important; fill:none!important;
 }
 html body #app .hdr .hdr-tools > a.cartbtn > svg { width:28px!important;height:28px!important; }
+
+
+/* Return-policy row: make the whole mobile row a reliable touch target. */
+#app .pdp-pont-layout .pdp-return-trigger{display:flex!important;width:100%!important;min-height:48px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;text-align:left!important;font:inherit!important;cursor:pointer!important;touch-action:manipulation!important;-webkit-tap-highlight-color:transparent!important;position:relative!important;z-index:2!important;pointer-events:auto!important;}
+#app .pdp-pont-layout .pdp-return-trigger span{text-decoration:underline!important;text-underline-offset:3px!important;pointer-events:none!important;}
+#app .pdp-pont-layout .pdp-return-trigger svg{pointer-events:none!important;}
