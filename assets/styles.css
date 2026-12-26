@@ -13101,3 +13101,33 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     min-width:0!important;
   }
 }
+
+
+/* Final catalog fix: four columns on desktop/laptop even when browser zoom
+   makes the CSS viewport narrower; phones remain two columns. */
+@media screen and (min-width: 481px) {
+  html body #app section.pont-listing .pont-results-layout {
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+  }
+  html body #app section.pont-listing .pont-results {
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+  html body #app section.pont-listing .pont-results #grid.grid,
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    width:100%!important;
+    max-width:none!important;
+    gap:20px 16px!important;
+  }
+  html body #app section.pont-listing #grid.grid > .card {
+    width:auto!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+}
