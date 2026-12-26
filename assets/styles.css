@@ -13131,3 +13131,26 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     min-width:0!important;
   }
 }
+
+
+/* Desktop product rows: match the reference screenshot (five cards across).
+   Applies to category listings and homepage product sections; mobile stays unchanged. */
+@media screen and (min-width: 901px) {
+  html body #app .pont-listing .grid,
+  html body #app .pont-rec-rail,
+  html body #app .sec .grid {
+    display:grid!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    width:100%!important;
+    max-width:none!important;
+    gap:22px 18px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app .pont-listing .grid > *,
+  html body #app .pont-rec-rail > *,
+  html body #app .sec .grid > * {
+    min-width:0!important;
+    width:auto!important;
+    max-width:none!important;
+  }
+}
