@@ -12705,3 +12705,35 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
   #app section.srch .srch-dept{flex-basis:72px!important;width:72px!important;min-width:72px!important;max-width:72px!important}
   #app section.srch .srch-mchips{gap:10px!important}
 }
+
+/* Unified compact catalog layout for every product category (shoes, clothing, bags, accessories). */
+#app section.srch .srch-topline{margin-bottom:0!important;padding-bottom:0!important}
+#app section.srch .srch-topline .srch-msearch{
+  width:calc(100% - 46px)!important;max-width:620px!important;
+  height:56px!important;min-height:56px!important;flex-basis:56px!important;
+  margin:0 auto!important;border-radius:30px!important;
+}
+#app section.srch .srch-depts{
+  margin-top:2px!important;margin-bottom:7px!important;
+  gap:7px!important;padding-left:2px!important;padding-right:2px!important;
+}
+#app section.srch .srch-dept{
+  flex:0 0 68px!important;width:68px!important;min-width:68px!important;
+  max-width:68px!important;min-height:82px!important;
+  padding:4px 3px 5px!important;gap:3px!important;
+  font-size:10.5px!important;line-height:1.08!important;
+}
+#app section.srch .srch-dept-pic{
+  width:58px!important;height:48px!important;min-height:48px!important;
+}
+#app section.srch .srch-sortrow,
+#app section.srch .srch-sortbar,
+#app section.srch .srch-controls{margin-top:5px!important;margin-bottom:5px!important}
+#app section.srch .srch-mchips{margin-top:4px!important;margin-bottom:5px!important}
+#app section.srch .srch-grid{margin-top:5px!important;padding-top:0!important}
+#app section.srch .srch-cards{margin-top:0!important}
+@media(max-width:760px){
+  #app section.srch .srch-topline .srch-msearch{width:calc(100% - 46px)!important;height:56px!important;min-height:56px!important;flex-basis:56px!important}
+  #app section.srch .srch-dept{flex-basis:68px!important;width:68px!important;min-width:68px!important;max-width:68px!important;min-height:82px!important}
+  #app section.srch .srch-dept-pic{width:58px!important;height:48px!important;min-height:48px!important}
+}
