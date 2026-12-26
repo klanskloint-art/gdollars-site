@@ -13154,3 +13154,39 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     max-width:none!important;
   }
 }
+
+
+/* Correct desktop catalog component: product listing is .srch-cards (not #grid).
+   Hide the unused filter sidebar and let the cards span the full catalog width. */
+@media screen and (min-width: 901px) {
+  html body #app .srch .srch-grid {
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    width:100%!important;
+    max-width:none!important;
+    gap:0!important;
+  }
+  html body #app .srch .srch-side,
+  html body #app .srch .srch-sheet-back {
+    display:none!important;
+  }
+  html body #app .srch .srch-main {
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+  html body #app .srch .srch-cards {
+    display:grid!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    width:100%!important;
+    max-width:none!important;
+    gap:22px 18px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app .srch .srch-cards > .card {
+    width:auto!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+}
