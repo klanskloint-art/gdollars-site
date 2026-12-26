@@ -1045,7 +1045,10 @@
     return out;
   }
 
+  const homeViewCache = new Map();
   function viewHome() {
+    const cacheKey = state.lang + "|" + state.homeGender;
+    if (homeViewCache.has(cacheKey)) return homeViewCache.get(cacheKey);
     const g = state.homeGender;
     const pool = PRODUCTS.filter(p => p.gender === g || p.gender === "unisex");
     const hits = pool.filter(p => p.tags.includes("hit"));
@@ -1160,7 +1163,7 @@
     </section>` : "";
     const html = brandsSection + categorySections;
 
-    return {
+    const result = {
       html,
       title: "",
       mount(root) {
@@ -1265,6 +1268,8 @@
         if (!matchMedia("(prefers-reduced-motion: reduce)").matches) sliderRaf = requestAnimationFrame(tick);
       }
     };
+    homeViewCache.set(cacheKey, result);
+    return result;
   }
 
   const APPROVED_BRANDS = new Set([
