@@ -672,6 +672,17 @@ html body #app .ab-category .ab-category-head a {
   }
 }
 </style>
+<style id="avenue-widgets-right-shift-visible">
+/* Stronger visible right shift for tablet landscape and desktop catalog widgets. */
+@media screen and (min-width:1024px),
+       screen and (min-width:700px) and (max-width:1400px) and (orientation:landscape) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail,
+  html body #app section.pont-listing .pont-toolbar,
+  html body #app section.pont-listing .pont-quick {
+    transform:translateX(48px)!important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
