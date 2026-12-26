@@ -12581,3 +12581,6 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{wid
  #app .srch-cards .listing-card{border-radius:18px!important}
  #app .srch-cards .listing-card .listing-art-wrap{aspect-ratio:1.45/1!important;height:auto!important;min-height:0!important;max-height:none!important}
 }
+
+/* Header wordmark matches the soft silver-grey shade on the home screen. */
+#app>.hdr .logo-word{color:#c8c8c8!important}
