@@ -2216,10 +2216,17 @@
       .split(/(?:^|\s)[•·]\s*|\s+-\s+|\n+/)
       .map(x => x.replace(/^[-•·\s]+/, "").trim())
       .filter(x => x.length > 24 && !/^https?:/i.test(x));
-    const titleParts = String(p.name || "").split(",").map(x => x.trim());
-    const colorValue = titleParts.length > 1
-      ? titleParts.slice(1).filter(x => !/^(размер|size)\b/i.test(x)).pop() || ""
-      : "";
+    const titleWithoutSize = String(p.name || "")
+      .replace(/[,;|]?\\s*(?:размер|size)\\s*[:№#-]?\\s*(?:eu\\s*)?\\d+(?:[.,]\\d+)?/giu, "")
+      .replace(/\\s{2,}/g, " ")
+      .trim();
+    const titleParts = titleWithoutSize.split(",").map(x => x.trim()).filter(Boolean);
+    const suppliedColor = textValue(p.color || p.colorName || p.colour);
+    const colorValue = /(?:размер|size)\\s*\\d+/i.test(suppliedColor)
+      ? ""
+      : suppliedColor || (titleParts.length > 1
+        ? titleParts.slice(1).filter(x => !/(?:размер|size)\\s*\\d+/i.test(x)).pop() || ""
+        : "");
     const L = (ru, en) => state.lang === "ru" ? ru : en;
     const specs = [
       [L("Артикул", "Article"), article],
