@@ -2208,17 +2208,29 @@
     const genderLabel = p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : p.gender === "unisex" ? (state.lang === "ru" ? "Унисекс" : "Unisex") : "";
     const chips = [catName(p.category), textValue(p.subcategory || p.productType), genderLabel].filter(Boolean);
     const article = p.article || p.sku || p.id.replace(/^pont-/, "");
+    const rawDescription = textValue(p.description);
+    const featureParts = rawDescription
+      .split(/(?:^|\\s)[•·]\\s*|\\s+-\\s+|\\n+/)
+      .map(x => x.replace(/^[-•·\\s]+/, "").trim())
+      .filter(x => x.length > 24 && !/^https?:/i.test(x));
+    const titleParts = String(p.name || "").split(",").map(x => x.trim());
+    const colorValue = titleParts.length > 1
+      ? titleParts.slice(1).filter(x => !/^(размер|size)\\b/i.test(x)).pop() || ""
+      : "";
+    const L = (ru, en) => state.lang === "ru" ? ru : en;
     const specs = [
-      [state.lang === "ru" ? "Артикул" : "Article", article],
-      [state.lang === "ru" ? "Посадка" : "Fit", textValue(p.fit) || genderLabel],
-      [state.lang === "ru" ? "Сезон" : "Season", textValue(p.season || p.seasons)],
-      [state.lang === "ru" ? "Верх" : "Upper", textValue(p.upperMaterial || p.upper || p.material)],
-      [state.lang === "ru" ? "Подошва" : "Sole", textValue(p.sole || p.soleMaterial)],
-      [state.lang === "ru" ? "Носок" : "Toe", textValue(p.toeShape || p.toe)],
-      [state.lang === "ru" ? "Высота верха" : "Shaft height", textValue(p.shaftHeight || p.height)],
-      [state.lang === "ru" ? "Застёжка" : "Closure", textValue(p.closure)],
-      [state.lang === "ru" ? "Подбор цветов" : "Colorway", textValue(p.colorName)]
-    ].filter(item => item[1]);
+      [L("Артикул", "Article"), article],
+      [L("Категория", "Category"), kindOf(p)],
+      [L("Цвет", "Color"), colorValue],
+      [L("Посадка", "Fit"), textValue(p.fit) || genderLabel],
+      [L("Сезон", "Season"), textValue(p.season || p.seasons)],
+      [L("Материал", "Material"), textValue(p.upperMaterial || p.upper || p.material)],
+      [L("Подошва", "Sole"), textValue(p.sole || p.soleMaterial)],
+      [L("Застёжка", "Closure"), textValue(p.closure)],
+      ...featureParts.slice(0, 7).map(value => [L("Особенности", "Features"), value])
+    ].filter(item => item[1]).filter((item, index, list) =>
+      list.findIndex(other => other[0] === item[0] && other[1] === item[1]) === index
+    );
     const sizesHtml = p.sizes.map(z => isSoldOut(p, z)
       ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
       : priceAt(p, z) === null
