@@ -4351,7 +4351,7 @@
           return String(v);
         };
         grid.innerHTML = m.values.map(v => `<button type="button" class="shoe-size-option${m.draft === String(v) ? " is-selected" : ""}" data-action="size-modal-pick" data-size="${esc(v)}">${esc(convert(v))}</button>`).join("");
-        $(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
+        $$(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
       };
       state.drawShoeSizes = drawSizes;
       drawSizes();
@@ -4384,7 +4384,7 @@
           const value = convert(v), price = priceAt(p, v), sold = isSoldOut(p, v), disabled = !(price > 0) || sold;
           return `<button type="button" class="shoe-size-option${m.draft === v ? " is-selected" : ""}${disabled ? " is-disabled" : ""}" data-action="size-modal-pick" data-size="${esc(v)}" ${disabled ? "disabled" : ""}>${esc(value)}${disabled ? '<small>Нет</small>' : ""}</button>`;
         }).join("");
-        $(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
+        $$(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
       };
       state.drawShoeSizes = drawSizes;
       drawSizes();
