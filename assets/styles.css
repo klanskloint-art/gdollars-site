@@ -12410,3 +12410,55 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
   transform: none !important;
   scale: none !important;
 }
+
+
+/* PONT-style size selector: neutral grey tray, plain size labels, black selected size. */
+#app .pdp-pont-layout .pdp-pont-sizebar{
+  background:#F0F0F0!important;
+  border:0!important;
+  border-radius:18px!important;
+  box-shadow:none!important;
+}
+#app .pdp-pont-layout .pdp-pont-size-prefix{
+  color:#929297!important;
+  border-right:0!important;
+  font-size:18px!important;
+}
+#app .pdp-pont-layout .psz-row{gap:0!important}
+#app .pdp-pont-layout .psz-b{
+  min-width:46px!important;
+  height:52px!important;
+  padding:0 8px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  color:#252525!important;
+  font-size:19px!important;
+  font-weight:500!important;
+  box-shadow:none!important;
+}
+#app .pdp-pont-layout .psz-b[aria-pressed=true]{
+  border:0!important;
+  background:transparent!important;
+  color:#111!important;
+  font-weight:800!important;
+  text-decoration:underline!important;
+  text-decoration-color:#566BC6!important;
+  text-decoration-thickness:3px!important;
+  text-underline-offset:7px!important;
+}
+#app .pdp-pont-layout .psz-b.is-out,
+#app .pdp-pont-layout .psz-b.is-price-pending{color:#B7B7B7!important}
+#app .pdp-pont-layout .pdp-size-more{color:#252525!important}
+#app .tab.is-pending{position:relative!important;opacity:1!important}
+#app .tab.is-pending::after{
+  content:"";
+  position:absolute;
+  top:5px;
+  right:calc(50% - 22px);
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:#BDFF14;
+  box-shadow:0 0 0 3px rgba(189,255,20,.22);
+}
