@@ -2206,7 +2206,7 @@
       return String(value).trim();
     };
     const productGenderText = [p.name, p.description, p.subcategory, p.productType].filter(Boolean).join(" ");
-    const isWomensProduct = p.gender === "women" || /\\b(woman|women|female)\\b|женск/i.test(productGenderText);
+    const isWomensProduct = p.gender === "women" || /\b(woman|women|female)\b|женск/i.test(productGenderText);
     const genderLabel = isWomensProduct ? "" : p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : p.gender === "unisex" ? (state.lang === "ru" ? "Унисекс" : "Unisex") : "";
     const originalLabel = state.lang === "ru" ? "Оригинал" : "Original";
     const chips = [catName(p.category), textValue(p.subcategory || p.productType), genderLabel, originalLabel].filter(Boolean);
