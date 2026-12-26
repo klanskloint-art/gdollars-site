@@ -897,7 +897,9 @@
       : (hash === "account" || hash === "addresses" || hash === "orders" || hash.startsWith("order-") || hash === "delivery" || hash === "contacts") ? "account" : "";
     $$(".tab").forEach(a => { a.classList.remove("is-pending"); if (a.dataset.tab === tabOf) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     document.body.classList.toggle("on-pdp2", hash.startsWith("p-"));
-    const withSearch = hash.startsWith("search=") || hash === "home" || hash === "shop" || hash === "catalog" || hash.startsWith("catalog-") || hash.startsWith("brand-");
+    const isCatalogRoute = hash === "catalog" || hash.startsWith("catalog-") || hash.startsWith("brand-");
+    document.body.classList.toggle("is-catalog-route", isCatalogRoute);
+    const withSearch = hash.startsWith("search=") || hash === "home" || hash === "shop";
     document.body.classList.toggle("no-search", !withSearch);
     document.body.classList.toggle("is-sale", hash === "sale");
     requestAnimationFrame(() => { const h = $(".hdr"); if (h) document.documentElement.style.setProperty("--hdrh", h.offsetHeight + "px"); });
