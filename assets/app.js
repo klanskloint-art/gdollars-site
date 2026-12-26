@@ -2043,6 +2043,26 @@
     });
   }
 
+  function catalogAudience(p) {
+    const raw = String(p.gender || p.audience || p.targetGender || "").trim().toLowerCase();
+    // PONT products are defaulted to "unisex" during import; treat that as missing metadata.
+    if (raw && raw !== "unisex" && raw !== "all") {
+      if (/^(women|woman|female|ladies|f)$/.test(raw)) return "women";
+      if (/^(men|man|male|gentlemen|m)$/.test(raw)) return "men";
+    }
+    const details = [p.name, p.description, p.subcategory, p.productType].filter(Boolean).join(" ").toLowerCase();
+    const womenTagged =
+      /\\b(womens?|woman|female|ladies|girls?)\\b|женск|девочк/i.test(details) ||
+      /\\b(dress|dresses|skirt|skirts|bralette|bra|bikini|swimsuit|maternity)\\b|плать|юбк|лифчик|бюстгальтер|купальник/i.test(details);
+    const menTagged =
+      /\\b(mens?|man|male|gentlemen|boys?)\\b|мужск|мальчик/i.test(details) ||
+      /\\b(boxer\\s*briefs?|boxers|trunks|jockstrap|mens underwear)\\b|мужские?\\s+(трусы|боксеры|белье)/i.test(details);
+    if (womenTagged && menTagged) return "unisex";
+    if (womenTagged) return "women";
+    if (menTagged) return "men";
+    return "unisex";
+  }
+
   function filtered() {
     const f = state.filters;
     const q = f.q.toLowerCase();
@@ -2062,7 +2082,7 @@
     const list = PRODUCTS.filter(p =>
       (q || (f.cat === "all" ? WEAR(p.category) : f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
       (!q || f.cat === "all" || (f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
-      (f.gender === "all" || p.gender === f.gender || p.gender === "unisex") &&
+      (f.gender === "all" || catalogAudience(p) === f.gender || catalogAudience(p) === "unisex") &&
       (f.brand === "all" || p.brand === f.brand) &&
       (f.color === "all" || p.colorGroup === f.color) &&
       (f.size === "all" || p.sizes.includes(f.size)) &&
