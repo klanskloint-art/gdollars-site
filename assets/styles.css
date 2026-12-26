@@ -14268,3 +14268,17 @@ html body #app .hdr .hdr-tools > a.cartbtn > svg { width:28px!important;height:2
 #sizeHelpModal .modal-footer {
   margin-top: 18px !important;
 }
+
+
+/* Compact shoe size guide popup: content flows naturally without a blank middle. */
+.size-guide-help-overlay{position:fixed;inset:0;z-index:100520;display:grid;place-items:center;padding:18px;background:rgba(12,15,20,.5);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.size-guide-help-backdrop{position:absolute;inset:0}
+.size-guide-help-card{position:relative;z-index:1;width:min(100%,620px);max-height:88vh;overflow-y:auto;padding:28px 26px 24px;border-radius:18px;background:#fff;color:#555;box-shadow:0 20px 70px rgba(0,0,0,.2);display:flex;flex-direction:column;gap:18px}
+.size-guide-help-card h2{margin:0 34px 0 0;color:#333;font:500 23px/1.3 Inter,Arial,sans-serif}
+.size-guide-help-copy{display:grid;gap:14px;color:#777;font:400 16px/1.48 Inter,Arial,sans-serif}
+.size-guide-help-copy p{margin:0}
+.size-guide-help-return{display:flex;align-items:flex-start;gap:12px;margin:0;padding:0;color:#858585;font:400 14px/1.45 Inter,Arial,sans-serif}
+.size-guide-help-return>span{color:#3156a8;font-size:24px;line-height:1}
+.size-guide-help-return button{padding:0;border:0;background:transparent;color:#555;text-decoration:underline;font:inherit;cursor:pointer}
+.size-guide-help-close{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;background:transparent;color:#888;font-size:30px;line-height:1;cursor:pointer}
+@media(max-width:640px){.size-guide-help-overlay{padding:14px}.size-guide-help-card{width:100%;max-height:86vh;padding:26px 20px 20px;gap:16px;border-radius:18px}.size-guide-help-card h2{font-size:21px}.size-guide-help-copy{font-size:15px;line-height:1.5;gap:12px}.size-guide-help-return{font-size:13px}}
