@@ -14393,7 +14393,10 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .pdp-pont-layout .pdp-pont-chips .pdp-unisex-chip .pdp-unisex-check{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:20px!important;height:20px!important;min-width:20px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#55BD67!important;color:#fff!important;font-size:15px!important;font-weight:800!important;line-height:20px!important}
 
 
-/* Original chip: neutral category-pill styling with a blue verified check. */
-#app .pdp-pont-layout .pdp-pont-chips .pdp-original-chip{display:inline-flex!important;align-items:center!important;gap:7px!important;padding:7px 14px!important;border-radius:999px!important;background:#EFEFEF!important;color:#168B45!important;font-size:14px!important;font-weight:700!important;line-height:1.2!important;white-space:nowrap!important}
-#app .pdp-pont-layout .pdp-pont-chips .pdp-original-check{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:20px!important;height:20px!important;min-width:20px!important;padding:0!important;border-radius:50%!important;background:#5268C8!important;color:#fff!important;font-size:15px!important;font-weight:800!important;line-height:20px!important}
-#app .pdp-pont-layout .pdp-pont-chips .pdp-unisex-chip{background:#EFEFEF!important;color:#111!important}
+
+/* Original authenticity row, matching the clean reference layout. */
+#app .pdp-pont-layout .pdp-original-row{display:flex!important;align-items:center!important;gap:8px!important;margin:14px 0 16px!important;min-height:30px!important;background:transparent!important;padding:0!important;border:0!important;border-radius:0!important}
+#app .pdp-pont-layout .pdp-original-check{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:28px!important;height:28px!important;min-width:28px!important;border-radius:50%!important;background:#20B85A!important;color:#fff!important;font-size:21px!important;font-weight:800!important;line-height:1!important}
+#app .pdp-pont-layout .pdp-original-text{color:#20A852!important;font-size:16px!important;font-weight:750!important;line-height:1.2!important}
+#app .pdp-pont-layout .pdp-original-info{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:19px!important;height:19px!important;min-width:19px!important;border:1.5px solid #BFC2C7!important;border-radius:50%!important;color:#9A9DA3!important;font-size:13px!important;font-weight:700!important;line-height:1!important}
+#app .pdp-pont-layout .pdp-pont-chips{margin-top:0!important}
