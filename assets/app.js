@@ -969,7 +969,7 @@
         bar.scrollLeft = prevTab.scroll; ind.classList.add("no-anim"); place(prevTab.left, prevTab.width);
         void ind.offsetWidth; ind.classList.remove("no-anim");
         requestAnimationFrame(() => { place(ptOn.offsetLeft, ptOn.offsetWidth); bar.scrollTo({ left: target, behavior: "smooth" }); });
-        main.classList.remove("tab-fade"); void main.offsetWidth; main.classList.add("tab-fade");
+        // Keep tab changes instant; avoid forced layout and a fade delay on mobile.
       } else { bar.scrollLeft = target; ind.classList.add("no-anim"); place(ptOn.offsetLeft, ptOn.offsetWidth); }
     }
     if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
