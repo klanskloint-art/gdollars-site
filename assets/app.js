@@ -2205,7 +2205,9 @@
       if (typeof value === "object") return textValue(value.ru || value.en || value.name || "");
       return String(value).trim();
     };
-    const genderLabel = p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : p.gender === "unisex" ? (state.lang === "ru" ? "Унисекс" : "Unisex") : "";
+    const productGenderText = [p.name, p.description, p.subcategory, p.productType].filter(Boolean).join(" ");
+    const isWomensProduct = p.gender === "women" || /\\b(woman|women|female)\\b|женск/i.test(productGenderText);
+    const genderLabel = isWomensProduct ? "" : p.gender === "men" ? (state.lang === "ru" ? "Мужское" : "Men") : p.gender === "women" ? (state.lang === "ru" ? "Женское" : "Women") : p.gender === "unisex" ? (state.lang === "ru" ? "Унисекс" : "Unisex") : "";
     const originalLabel = state.lang === "ru" ? "Оригинал" : "Original";
     const chips = [catName(p.category), textValue(p.subcategory || p.productType), genderLabel, originalLabel].filter(Boolean);
     const article = p.article || p.sku || p.id.replace(/^pont-/, "");
@@ -2251,7 +2253,7 @@
       ${gallery}
       <a class="back" href="#catalog-${p.category}">← ${catName(p.category)}</a>
       <div class="pdp-editorial-heading"><div class="pdp-editorial-brand">${esc(p.brand)}</div><h1 class="pdp-title">${esc(p.name)}</h1></div>
-      <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => label === originalLabel ? `<span class="pdp-original-chip"><span class="pdp-original-check" aria-hidden="true">✓</span>${esc(label)}</span>` : `<span>${esc(label)}</span>`).join("")}</div>
+      <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => label === originalLabel ? `<span class="pdp-original-chip"><span class="pdp-original-check" aria-hidden="true">✓</span>${esc(label)}</span>` : label === genderLabel && p.gender === "unisex" ? `<span class="pdp-unisex-chip">${esc(label)}</span>` : `<span>${esc(label)}</span>`).join("")}</div>
       <div class="pdp-pont-spec-wrap"><div class="pdp-pont-specs" id="pdpSpecsTrack">${specs.map(([label,value]) => `<div><b>${esc(label)}</b><span>${esc(value)}</span></div>`).join("")}</div><div class="pdp-pont-progress" aria-hidden="true"><span></span></div></div>
       <div class="pdp-pont-size-area"><div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>${statusHtml}</div>
       <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
