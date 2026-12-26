@@ -14404,3 +14404,9 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 /* Blue verified mark beside the brand name; no separate Original badge. */
 #app .pdp-pont-layout .pdp-editorial-brand{display:flex!important;align-items:center!important;gap:7px!important}
 #app .pdp-pont-layout .pdp-brand-verified{display:inline-flex!important;flex:0 0 17px!important;align-items:center!important;justify-content:center!important;width:17px!important;height:17px!important;min-width:17px!important;max-width:17px!important;border-radius:50%!important;background:#1769ff!important;color:#fff!important;font-size:12px!important;font-weight:900!important;line-height:1!important;box-shadow:0 0 0 1px rgba(23,105,255,.12)!important}
+
+
+/* Catalog cards: compact bright-blue verified dot beside the brand; remove bottom Original pill. */
+#app .card .card-brand{display:inline-flex!important;align-items:center!important;gap:5px!important}
+#app .card .card-brand-check{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 14px!important;width:14px!important;height:14px!important;min-width:14px!important;border-radius:50%!important;background:#1769ff!important;color:#fff!important;font-size:10px!important;font-weight:900!important;line-height:1!important;box-shadow:0 0 0 1px rgba(23,105,255,.12)!important}
+#app .card .card-days .card-original{display:none!important}
