@@ -14282,3 +14282,13 @@ html body #app .hdr .hdr-tools > a.cartbtn > svg { width:28px!important;height:2
 .size-guide-help-return button{padding:0;border:0;background:transparent;color:#555;text-decoration:underline;font:inherit;cursor:pointer}
 .size-guide-help-close{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;background:transparent;color:#888;font-size:30px;line-height:1;cursor:pointer}
 @media(max-width:640px){.size-guide-help-overlay{padding:14px}.size-guide-help-card{width:100%;max-height:86vh;padding:26px 20px 20px;gap:16px;border-radius:18px}.size-guide-help-card h2{font-size:21px}.size-guide-help-copy{font-size:15px;line-height:1.5;gap:12px}.size-guide-help-return{font-size:13px}}
+
+
+/* Force the size-guide dialog to shrink-wrap its text, overriding any legacy modal sizing. */
+html body #sizeGuideHelpModal.size-guide-help-overlay{display:flex!important;align-items:center!important;justify-content:center!important;height:100dvh!important;min-height:0!important;max-height:100dvh!important;padding:16px!important;box-sizing:border-box!important}
+html body #sizeGuideHelpModal .size-guide-help-card{display:block!important;position:relative!important;flex:none!important;width:min(620px,100%)!important;height:auto!important;min-height:0!important;max-height:calc(100dvh - 32px)!important;overflow-y:auto!important;box-sizing:border-box!important;padding:26px 24px 22px!important;margin:0!important;gap:0!important}
+html body #sizeGuideHelpModal .size-guide-help-card h2{display:block!important;height:auto!important;min-height:0!important;margin:0 34px 18px 0!important;padding:0!important}
+html body #sizeGuideHelpModal .size-guide-help-copy{display:block!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;flex:none!important;margin:0!important;padding:0!important}
+html body #sizeGuideHelpModal .size-guide-help-copy p{display:block!important;height:auto!important;min-height:0!important;margin:0 0 12px!important;padding:0!important}
+html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;position:static!important;height:auto!important;min-height:0!important;margin:10px 0 0!important;padding:0!important}
+@media(max-width:640px){html body #sizeGuideHelpModal .size-guide-help-card{width:100%!important;max-height:calc(100dvh - 28px)!important;padding:24px 18px 18px!important}}
