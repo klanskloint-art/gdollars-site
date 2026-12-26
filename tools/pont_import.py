@@ -513,6 +513,25 @@ def sitemap_locations(url, seen=None):
         return result
     return [(loc.text or "").strip() for loc in root.findall(".//sm:loc", ns) if loc.text]
 
+def distributed_product_urls(urls, start=0, batch_size=1):
+    """Return a deterministic, evenly spread traversal of the full sitemap.
+
+    The previous contiguous slice clustered imports around adjacent sitemap
+    entries. PONT can group entries by brand/category, so walk the sitemap
+    with a coprime stride to sample across the whole catalog in every batch.
+    The start offset rotates the order between runs without narrowing the pool.
+    """
+    import math
+    total = len(urls)
+    if total < 2:
+        return list(urls)
+    stride = max(1, total // max(1, int(batch_size)))
+    while math.gcd(stride, total) != 1:
+        stride += 1
+    origin = int(start) % total
+    return [urls[(origin + index * stride) % total] for index in range(total)]
+
+
 def main():
     rp = urllib.robotparser.RobotFileParser()
     rp.set_url(urljoin(BASE + "/", "robots.txt"))
@@ -531,10 +550,9 @@ def main():
         if parsed.netloc == host and "/product/" in parsed.path and rp.can_fetch(UA, url):
             product_urls.append(url)
     total_urls = len(product_urls)
-    if BATCH_OFFSET:
-        product_urls = product_urls[BATCH_OFFSET:]
+    product_urls = distributed_product_urls(product_urls, BATCH_OFFSET, BATCH_SIZE)
     mode = "EXISTING products to refresh" if REFRESH_EXISTING_ONLY else "NEW unique products"
-    print(f"Permitted product URLs found: {total_urls}; starting at offset {BATCH_OFFSET}; target: {BATCH_SIZE} {mode}")
+    print(f"Permitted product URLs found: {total_urls}; distributed start: {BATCH_OFFSET}; target: {BATCH_SIZE} {mode}")
     rows, seen_ids = [], set()
     existing = []
     if os.path.exists(OUT):
@@ -629,6 +647,15 @@ def main():
         handle.write("window.GD_FEED = " + json.dumps(final_rows, ensure_ascii=False, indent=2) + ";\n")
     refreshed = sum(1 for item in rows if item.get("id") in previous_by_id)
     added = len(rows) - refreshed
+    brand_counts = {}
+    category_counts = {}
+    for item in rows:
+        brand = str(item.get("brand") or "Unknown").strip() or "Unknown"
+        category = str(item.get("category") or "other").strip() or "other"
+        brand_counts[brand] = brand_counts.get(brand, 0) + 1
+        category_counts[category] = category_counts.get(category, 0) + 1
+    print(f"Batch brand distribution: {json.dumps(brand_counts, ensure_ascii=False, sort_keys=True)}")
+    print(f"Batch category distribution: {json.dumps(category_counts, ensure_ascii=False, sort_keys=True)}")
     print(f"Exported/retained {len(final_rows)} products; refreshed {refreshed} existing products; added {added} new products; skipped {skipped_complete} already-complete product pages; scanned {scanned} pages of {total_urls}.")
 
 if __name__ == "__main__":
