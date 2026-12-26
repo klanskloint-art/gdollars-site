@@ -12960,3 +12960,30 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
 .nav a,.nav a:visited,.nav a:hover,.nav a[aria-current="page"]{
  color:#111!important
 }
+
+
+/* Desktop: four product cards across; keep the existing store wordmark untouched. */
+@media(min-width:901px){
+ body.is-catalog-route #app .pont-results .grid{
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:20px 16px!important
+ }
+ body.is-catalog-route #app .pont-category-rail{
+  width:100%!important;max-width:none!important;
+  margin-left:0!important;margin-right:0!important;
+  padding-left:0!important;padding-right:0!important;
+  gap:14px!important
+ }
+ body.is-catalog-route #app .pont-category-rail .pont-cat-tile{
+  min-width:0!important
+ }
+}
+/* Only the navigation labels turn black; the Madison & Co logo keeps its current color. */
+html body #app > .hdr .hdr-row > .hdr-links a,
+html body #app > .hdr > .nav a,
+html body #app > .hdr > .nav a:visited,
+html body #app > .hdr > .nav a:hover,
+html body #app > .hdr > .nav a[aria-current="page"]{
+ color:#111!important;
+ -webkit-text-fill-color:#111!important;
+}
