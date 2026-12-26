@@ -1,7 +1,7 @@
 {
-  "name": "M&CO",
-  "short_name": "M&CO",
-  "description": "M&CO — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
+  "name": "Madison & Co",
+  "short_name": "Madison & Co",
+  "description": "Madison & Co — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
   "lang": "ru",
   "start_url": "./?source=app",
   "scope": "./",
