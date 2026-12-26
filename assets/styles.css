@@ -14003,3 +14003,75 @@ html body #app .hdr .hdr-tools button.cartbtn svg {
   color: #171717 !important;
   stroke: #171717 !important;
 }
+
+
+/* AVENUE GLOBAL — final centered brand row and neutral cart, cache-busted release. */
+@media screen and (min-width: 600px) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    display: grid !important;
+    grid-template-columns: repeat(11, minmax(0, 1fr)) !important;
+    grid-auto-flow: row !important;
+    justify-items: center !important;
+    align-items: start !important;
+    width: 100% !important;
+    max-width: 1120px !important;
+    margin: 0 auto 28px !important;
+    padding: 0 10px 8px !important;
+    gap: 8px !important;
+    overflow: visible !important;
+    position: static !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: min(100%, 76px) !important;
+    min-width: 0 !important;
+    max-width: 76px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    flex: none !important;
+    box-sizing: border-box !important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile > span {
+    display: grid !important;
+    place-items: center !important;
+    width: 100% !important;
+    height: clamp(48px, 6.2vw, 76px) !important;
+    margin: 0 0 6px !important;
+    box-sizing: border-box !important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile > b {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    font-size: clamp(9px, .85vw, 12px) !important;
+    line-height: 1.15 !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+html body #app .hdr .hdr-tools .cartbtn,
+html body #app .hdr .hdr-tools a.cartbtn,
+html body #app .hdr .hdr-tools button.cartbtn {
+  background: #fff !important;
+  background-color: #fff !important;
+  color: #171717 !important;
+  border: 1px solid #e5e5e5 !important;
+  box-shadow: none !important;
+}
+html body #app .hdr .hdr-tools .cartbtn svg,
+html body #app .hdr .hdr-tools a.cartbtn svg,
+html body #app .hdr .hdr-tools button.cartbtn svg {
+  color: #171717 !important;
+  stroke: #171717 !important;
+}
+html body #app .hdr .hdr-tools .cart-count,
+html body #app .hdr .cart-count {
+  background: #fff !important;
+  background-color: #fff !important;
+  color: #171717 !important;
+  border: 1px solid #d8d8d8 !important;
+}
