@@ -778,7 +778,7 @@
   }
   function drawSearch() {
     const inp = $("#sovQ"), body = $("#sovBody");
-    $$$(".sov-tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.g === sovGender)));
+    $(".sov-tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.g === sovGender)));
     const v = inp.value.trim().toLowerCase();
     $("#sovClear").hidden = !v;
     const searchMatch = p => {
@@ -826,7 +826,7 @@
     const next = (current + (dx < 0 ? 1 : -1) + p.images.length) % p.images.length;
     img.dataset.orig = p.images[next];
     img.src = imgUrl(p.images[next], 900);
-    $$$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
+    $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === next)));
   }
   document.addEventListener("pointerdown", e => {
     if (!e.target.closest || !e.target.closest(".pdp-media")) return;
@@ -906,7 +906,7 @@
     state.showSlide = null;
 
     const exactNav = NAV.some(([h]) => h === hash);
-    $$$("[data-nav]").forEach(a => {
+    $("[data-nav]").forEach(a => {
       const h = a.dataset.nav;
       const on = h === hash || (h === "catalog" && !exactNav && (hash === "catalog" || hash.startsWith("catalog-")));
       if (on) a.setAttribute("aria-current", "page");
@@ -1370,7 +1370,7 @@
     const tier = b => rk(b.name) < 9999 ? 0 : b.popular ? 1 : b.premium ? 2 : /^[^A-Za-z]/.test(b.name) ? 4 : 3;
     const list = base.filter(b => state.brLetter === "all" || brandLetter(b.name) === state.brLetter)
       .sort((a, b) => (tier(a) - tier(b)) || (rk(a.name) - rk(b.name)) || (b.count - a.count) || a.name.localeCompare(b.name, "en"));
-    $$$('[data-action="br-tab"]').forEach(x => x.setAttribute("aria-pressed", String(x.dataset.k === state.brTab)));
+    $('[data-action="br-tab"]').forEach(x => x.setAttribute("aria-pressed", String(x.dataset.k === state.brTab)));
     grid.innerHTML = list.length ? list.map((b, bi) => `<div class="br-entry">
         <button type="button" class="br-card" data-action="brand" data-brand="${esc(b.name)}" data-g="all" aria-label="${esc(b.name)}">
           <span class="br-card-mark">${brandLogo(b.name, "", bi < 16)}</span>
@@ -1479,8 +1479,8 @@
           $("#srSortM", root).value = sf.sort;
           $("#srCards", root).innerHTML = list.length ? list.slice(0, sf.shown).map(listingCard).join("") : `<div class="empty"><p>${L("Ничего не нашлось. Попробуйте сбросить фильтры.", "Nothing found. Try resetting filters.")}</p></div>`;
           $("#srMore", root).hidden = list.length <= sf.shown;
-          $$$(".srch-dept", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dept === sf.dept)));
-          $$$(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
+          $(".srch-dept", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dept === sf.dept)));
+          $(".srch-sys button", root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sys === sf.sys)));
         };
 
         root.addEventListener("click", e => {
@@ -1642,7 +1642,7 @@
 
   // Round "next/prev" arrows in the middle of each horizontal rail; they scroll by one screen of whole items.
   function enhanceRails(root) {
-    $$$(".brail, .hsec .rail", root).forEach(r => {
+    $(".brail, .hsec .rail", root).forEach(r => {
       if (r.parentNode.classList.contains("rail-wrap")) return;
       const w = document.createElement("div"); w.className = "rail-wrap";
       r.parentNode.insertBefore(w, r); w.appendChild(r);
@@ -1700,7 +1700,7 @@
   }, { rootMargin: "200px" }) : null;
   function liveCards(root) {
     if (!ppIO || !window.GDPoparce || !GDPoparce.on || GDPoparce.status() || !(CFG.poparce || {}).cards) return;
-    $$$(".card", root).forEach(c => { if (!ppSeen.has(c) && c.querySelector(".card-art.pic")) { ppSeen.add(c); ppIO.observe(c); } });
+    $(".card", root).forEach(c => { if (!ppSeen.has(c) && c.querySelector(".card-art.pic")) { ppSeen.add(c); ppIO.observe(c); } });
   }
   if (window.GDPoparce && GDPoparce.on) {
     let mt;
@@ -1778,7 +1778,7 @@
     const body = $("#brandBody");
     if (!body) return;
     const items = PRODUCTS.filter(p => p.brand === state.brandName);
-    $$$('[data-action="brand-cat"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.c === state.brandCat)));
+    $('[data-action="brand-cat"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.c === state.brandCat)));
     const cats = CATS.filter(c => items.some(p => p.category === c) && (state.brandCat === "all" || state.brandCat === c));
     body.innerHTML = cats.map(c => `<section class="brand-sec">
       <h2 class="h-sm">${catName(c)}</h2>
@@ -1908,10 +1908,10 @@
         if (pmin) pmin.addEventListener("change", e => { f.minAmount = e.target.value; updateCatalog(); });
         if (pmax) pmax.addEventListener("change", e => { f.maxAmount = e.target.value; updateCatalog(); });
         const sideSizes = $("#pontSidebarSize", root);
-        $$$("[data-side-size]", root).forEach(el => el.addEventListener("change", () => { f.size = el.checked ? el.dataset.sideSize : "all"; $$$("[data-side-size]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
-        $$$("[data-side-brand]", root).forEach(el => el.addEventListener("change", () => { f.brand = el.checked ? el.dataset.sideBrand : "all"; $$$("[data-side-brand]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
+        $("[data-side-size]", root).forEach(el => el.addEventListener("change", () => { f.size = el.checked ? el.dataset.sideSize : "all"; $("[data-side-size]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
+        $("[data-side-brand]", root).forEach(el => el.addEventListener("change", () => { f.brand = el.checked ? el.dataset.sideBrand : "all"; $("[data-side-brand]", root).forEach(x => { x.checked = x === el && el.checked; }); updateCatalog(); }));
         const brandSearch = $("#sideBrandSearch", root);
-        if (brandSearch) brandSearch.addEventListener("input", () => { const q = brandSearch.value.toLowerCase(); $$$("[data-side-brand]", root).forEach(el => { el.closest("label").hidden = !el.dataset.sideBrand.toLowerCase().includes(q); }); });
+        if (brandSearch) brandSearch.addEventListener("input", () => { const q = brandSearch.value.toLowerCase(); $("[data-side-brand]", root).forEach(el => { el.closest("label").hidden = !el.dataset.sideBrand.toLowerCase().includes(q); }); });
         updateCatalog();
       }
     };
@@ -1998,9 +1998,9 @@
     if (fc) { fc.textContent = active; fc.hidden = !active; }
     const fs = $("#fshow");
     if (fs) fs.textContent = t("show_n", { n: plural(list.length, "items") });
-    $$$('[data-action="gender"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.g === f.gender)));
-    $$$('[data-action="tier"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.k === f.tier)));
-    $$$('[data-action="color"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.c === f.color)));
+    $('[data-action="gender"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.g === f.gender)));
+    $('[data-action="tier"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.k === f.tier)));
+    $('[data-action="color"]').forEach(b => b.setAttribute("aria-pressed", String(b.dataset.c === f.color)));
     if (grid._io) { grid._io.disconnect(); grid._io = null; }
     const old = grid.parentNode.querySelector(".more-wrap");
     if (old) old.remove();
@@ -2315,9 +2315,9 @@
     d.hidden = false;
     requestAnimationFrame(() => d.classList.add("is-open"));
     document.body.classList.add("noscroll");
-    $$$(".menubtn").forEach(b => b.setAttribute("aria-expanded", "true"));
+    $(".menubtn").forEach(b => b.setAttribute("aria-expanded", "true"));
     const route = "#" + (state.route || "home");
-    $$$(".drawer-list a").forEach(a => a.classList.toggle("is-cur", a.getAttribute("href") === route));
+    $(".drawer-list a").forEach(a => a.classList.toggle("is-cur", a.getAttribute("href") === route));
     setTimeout(() => { const x = $(".drawer-x"); if (x) x.focus(); }, 60);
   }
   function closeDrawer() {
@@ -2325,7 +2325,7 @@
     if (!d || d.hidden) return;
     d.classList.remove("is-open");
     document.body.classList.remove("noscroll");
-    $$$(".menubtn").forEach(b => b.setAttribute("aria-expanded", "false"));
+    $(".menubtn").forEach(b => b.setAttribute("aria-expanded", "false"));
     setTimeout(() => { d.hidden = true; }, 260);
   }
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
@@ -3992,7 +3992,7 @@
         if (p.images[index]) {
           img.dataset.orig = p.images[index];
           img.src = imgUrl(p.images[index], 900);
-          $$$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+          $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
         }
       }
     } else if (action === "fav") {
@@ -4059,14 +4059,14 @@
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
       if (!(pv > 0)) { toast(state.lang === "ru" ? "Для этого размера нет подтверждённой цены" : "No verified price for this size"); return; }
       state.sizes[el.dataset.id] = el.dataset.size;
-      $$$(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       const pe = $("#pdpPrice");
       if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
       const stickyPrice = $(".pdp-sticky-buy strong");
       if (stickyPrice) stickyPrice.innerHTML = priceMarkup(pp, el.dataset.size, pv);
       const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
       const pb = $("#buyPrice"); if (pb) pb.textContent = money(pv);
-      $$$(".pbuy-price").forEach(x => { x.textContent = money(pv); });
+      $(".pbuy-price").forEach(x => { x.textContent = money(pv); });
       const err = $("#sizeErr");
       if (err) err.hidden = true;
     } else if (action === "size-more") {
@@ -4139,7 +4139,7 @@
       if (p && img && p.images[index]) {
         img.dataset.orig = p.images[index];
         img.src = imgUrl(p.images[index], 900);
-        $$$(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+        $(".pdp-dot").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
       }
     } else if (action === "copy") {
       const box = $("#" + el.dataset.target);
