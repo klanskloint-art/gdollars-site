@@ -14075,3 +14075,94 @@ html body #app .hdr .cart-count {
   color: #171717 !important;
   border: 1px solid #d8d8d8 !important;
 }
+
+
+/* AVENUE GLOBAL — responsive centered brand strip + truly white cart (release 442). */
+@media screen and (min-width:600px) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    display:grid!important;
+    grid-template-columns:repeat(11,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+    justify-content:center!important;
+    justify-items:center!important;
+    align-items:start!important;
+    width:min(100%,1040px)!important;
+    max-width:1040px!important;
+    margin:0 auto 34px!important;
+    padding:0 8px 8px!important;
+    gap:8px!important;
+    overflow:visible!important;
+    position:static!important;
+    inset:auto!important;
+    transform:none!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile {
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:76px!important;
+    margin:0!important;
+    padding:0!important;
+    flex:none!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile > span {
+    display:grid!important;
+    place-items:center!important;
+    width:100%!important;
+    height:clamp(46px,6vw,72px)!important;
+    margin:0 0 6px!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile > b {
+    display:block!important;
+    width:100%!important;
+    text-align:center!important;
+    font-size:clamp(9px,.9vw,12px)!important;
+    line-height:1.15!important;
+    overflow-wrap:anywhere!important;
+  }
+}
+@media screen and (min-width:600px) {
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    width:100%!important;
+    max-width:1320px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    gap:22px!important;
+    box-sizing:border-box!important;
+  }
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn,
+#app:has(section.pont-listing) > header.hdr .hdr-row .hdr-tools > a.cartbtn,
+#app:has(section.srch) > header.hdr .hdr-row .hdr-tools > a.cartbtn {
+  background:#fff!important;
+  background-color:#fff!important;
+  color:#171717!important;
+  border:1px solid #e5e5e5!important;
+  box-shadow:none!important;
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn::before,
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn::after {
+  background:transparent!important;
+  box-shadow:none!important;
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > svg,
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > svg * {
+  color:#171717!important;
+  stroke:#171717!important;
+  fill:none!important;
+}
+#app > header.hdr .hdr-row .hdr-tools > a.cartbtn > #cartCount {
+  background:#fff!important;
+  background-color:#fff!important;
+  color:#171717!important;
+  border:1px solid #d8d8d8!important;
+  box-shadow:none!important;
+}
