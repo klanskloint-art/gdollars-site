@@ -555,6 +555,73 @@ html body #app .ab-category .ab-category-head a {
   }
 }
 </style>
+<style id="avenue-responsive-catalog-widgets-final">
+/* Reflow the category-brand widgets as a centered responsive group. */
+@media screen and (min-width:601px) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    display:flex!important;
+    flex-flow:row wrap!important;
+    justify-content:center!important;
+    align-items:flex-start!important;
+    justify-items:unset!important;
+    width:min(calc(100% - 32px),1120px)!important;
+    max-width:1120px!important;
+    margin:0 auto 30px!important;
+    padding:0 8px 12px!important;
+    gap:14px 12px!important;
+    overflow:visible!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile {
+    display:flex!important;
+    flex:0 0 76px!important;
+    width:76px!important;
+    max-width:76px!important;
+    min-width:0!important;
+    align-items:center!important;
+    text-align:center!important;
+    margin:0!important;
+  }
+  html body #app section.pont-listing .pont-toolbar {
+    display:flex!important;
+    justify-content:center!important;
+    align-items:center!important;
+    gap:18px!important;
+    width:min(calc(100% - 32px),1120px)!important;
+    max-width:1120px!important;
+    margin:0 auto!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.pont-listing .pont-results-layout {
+    width:min(calc(100% - 32px),1320px)!important;
+    max-width:1320px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
+@media screen and (min-width:601px) and (max-width:1023px) and (orientation:portrait) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    width:min(calc(100% - 28px),680px)!important;
+    gap:12px 10px!important;
+  }
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail > .pont-cat-tile {
+    flex-basis:68px!important;width:68px!important;max-width:68px!important;
+  }
+  html body #app section.pont-listing .pont-toolbar {
+    width:calc(100% - 28px)!important;
+    flex-wrap:wrap!important;
+  }
+}
+@media screen and (min-width:700px) and (max-width:1400px) and (orientation:landscape) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    width:min(calc(100% - 36px),1120px)!important;
+    gap:12px!important;
+  }
+  html body #app section.pont-listing .pont-toolbar {
+    width:min(calc(100% - 36px),1120px)!important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
