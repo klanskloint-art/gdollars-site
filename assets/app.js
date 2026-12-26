@@ -564,10 +564,10 @@
 
   // Keep catalog titles concise: show the model, not size/colour/variant metadata.
   function shortCatalogName(value) {
-    let name = String(value || "").replace(/\\s+/g, " ").trim();
-    name = name.replace(/[,;|]?\\s*(?:размер|size|разм\\.?|размерность)\\s*[:№#-]?\\s*[A-ZА-Я0-9./+ -]*(?:[,;|].*)?$/i, "");
-    name = name.split(/\\s*,\\s*(?=(?:размер|size|цвет|color|цветовой|размерность)\\b)/i)[0];
-    return name.replace(/[\\s,;|–—-]+$/g, "").trim() || String(value || "").trim();
+    let name = String(value || "").replace(/\s+/g, " ").trim();
+    name = name.replace(/[,;|]?\s*(?:размер|size|разм\.?|размерность)\s*[:№#-]?\s*[A-ZА-Я0-9./+ -]*(?:[,;|].*)?$/i, "");
+    name = name.split(/\s*,\s*(?=(?:размер|size|цвет|color|цветовой|размерность)\b)/i)[0];
+    return name.replace(/[\s,;|–—-]+$/g, "").trim() || String(value || "").trim();
   }
 
   function card(p) {
