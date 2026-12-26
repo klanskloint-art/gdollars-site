@@ -14200,3 +14200,22 @@ html body #app > .hdr .hdr-row > .hdr-tools > a.cartbtn > svg * {
   color: #fff !important;
   fill: none !important;
 }
+
+
+/* AVENUE GLOBAL hotfix: keep the bag icon visible on the white header; no cart tile. */
+html body #app .hdr .hdr-tools > a.cartbtn,
+html body #app .hdr .hdr-tools > a.cartbtn:hover,
+html body #app .hdr .hdr-tools > a.cartbtn:focus,
+html body #app .hdr .hdr-tools > a.cartbtn:active {
+  display:grid!important; place-items:center!important;
+  background:transparent!important; background-color:transparent!important;
+  border:0!important; border-radius:0!important; box-shadow:none!important;
+  color:#171717!important; opacity:1!important; visibility:visible!important;
+  filter:none!important;
+}
+html body #app .hdr .hdr-tools > a.cartbtn > svg,
+html body #app .hdr .hdr-tools > a.cartbtn > svg * {
+  display:block!important; visibility:visible!important; opacity:1!important;
+  stroke:#171717!important; color:#171717!important; fill:none!important;
+}
+html body #app .hdr .hdr-tools > a.cartbtn > svg { width:28px!important;height:28px!important; }
