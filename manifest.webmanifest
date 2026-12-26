@@ -1,22 +1,22 @@
 {
-  "name": "Madison & Co",
-  "short_name": "Madison & Co",
-  "description": "Madison & Co — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
+  "name": "M&CO",
+  "short_name": "M&CO",
+  "description": "M&CO — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
   "lang": "ru",
   "start_url": "./?source=app",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#D5D5D5",
+  "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "icons/avenue-avatar.svg?v=2",
+      "src": "icons/avenue-avatar.svg?v=3",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icons/avenue-avatar.svg?v=2",
+      "src": "icons/avenue-avatar.svg?v=3",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"
