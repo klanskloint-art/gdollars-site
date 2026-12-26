@@ -660,6 +660,18 @@ html body #app .ab-category .ab-category-head a {
   }
 }
 </style>
+<style id="avenue-widgets-small-right-nudge">
+/* Small rightward nudge for the existing category and filter widgets only. */
+@media screen and (min-width:1024px),
+       screen and (min-width:700px) and (max-width:1400px) and (orientation:landscape) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail,
+  html body #app section.pont-listing .pont-toolbar,
+  html body #app section.pont-listing .pont-quick {
+    position:relative!important;
+    left:16px!important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
