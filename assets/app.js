@@ -2324,7 +2324,7 @@
       <div class="pdp-editorial-heading"><div class="pdp-editorial-brand">${esc(p.brand)}<span class="pdp-brand-verified" aria-label="Проверенный бренд">✓</span></div><h1 class="pdp-title">${esc(p.name)}</h1></div>
       <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => label === genderLabel && p.gender === "unisex" ? `<span class="pdp-unisex-chip">${esc(label)}</span>` : `<span>${esc(label)}</span>`).join("")}</div>
       <div class="pdp-pont-spec-wrap"><div class="pdp-pont-specs" id="pdpSpecsTrack">${specs.map(([label,value]) => `<div><b>${esc(label)}</b><span>${esc(value)}</span></div>`).join("")}</div><div class="pdp-pont-progress" aria-hidden="true"><span></span></div></div>
-      <div class="pdp-pont-size-area"><div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>${statusHtml}</div>
+      <div class="pdp-pont-size-area">${p.category === "shoes" ? `<button type="button" class="pdp-shoe-size-open" data-action="size-modal-open"><span>Размер</span><strong>${sel ? "EU " + esc(sizeLabel(sel)) : "Выбрать размер"}</strong><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>` : `<div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${state.lang === "ru" ? "Размер" : "Size"}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>`}${statusHtml}</div>
       <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
       <div class="pdp-pont-help">
         <button type="button" class="pdp-help-row pdp-size-guide-trigger" data-action="open-size-help"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (p.category === "shoes" ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></button>
@@ -4331,6 +4331,63 @@
       if (state.showSlide) state.showSlide(Number(el.dataset.i));
     } else if (action === "go-checkout") {
       // not signed in: the checkout page itself shows the sign-in screen (like Pont)
+    } else if (action === "size-modal-open") {
+      const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
+      if (!product || !Array.isArray(product.sizes) || !product.sizes.length) {
+        toast(state.lang === "ru" ? "Размеры для этого товара пока не подтверждены" : "Sizes are not confirmed for this product yet");
+        return;
+      }
+      const current = state.sizes[product.id] || product.defaultSize || "";
+      const overlay = document.createElement("div");
+      overlay.className = "shoe-size-overlay";
+      overlay.id = "shoeSizeOverlay";
+      overlay.innerHTML = `<div class="shoe-size-backdrop" data-action="size-modal-close"></div><section class="shoe-size-sheet" role="dialog" aria-modal="true" aria-labelledby="shoeSizeTitle"><button type="button" class="shoe-size-close" data-action="size-modal-close" aria-label="Закрыть">×</button><h2 id="shoeSizeTitle">Размер</h2><div class="shoe-size-tabs" role="tablist"><button type="button" class="is-active" data-action="size-modal-tab" data-scale="EU">EU</button><button type="button" data-action="size-modal-tab" data-scale="US">US</button><button type="button" data-action="size-modal-tab" data-scale="RU">RU</button><button type="button" data-action="size-modal-tab" data-scale="UK">UK</button></div><div class="shoe-size-grid" id="shoeSizeGrid"></div><div class="shoe-size-actions"><button type="button" class="shoe-size-reset" data-action="size-modal-reset">Сбросить</button><button type="button" class="shoe-size-apply" data-action="size-modal-apply">Применить</button></div></section>`;
+      document.body.appendChild(overlay);
+      state.sizeModal = { productId: product.id, scale: "EU", draft: current ? String(current) : "" };
+      const drawSizes = () => {
+        const m = state.sizeModal, p = byId[m.productId], grid = $("#shoeSizeGrid");
+        if (!m || !p || !grid) return;
+        const eu = p.sizes.map(v => String(v));
+        const convert = v => {
+          const n = Number(String(v).replace(",", "."));
+          if (!Number.isFinite(n)) return v;
+          if (m.scale === "RU") return String(n + 1).replace(/\.0$/, "");
+          if (m.scale === "US") return String(Math.max(1, n - 30.5)).replace(/\.0$/, "");
+          if (m.scale === "UK") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
+          return v;
+        };
+        grid.innerHTML = eu.map(v => {
+          const value = convert(v), price = priceAt(p, v), sold = isSoldOut(p, v), disabled = !(price > 0) || sold;
+          return `<button type="button" class="shoe-size-option${m.draft === v ? " is-selected" : ""}${disabled ? " is-disabled" : ""}" data-action="size-modal-pick" data-size="${esc(v)}" ${disabled ? "disabled" : ""}>${esc(value)}${disabled ? '<small>Нет</small>' : ""}</button>`;
+        }).join("");
+        $(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
+      };
+      state.drawShoeSizes = drawSizes;
+      drawSizes();
+    } else if (action === "size-modal-tab") {
+      if (state.sizeModal) { state.sizeModal.scale = el.dataset.scale || "EU"; state.drawShoeSizes && state.drawShoeSizes(); }
+    } else if (action === "size-modal-pick") {
+      if (state.sizeModal) { state.sizeModal.draft = el.dataset.size || ""; state.drawShoeSizes && state.drawShoeSizes(); }
+    } else if (action === "size-modal-reset") {
+      if (state.sizeModal) { state.sizeModal.draft = ""; state.drawShoeSizes && state.drawShoeSizes(); }
+    } else if (action === "size-modal-close") {
+      $("#shoeSizeOverlay")?.remove(); delete state.sizeModal; delete state.drawShoeSizes;
+    } else if (action === "size-modal-apply") {
+      if (state.sizeModal && state.sizeModal.draft) {
+        const chosen = state.sizeModal.draft;
+        $("#shoeSizeOverlay")?.remove(); delete state.sizeModal; delete state.drawShoeSizes;
+        const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
+        if (product) {
+          state.sizes[product.id] = chosen;
+          const price = priceAt(product, chosen);
+          const pe = $("#pdpPrice"); if (pe && price > 0) pe.innerHTML = priceMarkup(product, chosen, price);
+          const stickyPrice = $(".pdp-sticky-buy strong"); if (stickyPrice && price > 0) stickyPrice.innerHTML = priceMarkup(product, chosen, price);
+          const pb = $("#buyPrice"); if (pb && price > 0) pb.textContent = money(price);
+          $(".pbuy-price").forEach(x => { if (price > 0) x.textContent = money(price); });
+          const opener = $(".pdp-shoe-size-open strong"); if (opener) opener.textContent = "EU " + sizeLabel(chosen);
+          const err = $("#sizeErr"); if (err) err.hidden = true;
+        }
+      } else toast("Выберите размер");
     } else if (action === "size-out") {
       toast(state.lang === "ru" ? "Этого размера сейчас нет на Poizon" : "This size is sold out on Poizon");
     } else if (action === "size") {
