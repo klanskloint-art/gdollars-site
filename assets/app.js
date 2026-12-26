@@ -2242,7 +2242,7 @@
       <div class="pdp-pont-size-area"><div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${p.category === "shoes" ? "EU" : (state.lang === "ru" ? "Размер" : "Size")}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>${statusHtml}</div>
       <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
       <div class="pdp-pont-help">
-        <a class="pdp-help-row" href="${esc(tgUrl(state.lang === "ru" ? "Подскажите, как определить размер для товара: " + p.brand + " " + p.name : "Please help me choose a size for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (p.category === "shoes" ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></a>
+        <button type="button" class="pdp-help-row pdp-size-guide-trigger" data-action="open-size-help"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (p.category === "shoes" ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></button>
         <button type="button" class="pdp-help-row pdp-return-trigger" data-action="return-policy"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 12 3l9 5.5-9 12-9-12Z"/><path d="M3 8.5h18M9 8.5l3 5 3-5"/></svg><span>${state.lang === "ru" ? "Этот товар можно вернуть, если размер не подойдёт. Как вернуть товар?" : "You can return this item if the size does not fit. How to return?"}</span></button>
         <button class="pdp-help-row" type="button" data-action="operator-open" data-message="${esc(state.lang === "ru" ? "Вопрос по товару: " + p.brand + " " + p.name + (article ? ", арт. " + article : "") + (sel ? ", размер " + sizeLabel(sel) : "") : "Product question: " + p.brand + " " + p.name + (article ? ", SKU " + article : "") + (sel ? ", size " + sizeLabel(sel) : ""))}"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg><span>${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</span></button>
       </div>
@@ -4007,6 +4007,18 @@
     document.body.appendChild(modal);
     document.body.classList.add("noscroll");
   }
+  function openSizeGuideModal() {
+    const previous = document.getElementById("sizeGuideHelpModal");
+    if (previous) previous.remove();
+    const modal = document.createElement("div");
+    modal.id = "sizeGuideHelpModal";
+    modal.className = "size-guide-help-overlay";
+    const ru = state.lang === "ru";
+    const body = ru ? "<p>Проще всего сравнить с парой, которая вам впору. Если она того же бренда и тоже мужская (или женская), берите тот же EU. Если бренд другой, пришлите оператору CM или JP с её бирки — подскажем, какой размер взять.</p><p>Такой пары нет? Встаньте на лист бумаги и измерьте стопу от пятки до самого длинного пальца. Из двух ног возьмите большее значение и пришлите его нам. Размер на бирке больше длины стопы: у Nike примерно на 0,5–1 см.</p>" : "<p>The easiest way is to compare with a pair that fits you well. If it is the same brand and the same men’s or women’s category, choose the same EU size. If it is another brand, send the operator the CM or JP value from its label and we will help you choose.</p><p>No similar pair? Stand on a sheet of paper and measure from your heel to your longest toe. Use the larger measurement from your two feet and send it to us. The size on the label is usually longer than your foot; for Nike, by about 0.5–1 cm.</p>";
+    modal.innerHTML = '<div class="size-guide-help-backdrop" data-action="close-size-help"></div><section class="size-guide-help-card" role="dialog" aria-modal="true" aria-labelledby="sizeGuideHelpTitle"><button class="size-guide-help-close" type="button" data-action="close-size-help" aria-label="Закрыть">×</button><h2 id="sizeGuideHelpTitle">' + (ru ? "Как определить размер обуви" : "How to choose a shoe size") + '</h2><div class="size-guide-help-copy">' + body + '</div><div class="size-guide-help-return"><span aria-hidden="true">◇</span><div>' + (ru ? "Этот товар можно вернуть в течение 2 дней, если не подойдёт размер. " : "You can return this item within 2 days if the size does not fit. ") + '<button type="button" data-action="return-policy">' + (ru ? "Как вернуть товар?" : "How to return?") + '</button></div></div></section>';
+    document.body.appendChild(modal);
+    document.body.classList.add("noscroll");
+  }
   function copyText(text, onDone, onFail) {
     try {
       navigator.clipboard.writeText(text).then(onDone, onFail);
@@ -4168,8 +4180,11 @@
       if (state.route === "favorites") rerender();
     } else if (action === "open-size-help") {
       e.preventDefault();
-      const det = $$(".acc-caps details")[1];
-      if (det) { det.open = true; det.scrollIntoView({ behavior: "smooth", block: "start" }); }
+      openSizeGuideModal();
+    } else if (action === "close-size-help") {
+      const modal = document.getElementById("sizeGuideHelpModal");
+      if (modal) modal.remove();
+      document.body.classList.remove("noscroll");
     } else if (action === "tg-sent") {
       const o = orderById(el.dataset.id);
       if (o && o.status === "awaiting_payment") {
