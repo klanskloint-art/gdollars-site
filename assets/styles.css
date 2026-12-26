@@ -14502,3 +14502,80 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
  .shoe-size-actions button{min-height:58px!important;font-size:16px!important}
 }
 @media(max-width:380px){.shoe-size-sheet{padding-left:18px!important;padding-right:18px!important}.shoe-size-grid{gap:8px 6px!important}}
+
+/* Mobile catalogue toolbar: keep sort and gender controls inside their own bounds. */
+@media(max-width:700px){
+ html body #app section.pont-listing .pont-toolbar.pont-toolbar-gender{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.08fr) auto!important;
+  align-items:center!important;
+  gap:7px!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+ }
+ html body #app section.pont-listing .pont-toolbar-gender .pont-sort{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:100%!important;
+  padding-left:5px!important;
+  padding-right:5px!important;
+  box-sizing:border-box!important;
+ }
+ html body #app section.pont-listing .pont-toolbar-gender .pont-sort select{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:100%!important;
+  padding-left:4px!important;
+  padding-right:2px!important;
+  overflow:hidden!important;
+  text-overflow:ellipsis!important;
+  white-space:nowrap!important;
+  font-size:clamp(11px,3.1vw,13px)!important;
+  letter-spacing:-.025em!important;
+ }
+ html body #app section.pont-listing .pont-toolbar-gender .pont-listing-gswitch{
+  display:flex!important;
+  justify-content:center!important;
+  min-width:0!important;
+  max-width:100%!important;
+  overflow:hidden!important;
+  box-sizing:border-box!important;
+ }
+ html body #app section.pont-listing .pont-toolbar-gender .pont-listing-gswitch .seg{
+  display:flex!important;
+  width:100%!important;
+  min-width:0!important;
+  gap:1px!important;
+  padding:3px!important;
+  border-radius:999px!important;
+  box-sizing:border-box!important;
+ }
+ html body #app section.pont-listing .pont-toolbar-gender .pont-listing-gswitch button{
+  flex:1 1 0!important;
+  min-width:0!important;
+  max-width:50%!important;
+  padding:0 5px!important;
+  white-space:nowrap!important;
+  font-size:clamp(10px,2.9vw,12px)!important;
+  letter-spacing:-.035em!important;
+ }
+ html body #app section.pont-listing .pont-toolbar-gender .pont-filter{
+  min-width:0!important;
+  max-width:100%!important;
+  padding:0 8px!important;
+  gap:4px!important;
+  white-space:nowrap!important;
+  font-size:clamp(10px,2.8vw,12px)!important;
+  box-sizing:border-box!important;
+ }
+}
+@media(max-width:380px){
+ html body #app section.pont-listing .pont-toolbar.pont-toolbar-gender{gap:4px!important;grid-template-columns:minmax(0,.92fr) minmax(0,1.05fr) auto!important}
+ html body #app section.pont-listing .pont-toolbar-gender .pont-filter{padding:0 6px!important}
+}
