@@ -472,6 +472,28 @@ html body #app .pdp-pont-help > button.pdp-help-row span {color:#858585!importan
   }
 }
 </style>
+<style id="avenue-tablet-grid-viewport-fix">
+/* iPad Safari may report a fine pointer when a mouse/trackpad is connected.
+   Use viewport size and orientation instead so the tablet grid is deterministic. */
+@media screen and (min-width:601px) and (max-width:1100px) and (orientation:portrait) {
+  html body #app .ab-category-grid,
+  html body #app .ab-new-rail,
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+  }
+}
+@media screen and (min-width:700px) and (max-width:1400px) and (max-height:1100px) and (orientation:landscape) {
+  html body #app .ab-category-grid,
+  html body #app .ab-new-rail,
+  html body #app section.pont-listing #grid.grid {
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
