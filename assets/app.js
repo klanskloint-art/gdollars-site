@@ -2244,7 +2244,7 @@
       <div class="pdp-pont-help">
         <a class="pdp-help-row" href="${esc(tgUrl(state.lang === "ru" ? "Подскажите, как определить размер для товара: " + p.brand + " " + p.name : "Please help me choose a size for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (p.category === "shoes" ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></a>
         <div class="pdp-help-row"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 12 3l9 5.5-9 12-9-12Z"/><path d="M3 8.5h18M9 8.5l3 5 3-5"/></svg><span>${state.lang === "ru" ? "Этот товар можно вернуть, если размер не подойдёт." : "You can return this item if the size does not fit."} <a href="${esc(tgUrl(state.lang === "ru" ? "Подскажите условия возврата товара: " + p.brand + " " + p.name : "Please explain the return policy for: " + p.brand + " " + p.name))}" target="_blank" rel="noopener">${state.lang === "ru" ? "Как вернуть товар?" : "How to return?"}</a></span></div>
-        <a class="pdp-help-row" href="${esc(tgUrl(state.lang === "ru" ? "Здравствуйте! Вопрос по товару: " + p.brand + " " + p.name : "Hello! Question about product: " + p.brand + " " + p.name))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg><span>${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</span></a>
+        <button class="pdp-help-row" type="button" data-action="operator-open" data-message="${esc(state.lang === "ru" ? "Вопрос по товару: " + p.brand + " " + p.name + (article ? ", арт. " + article : "") + (sel ? ", размер " + sizeLabel(sel) : "") : "Product question: " + p.brand + " " + p.name + (article ? ", SKU " + article : "") + (sel ? ", size " + sizeLabel(sel) : ""))}"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg><span>${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</span></button>
       </div>
       <div class="pdp-pont-price-card"><div class="pdp-pont-price-main"><strong id="pdpPrice">${priceText}</strong><span>${esc(deliveryLabel)}</span></div><div class="pdp-pont-bonus"><span class="pdp-pont-bonus-icon">◇</span><span>${state.lang === "ru" ? "Бонусы за заказ — после доставки" : "Order bonuses after delivery"}</span></div></div>
       <p class="pdp-delivery-note">${state.lang === "ru" ? "Обратите внимание: срок доставки указан ориентировочно до прибытия товара в Ташкент. Фактическая дата может зависеть от оформления заказа и таможенных процедур." : "Please note: delivery timing is an estimate to Tashkent and may depend on order processing and customs."} <a href="#delivery">${state.lang === "ru" ? "Подробнее." : "More details."}</a></p>
@@ -3982,6 +3982,20 @@
     setTimeout(() => ghost.remove(), 1200);
   }
 
+  function openOperatorModal(message) {
+    const previous = document.getElementById("operatorContactModal");
+    if (previous) previous.remove();
+    const modal = document.createElement("div");
+    modal.id = "operatorContactModal";
+    modal.className = "operator-contact-overlay";
+    const safeMessage = String(message || "").trim();
+    modal.innerHTML = `<div class="operator-contact-backdrop" data-action="operator-close"></div><section class="operator-contact-card" role="dialog" aria-modal="true" aria-labelledby="operatorContactTitle"><button class="operator-contact-x" type="button" data-action="operator-close" aria-label="Закрыть">×</button><h2 id="operatorContactTitle">${state.lang === "ru" ? "Написать оператору" : "Message an operator"}</h2><p class="operator-contact-note">${state.lang === "ru" ? "Поддержка отвечает в Telegram. Скопируйте сообщение и вставьте его в чат — так оператор сразу поймёт, о чём речь." : "Support replies on Telegram. Copy the message and paste it into the chat so the operator knows what you need."}</p><div class="operator-contact-message" id="operatorContactMessage"></div><button class="operator-contact-copy" type="button" data-action="operator-copy">${ICON.copy}${state.lang === "ru" ? "Скопировать" : "Copy"}</button><a class="operator-contact-telegram" href="${esc(tgUrl(safeMessage))}" target="_blank" rel="noopener">${ICON.send}${state.lang === "ru" ? "Открыть Telegram" : "Open Telegram"}</a></section>`;
+    document.body.appendChild(modal);
+    const box = modal.querySelector("#operatorContactMessage");
+    if (box) box.textContent = safeMessage;
+    document.body.classList.add("noscroll");
+  }
+
   function copyText(text, onDone, onFail) {
     try {
       navigator.clipboard.writeText(text).then(onDone, onFail);
@@ -4001,6 +4015,22 @@
     const action = el.dataset.action;
     const f = state.filters;
 
+    if (action === "operator-open") {
+      e.preventDefault();
+      openOperatorModal(el.dataset.message || "");
+      return;
+    }
+    if (action === "operator-close") {
+      const modal = document.getElementById("operatorContactModal");
+      if (modal) modal.remove();
+      document.body.classList.remove("noscroll");
+      return;
+    }
+    if (action === "operator-copy") {
+      const box = document.getElementById("operatorContactMessage");
+      if (box) copyText(box.textContent, () => toast(t("copied")), () => toast(t("copy_fail")));
+      return;
+    }
     if (action === "brand-cats-next") {
       const bar = el.closest(".brand-cats");
       if (bar) bar.scrollBy({ left: Math.max(220, bar.clientWidth * 0.72), behavior: "smooth" });
