@@ -81,6 +81,9 @@ class JsonLdScripts(HTMLParser):
                     url = url.rstrip("),;]")
                     if re.search(r"\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", url, re.I):
                         self.images.append(url)
+        for url in re.findall(r"url\((?:['\"]?)(https://[^)'\"]+)", attrs.get("style", ""), re.I):
+            if re.search(r"\.(?:jpe?g|png|webp|avif)(?:[?#]|$)", url, re.I):
+                self.images.append(url)
         if tag == "button":
             self.button_active, self.button_parts = True, []
             self.button_is_sold_out = (
@@ -596,6 +599,14 @@ def main():
         if parsed.netloc == host and "/product/" in parsed.path and rp.can_fetch(UA, url):
             product_urls.append(url)
     total_urls = len(product_urls)
+    if AUTO_BATCH_OFFSET:
+        try:
+            with open(STATE_PATH, encoding="utf-8") as handle:
+                state = json.load(handle)
+            if int(state.get("total_urls", -1)) == total_urls:
+                BATCH_OFFSET = int(state.get("next_offset", 0))
+        except (OSError, ValueError, TypeError):
+            BATCH_OFFSET = 0
     product_urls = distributed_product_urls(product_urls, BATCH_OFFSET, BATCH_SIZE)
     mode = "EXISTING products to refresh" if REFRESH_EXISTING_ONLY else "NEW unique products"
     print(f"Permitted product URLs found: {total_urls}; distributed start: {BATCH_OFFSET}; target: {BATCH_SIZE} {mode}")
