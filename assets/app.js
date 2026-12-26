@@ -1943,7 +1943,7 @@
         <button type="button" class="pont-filter" data-action="open-filters">${t("filters")} <span aria-hidden="true">☷</span><i class="fcount" id="fcount" hidden></i></button>
       </div>
       <div class="pont-quick">
-        <button type="button" data-action="open-filters">${t("size")} <span>⌄</span></button>
+        <button type="button" data-action="size-filter-open">${t("size")} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("brand")} <span>⌄</span></button>
       </div>
@@ -4331,6 +4331,30 @@
       if (state.showSlide) state.showSlide(Number(el.dataset.i));
     } else if (action === "go-checkout") {
       // not signed in: the checkout page itself shows the sign-in screen (like Pont)
+    } else if (action === "size-filter-open") {
+      const available = sizesFor(state.filters.cat).filter(v => /^\\d+(?:[.,]5)?$/.test(String(v)));
+      const overlay = document.createElement("div");
+      overlay.className = "shoe-size-overlay";
+      overlay.id = "shoeSizeOverlay";
+      overlay.innerHTML = `<div class="shoe-size-backdrop" data-action="size-modal-close"></div><section class="shoe-size-sheet" role="dialog" aria-modal="true" aria-labelledby="shoeSizeTitle"><button type="button" class="shoe-size-close" data-action="size-modal-close" aria-label="Закрыть">×</button><h2 id="shoeSizeTitle">Размер</h2><div class="shoe-size-tabs" role="tablist"><button type="button" class="is-active" data-action="size-modal-tab" data-scale="EU">EU</button><button type="button" data-action="size-modal-tab" data-scale="US">US</button><button type="button" data-action="size-modal-tab" data-scale="RU">RU</button><button type="button" data-action="size-modal-tab" data-scale="UK">UK</button></div><div class="shoe-size-grid" id="shoeSizeGrid"></div><div class="shoe-size-actions"><button type="button" class="shoe-size-reset" data-action="size-modal-reset">Сбросить</button><button type="button" class="shoe-size-apply" data-action="size-modal-apply">Применить</button></div></section>`;
+      document.body.appendChild(overlay);
+      state.sizeModal = { productId: "", scale: "EU", draft: state.filters.size === "all" ? "" : String(state.filters.size), values: available, mode: "filter" };
+      const drawSizes = () => {
+        const m = state.sizeModal, grid = $("#shoeSizeGrid");
+        if (!m || !grid) return;
+        const convert = v => {
+          const n = Number(String(v).replace(",", "."));
+          if (!Number.isFinite(n)) return v;
+          if (m.scale === "RU") return String(n + 1).replace(/\\.0$/, "");
+          if (m.scale === "US") return String(Math.max(1, n - 30.5)).replace(/\\.0$/, "");
+          if (m.scale === "UK") return String(Math.max(1, n - 31.5)).replace(/\\.0$/, "");
+          return String(v);
+        };
+        grid.innerHTML = m.values.map(v => `<button type="button" class="shoe-size-option${m.draft === String(v) ? " is-selected" : ""}" data-action="size-modal-pick" data-size="${esc(v)}">${esc(convert(v))}</button>`).join("");
+        $(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
+      };
+      state.drawShoeSizes = drawSizes;
+      drawSizes();
     } else if (action === "size-modal-open") {
       const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
       if (!product || !Array.isArray(product.sizes) || !product.sizes.length) {
@@ -4373,7 +4397,12 @@
     } else if (action === "size-modal-close") {
       $("#shoeSizeOverlay")?.remove(); delete state.sizeModal; delete state.drawShoeSizes;
     } else if (action === "size-modal-apply") {
-      if (state.sizeModal && state.sizeModal.draft) {
+      if (state.sizeModal && state.sizeModal.mode === "filter") {
+        state.filters.size = state.sizeModal.draft || "all";
+        $("#shoeSizeOverlay")?.remove(); delete state.sizeModal; delete state.drawShoeSizes;
+        state.keepFilters = true;
+        rerender();
+      } else if (state.sizeModal && state.sizeModal.draft) {
         const chosen = state.sizeModal.draft;
         $("#shoeSizeOverlay")?.remove(); delete state.sizeModal; delete state.drawShoeSizes;
         const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
