@@ -15,7 +15,7 @@
 <title>Madison &amp; Co</title>
 <link rel="icon" type="image/svg+xml" href="icons/mco-pwa-icon.svg?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=398">
+<link rel="stylesheet" href="assets/styles.css?v=399">
 <link rel="stylesheet" href="assets/snowfall.css?v=6">
 <style>
 #entry-splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#fff;opacity:1;visibility:visible;transition:opacity .22s ease,visibility .22s ease}
@@ -35,8 +35,8 @@
 <script>
 (function(){
  var splash=document.getElementById("entry-splash"), root=document.getElementById("app"), done=false;
- // Keep the splash for a fresh app entry, but skip it on an explicit page refresh.
- try { var nav=performance.getEntriesByType("navigation")[0]; if(nav&&nav.type==="reload"){splash&&splash.remove();return;} } catch(e) {}
+ // Show the M&CO splash once per app session only. Pull-to-refresh/reloads must never show it again.
+ try { if(sessionStorage.getItem("mco-entry-splash-seen")==="1"){splash&&splash.remove();return;} sessionStorage.setItem("mco-entry-splash-seen","1"); } catch(e) { try { var nav=performance.getEntriesByType("navigation")[0]; if(nav&&nav.type==="reload"){splash&&splash.remove();return;} } catch(x) {} }
  function hide(){if(done)return;done=true;splash&&splash.classList.add("is-hidden");setTimeout(function(){splash&&splash.remove()},260)}
  if(root&&window.MutationObserver){var mo=new MutationObserver(function(){if(root.querySelector("#main")){mo.disconnect();requestAnimationFrame(function(){requestAnimationFrame(hide)})}});mo.observe(root,{childList:true,subtree:true})}
  window.addEventListener("error",function(e){if(e&&e.message)hide()},true);
@@ -79,7 +79,7 @@
 <script defer src="assets/i18n.js?v=186"></script>
 <script defer src="assets/art.js?v=185"></script>
 <script defer src="assets/poparce.js?v=186"></script>
-<script defer src="assets/app.js?v=304"></script>
+<script defer src="assets/app.js?v=305"></script>
 <script defer src="assets/snowfall.js?v=7"></script>
 </body>
 </html>
