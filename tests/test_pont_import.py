@@ -25,6 +25,15 @@ class ImporterTests(unittest.TestCase):
         self.assertGreater(max(first_batch_indexes) - min(first_batch_indexes), 70)
         self.assertEqual(order, pont.distributed_product_urls(urls, start=17, batch_size=10))
 
+    def test_gender_detection_uses_public_metadata_and_product_clues(self):
+        self.assertEqual(pont.gender_for({"gender": "female"}, "Nike shoe", "", "shoes"), "women")
+        self.assertEqual(pont.gender_for({}, "Nike Air Force 1, размер 38", "", "shoes"), "women")
+        self.assertEqual(pont.gender_for({}, "Nike Air Force 1, размер 44", "", "shoes"), "men")
+        self.assertEqual(pont.gender_for({}, "Nike Air Force 1, размер 41", "", "shoes"), "unisex")
+        self.assertEqual(pont.gender_for({}, "Nike Dunk", "Подходят как для мужчин, так и для женщин", "shoes"), "unisex")
+        self.assertEqual(pont.gender_for({}, "Calvin Klein Women's Dress", "", "accessories"), "women")
+        self.assertEqual(pont.gender_for({}, "Calvin Klein Men's Boxer Briefs", "", "accessories"), "men")
+
     def test_category_detection(self):
         self.assertEqual(pont.category_for({}, "Nike Air Force 1 '07"), "shoes")
         self.assertEqual(pont.category_for({}, "Nike Heritage backpack"), "bags")
