@@ -1174,7 +1174,7 @@
         const ar = ai < 0 ? 99 : ai, br = bi < 0 ? 99 : bi;
         if (cat === "shoes" && ar !== br) return ar - br;
         return vividFirst(a, b);
-      }).slice(0, 20);
+      }).slice(0, cat === "shoes" ? 30 : 20);
       if (!items.length) return "";
       const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
       return `<section class="ab-category ab-category-${cat}">
@@ -1191,17 +1191,9 @@
         <span class="ab-home-brand-logo">${brandLogo(name, "", i < 16)}</span><span>${esc(name)}</span>
       </a>`).join("")}</div><button class="ab-brand-prev" type="button" aria-label="${L("Предыдущие бренды","Previous brands")}">‹</button><button class="ab-brand-next" type="button" aria-label="${L("Следующие бренды","Next brands")}">›</button></div>
     </section>` : "";
-    // Phone-only featured shelf: promote ten vivid sneakers already present in the live store.
-    // Tablet and desktop keep the existing homepage sections and ordering.
-    const mobileFeaturedShoes = pool.filter(p =>
-      Array.isArray(p.images) && p.images.length && homeCategory(p) === "shoes" &&
-      !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "")
-    ).sort(vividFirst).slice(0, 10);
-    const mobileFeaturedSection = mobileFeaturedShoes.length ? `<section class="ab-category ab-mobile-featured-shoes">
-      <div class="ab-category-head"><h2>${L("Яркие кроссовки", "Featured sneakers")}</h2><a href="#catalog-shoes">${L("Смотреть все", "View all")} <span>→</span></a></div>
-      <div class="ab-category-grid">${mobileFeaturedShoes.map(card).join("")}</div>
-    </section>` : "";
-    const html = mobileFeaturedSection + brandsSection + categorySections;
+    // Keep the original homepage brand shelf and sneaker shelf. The extra ten
+    // sneaker cards are appended to the existing shoe grid and shown on phones only.
+    const html = brandsSection + categorySections;
 
     const result = {
       html,
