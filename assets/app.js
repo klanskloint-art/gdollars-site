@@ -1909,8 +1909,14 @@
         <label class="pont-search pont-search-rotating"><input id="pontSearch" type="search" placeholder=" " aria-label="${L("Поиск товаров, брендов, категорий","Search products, brands, categories")}" value="${esc(f.q)}"><span class="pont-search-hints" aria-hidden="true"><span>Поиск товаров</span><span>Бренд или модель</span><span>Чёрные кроссовки</span><span>Фиолетовая кофта</span><span>Рюкзак или сумка</span></span><span class="pont-search-icon" aria-hidden="true">${ICON.search}</span></label>
       </div>
       <div class="pont-category-rail" id="pontCategoryRail"></div>
-      <div class="pont-toolbar">
+      <div class="pont-toolbar pont-toolbar-gender">
         <label class="pont-sort"><span aria-hidden="true">↕</span><select id="sortSel">${["popular", "new", "asc", "desc"].map(s => `<option value="${s}" ${f.sort === s ? "selected" : ""}>${t("sort_" + s)}</option>`).join("")}</select><span>⌄</span></label>
+        <div class="gswitch pont-listing-gswitch">
+          <div class="seg seg-lg" role="group" aria-label="${L("Для кого", "Shop by gender")}">
+            <button type="button" data-action="listing-gender" data-g="men" aria-pressed="${f.gender === "men"}">${L("Мужчинам", "Men")}</button>
+            <button type="button" data-action="listing-gender" data-g="women" aria-pressed="${f.gender === "women"}">${L("Женщинам", "Women")}</button>
+          </div>
+        </div>
         <button type="button" class="pont-filter" data-action="open-filters">${t("filters")} <span aria-hidden="true">☷</span><i class="fcount" id="fcount" hidden></i></button>
       </div>
       <div class="pont-quick">
