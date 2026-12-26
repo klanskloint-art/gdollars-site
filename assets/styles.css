@@ -12622,3 +12622,14 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch button svg{wid
  #app:has(section.srch) .srch-dept{flex:0 0 76px!important;width:76px!important;min-width:76px!important;max-width:76px!important;min-height:96px!important}
  #app:has(section.srch) .srch-dept-pic{width:66px!important;height:58px!important;min-height:58px!important}
 }
+
+/* Catalog: remove excess header whitespace and make brand shortcuts compact. */
+#app:has(section.srch)>.hdr{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-bottom:0!important}
+#app:has(section.srch)>.hdr .hdr-row{height:60px!important;min-height:60px!important;margin-bottom:0!important;padding-bottom:0!important}
+#app:has(section.srch)>.hdr .nav{display:none!important}
+#app:has(section.srch) section.srch{margin-top:0!important;padding-top:12px!important}
+#app:has(section.srch) section.srch>.crumbs{margin-top:0!important;padding-top:0!important}
+#app:has(section.srch) .srch-depts{gap:8px!important;margin:4px 0 12px!important}
+#app:has(section.srch) .srch-dept{flex:0 0 76px!important;width:76px!important;min-width:76px!important;max-width:76px!important;min-height:91px!important;padding:5px 4px 7px!important;gap:4px!important;font-size:11px!important;line-height:1.12!important}
+#app:has(section.srch) .srch-dept-pic{width:66px!important;height:55px!important;min-height:55px!important;border:0!important;border-radius:10px!important;background:#fff!important}
+#app:has(section.srch) .srch-dept-pic img{width:100%!important;height:100%!important;object-fit:contain!important}
