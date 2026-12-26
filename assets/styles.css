@@ -13663,3 +13663,20 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     grid-template-columns:repeat(3,minmax(0,1fr))!important;
   }
 }
+
+
+/* FINAL responsive override: tablet landscape must always show 3 columns;
+   tablet portrait shows 4. Keep the breakpoint independent of touch detection
+   and browser zoom so iPad/Safari and desktop emulation agree. */
+@media screen and (min-width:600px) and (max-width:1400px) and (orientation:portrait) {
+  html body #app section.pont-listing .pont-results #grid.grid,
+  html body #app section.pont-listing #grid.grid {
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  }
+}
+@media screen and (min-width:600px) and (max-width:1400px) and (orientation:landscape) {
+  html body #app section.pont-listing .pont-results #grid.grid,
+  html body #app section.pont-listing #grid.grid {
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+}
