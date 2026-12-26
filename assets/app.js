@@ -4332,7 +4332,7 @@
     } else if (action === "go-checkout") {
       // not signed in: the checkout page itself shows the sign-in screen (like Pont)
     } else if (action === "size-filter-open") {
-      const available = sizesFor(state.filters.cat).filter(v => /^\\d+(?:[.,]5)?$/.test(String(v)));
+      const available = sizesFor(state.filters.cat);
       const overlay = document.createElement("div");
       overlay.className = "shoe-size-overlay";
       overlay.id = "shoeSizeOverlay";
