@@ -13361,3 +13361,52 @@ html body #app > .hdr > .nav a[aria-current="page"]{
     grid-template-columns:repeat(3,minmax(0,1fr))!important;
   }
 }
+
+
+/* Tablet landscape: center the complete catalog track and prevent right-edge clipping. */
+@media screen and (min-width: 900px) and (max-width: 1400px) and (orientation: landscape) and (hover: none) {
+  html body #app section.srch {
+    width:100%!important;
+    max-width:100%!important;
+    overflow-x:hidden!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.srch .srch-grid {
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin:0 auto!important;
+    padding:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.srch .srch-main {
+    display:block!important;
+    float:none!important;
+    width:calc(100% - 48px)!important;
+    max-width:1080px!important;
+    min-width:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.srch #srCards.srch-cards {
+    display:grid!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:18px!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    box-sizing:border-box!important;
+  }
+  html body #app section.srch #srCards.srch-cards > .listing-card {
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    margin:0!important;
+    box-sizing:border-box!important;
+  }
+}
