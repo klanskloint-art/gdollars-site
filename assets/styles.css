@@ -14400,3 +14400,7 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .pdp-pont-layout .pdp-original-text{color:#20A852!important;font-size:16px!important;font-weight:750!important;line-height:1.2!important}
 #app .pdp-pont-layout .pdp-original-info{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:19px!important;height:19px!important;min-width:19px!important;border:1.5px solid #BFC2C7!important;border-radius:50%!important;color:#9A9DA3!important;font-size:13px!important;font-weight:700!important;line-height:1!important}
 #app .pdp-pont-layout .pdp-pont-chips{margin-top:0!important}
+
+/* Blue verified mark beside the brand name; no separate Original badge. */
+#app .pdp-pont-layout .pdp-editorial-brand{display:flex!important;align-items:center!important;gap:7px!important}
+#app .pdp-pont-layout .pdp-brand-verified{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:21px!important;height:21px!important;min-width:21px!important;border-radius:50%!important;background:#3157bd!important;color:#fff!important;font-size:15px!important;font-weight:800!important;line-height:1!important}
