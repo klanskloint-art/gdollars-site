@@ -12923,3 +12923,40 @@ body.is-catalog-route #app .page.srch .srch-topline .srch-msearch,
   transform:translateY(-8px)!important
  }
 }
+
+
+/* Desktop catalog refinement: three product columns and a full-width brand rail. */
+@media(min-width:901px){
+ body.is-catalog-route #app .pont-results .grid{
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:22px 18px!important
+ }
+ body.is-catalog-route #app .pont-category-rail{
+  display:grid!important;grid-template-columns:repeat(11,minmax(0,1fr))!important;
+  gap:12px!important;width:100%!important;overflow:visible!important;
+  margin:0 0 28px!important;padding:0 8px 8px!important;box-sizing:border-box!important
+ }
+ body.is-catalog-route #app .pont-category-rail .pont-cat-tile{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:flex-start!important;min-width:0!important;width:100%!important;
+  flex:none!important;padding:8px 5px!important;border:1px solid #e5e5e5!important;
+  border-radius:18px!important;background:#fff!important;color:#111!important;
+  font:600 13px/1.2 Inter,Arial,sans-serif!important;text-align:center!important;
+  cursor:pointer!important;box-sizing:border-box!important
+ }
+ body.is-catalog-route #app .pont-category-rail .pont-cat-tile>span{
+  display:block!important;width:100%!important;height:78px!important;margin:0 0 6px!important;
+  border:0!important;border-radius:10px!important;background:#fff!important;overflow:hidden!important
+ }
+ body.is-catalog-route #app .pont-category-rail .pont-cat-photo,
+ body.is-catalog-route #app .pont-category-rail .pont-cat-photo img{
+  width:100%!important;height:100%!important;object-fit:contain!important;padding:4px!important
+ }
+ body.is-catalog-route #app .pont-category-rail .pont-cat-tile[aria-pressed="true"]{
+  border:1.5px solid #111!important;background:#fafafa!important
+ }
+ body.is-catalog-route #app .pont-category-rail .pont-cat-more{display:none!important}
+}
+.nav a,.nav a:visited,.nav a:hover,.nav a[aria-current="page"]{
+ color:#111!important
+}
