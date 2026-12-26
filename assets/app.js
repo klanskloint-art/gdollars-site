@@ -392,7 +392,7 @@
   const state = {
     lang: storage.get("gd_lang", "ru") === "en" ? "en" : "ru",
     cart: Array.isArray(savedCart) ? savedCart.filter(l => l && byId[l.id] && l.qty > 0) : [],
-    filters: { cat: "all", gender: "all", brand: "all", sort: "popular", q: "", color: "all", size: "all", price: "all", tier: "all" },
+    filters: { cat: "all", gender: storage.get("gd_catalog_gender", "men") === "women" ? "women" : "men", brand: "all", sort: "popular", q: "", color: "all", size: "all", price: "all", tier: "all" },
     sizes: {},
     draft: null,
     order: null,
@@ -1454,6 +1454,10 @@
         <div class="srch-mbar">
           <label class="srch-msort"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M7 4v16M3.5 7.5 7 4l3.5 3.5M17 20V4M13.5 16.5 17 20l3.5-3.5"/></svg>
             <select id="srSortM" aria-label="${L("Сортировка", "Sort")}">${[["rel", L("Релевантные", "Relevant")], ["asc", L("Сначала дешевле", "Cheapest first")], ["desc", L("Сначала дороже", "Most expensive first")], ["new", L("Новинки", "New")]].map(([k, n]) => `<option value="${k}" ${sf.sort === k ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+          <div class="srch-gender-switch" role="group" aria-label="${L("Для кого", "Shop by gender")}">
+            <button type="button" data-action="listing-gender" data-g="men" aria-pressed="${state.filters.gender === "men"}">${L("Мужчинам", "Men")}</button>
+            <button type="button" data-action="listing-gender" data-g="women" aria-pressed="${state.filters.gender === "women"}">${L("Женщинам", "Women")}</button>
+          </div>
           <button type="button" class="srch-mfbtn" data-open="all">${L("Фильтры", "Filters")} <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><b id="srFn" hidden></b></button>
         </div>
         <div class="srch-mchips">${[["size", L("Размер", "Size")], ["price", L("Цена", "Price")], ["brand", L("Бренд", "Brand")]].map(([k, n]) => `<button type="button" class="srch-mchip" data-open="${k}">${n} <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>`).join("")}</div>
@@ -1605,7 +1609,14 @@
     const L = (r, e) => (state.lang === "ru" ? r : e);
     const cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
     const f = state.filters, g = f.gender && f.gender !== "all" ? f.gender : "";
-    const gOk = p => !g || p.gender === g || p.gender === "unisex";
+    const productGender = p => {
+      if (p.gender === "men" || p.gender === "women") return p.gender;
+      const details = [p.name, p.description, p.subcategory, p.productType, p.category].filter(Boolean).join(" ").toLowerCase();
+      if (p.category === "bras" || /\\b(women|woman|female|ladies|girls?)\\b|женск|девочк/i.test(details)) return "women";
+      if (/\\b(men|man|male|gentlemen|boys?)\\b|мужск|мальчик/i.test(details)) return "men";
+      return "unisex";
+    };
+    const gOk = p => !g || productGender(p) === g || productGender(p) === "unisex";
     const nm = p => (p.name || "").toLowerCase();
     const isBoot = p => /boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин/.test(nm(p));
     const isSlide = p => /slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette/.test(nm(p));
@@ -4165,6 +4176,11 @@
       if (el.dataset.price) f.price = el.dataset.price;
       if (el.dataset.sort) f.sort = el.dataset.sort;
       state.keepFilters = true;
+    } else if (action === "listing-gender") {
+      state.filters.gender = el.dataset.g === "women" ? "women" : "men";
+      storage.set("gd_catalog_gender", state.filters.gender);
+      state.sf = null;
+      rerender();
     } else if (action === "gender") {
       f.gender = el.dataset.g;
       updateCatalog();
