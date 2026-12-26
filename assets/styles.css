@@ -12466,3 +12466,12 @@ body.on-pdp2 #app .pdp-pont-layout{padding-bottom:125px!important}
 
 /* Restore the original Madison & Co pale wordmark in the mobile header. */
 @media (max-width: 760px){.hdr .logo-word{color:#c7c7c7!important;-webkit-text-fill-color:#c7c7c7!important;text-shadow:none!important}}
+
+/* Category pages: use one neutral Pont-style search field below the title; hide duplicate header search. */
+#app:has(.pont-listing) > .hdr form#searchForm{display:none!important}
+#app .pont-listing .pont-title-search{display:block!important}
+#app .pont-listing .pont-search{display:flex!important;align-items:center!important;gap:14px!important;width:100%!important;height:58px!important;min-height:58px!important;margin:20px 0 26px!important;padding:0 22px!important;background:#f5f5f5!important;border:1px solid #ededed!important;border-radius:32px!important;box-shadow:none!important;box-sizing:border-box!important}
+#app .pont-listing .pont-search input{flex:1 1 auto!important;min-width:0!important;height:100%!important;background:transparent!important;border:0!important;outline:0!important;color:#171717!important;font-size:17px!important}
+#app .pont-listing .pont-search input::placeholder{color:#929292!important;opacity:1!important}
+#app .pont-listing .pont-search svg{width:25px!important;height:25px!important;flex:0 0 25px!important;stroke:#111!important}
+@media(max-width:760px){#app .pont-listing .pont-search{height:56px!important;min-height:56px!important;margin:16px 0 24px!important;padding:0 18px!important;border-radius:30px!important}}
