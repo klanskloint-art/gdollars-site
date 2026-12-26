@@ -21,7 +21,7 @@
 #entry-splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#fff;opacity:1;visibility:visible;transition:opacity .22s ease,visibility .22s ease}
 #entry-splash.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
 #entry-splash .entry-mark{width:clamp(150px,42vw,190px);height:auto;display:block;shape-rendering:geometricPrecision;text-rendering:geometricPrecision}
-#entry-splash .entry-loader{position:absolute;left:50%;bottom:max(42px,env(safe-area-inset-bottom));transform:translateX(-50%);width:42%;max-width:190px;height:4px;border-radius:99px;background:#e5e5e5;overflow:hidden}
+#entry-splash .entry-loader{position:absolute;left:50%;bottom:max(64px,calc(env(safe-area-inset-bottom) + 28px));transform:translateX(-50%);width:48%;max-width:210px;height:5px;border:1px solid #cfcfcf;border-radius:99px;background:#e5e5e5;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 #entry-splash .entry-loader:after{content:"";display:block;width:42%;height:100%;background:#111;border-radius:99px;animation:entry-progress .85s ease-in-out infinite alternate}
 @keyframes entry-progress{from{transform:translateX(0)}to{transform:translateX(138%)}} 
 @media(prefers-reduced-motion:reduce){#entry-splash .entry-loader:after{animation:none;width:60%}}
@@ -79,7 +79,7 @@
 <script defer src="assets/i18n.js?v=186"></script>
 <script defer src="assets/art.js?v=185"></script>
 <script defer src="assets/poparce.js?v=186"></script>
-<script defer src="assets/app.js?v=299"></script>
+<script defer src="assets/app.js?v=300"></script>
 <script defer src="assets/snowfall.js?v=7"></script>
 </body>
 </html>
