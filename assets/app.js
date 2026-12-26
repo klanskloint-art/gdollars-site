@@ -1424,7 +1424,7 @@
   // Pont-style listing: crumbs, title + count, picture tiles, left filters (price, size EU/US/RU/UK), sort, 4-column grid.
   function viewListing(cfg) {
     const L = (r, e) => (state.lang === "ru" ? r : e);
-    const all = cfg.all;
+    const all = cfg.key.startsWith("c:shoes:") ? cfg.all.slice().sort(vividFirst) : cfg.all;
     if (!state.sf || state.sf.q !== cfg.key) state.sf = { q: cfg.key, dept: "all", min: "", max: "", sys: "EU", sizes: [], brands: [], bq: "", sort: cfg.sort || "rel", shown: 100 };
     const sf = state.sf;
     const tileFn = {}; 
@@ -1571,7 +1571,7 @@
     let all, h1, tiles;
     if (cat === "shoes") {
       all = PRODUCTS.filter(p => DEPT(p) === "shoes" && gOk(p)); h1 = L("Обувь", "Shoes");
-      tiles = [["brand-adidas", "Adidas", p => /adidas/i.test(p.brand || "")], ["brand-nike", "Nike", p => /nike/i.test(p.brand || "")], ["brand-puma", "Puma", p => /puma/i.test(p.brand || "")], ["brand-new-balance", "New Balance", p => /new\\s*balance/i.test(p.brand || "")]];
+      tiles = [["Adidas", p => /adidas/i.test(p.brand || "")], ["Nike", p => /nike/i.test(p.brand || "")], ["Puma", p => /puma/i.test(p.brand || "")], ["New Balance", p => /new\s*balance/i.test(p.brand || "")], ["Calvin Klein", p => /calvin\s*klein/i.test(p.brand || "")], ["ASICS", p => /asics/i.test(p.brand || "")], ["Reebok", p => /reebok/i.test(p.brand || "")], ["Converse", p => /converse/i.test(p.brand || "")], ["Vans", p => /vans/i.test(p.brand || "")], ["Jordan", p => /jordan/i.test(p.brand || "")], ["Under Armour", p => /under\s*armour/i.test(p.brand || "")], ["On", p => /^on$/i.test(p.brand || "")]].filter(([name, match]) => all.some(match)).map(([name, match]) => ["brand-" + name.toLowerCase().replace(/[^a-z0-9]+/g, "-"), name, match]);
     } else if (cat === "acc") {
       all = PRODUCTS.filter(p => ACC.includes(p.category) && gOk(p)); h1 = L("Аксессуары", "Accessories");
       tiles = ACC.map(c => [c, catName(c), p => p.category === c]);
