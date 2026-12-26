@@ -14468,3 +14468,37 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
   .page.srch .srch-gender-switch{gap:2px!important;padding:3px!important;flex-shrink:1!important;min-width:0!important}
   .page.srch .srch-gender-switch button{min-height:34px!important;padding:0 7px!important;font-size:10.5px!important;letter-spacing:-.015em!important}
 }
+
+/* Shoe size picker — PONT-style bottom sheet with EU / US / RU / UK scales. */
+#app .pdp-shoe-size-open{display:flex!important;align-items:center!important;gap:14px!important;width:100%!important;min-height:58px!important;padding:13px 17px!important;border:1px solid #e8e8e8!important;border-radius:18px!important;background:#fff!important;color:#171717!important;text-align:left!important;box-shadow:none!important}
+#app .pdp-shoe-size-open span{color:#777!important;font-size:14px!important}
+#app .pdp-shoe-size-open strong{flex:1!important;font-size:16px!important;font-weight:600!important}
+#app .pdp-shoe-size-open svg{flex:none!important;color:#555!important}
+.shoe-size-overlay{position:fixed!important;inset:0!important;z-index:100700!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;background:rgba(0,0,0,.58)!important}
+.shoe-size-backdrop{position:absolute!important;inset:0!important}
+.shoe-size-sheet{position:relative!important;z-index:1!important;display:flex!important;flex-direction:column!important;width:100%!important;max-width:760px!important;max-height:min(88dvh,900px)!important;min-height:min(70dvh,650px)!important;padding:48px 28px 24px!important;border-radius:30px 30px 0 0!important;background:#fff!important;color:#171717!important;box-shadow:0 -12px 50px rgba(0,0,0,.16)!important}
+.shoe-size-sheet h2{margin:0 0 54px!important;font:700 34px/1.15 Inter,Arial,sans-serif!important;letter-spacing:-.035em!important}
+.shoe-size-close{position:absolute!important;top:22px!important;right:24px!important;width:40px!important;height:40px!important;padding:0!important;border:0!important;background:transparent!important;color:#171717!important;font:300 38px/1 Arial,sans-serif!important}
+.shoe-size-tabs{display:flex!important;align-items:center!important;gap:0!important;margin:0 0 30px!important;border-bottom:0!important}
+.shoe-size-tabs button{position:relative!important;flex:0 0 25%!important;min-height:48px!important;padding:0 8px 12px!important;border:0!important;background:transparent!important;color:#171717!important;font:400 21px/1.2 Inter,Arial,sans-serif!important}
+.shoe-size-tabs button.is-active:after{content:""!important;position:absolute!important;left:8px!important;right:8px!important;bottom:0!important;height:3px!important;background:#222!important}
+.shoe-size-grid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:12px 10px!important;align-content:start!important;overflow-y:auto!important;overscroll-behavior:contain!important;flex:1 1 auto!important;padding:0 0 18px!important}
+.shoe-size-option{display:flex!important;align-items:center!important;justify-content:center!important;flex-direction:column!important;min-width:0!important;min-height:54px!important;padding:7px 3px!important;border:1px solid #e7e7e7!important;border-radius:999px!important;background:#fff!important;color:#222!important;font:400 17px/1.15 Inter,Arial,sans-serif!important}
+.shoe-size-option.is-selected{border:2px solid #171717!important;background:#f7f7f7!important;font-weight:700!important}
+.shoe-size-option.is-disabled{color:#aaa!important;background:#f7f7f7!important}
+.shoe-size-option small{font-size:9px!important;line-height:1.1!important}
+.shoe-size-actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px!important;padding-top:18px!important;background:#fff!important}
+.shoe-size-actions button{min-height:64px!important;border-radius:15px!important;font:600 18px/1.2 Inter,Arial,sans-serif!important}
+.shoe-size-reset{border:1px solid #e7e7e7!important;background:#fff!important;color:#171717!important}
+.shoe-size-apply{border:1px solid #c6ff20!important;background:#c6ff20!important;color:#171717!important}
+@media(max-width:600px){
+ .shoe-size-sheet{min-height:min(76dvh,760px)!important;max-height:90dvh!important;padding:42px 28px 20px!important}
+ .shoe-size-sheet h2{margin-bottom:48px!important;font-size:32px!important}
+ .shoe-size-tabs{margin-bottom:28px!important}
+ .shoe-size-tabs button{font-size:20px!important}
+ .shoe-size-grid{gap:10px 8px!important}
+ .shoe-size-option{min-height:48px!important;font-size:16px!important}
+ .shoe-size-actions{gap:12px!important;padding-top:14px!important}
+ .shoe-size-actions button{min-height:58px!important;font-size:16px!important}
+}
+@media(max-width:380px){.shoe-size-sheet{padding-left:18px!important;padding-right:18px!important}.shoe-size-grid{gap:8px 6px!important}}
