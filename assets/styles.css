@@ -14225,3 +14225,46 @@ html body #app .hdr .hdr-tools > a.cartbtn > svg { width:28px!important;height:2
 #app .pdp-pont-layout .pdp-return-trigger{display:flex!important;width:100%!important;min-height:48px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;text-align:left!important;font:inherit!important;cursor:pointer!important;touch-action:manipulation!important;-webkit-tap-highlight-color:transparent!important;position:relative!important;z-index:2!important;pointer-events:auto!important;}
 #app .pdp-pont-layout .pdp-return-trigger span{text-decoration:underline!important;text-underline-offset:3px!important;pointer-events:none!important;}
 #app .pdp-pont-layout .pdp-return-trigger svg{pointer-events:none!important;}
+
+
+/* Shoe-size help popup: fit the card to its content; never leave a tall empty middle. */
+.size-guide-modal,
+.size-help-modal,
+.size-guide-popup,
+.size-help-popup,
+.size-modal,
+#sizeGuideModal,
+#sizeHelpModal {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: min(88vh, 760px) !important;
+  align-content: start !important;
+}
+.size-guide-modal .modal-content,
+.size-help-modal .modal-content,
+.size-guide-popup .modal-content,
+.size-help-popup .modal-content,
+.size-modal .modal-content,
+#sizeGuideModal .modal-content,
+#sizeHelpModal .modal-content,
+.size-guide-modal .modal-body,
+.size-help-modal .modal-body,
+.size-guide-popup .modal-body,
+.size-help-popup .modal-body,
+.size-modal .modal-body,
+#sizeGuideModal .modal-body,
+#sizeHelpModal .modal-body {
+  min-height: 0 !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  justify-content: flex-start !important;
+}
+.size-guide-modal .modal-footer,
+.size-help-modal .modal-footer,
+.size-guide-popup .modal-footer,
+.size-help-popup .modal-footer,
+.size-modal .modal-footer,
+#sizeGuideModal .modal-footer,
+#sizeHelpModal .modal-footer {
+  margin-top: 18px !important;
+}
