@@ -13010,3 +13010,28 @@ html body #app > .hdr > .nav a[aria-current="page"]{
  html body.is-catalog-route #app .pont-listing .pont-toolbar,
  html body.is-catalog-route #app .pont-listing .pont-quick {width:100%!important;box-sizing:border-box!important}
 }
+
+
+/* Desktop catalog override v2: full width and four cards per row. */
+@media screen and (min-width: 901px) {
+ body.is-catalog-route #app section.pont-listing.wrap {
+  width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;
+  padding-left:32px!important;padding-right:32px!important;box-sizing:border-box!important;
+ }
+ body.is-catalog-route #app .pont-listing .pont-results-layout,
+ body.is-catalog-route #app .pont-listing .pont-results {
+  display:block!important;width:100%!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;
+ }
+ body.is-catalog-route #app .pont-listing #grid.grid {
+  display:grid!important;width:100%!important;max-width:none!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  column-gap:22px!important;row-gap:24px!important;
+ }
+ body.is-catalog-route #app .pont-listing .pont-category-rail {
+  display:grid!important;grid-template-columns:repeat(11,minmax(0,1fr))!important;
+  width:100%!important;max-width:none!important;gap:14px!important;
+  margin-left:0!important;margin-right:0!important;
+ }
+ body.is-catalog-route #app .pont-listing .pont-toolbar,
+ body.is-catalog-route #app .pont-listing .pont-quick {width:100%!important;max-width:none!important}
+}
