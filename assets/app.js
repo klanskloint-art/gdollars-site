@@ -1609,21 +1609,34 @@
     const L = (r, e) => (state.lang === "ru" ? r : e);
     const cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
     const f = state.filters, g = f.gender && f.gender !== "all" ? f.gender : "";
+    // Infer audience from explicit product metadata and product-specific clues.
+    // Unmarked basic items remain unisex instead of being incorrectly forced into one side.
     const productGender = p => {
-      const rawGender = String(p.gender || p.audience || p.targetGender || "").toLowerCase();
-      if (/^(women|woman|female|ladies|f)$/i.test(rawGender)) return "women";
-      if (/^(men|man|male|gentlemen|m)$/i.test(rawGender)) return "men";
-      if (/^(unisex|all)$/i.test(rawGender)) return "unisex";
+      const rawGender = String(p.gender || p.audience || p.targetGender || "").trim().toLowerCase();
+      if (/^(women|woman|female|ladies|girls?|w)$/i.test(rawGender)) return "women";
+      if (/^(men|man|male|gentlemen|boys?|m)$/i.test(rawGender)) return "men";
+      if (/^(unisex|all|男女同款)$/i.test(rawGender)) return "unisex";
       const details = [p.name, p.description, p.subcategory, p.productType, p.category, p.brand].filter(Boolean).join(" ").toLowerCase();
       const womenTagged =
         /\b(womens?|woman|female|ladies|girls?)\b|женск|девочк/i.test(details) ||
-        /\b(dress|dresses|skirt|skirts|bralette|bra|bikini|swimsuit|maternity)\b|плать|юбк|лифчик|бюстгальтер|купальник/i.test(details);
+        /\b(dress|dresses|skirt|skirts|bralette|sports bra|bra|bikini|swimsuit|maternity|leggings for women)\b|плать|юбк|лифчик|бюстгальтер|купальник/i.test(details);
       const menTagged =
         /\b(mens?|man|male|gentlemen|boys?)\b|мужск|мальчик/i.test(details) ||
         /\b(boxer briefs?|boxers|trunks|jockstrap|mens underwear)\b|мужские?\s+(трусы|боксеры|белье)/i.test(details);
       if (womenTagged && menTagged) return "unisex";
       if (womenTagged) return "women";
       if (menTagged) return "men";
+
+      // For footwear, PONT usually stores the selected EU size in the product title.
+      // Use conservative cutoffs and leave overlapping sizes shared.
+      if (p.category === "shoes") {
+        const sizeMatch = String(p.name || "").match(/размер\s*(\d{2}(?:[.,]\d)?)/i);
+        if (sizeMatch) {
+          const euSize = Number(sizeMatch[1].replace(",", "."));
+          if (Number.isFinite(euSize) && euSize > 0 && euSize <= 39) return "women";
+          if (Number.isFinite(euSize) && euSize >= 42) return "men";
+        }
+      }
       return "unisex";
     };
     const gOk = p => !g || productGender(p) === g || productGender(p) === "unisex";
