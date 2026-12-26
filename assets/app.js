@@ -586,6 +586,8 @@
     </div>`;
   }
 
+  function compactListingName(p) { let n = String(p.name || "").trim(); n = n.replace(/\s*\([^)]*(?:арт\.?|артикул|размер|sku)[^)]*\)/gi, ""); n = n.replace(/[,;|]?\s*(?:арт\.?|артикул|размер|size|sku)\s*[:№#-]?\s*[^,;|]*/gi, ""); return n.replace(/\s{2,}/g, " ").replace(/[ ,;|–-]+$/g, "").trim() || String(p.brand || ""); }
+
   function listingCard(p) {
     if (!Array.isArray(p.images) || !p.images.length) return "";
     const flag = p.tags.includes("new") ? t("flag_new") : "";
@@ -594,7 +596,7 @@
         <span class="card-brand">${esc(p.brand)}</span>
         <div class="card-art-wrap listing-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag">${flag}</span>` : ""}</div>
         <span class="card-price${p.oldPrice ? " is-sale" : ""}">${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
-        <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(p.name)}</span>
+        <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(compactListingName(p))}</span>
         <span class="card-days"><span class="card-original"><span>✓</span> Оригинал</span></span>
       </a>
     </div>`;
@@ -1433,7 +1435,7 @@
   function viewListing(cfg) {
     const L = (r, e) => (state.lang === "ru" ? r : e);
     const all = cfg.key.startsWith("c:shoes:") ? cfg.all.slice().sort(vividFirst) : cfg.all;
-    if (!state.sf || state.sf.q !== cfg.key) state.sf = { q: cfg.key, dept: "all", min: "", max: "", sys: "EU", sizes: [], brands: [], bq: "", sort: cfg.sort || "rel", shown: 100 };
+    if (!state.sf || state.sf.q !== cfg.key) state.sf = { q: cfg.key, mq: cfg.initialQuery || "", dept: "all", min: "", max: "", sys: "EU", sizes: [], brands: [], bq: "", sort: cfg.sort || "rel", shown: 100 };
     const sf = state.sf;
     const tileFn = {}; 
     const depts = cfg.tiles.map(([k, n, fn]) => { tileFn[k] = fn; return [k, n, all.filter(fn)]; }).filter(d => d[2].length);
@@ -1577,10 +1579,8 @@
   }
   function viewSearch(q) {
     const L = (r, e) => (state.lang === "ru" ? r : e);
-    const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-    const hay = p => (p.brand + " " + p.name + " " + catName(p.category) + " " + code(p) + " " + (p.colorName ? p.colorName.ru + " " + p.colorName.en : "")).toLowerCase();
     return viewListing({
-      key: "q:" + q, all: PRODUCTS.filter(p => words.every(w => hay(p).includes(w))),
+      key: "q:" + q, initialQuery: q, all: PRODUCTS,
       title: L("Поиск", "Search") + ": " + q,
       crumbs: `<a href="#home">${t("tab_home")}</a><span>›</span><span>${L("Поиск", "Search")}</span>`,
       h1: `${L("Результаты по запросу", "Results for")} «${esc(q)}»`,
