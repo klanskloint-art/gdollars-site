@@ -14299,3 +14299,10 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #returnPolicyModal .return-policy-telegram:active{background:#24469f!important}
 #sizeGuideHelpModal .clothing-size-illustration{width:100%!important;max-width:520px!important;margin:18px auto 10px!important;background:#fafafa!important}
 #sizeGuideHelpModal .clothing-size-illustration svg{display:block!important;width:100%!important;height:auto!important;max-height:480px!important}
+
+
+/* White back arrow over the product photo, returning to its category. */
+#app .pdp-editorial-gallery{position:relative!important}
+#app .pdp-photo-back{position:absolute!important;top:16px!important;left:16px!important;z-index:12!important;width:44px!important;height:44px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;border:0!important;border-radius:50%!important;background:rgba(20,20,20,.28)!important;color:#fff!important;box-shadow:0 2px 9px rgba(0,0,0,.16)!important;cursor:pointer!important}
+#app .pdp-photo-back svg{display:block!important;stroke:#fff!important}
+#app .pdp-photo-back:active{transform:scale(.94)}
