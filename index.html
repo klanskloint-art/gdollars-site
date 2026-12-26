@@ -404,6 +404,34 @@ html body #app #cartCount { display:none!important; }
  .operator-contact-copy,.operator-contact-telegram {min-height:56px;font-size:16px;border-radius:17px}
 }
 </style>
+
+<style id="operator-link-reference-match">
+/* Product-page operator action: match the original plain text-link row, not a grey button. */
+html body #app .pdp-pont-help > button.pdp-help-row {
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  gap:16px!important;width:auto!important;max-width:100%!important;min-height:0!important;
+  height:auto!important;margin:16px 0 0!important;padding:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  background-color:transparent!important;box-shadow:none!important;outline:0!important;
+  color:#858585!important;text-align:left!important;text-decoration:underline!important;
+  text-underline-offset:2px!important;font:400 17px/1.45 Inter,Arial,sans-serif!important;
+  cursor:pointer!important;appearance:none!important;-webkit-appearance:none!important;
+}
+html body #app .pdp-pont-help > button.pdp-help-row:hover,
+html body #app .pdp-pont-help > button.pdp-help-row:focus,
+html body #app .pdp-pont-help > button.pdp-help-row:active {
+  border:0!important;background:transparent!important;background-color:transparent!important;
+  box-shadow:none!important;color:#858585!important;outline:0!important;
+}
+html body #app .pdp-pont-help > button.pdp-help-row svg {
+  display:block!important;flex:0 0 25px!important;width:25px!important;height:25px!important;
+  color:#3156b6!important;stroke:#3156b6!important;
+}
+html body #app .pdp-pont-help > button.pdp-help-row span {color:#858585!important;text-decoration:underline!important}
+@media(max-width:640px) {
+ html body #app .pdp-pont-help > button.pdp-help-row {font-size:17px!important;gap:16px!important;margin-top:16px!important}
+}
+</style>
 </head>
 <body>
 <div id="entry-splash" aria-label="M&CO — загрузка" role="status">
