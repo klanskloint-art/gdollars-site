@@ -424,7 +424,7 @@
   let revealObs = null;
 
   const $ = (sel, root) => (root || document).querySelector(sel);
-  const $ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 
   // Reliable capture-phase catalogue size picker. It runs before legacy delegated
   // handlers so the catalogue button always opens this modal on touch and desktop.
