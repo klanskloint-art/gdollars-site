@@ -15,7 +15,7 @@
 <title>Madison &amp; Co</title>
 <link rel="icon" type="image/svg+xml" href="icons/mco-pwa-icon.svg?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=475">
+<link rel="stylesheet" href="assets/styles.css?v=476">
 <link rel="stylesheet" href="assets/snowfall.css?v=6">
 <style>
 #entry-splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#fff;opacity:1;visibility:visible;transition:opacity .22s ease,visibility .22s ease}
@@ -723,6 +723,25 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
     grid-column:2!important; grid-row:1!important;
   }
   html body #app section.pont-listing .pont-listing-gswitch .seg { max-width:100%!important; }
+}
+</style>
+<style id="avenue-mobile-filters-raised">
+/* Bring the catalogue filter row and size/price/brand controls closer to the brand tiles. */
+@media screen and (max-width:760px) {
+  html body #app section.pont-listing #pontCategoryRail.pont-category-rail {
+    margin-bottom:12px!important;
+    padding-bottom:8px!important;
+  }
+  html body #app section.pont-listing .pont-toolbar {
+    margin-top:4px!important;
+    padding-bottom:8px!important;
+  }
+  html body #app section.pont-listing .pont-quick {
+    margin-top:6px!important;
+    margin-bottom:12px!important;
+    padding-top:4px!important;
+    padding-bottom:10px!important;
+  }
 }
 </style>
 </head>
