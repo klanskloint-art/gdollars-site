@@ -2046,7 +2046,7 @@
 
   function sizesFor(cat) {
     const all = new Set();
-    PRODUCTS.filter(p => cat === "all" ? p.category === "shoes" : cat === "acc" ? ACC.includes(p.category) : p.category === cat).forEach(p => p.sizes.forEach(z => all.add(z)));
+    PRODUCTS.filter(p => cat === "all" ? p.category === "shoes" : cat === "acc" ? ACC.includes(p.category) : p.category === cat).forEach(p => (Array.isArray(p.sizes) ? p.sizes : []).forEach(z => all.add(String(z))));
     const order = ["XS", "S", "M", "L", "XL", "XXL", "One size"];
     return Array.from(all).sort((a, b) => {
       const ia = order.indexOf(a), ib = order.indexOf(b);
@@ -4349,7 +4349,7 @@
           if (m.scale === "UK") return String(Math.max(1, n - 32.5)).replace(/\.0$/, "");
           return String(v);
         };
-        grid.innerHTML = m.values.map(v => `<button type="button" class="shoe-size-option${m.draft === String(v) ? " is-selected" : ""}" data-action="size-modal-pick" data-size="${esc(v)}">${esc(convert(v))}</button>`).join("");
+        grid.innerHTML = m.values.length ? m.values.map(v => `<button type="button" class="shoe-size-option${m.draft === String(v) ? " is-selected" : ""}" data-action="size-modal-pick" data-size="${esc(v)}">${esc(convert(v))}</button>`).join("") : `<p class="shoe-size-empty">Размеры загружаются при открытии товара. Выберите товар, чтобы увидеть подтверждённые размеры.</p>`;
         $$(".shoe-size-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.scale === m.scale));
       };
       state.drawShoeSizes = drawSizes;
