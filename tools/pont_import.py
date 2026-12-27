@@ -14,7 +14,7 @@ Run from repository root:
 Optional:
   PONT_DELAY=2.5 python tools/pont_import.py
 """
-import json
+# Sequential queue kickoff: 5000 initial plus ten follow-up batches.\nimport json
 import os
 import re
 import time
