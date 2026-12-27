@@ -1991,7 +1991,7 @@
         <button type="button" class="pont-filter" data-action="open-filters">${t("filters")} <span aria-hidden="true">☷</span><i class="fcount" id="fcount" hidden></i></button>
       </div>
       <div class="pont-quick">
-        <button type="button" data-action="size-filter-open">${t("size")} <span>⌄</span></button>
+        <button type="button" data-action="size-filter-open">${state.lang === "ru" ? "Выбрать размер" : "Choose size"} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
         <button type="button" data-action="brand-modal-open">${t("brand")} <span>⌄</span></button>
       </div>
@@ -2370,7 +2370,7 @@
       <div class="pdp-editorial-heading"><div class="pdp-editorial-brand">${esc(p.brand)}<span class="pdp-brand-verified" aria-label="Проверенный бренд">✓</span></div><h1 class="pdp-title">${esc(p.name)}</h1></div>
       <div class="pdp-pont-chips" aria-label="Категория товара">${chips.map(label => label === genderLabel && p.gender === "unisex" ? `<span class="pdp-unisex-chip">${esc(label)}</span>` : `<span>${esc(label)}</span>`).join("")}</div>
       <div class="pdp-pont-spec-wrap"><div class="pdp-pont-specs" id="pdpSpecsTrack">${specs.map(([label,value]) => `<div><b>${esc(label)}</b><span>${esc(value)}</span></div>`).join("")}</div><div class="pdp-pont-progress" aria-hidden="true"><span></span></div></div>
-      <div class="pdp-pont-size-area">${isShoeProduct(p) ? `<button type="button" class="pdp-shoe-size-open" data-action="size-modal-open"><span>Размер</span><strong>${sel ? "EU " + esc(sizeLabel(sel)) : "Выбрать размер"}</strong><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>` : `<div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${state.lang === "ru" ? "Размер" : "Size"}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>`}${statusHtml}</div>
+      <div class="pdp-pont-size-area">${`<div class="pdp-pont-sizebar" id="pdpSizeBar"><span class="pdp-pont-size-prefix">${state.lang === "ru" ? "Размер" : "Size"}</span><div class="psz-row" id="pszRow">${sizesHtml}</div><button class="pdp-size-more" type="button" data-action="size-more" aria-label="Показать все размеры" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>`}${statusHtml}</div>
       <p class="err" id="sizeErr" role="alert" hidden>${t("pick_size")}</p>
       <div class="pdp-pont-help">
         <button type="button" class="pdp-help-row pdp-size-guide-trigger" data-action="open-size-help"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5v16H4zM15 4h5v16h-5zM9 8h6M9 12h6M9 16h6"/></svg><span>${state.lang === "ru" ? (isShoeProduct(p) ? "Как определить размер обуви" : "Как определить размер") : "How to choose a size"}</span></button>
