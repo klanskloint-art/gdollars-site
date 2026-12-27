@@ -579,7 +579,6 @@
         ${flag ? `<span class="card-label">${flag}</span>` : ""}
         <span class="card-brand">${esc(p.brand)}<span class="card-brand-check" aria-label="Проверено">✓</span></span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(shortCatalogName(p.name))}</span>
-        ${!p.price ? `<span class="card-price card-ask">${state.lang === "ru" ? "Цена — на странице товара" : "Price on the product page"}</span>` : ""}
         <span class="card-price${p.oldPrice ? " is-sale" : ""}"${!p.price ? " hidden" : ""}>${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
         
       </a>
@@ -2260,7 +2259,7 @@
     const sel = state.sizes[id];
     const careKey = p.category === "accessories" ? "accessories" : p.category === "watches" ? "watches" : p.category === "shoes" ? "shoes" : ["jackets", "coats"].includes(p.category) ? "outer" : "apparel";
     const selectedPrice = sel ? priceAt(p, sel) : (p.source === "pont" && !p.pontVariantsLoaded ? null : p.price);
-    const priceText = selectedPrice !== null && selectedPrice > 0 ? priceMarkup(p, sel, selectedPrice) : (state.lang === "ru" ? "Цена уточняется" : "Price on request");
+    const priceText = selectedPrice !== null && selectedPrice > 0 ? priceMarkup(p, sel, selectedPrice) : "";
     const textValue = value => {
       if (value == null) return "";
       if (Array.isArray(value)) return value.map(textValue).filter(Boolean).join(", ");
@@ -4345,9 +4344,9 @@
         const convert = v => {
           const n = Number(String(v).replace(",", "."));
           if (!Number.isFinite(n)) return v;
-          if (m.scale === "RU") return String(n + 1).replace(/\\.0$/, "");
-          if (m.scale === "US") return String(Math.max(1, n - 30.5)).replace(/\\.0$/, "");
-          if (m.scale === "UK") return String(Math.max(1, n - 31.5)).replace(/\\.0$/, "");
+          if (m.scale === "RU") return String(v);
+          if (m.scale === "US") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
+          if (m.scale === "UK") return String(Math.max(1, n - 32.5)).replace(/\.0$/, "");
           return String(v);
         };
         grid.innerHTML = m.values.map(v => `<button type="button" class="shoe-size-option${m.draft === String(v) ? " is-selected" : ""}" data-action="size-modal-pick" data-size="${esc(v)}">${esc(convert(v))}</button>`).join("");
@@ -4375,9 +4374,9 @@
         const convert = v => {
           const n = Number(String(v).replace(",", "."));
           if (!Number.isFinite(n)) return v;
-          if (m.scale === "RU") return String(n + 1).replace(/\.0$/, "");
-          if (m.scale === "US") return String(Math.max(1, n - 30.5)).replace(/\.0$/, "");
-          if (m.scale === "UK") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
+          if (m.scale === "RU") return String(v);
+          if (m.scale === "US") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
+          if (m.scale === "UK") return String(Math.max(1, n - 32.5)).replace(/\.0$/, "");
           return v;
         };
         grid.innerHTML = eu.map(v => {
