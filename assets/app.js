@@ -428,7 +428,7 @@
   // Independent, capture-phase brand picker: keeps it isolated from the catalogue's legacy click handler.
   document.addEventListener("click", function avenueBrandPicker(e) {
     const trigger = e.target && e.target.closest ? e.target.closest('[data-action="brand-modal-open"]') : null;
-    const actionEl = e.target && e.target.closest ? e.target.closest('[data-brand-picker-action]') : null;
+    const actionEl = e.target && e.target.closest ? (e.target.closest('[data-brand-picker-action]') || (e.target.closest('label') && e.target.closest('label').querySelector('[data-brand-picker-action]'))) : null;
     if (trigger) {
       e.preventDefault(); e.stopImmediatePropagation();
       document.getElementById("brandSelectOverlay")?.remove();
@@ -462,7 +462,7 @@
     if (actionEl.dataset.brandPickerAction==="tab") {model.tab=actionEl.dataset.tab;overlay._avenueBrandDraw();return;}
     if (actionEl.dataset.brandPickerAction==="toggle") {
       const b=actionEl.dataset.brand;
-      model.selected=actionEl.checked?[...new Set(model.selected.concat(b))]:model.selected.filter(x=>x!==b);
+      const willCheck=!actionEl.checked; model.selected=willCheck?[...new Set(model.selected.concat(b))]:model.selected.filter(x=>x!==b);
       return;
     }
     if (actionEl.dataset.brandPickerAction==="reset") {model.selected=[];overlay._avenueBrandDraw();return;}
