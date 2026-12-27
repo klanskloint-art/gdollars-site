@@ -583,6 +583,7 @@ def distributed_product_urls(urls, start=0, batch_size=1):
 
 
 def main():
+    global BATCH_OFFSET
     rp = urllib.robotparser.RobotFileParser()
     rp.set_url(urljoin(BASE + "/", "robots.txt"))
     try:
