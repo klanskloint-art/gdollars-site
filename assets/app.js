@@ -4356,8 +4356,28 @@
       drawSizes();
     } else if (action === "size-modal-open") {
       const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
-      if (!product || !Array.isArray(product.sizes) || !product.sizes.length) {
-        toast(state.lang === "ru" ? "Размеры для этого товара пока не подтверждены" : "Sizes are not confirmed for this product yet");
+      if (!product) {
+        toast(state.lang === "ru" ? "Товар не найден" : "Product not found");
+        return;
+      }
+      if ((!Array.isArray(product.sizes) || !product.sizes.length) && product.source === "pont") {
+        preparePontVariantData(product);
+        const pending = PONT_VARIANT_REQUESTS.get(pontSourceProductId(product));
+        if (pending) {
+          toast(state.lang === "ru" ? "Загружаем размеры и цены…" : "Loading sizes and prices…");
+          pending.then(() => {
+            if (location.hash === "#p-" + product.id && Array.isArray(product.sizes) && product.sizes.length) {
+              const button = document.querySelector(".pdp-shoe-size-open");
+              if (button) button.click();
+            } else if (location.hash === "#p-" + product.id) {
+              toast(state.lang === "ru" ? "PONT пока не вернул подтверждённые размеры для этого товара" : "PONT has not returned verified sizes for this product yet");
+            }
+          });
+          return;
+        }
+      }
+      if (!Array.isArray(product.sizes) || !product.sizes.length) {
+        toast(state.lang === "ru" ? "Для этого товара пока нет подтверждённых размеров" : "No verified sizes are available for this product yet");
         return;
       }
       const current = state.sizes[product.id] || product.defaultSize || "";
