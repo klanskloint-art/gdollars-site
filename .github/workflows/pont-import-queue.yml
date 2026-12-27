@@ -1,0 +1,88 @@
+name: Continue PONT import queue
+
+on:
+  workflow_run:
+    workflows:
+      - Import public PONT catalog
+    types:
+      - completed
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  continue-queue:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      (github.event.workflow_run.event == 'push' ||
+       github.event.workflow_run.event == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out queue state
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Start the next batch only after the previous batch succeeded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          import urllib.request
+
+          path = "data/pont-import-queue.json"
+          with open(path, encoding="utf-8") as handle:
+              state = json.load(handle)
+
+          remaining = int(state.get("remaining", 0))
+          if not state.get("enabled") or remaining <= 0:
+              print("PONT import queue is empty or disabled.")
+              raise SystemExit(0)
+
+          batch_size = int(state.get("batch_size", 5000))
+          if batch_size != 5000:
+              raise SystemExit("Unexpected queue batch size; refusing to dispatch.")
+
+          payload = {
+              "ref": "main",
+              "inputs": {
+                  "batch_offset": "auto",
+                  "batch_size": str(batch_size)
+              }
+          }
+          request = urllib.request.Request(
+              "https://api.github.com/repos/klanskloint-art/gdollars-site/actions/workflows/pont-import.yml/dispatches",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "Content-Type": "application/json"
+              },
+              method="POST"
+          )
+          with urllib.request.urlopen(request, timeout=30) as response:
+              if response.status != 204:
+                  raise SystemExit("GitHub did not accept the next importer run.")
+
+          state["remaining"] = remaining - 1
+          state["last_dispatched_batch_size"] = batch_size
+          state["last_dispatched_after_run"] = int(os.environ["GITHUB_RUN_ID"])
+          with open(path, "w", encoding="utf-8") as handle:
+              json.dump(state, handle, ensure_ascii=False, indent=2)
+              handle.write("\n")
+
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "add", path], check=True)
+          if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
+              subprocess.run(["git", "commit", "-m", "Queue next sequential PONT import batch"], check=True)
+              subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+
+          print(f"Dispatched next PONT batch of {batch_size}; {remaining - 1} additional batches remain.")
+          PY
