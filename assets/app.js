@@ -1991,7 +1991,7 @@
         <button type="button" class="pont-filter" data-action="open-filters">${t("filters")} <span aria-hidden="true">☷</span><i class="fcount" id="fcount" hidden></i></button>
       </div>
       <div class="pont-quick">
-        <button type="button" data-action="size-filter-open">${state.lang === "ru" ? "Выбрать размер" : "Choose size"} <span>⌄</span></button>
+        <button type="button" data-action="size-filter-open">${state.lang === "ru" ? "Размер" : "Size"} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
         <button type="button" data-action="brand-modal-open">${t("brand")} <span>⌄</span></button>
       </div>
@@ -4420,7 +4420,13 @@
         state.keepFilters = true; rerender();
       }
     } else if (action === "size-filter-open") {
-      const available = sizesFor(state.filters.cat);
+      const availableFromCatalog = sizesFor(state.filters.cat);
+      // Always show a useful shoe-size grid on the footwear listing, even when
+      // imported products have not supplied a sizes[] array yet.
+      const standardShoeSizes = ["34","34.5","35","35.5","36","36.5","37","37.5","38","38.5","39","39.5","40","40.5","41","41.5","42","42.5","43","43.5","44","44.5","45","45.5","46","46.5","47","47.5","48","48.5","49","49.5","50","51","52"];
+      const available = state.filters.cat === "shoes" || state.filters.cat === "all"
+        ? (availableFromCatalog.length ? availableFromCatalog : standardShoeSizes)
+        : availableFromCatalog;
       const overlay = document.createElement("div");
       overlay.className = "shoe-size-overlay";
       overlay.id = "shoeSizeOverlay";
@@ -4450,9 +4456,10 @@
         const convert = v => {
           const n = Number(String(v).replace(",", "."));
           if (!Number.isFinite(n)) return v;
-          if (m.scale === "RU") return String(v);
-          if (m.scale === "US") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
-          if (m.scale === "UK") return String(Math.max(1, n - 32.5)).replace(/\.0$/, "");
+          // Display conversions only; filtering always uses the underlying EU value.
+          if (m.scale === "RU") return String(n + 1).replace(/\.0$/, "");
+          if (m.scale === "US") return String(Math.max(1, n - 30.5)).replace(/\.0$/, "");
+          if (m.scale === "UK") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
           return String(v);
         };
         grid.innerHTML = m.values.length ? m.values.map(v => `<button type="button" class="shoe-size-option${m.draft === String(v) ? " is-selected" : ""}" data-action="size-modal-pick" data-size="${esc(v)}">${esc(convert(v))}</button>`).join("") : `<p class="shoe-size-empty">Размеры загружаются при открытии товара. Выберите товар, чтобы увидеть подтверждённые размеры.</p>`;
