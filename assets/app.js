@@ -4431,7 +4431,7 @@
           const pe = $("#pdpPrice"); if (pe && price > 0) pe.innerHTML = priceMarkup(product, chosen, price);
           const stickyPrice = $(".pdp-sticky-buy strong"); if (stickyPrice && price > 0) stickyPrice.innerHTML = priceMarkup(product, chosen, price);
           const pb = $("#buyPrice"); if (pb && price > 0) pb.textContent = money(price);
-          $(".pbuy-price").forEach(x => { if (price > 0) x.textContent = money(price); });
+          document.querySelectorAll(".pbuy-price").forEach(x => { if (price > 0) x.textContent = money(price); });
           const opener = $(".pdp-shoe-size-open strong"); if (opener) opener.textContent = "EU " + sizeLabel(chosen);
           const err = $("#sizeErr"); if (err) err.hidden = true;
         }
