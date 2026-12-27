@@ -540,7 +540,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Campus 00s, размер 35⅔",
     "article": "617417275",
-    "basePrice": 1194380.0,
+    "basePrice": 1192560.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240717/9cfc1361f0914f0e8784250ff83814b8.jpg"
@@ -560,7 +560,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3799085",
     "sizePrices": {
       "35⅔": {
-        "price": 1194380.0,
+        "price": 1192560.0,
         "currency": "UZS"
       }
     },
@@ -1134,7 +1134,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Speedcat OG Dark Brown, размер 36, Темно-коричневый",
     "article": "787946395",
-    "basePrice": 1349080.0,
+    "basePrice": 1350900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250513/fc12a837dcd6433ba79ae491ecffc953.jpg"
@@ -1161,7 +1161,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/18847926",
     "sizePrices": {
       "36": {
-        "price": 1349080.0,
+        "price": 1350900.0,
         "currency": "UZS"
       }
     },
@@ -4048,7 +4048,7 @@ window.GD_FEED = [
     "brand": "Stone Island",
     "name": "Stone Island Logo Shorts Black, размер L",
     "article": "445584980",
-    "basePrice": 3721960.0,
+    "basePrice": 3712860.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040813/a1e8201baaebcc2ead40f41783a641c8.jpg"
@@ -4065,7 +4065,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/74265",
     "sizePrices": {
       "L": {
-        "price": 3721960.0,
+        "price": 3712860.0,
         "currency": "UZS"
       }
     },
@@ -4490,7 +4490,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Active Jacket Stonewashed Black, размер S, Черный камень с эффектом каменной мойки",
     "article": "633660723",
-    "basePrice": 8710540.0,
+    "basePrice": 8716000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/424fdcfd602d465182e7ef7c71726102.jpg"
@@ -4509,7 +4509,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6404867",
     "sizePrices": {
       "S": {
-        "price": 8710540.0,
+        "price": 8716000.0,
         "currency": "UZS"
       }
     },
@@ -6403,7 +6403,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Blazer '77 Jumbo, размер 39",
     "article": "607037170",
-    "basePrice": 1615660.0,
+    "basePrice": 1612020.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a1783caeb06242e28cbc1e056cb6dec1.jpg"
@@ -6437,7 +6437,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2075533",
     "sizePrices": {
       "39": {
-        "price": 1615660.0,
+        "price": 1612020.0,
         "currency": "UZS"
       }
     },
@@ -7042,7 +7042,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike P-6000 \"Light Iron Ore\", размер 39",
     "article": "624999243",
-    "basePrice": 2280720.0,
+    "basePrice": 2289820.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230607/82f9a039fd104f16ad9217e52022f61f.jpg"
@@ -7076,7 +7076,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5072996",
     "sizePrices": {
       "39": {
-        "price": 2280720.0,
+        "price": 2289820.0,
         "currency": "UZS"
       }
     },
@@ -7090,7 +7090,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Force 1 Low Luxe \"Black Gum\", размер 38.5",
     "article": "605265512",
-    "basePrice": 2260700.0,
+    "basePrice": 2262520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/d620aa470d974192a5956e0484419619.jpg"
@@ -7126,7 +7126,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1828805",
     "sizePrices": {
       "38.5": {
-        "price": 2260700.0,
+        "price": 2262520.0,
         "currency": "UZS"
       }
     },
@@ -8882,7 +8882,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Monarch 4 White Black Varsity Red, размер 38.5",
     "article": "70974561",
-    "basePrice": 1063340.0,
+    "basePrice": 1061520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/8a824ef05df9461588ddd94c1718d536.jpg"
@@ -8916,7 +8916,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/11830",
     "sizePrices": {
       "38.5": {
-        "price": 1063340.0,
+        "price": 1061520.0,
         "currency": "UZS"
       }
     },
@@ -9525,7 +9525,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Initiator White Blue, размер 38.5",
     "article": "600028893",
-    "basePrice": 1119760.0,
+    "basePrice": 1117940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/524173f577a54304be652739a6a118d2.jpg"
@@ -9557,7 +9557,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1004687",
     "sizePrices": {
       "38.5": {
-        "price": 1119760.0,
+        "price": 1117940.0,
         "currency": "UZS"
       }
     },
@@ -10114,7 +10114,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max Dn, размер 38.5, Черный",
     "article": "659622330",
-    "basePrice": 2173340.0,
+    "basePrice": 1932340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240313/741b2e3b55a241489abfdd5550c89958.jpg"
@@ -10138,7 +10138,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/9644296",
     "sizePrices": {
       "38.5": {
-        "price": 2173340.0,
+        "price": 1932340.0,
         "currency": "UZS"
       }
     },
@@ -10152,7 +10152,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk SB \"City of Love\", размер 37.5, Слоновая кость",
     "article": "637702355",
-    "basePrice": 2610140.0,
+    "basePrice": 2588300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231115/19747a5f027f4b02a1c5391472934f61.jpg"
@@ -10188,7 +10188,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6881819",
     "sizePrices": {
       "37.5": {
-        "price": 2610140.0,
+        "price": 2588300.0,
         "currency": "UZS"
       }
     },
@@ -11365,7 +11365,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low White Blue, размер 38.5",
     "article": "621393692",
-    "basePrice": 2246140.0,
+    "basePrice": 2244320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230408/419633762f6d4eb68a7b4518fb562d5d.jpg"
@@ -11398,7 +11398,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4464000",
     "sizePrices": {
       "38.5": {
-        "price": 2246140.0,
+        "price": 2244320.0,
         "currency": "UZS"
       }
     },
@@ -16929,7 +16929,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low \"Double Swoosh\", размер 36, Белый",
     "article": "745860324",
-    "basePrice": 1336340.0,
+    "basePrice": 1332700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250114/310147db809441ca953a1eb0b789fd52.jpg"
@@ -16958,7 +16958,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/16290209",
     "sizePrices": {
       "36": {
-        "price": 1336340.0,
+        "price": 1332700.0,
         "currency": "UZS"
       }
     },
@@ -19208,7 +19208,8 @@ window.GD_FEED = [
       "43",
       "44.5",
       "45",
-      "47.5"
+      "47.5",
+      "44"
     ],
     "description": "Nike P-6000 Grey Brown",
     "sourceUrl": "https://pont.uz/product/18472130",
@@ -20280,7 +20281,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Zoom Vomero 5 Black, размер 40, Черный",
     "article": "634682873",
-    "basePrice": 2464540.0,
+    "basePrice": 2462720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230928/720413844db042c6bab4bf29a8549e87.jpg"
@@ -20316,7 +20317,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6525126",
     "sizePrices": {
       "40": {
-        "price": 2464540.0,
+        "price": 2462720.0,
         "currency": "UZS"
       }
     },
@@ -22207,7 +22208,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low White Red Black, размер 40, Белый, красный, черный",
     "article": "635997720",
-    "basePrice": 2535520.0,
+    "basePrice": 2540980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240419/eb6d86fd422e4af496fd6df8c67bcfbc.jpg"
@@ -22243,7 +22244,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6679691",
     "sizePrices": {
       "40": {
-        "price": 2535520.0,
+        "price": 2540980.0,
         "currency": "UZS"
       }
     },
@@ -22778,7 +22779,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low WMNS \"Valentine's Day\", размер 35.5, Розово-белый",
     "article": "635617163",
-    "basePrice": 1374560.0,
+    "basePrice": 1401860.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240119/ca515965de5747759bb42e1349ec49f4.jpg"
@@ -22804,7 +22805,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6635983",
     "sizePrices": {
       "35.5": {
-        "price": 1374560.0,
+        "price": 1401860.0,
         "currency": "UZS"
       }
     },
@@ -25800,7 +25801,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low \"Lace\" Pack Pink, размер 35.5, Розовый",
     "article": "825326349",
-    "basePrice": 1101560.0,
+    "basePrice": 1099740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/b379f86be4cf4bffb10f6cb32e31d555.jpg"
@@ -25831,7 +25832,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/21252856",
     "sizePrices": {
       "35.5": {
-        "price": 1101560.0,
+        "price": 1099740.0,
         "currency": "UZS"
       }
     },
@@ -35453,7 +35454,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Zoom Vomero 5 Valentine's Day, размер 36.5, Сливочный вишня",
     "article": "648894268",
-    "basePrice": 1243520.0,
+    "basePrice": 1225320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240109/57e14f30bfca4460a7e789d86106f698.jpg"
@@ -35482,7 +35483,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/8236251",
     "sizePrices": {
       "36.5": {
-        "price": 1243520.0,
+        "price": 1225320.0,
         "currency": "UZS"
       }
     },
@@ -39466,7 +39467,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike VaporMax 2023 Flyknit, размер 39",
     "article": "625078061",
-    "basePrice": 2855740.0,
+    "basePrice": 2764740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/5f8e13f8733f4a9c8d37c1719ffa2e2d.jpg"
@@ -39498,7 +39499,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5088042",
     "sizePrices": {
       "39": {
-        "price": 2855740.0,
+        "price": 2764740.0,
         "currency": "UZS"
       }
     },
@@ -41750,7 +41751,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low, размер 38.5, Черный",
     "article": "635249839",
-    "basePrice": 1659340.0,
+    "basePrice": 1768540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231009/df3b723f3d4c459ea3e5a2a3609df494.jpg"
@@ -41772,7 +41773,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6587162",
     "sizePrices": {
       "38.5": {
-        "price": 1659340.0,
+        "price": 1768540.0,
         "currency": "UZS"
       }
     },
@@ -47245,7 +47246,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 574 Black, размер 39.5, Темно-синий",
     "article": "608616746",
-    "basePrice": 1270820.0,
+    "basePrice": 1259900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220304/ea5275baddf24dafa74f3f5b592ace34.jpg"
@@ -47279,7 +47280,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2349255",
     "sizePrices": {
       "39.5": {
-        "price": 1270820.0,
+        "price": 1259900.0,
         "currency": "UZS"
       }
     },
@@ -47912,7 +47913,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 327 Black, размер 36, Черный",
     "article": "617768075",
-    "basePrice": 1161620.0,
+    "basePrice": 1163440.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240414/9e14562dfe9f4eceb7bdd2b2f9af3cc9.jpg"
@@ -47940,7 +47941,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3859644",
     "sizePrices": {
       "36": {
-        "price": 1161620.0,
+        "price": 1163440.0,
         "currency": "UZS"
       }
     },
@@ -50258,7 +50259,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 9060 Grey, размер 36, Серый",
     "article": "740760189",
-    "basePrice": 1172540.0,
+    "basePrice": 1550140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241006/bce05f4c64b540128fab7a00f2d0aa90.jpg"
@@ -50287,7 +50288,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/15940473",
     "sizePrices": {
       "36": {
-        "price": 1172540.0,
+        "price": 1550140.0,
         "currency": "UZS"
       }
     },
@@ -51564,7 +51565,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 530 Silver, размер 36, Темно-синий",
     "article": "601748001",
-    "basePrice": 1330880.0,
+    "basePrice": 1329060.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250918/c76bd0e0d3b14c54a750484ef477306a.jpg"
@@ -51598,7 +51599,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1262684",
     "sizePrices": {
       "36": {
-        "price": 1330880.0,
+        "price": 1329060.0,
         "currency": "UZS"
       }
     },
@@ -52112,7 +52113,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 2002R Grey, размер 37, Серый",
     "article": "656371231",
-    "basePrice": 1170720.0,
+    "basePrice": 1508280.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/cb9e18ae29e74b6db295433b556e44e1.jpg"
@@ -52145,7 +52146,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/9257699",
     "sizePrices": {
       "37": {
-        "price": 1170720.0,
+        "price": 1508280.0,
         "currency": "UZS"
       }
     },
@@ -53307,7 +53308,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 574 Grey White, размер 36, Серый/белый",
     "article": "781092852",
-    "basePrice": 1012380.0,
+    "basePrice": 1008740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241224/2402b706d13b485ea2fc7f1c8cf2d4b4.jpg"
@@ -53335,7 +53336,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/18417095",
     "sizePrices": {
       "36": {
-        "price": 1012380.0,
+        "price": 1008740.0,
         "currency": "UZS"
       }
     },
@@ -56083,7 +56084,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 740 White, размер 36, Белый",
     "article": "754368079",
-    "basePrice": 1203480.0,
+    "basePrice": 1198020.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250307/41ccfebbc3174399b1ec33f217604d41.jpg"
@@ -56111,7 +56112,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/16833179",
     "sizePrices": {
       "36": {
-        "price": 1203480.0,
+        "price": 1198020.0,
         "currency": "UZS"
       }
     },
@@ -57832,7 +57833,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1000 Black Purple, размер 36, Черный с фиолетовым",
     "article": "792354141",
-    "basePrice": 1617480.0,
+    "basePrice": 1602920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250110/97d502861ba84729a6468bf8dd0804a1.jpg"
@@ -57858,7 +57859,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/19103399",
     "sizePrices": {
       "36": {
-        "price": 1617480.0,
+        "price": 1602920.0,
         "currency": "UZS"
       }
     },
@@ -63597,7 +63598,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance Fresh Foam X More v5 Black, размер 40.5, Черный и лен",
     "article": "740449924",
-    "basePrice": 1655700.0,
+    "basePrice": 1637500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240917/f620d661533a423caab64a9ac905d175.jpg"
@@ -63607,13 +63608,14 @@ window.GD_FEED = [
       "40",
       "41.5",
       "42",
-      "42.5"
+      "42.5",
+      "43"
     ],
     "description": "New Balance Fresh Foam X More v5 Black",
     "sourceUrl": "https://pont.uz/product/15918180",
     "sizePrices": {
       "40.5": {
-        "price": 1655700.0,
+        "price": 1637500.0,
         "currency": "UZS"
       }
     },
@@ -65946,7 +65948,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1906A Olive, размер 36, Оливковый зеленый",
     "article": "801863006",
-    "basePrice": 1948720.0,
+    "basePrice": 3219740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/6a9bf49276244c28b4d48797002efd9b.jpg"
@@ -65972,7 +65974,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/19735973",
     "sizePrices": {
       "36": {
-        "price": 1948720.0,
+        "price": 3219740.0,
         "currency": "UZS"
       }
     },
@@ -87638,7 +87640,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Forum Low White Black, размер 36, Белый, черный",
     "article": "602886401",
-    "basePrice": 1950540.0,
+    "basePrice": 2462720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a127b09cbc8d4752902b056991e7c89b.jpg"
@@ -87656,7 +87658,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1463667",
     "sizePrices": {
       "36": {
-        "price": 1950540.0,
+        "price": 2462720.0,
         "currency": "UZS"
       }
     },
@@ -88461,7 +88463,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Yeezy Boost 350 V2 Static, размер 36",
     "article": "628029106",
-    "basePrice": 1981480.0,
+    "basePrice": 1979660.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/8d2c167cea7f4bbb9ebd59ed14e2550a.jpg"
@@ -88480,7 +88482,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5571650",
     "sizePrices": {
       "36": {
-        "price": 1981480.0,
+        "price": 1979660.0,
         "currency": "UZS"
       }
     },
@@ -88942,7 +88944,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Bermuda, размер 36, Красный",
     "article": "628337934",
-    "basePrice": 3956640.0,
+    "basePrice": 3954820.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/dc06771ee0204146874b592fdfc21cb5.jpg"
@@ -88960,7 +88962,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5618566",
     "sizePrices": {
       "36": {
-        "price": 3956640.0,
+        "price": 3954820.0,
         "currency": "UZS"
       }
     },
@@ -89828,9 +89830,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Adidas",
-    "name": "Adidas Pro Bounce 2018, размер 40",
-    "article": "600060687",
-    "basePrice": 1063340.0,
+    "name": "Adidas Pro Bounce 2018, размер 39⅓",
+    "article": "600060686",
+    "basePrice": 1950540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240414/362278f7ac774e15b731395afe669bcb.jpg"
@@ -89841,7 +89843,8 @@ window.GD_FEED = [
       "44",
       "46",
       "48",
-      "50"
+      "50",
+      "39⅓"
     ],
     "description": "Кроссовки adidas Pro Bounce 2018 обладают следующими особенностями: - Подошва с круглым рисунком обеспечивает хорошее сцепление во всех направлениях на баскетбольной площадке. - Амортизация Bounce в полной длине подошвы создаёт комфорт и отзывчивость при движениях. - Верхняя часть выполнена из ForgeFiber, лёгкой сетки с дополнительными стежками для усиления и прочности. - Подходят для игроков баскетбола всех уровней, обеспечивая удобство и поддержку при быстрых движениях и смене направлений. - Дизайн обуви включает усиленные зоны на верхней части для лучшей поддержки при высоких нагрузках. - Предназначены для использования как в помещении, так и на улице, благодаря прочной резиновой подошве. - Комфортный воротник обуви не ограничивает движения, поддерживая при этом ахиллово сухожилие и лодыжку.",
     "sourceUrl": "https://pont.uz/product/1009489",
@@ -89849,10 +89852,14 @@ window.GD_FEED = [
       "40": {
         "price": 1063340.0,
         "currency": "UZS"
+      },
+      "39⅓": {
+        "price": 1950540.0,
+        "currency": "UZS"
       }
     },
     "sizePriceMode": "exact_variant",
-    "gender": "unisex"
+    "gender": "women"
   },
   {
     "id": "pont-604527234",
@@ -92028,7 +92035,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "adidas Originals Stan Smith SpongeBob SquarePants, размер 36, Черный",
     "article": "794257867",
-    "basePrice": 1407320.0,
+    "basePrice": 1367280.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251019/9bc49e918dfd4511813c49e31856f04c.jpg"
@@ -92046,7 +92053,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/19208718",
     "sizePrices": {
       "36": {
-        "price": 1407320.0,
+        "price": 1367280.0,
         "currency": "UZS"
       }
     },
@@ -92093,7 +92100,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Samba OG, размер 35⅔",
     "article": "621187985",
-    "basePrice": 1063340.0,
+    "basePrice": 1043320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230404/e838b1ee3bef416cbfb973af73573b92.jpg"
@@ -92113,7 +92120,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4434665",
     "sizePrices": {
       "35⅔": {
-        "price": 1063340.0,
+        "price": 1043320.0,
         "currency": "UZS"
       }
     },
@@ -95080,9 +95087,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Adidas",
-    "name": "Adidas Ozweego Black, размер 36",
-    "article": "615859294",
-    "basePrice": 1172540.0,
+    "name": "Adidas Ozweego Black, размер 36⅔",
+    "article": "615859295",
+    "basePrice": 1263540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230924/136273ce2f5441d69e0cc261d228dcaf.jpg"
@@ -95093,13 +95100,18 @@ window.GD_FEED = [
       "40",
       "42",
       "44",
-      "46"
+      "46",
+      "36⅔"
     ],
     "description": "Кроссовки adidas Originals Ozweego обладают следующими особенностями: - Вдохновлены моделью 1998 года, сочетая элементы дизайна того времени с современными линиями. - Используют технологию Adiprene для амортизации, обеспечивая комфорт и поддержку. - Верх выполнен из сочетания сетки, замши и гладкого ТПУ, что придает обуви текстурированный вид. - Предназначены для повседневного использования с акцентом на удобство и стиль. - Ориентированы на любителей ретро-стиля 90-х с футуристическими деталями. - Подходят для широкой ноги благодаря стабильности и дополнительному пространству. - Предлагают разнообразие цветовых решений и материалов для сочетания с различными стилями одежды. - Отличаются легкостью, несмотря на массивный внешний вид. - Подошва обуви демонстрирует уникальные линии, характерные для оригинальной модели Ozweego 3. - Предлагают целевую поддержку в передней части стопы и пятке для комфортной ходьбы.",
     "sourceUrl": "https://pont.uz/product/3516064",
     "sizePrices": {
       "36": {
         "price": 1172540.0,
+        "currency": "UZS"
+      },
+      "36⅔": {
+        "price": 1263540.0,
         "currency": "UZS"
       }
     },
@@ -100323,7 +100335,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas ADIPUFF MID Black, размер 37, Черный",
     "article": "751491378",
-    "basePrice": 773200.0,
+    "basePrice": 749540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251024/33708b72e5014514bea50fdc238a1722.jpg"
@@ -100341,7 +100353,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/16626862",
     "sizePrices": {
       "37": {
-        "price": 773200.0,
+        "price": 749540.0,
         "currency": "UZS"
       }
     },
@@ -102408,7 +102420,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Superstar, размер 40",
     "article": "408858589",
-    "basePrice": 1695740.0,
+    "basePrice": 1693920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/b1652b14c50e4858b1311172045065db.jpg"
@@ -102426,7 +102438,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/68144",
     "sizePrices": {
       "40": {
-        "price": 1695740.0,
+        "price": 1693920.0,
         "currency": "UZS"
       }
     },
@@ -104972,7 +104984,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Bad Bunny x adidas Gazelle Indoor White Black, размер 40, Белый черный",
     "article": "653755337",
-    "basePrice": 2994060.0,
+    "basePrice": 2928540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240426/496adf83538b439183a800d339eb0de0.jpg"
@@ -104990,7 +105002,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/8951391",
     "sizePrices": {
       "40": {
-        "price": 2994060.0,
+        "price": 2928540.0,
         "currency": "UZS"
       }
     },
@@ -107130,7 +107142,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Ozweego TR Pigeon Grey, размер 36",
     "article": "347358542",
-    "basePrice": 1261720.0,
+    "basePrice": 1258080.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/99c26fe7b6864e5dae2184c467c2c3c6.jpg"
@@ -107145,7 +107157,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/57894",
     "sizePrices": {
       "36": {
-        "price": 1261720.0,
+        "price": 1258080.0,
         "currency": "UZS"
       }
     },
@@ -112131,7 +112143,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Yeezy 450 Cloud White, размер 36",
     "article": "602250444",
-    "basePrice": 1150700.0,
+    "basePrice": 1148880.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/7ed65470049c478eb84f16788599c5a4.jpg"
@@ -112149,7 +112161,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1352162",
     "sizePrices": {
       "36": {
-        "price": 1150700.0,
+        "price": 1148880.0,
         "currency": "UZS"
       }
     },
@@ -117774,7 +117786,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Travis Scott x Air Jordan 6 Retro SP \"British Khaki\", размер 38.5",
     "article": "601003170",
-    "basePrice": 4400720.0,
+    "basePrice": 4342480.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/cb542e014e2b46ebaf19c7d97141270b.jpg"
@@ -117810,7 +117822,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1145253",
     "sizePrices": {
       "38.5": {
-        "price": 4400720.0,
+        "price": 4342480.0,
         "currency": "UZS"
       }
     },
@@ -119629,7 +119641,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 4 Retro \"Canyon Purple\", размер 35.5",
     "article": "608407683",
-    "basePrice": 2924900.0,
+    "basePrice": 2853920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/2a31dc27861e4f85b28af794a948770d.jpg"
@@ -119663,7 +119675,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2307963",
     "sizePrices": {
       "35.5": {
-        "price": 2924900.0,
+        "price": 2853920.0,
         "currency": "UZS"
       }
     },
@@ -124987,7 +124999,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 5 Low \"Indigo Haze\", размер 35.5",
     "article": "614558190",
-    "basePrice": 1447360.0,
+    "basePrice": 1445540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230529/9cb853812e42458e878ede18e2e60d4d.jpg"
@@ -125014,7 +125026,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3313309",
     "sizePrices": {
       "35.5": {
-        "price": 1447360.0,
+        "price": 1445540.0,
         "currency": "UZS"
       }
     },
@@ -138107,7 +138119,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 4 OG \"White Cement\", размер 40, Светло-серый",
     "article": "688812510",
-    "basePrice": 4131360.0,
+    "basePrice": 4087680.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250515/35760450766f439a9649b32fbc35d0d3.jpg"
@@ -138143,7 +138155,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/12524708",
     "sizePrices": {
       "40": {
-        "price": 4131360.0,
+        "price": 4087680.0,
         "currency": "UZS"
       }
     },
@@ -139933,7 +139945,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 1 SE Valentine's Day \"Chocolate\", размер 35.5, Коричневый",
     "article": "1026677740",
-    "basePrice": 1392760.0,
+    "basePrice": 1383660.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251212/c8acb642189e4df494facc8f38ebe318.jpg"
@@ -139959,7 +139971,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/33031931",
     "sizePrices": {
       "35.5": {
-        "price": 1392760.0,
+        "price": 1383660.0,
         "currency": "UZS"
       }
     },
@@ -150068,7 +150080,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan Beanie Black",
     "article": "CK1257-010",
-    "basePrice": 974160.0,
+    "basePrice": 994180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220522/0e9e052a6b8e4f1181ca08a117c28fa3.jpg",
@@ -150682,7 +150694,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 4 RM \"Iron Grey\", размер 40, Серый",
     "article": "703484475",
-    "basePrice": 1914140.0,
+    "basePrice": 1910500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240711/757aff08e8764f04a6091db40b6468ed.jpg"
@@ -150706,7 +150718,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/13674182",
     "sizePrices": {
       "40": {
-        "price": 1914140.0,
+        "price": 1910500.0,
         "currency": "UZS"
       }
     },
@@ -156981,7 +156993,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Zoom Pegasus 41 GTX Black, размер 39, Черный",
     "article": "739239960",
-    "basePrice": 1445540.0,
+    "basePrice": 1541040.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240914/0bb549fc369b4fd3a8b9a9c482a3bd14.jpg"
@@ -157011,7 +157023,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1445540.0,
+        "price": 1541040.0,
         "currency": "UZS"
       }
     },
@@ -157027,7 +157039,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Blazer '77 PRM \"Certified Fresh\", размер 40",
     "article": "610397755",
-    "basePrice": 1398220.0,
+    "basePrice": 1400040.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220331/ab49a4894e52467fa4927e13d0350d93.jpg"
@@ -157043,7 +157055,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1398220.0,
+        "price": 1400040.0,
         "currency": "UZS"
       }
     },
@@ -157526,9 +157538,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "New Balance",
-    "name": "New Balance 550 Grey White, размер 37, Темно-синий",
-    "article": "620354351",
-    "basePrice": 2242500.0,
+    "name": "New Balance 550 Grey White, размер 36, Темно-синий",
+    "article": "620354350",
+    "basePrice": 2282540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/18fcbd83323049b58bb19350b76d51b3.jpg"
@@ -157554,6 +157566,10 @@ window.GD_FEED = [
     "sizePrices": {
       "37": {
         "price": 2242500.0,
+        "currency": "UZS"
+      },
+      "36": {
+        "price": 2282540.0,
         "currency": "UZS"
       }
     },
@@ -160993,7 +161009,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Kahana TR V4, размер 36, Угольный черный",
     "article": "655380050",
-    "basePrice": 1358180.0,
+    "basePrice": 1372740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240702/5e84e8ec7f1e4e9bb64ff6103dc5e6e7.jpg"
@@ -161019,7 +161035,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1358180.0,
+        "price": 1372740.0,
         "currency": "UZS"
       }
     },
@@ -161033,9 +161049,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Asics",
-    "name": "ASICS бег (арт. 1011B109-030), размер 40",
-    "article": "617768993",
-    "basePrice": 2282540.0,
+    "name": "ASICS бег (арт. 1011B109-030), размер 39",
+    "article": "617768991",
+    "basePrice": 1405500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240717/fb8c69b29a194548b9ab890eb02ff248.jpg"
@@ -161059,6 +161075,10 @@ window.GD_FEED = [
     "sizePrices": {
       "40": {
         "price": 2282540.0,
+        "currency": "UZS"
+      },
+      "39": {
+        "price": 1405500.0,
         "currency": "UZS"
       }
     },
@@ -167894,7 +167914,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Kayano 30 Black, размер 39",
     "article": "624763781",
-    "basePrice": 1621120.0,
+    "basePrice": 1630220.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230602/3ad3793ad22f4ccebfbbe8b7387cbd08.jpg"
@@ -167925,7 +167945,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1621120.0,
+        "price": 1630220.0,
         "currency": "UZS"
       }
     },
@@ -168551,7 +168571,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Court Mz 2.0, размер 36, Кашемировый бежевый, молочный белый",
     "article": "628269159",
-    "basePrice": 1081540.0,
+    "basePrice": 1154340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230729/5b4a7ba0d0c743fe82d997a2ebf018d6.jpg"
@@ -168567,7 +168587,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1081540.0,
+        "price": 1154340.0,
         "currency": "UZS"
       }
     },
@@ -175977,7 +175997,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Kahana 8, размер 36, серый/砖红色",
     "article": "1065509220",
-    "basePrice": 1621120.0,
+    "basePrice": 1339980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260204/d171ce498b0a421bb806a2c221f6c3f2.jpg"
@@ -176004,7 +176024,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1621120.0,
+        "price": 1339980.0,
         "currency": "UZS"
       }
     },
@@ -176464,7 +176484,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-1130, размер 40, Черный",
     "article": "633192644",
-    "basePrice": 1349080.0,
+    "basePrice": 1356360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251010/3883f4c0898049e197e429084120b38e.png"
@@ -176493,7 +176513,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1349080.0,
+        "price": 1356360.0,
         "currency": "UZS"
       }
     },
@@ -178305,7 +178325,8 @@ window.GD_FEED = [
       "41.5",
       "42",
       "42.5",
-      "43.5"
+      "43.5",
+      "46.5"
     ],
     "sizePrices": {
       "41.5": {
@@ -182707,7 +182728,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Sky Elite FF 3 White Blue, размер 37, Белый и синий",
     "article": "884381635",
-    "basePrice": 2628340.0,
+    "basePrice": 2626520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250612/72f1e0583db540f18faa32da97382924.jpg"
@@ -182721,11 +182742,12 @@ window.GD_FEED = [
       "40.5",
       "41.5",
       "42",
-      "42.5"
+      "42.5",
+      "39.5"
     ],
     "sizePrices": {
       "37": {
-        "price": 2628340.0,
+        "price": 2626520.0,
         "currency": "UZS"
       }
     },
@@ -186205,9 +186227,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Asics",
-    "name": "ASICS GT-2160 Mint Green, размер 36.5, Мятный зеленый",
-    "article": "718277976",
-    "basePrice": 1172540.0,
+    "name": "ASICS GT-2160 Mint Green, размер 37, Мятный зеленый",
+    "article": "718277977",
+    "basePrice": 1445540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240808/8f709bbee69e4491aac37fdbf9aa7620.jpg"
@@ -186229,6 +186251,10 @@ window.GD_FEED = [
     "sizePrices": {
       "36.5": {
         "price": 1172540.0,
+        "currency": "UZS"
+      },
+      "37": {
+        "price": 1445540.0,
         "currency": "UZS"
       }
     },
@@ -200278,10 +200304,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250423/bce97b23e7844e0494d03eaf294ab9d0.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20230316/f248edf7c4c2435c827485b28f041bd5.jpg",
-      "https://cdn.poizon.com/materialPicPath/65eba517e25342a4943b16a94a4ca946.png",
+      "https://cdn.poizon.com/materialPicPath/52db8df6c2d24d1db31dc218445b38d7.png",
       "https://cdn.poizon.com/materialPicPath/f04501b64c0c44ba8c2575818e41213c.jpg",
-      "https://cdn.poizon.com/materialPicPath/128e32d012ba43bcb42fb2ed6d9977ad.jpg",
-      "https://cdn.poizon.com/materialPicPath/52db8df6c2d24d1db31dc218445b38d7.png"
+      "https://cdn.poizon.com/materialPicPath/128e32d012ba43bcb42fb2ed6d9977ad.jpg"
     ],
     "sizes": [
       "2",
@@ -239641,7 +239666,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Speedcat OG Pink, размер 35.5, Муссовая пудра",
     "article": "729651948",
-    "basePrice": 1387300.0,
+    "basePrice": 1370920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240827/fa12809aa2e1435c88b291c905cb33f1.jpg"
@@ -239661,7 +239686,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 1387300.0,
+        "price": 1370920.0,
         "currency": "UZS"
       }
     },
@@ -240544,7 +240569,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Speedcat Silver White, размер 37, Серебристый / белый",
     "article": "792988131",
-    "basePrice": 1008740.0,
+    "basePrice": 1006920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250226/350d69949a0d4d7c9e593dc087a17fd5.jpg"
@@ -240557,11 +240582,12 @@ window.GD_FEED = [
       "38",
       "38.5",
       "39",
-      "42"
+      "42",
+      "40"
     ],
     "sizePrices": {
       "37": {
-        "price": 1008740.0,
+        "price": 1006920.0,
         "currency": "UZS"
       }
     },
@@ -242042,7 +242068,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Army Trainer White Grey, размер 35.5",
     "article": "612470412",
-    "basePrice": 740440.0,
+    "basePrice": 731340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220630/721bac85dc644b7cb4a4dc01c1963dc4.jpg"
@@ -242069,7 +242095,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 740440.0,
+        "price": 731340.0,
         "currency": "UZS"
       }
     },
@@ -261783,8 +261809,8 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Puma",
-    "name": "Puma Park Lifestyle White, размер 36, Белый/розовый",
-    "article": "754472467",
+    "name": "Puma Park Lifestyle White, размер 35.5, Белый/розовый",
+    "article": "754472466",
     "basePrice": 1172540.0,
     "currency": "UZS",
     "images": [
@@ -261795,10 +261821,15 @@ window.GD_FEED = [
       "37",
       "37.5",
       "38",
-      "38.5"
+      "38.5",
+      "35.5"
     ],
     "sizePrices": {
       "36": {
+        "price": 1172540.0,
+        "currency": "UZS"
+      },
+      "35.5": {
         "price": 1172540.0,
         "currency": "UZS"
       }
@@ -267275,7 +267306,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Voltaic Evo, размер 35.5, Светло-серый-черный-красный",
     "article": "662312827",
-    "basePrice": 789580.0,
+    "basePrice": 787760.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240415/e86dbd107bcf4f0faea071554372e592.jpg"
@@ -267300,7 +267331,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 789580.0,
+        "price": 787760.0,
         "currency": "UZS"
       }
     },
@@ -281294,7 +281325,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck 70 High Top Beige Brown, размер 35",
     "article": "612233379",
-    "basePrice": 787760.0,
+    "basePrice": 784120.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/29104ea95ff24557a107929432767c2a.jpg"
@@ -281324,7 +281355,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 787760.0,
+        "price": 784120.0,
         "currency": "UZS"
       }
     },
@@ -284180,7 +284211,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck 70 AT-CX White Black, размер 40, Белый, черный",
     "article": "648590799",
-    "basePrice": 1172540.0,
+    "basePrice": 1265360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240108/064e9d33958e40d88886099fc44af219.jpg"
@@ -284207,7 +284238,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1172540.0,
+        "price": 1265360.0,
         "currency": "UZS"
       }
     },
@@ -311800,7 +311831,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans SK8-Hi Black White, размер 34.5, Черное и белое",
     "article": "52236523",
-    "basePrice": 1216220.0,
+    "basePrice": 1028760.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/43b9bbc7dc194fa19ae2a7ea0f1e986d.jpg"
@@ -311831,7 +311862,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "34.5": {
-        "price": 1216220.0,
+        "price": 1028760.0,
         "currency": "UZS"
       }
     },
@@ -311894,7 +311925,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans Knu Skool Blue White, размер 35",
     "article": "619575093",
-    "basePrice": 1165260.0,
+    "basePrice": 1163440.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230313/e9f0f56821ff4d3987561ed36b1466ab.jpg"
@@ -311922,7 +311953,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 1165260.0,
+        "price": 1163440.0,
         "currency": "UZS"
       }
     },
@@ -322102,7 +322133,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans SK8 Hi Grey Green, размер 34.5",
     "article": "384858523",
-    "basePrice": 764100.0,
+    "basePrice": 771380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/1b76dec2f913443896993b69aff21f23.jpg"
@@ -322125,7 +322156,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "34.5": {
-        "price": 764100.0,
+        "price": 771380.0,
         "currency": "UZS"
       }
     },
@@ -326783,7 +326814,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Rassvet x Vans Bold Skate Ni Black, размер 36",
     "article": "606335167",
-    "basePrice": 1101560.0,
+    "basePrice": 1172540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/c858592fcc4947e9a9957f9a3747b401.jpg"
@@ -326791,11 +326822,12 @@ window.GD_FEED = [
     "sizes": [
       "36",
       "35",
-      "37"
+      "37",
+      "38"
     ],
     "sizePrices": {
       "36": {
-        "price": 1101560.0,
+        "price": 1172540.0,
         "currency": "UZS"
       }
     },
@@ -346572,7 +346604,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland 6 Inch Black Wide, размер 40",
     "article": "601988915",
-    "basePrice": 1604740.0,
+    "basePrice": 1599280.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240710/d1d2ec7f87a543f4858f9f5bc97a019e.jpg"
@@ -346594,7 +346626,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1604740.0,
+        "price": 1599280.0,
         "currency": "UZS"
       }
     },
@@ -348721,7 +348753,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland ботинки (арт. 6267933), размер 44, Черный",
     "article": "632492704",
-    "basePrice": 2380820.0,
+    "basePrice": 2379000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230911/b31cafbd70d34634bf7fbb3ca3631a88.jpg"
@@ -348745,7 +348777,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "44": {
-        "price": 2380820.0,
+        "price": 2379000.0,
         "currency": "UZS"
       }
     },
@@ -348761,7 +348793,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland Chukka Waterproof, размер 40",
     "article": "601981068",
-    "basePrice": 2384460.0,
+    "basePrice": 2377180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/e23f0a7dccab4a84808964ed67edf69c.jpg"
@@ -348783,7 +348815,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 2384460.0,
+        "price": 2377180.0,
         "currency": "UZS"
       }
     },
@@ -382328,7 +382360,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "361° Team Joker Purple, размер 40, Фиолетовый",
     "article": "778064861",
-    "basePrice": 660360.0,
+    "basePrice": 625780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241204/10b59fc762b24e9fa51b554f65342db4.jpg"
@@ -382348,7 +382380,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 660360.0,
+        "price": 625780.0,
         "currency": "UZS"
       }
     },
@@ -382395,7 +382427,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "361° BIG3 5.0 QUICK PRO, размер 40.5, Мечтательный фиолетовый",
     "article": "676746742",
-    "basePrice": 784120.0,
+    "basePrice": 775020.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240416/34daf7673b784a64894a3dceebb3c8e2.jpg"
@@ -382408,7 +382440,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40.5": {
-        "price": 784120.0,
+        "price": 775020.0,
         "currency": "UZS"
       }
     },
@@ -383213,7 +383245,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "361° BIG3 6 PRO Panda, размер 40, Черное и белое",
     "article": "842386444",
-    "basePrice": 1225320.0,
+    "basePrice": 1152520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250415/8ec720c25ca547509e04749b36552aba.jpg"
@@ -383232,7 +383264,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1225320.0,
+        "price": 1152520.0,
         "currency": "UZS"
       }
     },
@@ -431187,7 +431219,7 @@ window.GD_FEED = [
     "brand": "A BATHING APE",
     "name": "A BATHING APE SK8 Grey White, размер 40, Серый",
     "article": "621671605",
-    "basePrice": 5016540.0,
+    "basePrice": 4834540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/882317c83819442cb746e552c69e7f33.jpg"
@@ -431200,7 +431232,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 5016540.0,
+        "price": 4834540.0,
         "currency": "UZS"
       }
     },
@@ -437879,8 +437911,8 @@ window.GD_FEED = [
     "source": "pont",
     "category": "tshirts",
     "brand": "A BATHING APE",
-    "name": "A BATHING APE BAPE Kids Color Block Ape Head T-Shirt",
-    "article": "0ZXTEK310031L",
+    "name": "A BATHING APE BAPE Kids Color Block Ape Head T-Shirt, размер 130/56, Коричневый",
+    "article": "627032046",
     "basePrice": 1184450.0,
     "currency": "UZS",
     "images": [
@@ -437894,7 +437926,17 @@ window.GD_FEED = [
     ],
     "description": "A BATHING APE BAPE Kids Color Block Ape Head T-Shirt",
     "sourceUrl": "https://pont.uz/product/5431629",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizes": [
+      "130/56"
+    ],
+    "sizePrices": {
+      "130/56": {
+        "price": 1184450.0,
+        "currency": "UZS"
+      }
+    },
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-0MXBGW4233XXN",
@@ -489761,7 +489803,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Arcteryx Word Emblem Crew, размер S, Черный / black",
     "article": "613110917",
-    "basePrice": 3110540.0,
+    "basePrice": 1926880.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031510/6904b6c241a004f60118c4827370655f.jpg"
@@ -489774,7 +489816,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 3110540.0,
+        "price": 1926880.0,
         "currency": "UZS"
       }
     },
@@ -490142,9 +490184,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Unknown",
-    "name": "Arcteryx Beta Pant Black, размер XS, Черный / black",
-    "article": "620421908",
-    "basePrice": 4834540.0,
+    "name": "Arcteryx Beta Pant Black, размер S, Черный / black",
+    "article": "620421909",
+    "basePrice": 4327920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040723/53e33273fe63f1f37c4ac679e0795db0.jpg"
@@ -490158,6 +490200,10 @@ window.GD_FEED = [
     "sizePrices": {
       "XS": {
         "price": 4834540.0,
+        "currency": "UZS"
+      },
+      "S": {
+        "price": 4327920.0,
         "currency": "UZS"
       }
     },
@@ -490785,7 +490831,7 @@ window.GD_FEED = [
     "brand": "Arcteryx",
     "name": "Arcteryx Alpha FL-40",
     "article": "X000006447",
-    "basePrice": 4211440.0,
+    "basePrice": 4155020.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230310/cbd5d46aa1d6411dbeae928da2916e7d.jpg",
@@ -490806,9 +490852,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Unknown",
-    "name": "Arcteryx Beta Pant, размер XL, Нептунский синий / neptune",
-    "article": "609156372",
-    "basePrice": 4402540.0,
+    "name": "Arcteryx Beta Pant, размер L, Нептунский синий / neptune",
+    "article": "609156371",
+    "basePrice": 5196720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040715/16496ac307fd90bae7644212488e2227.jpg"
@@ -490823,6 +490869,10 @@ window.GD_FEED = [
     "sizePrices": {
       "XL": {
         "price": 4402540.0,
+        "currency": "UZS"
+      },
+      "L": {
+        "price": 5196720.0,
         "currency": "UZS"
       }
     },
@@ -491878,7 +491928,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Arcteryx Aerios Fl 2 Mid Gtx, размер 36⅔",
     "article": "618674653",
-    "basePrice": 4220540.0,
+    "basePrice": 4218720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/c35b6ff9d1274c958d35a0243c460e1b.jpg"
@@ -491891,7 +491941,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36⅔": {
-        "price": 4220540.0,
+        "price": 4218720.0,
         "currency": "UZS"
       }
     },
@@ -514648,10 +514698,10 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK Jean-Michel Basquiat Series",
     "article": "4530956588506",
-    "basePrice": 1875920.0,
+    "basePrice": 1857720.0,
     "currency": "UZS",
-    "originalPrice": 3492640.0,
-    "discountPercent": 46.29,
+    "originalPrice": 3452600.0,
+    "discountPercent": 46.19,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220519/08472edb5bbe49d3916b946517afe748.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220519/0f9a9e4f6f2d448cbac2fd8def73e897.jpg"
@@ -515217,7 +515267,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK Elmo 2.0",
     "article": "艾摩2.0-400%",
-    "basePrice": 1188920.0,
+    "basePrice": 1190740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240429/45bc05d70e7b49bdbabcf1802f717c92.jpg",
@@ -516047,11 +516097,22 @@ window.GD_FEED = [
     "basePrice": 498380.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20241025/e411c67a72404cccbbcb661fae795ad0.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/fa7b1e5a44e4450a86ac2cbb4c85aa12.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/83f5e346e4a5413292f4d3b59ef07334.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/8ae68f00aca8493e8722a1f6d43bb632.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/3d469b9bf690490fae79b02982790e62.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/e8273d7c98204e0f81f3c561683691ba.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/7c7bdea740e844db85fddfcb5d97f57c.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/7f2cd7a865ea4b32bb8cf00acb3fbff4.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240818/dc16b11d4e5b4ffebc7d3d79ccb588bb.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20241025/e411c67a72404cccbbcb661fae795ad0.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20241025/c8ec81b2f0ca40ac9768242bb3e88b09.jpg"
     ],
     "description": "BE@RBRICK SERIES 46",
     "sourceUrl": "https://pont.uz/product/5669769",
-    "gender": "unisex"
+    "gender": "unisex",
+    "originalPrice": 2464540.0,
+    "discountPercent": 79.78
   },
   {
     "id": "pont-李宁韦德联名款",
@@ -516060,10 +516121,10 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK x Li-Ning Way of Wade Macau 2021",
     "article": "李宁韦德联名款",
-    "basePrice": 1238060.0,
+    "basePrice": 1219860.0,
     "currency": "UZS",
     "originalPrice": 9074540.0,
-    "discountPercent": 86.36,
+    "discountPercent": 86.56,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240208/e652e5bc68414e0283e0734251701463.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240208/747775c87407493597fdfc205d55832f.jpg",
@@ -530825,7 +530886,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK MY FIRST BBY CRYSTAL OF SNOW 7cm28cm",
     "article": "雪晶-100%+400%",
-    "basePrice": 2493660.0,
+    "basePrice": 3042150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230105/9d7f49b6823b409c95d637be516823f2.jpg",
@@ -530844,7 +530905,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK EUROPA 100400",
     "article": "EUROPA-100％+400％",
-    "basePrice": 3023180.0,
+    "basePrice": 3060650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230129/5ef36b1248bf4516bf54e01c066c046b.jpg",
@@ -531094,7 +531155,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK BBY FLAME Ver. 100400 7cm28cm",
     "article": "BE@RBRICK-2307-0007",
-    "basePrice": 2176980.0,
+    "basePrice": 2202150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240818/aecb982ceb7a4dcd8fb952be0e25b450.jpg",
@@ -531113,7 +531174,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK 100400 7cm28cm",
     "article": "BE@RBRICK-2307-0022",
-    "basePrice": 2750180.0,
+    "basePrice": 2783150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240708/b1533f40ef0b45969e3beb34d5450c34.png",
@@ -531373,7 +531434,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK (арт. BE@RBRICK-2308-0005)",
     "article": "BE@RBRICK-2308-0005",
-    "basePrice": 5975580.0,
+    "basePrice": 6052650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250224/9524db00d9724faf947e42e8d067611e.jpg",
@@ -531392,7 +531453,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK No.2 100400",
     "article": "BE@RBRICK-2308-0006",
-    "basePrice": 3183340.0,
+    "basePrice": 3223450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250117/d154b966b3f74bf5b1947dbc1541db3e.jpg",
@@ -531638,7 +531699,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK Costume Ver. 1000 70cm",
     "article": "BE@RBRICK-2311-0023",
-    "basePrice": 7785980.0,
+    "basePrice": 7884650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231108/155cdb9913734602af73a14654b5d212.jpg",
@@ -531659,7 +531720,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "BE@RBRICK AUDIO R 400 28cm, 透明",
     "article": "639322077",
-    "basePrice": 9806180.0,
+    "basePrice": 9938150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231108/58905cf2056e4d70b327f8eefe3d6a14.jpg"
@@ -532526,10 +532587,10 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga Passport Holder Black",
     "article": "7877422AA3R1000",
-    "basePrice": 5953740.0,
+    "basePrice": 5959200.0,
     "currency": "UZS",
-    "originalPrice": 6750900.0,
-    "discountPercent": 11.81,
+    "originalPrice": 6754540.0,
+    "discountPercent": 11.77,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250805/a4988adda96642bea2597bfe96add532.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250805/084031ec19d94e6ca8bfac4e5365cb2e.jpg",
@@ -533295,7 +533356,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Triple S Clear Sole Pink, размер 35",
     "article": "601322313",
-    "basePrice": 7977080.0,
+    "basePrice": 7944320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/34eb479fc1d146b8a7c7882a562b8e16.jpg"
@@ -533311,7 +533372,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 7977080.0,
+        "price": 7944320.0,
         "currency": "UZS"
       }
     },
@@ -533738,19 +533799,34 @@ window.GD_FEED = [
     ],
     "description": "Balenciaga 3XL Yellow Black",
     "sourceUrl": "https://pont.uz/product/6909207",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizes": [
+      "41"
+    ],
+    "sizePrices": {
+      "41": {
+        "price": 13279950.0,
+        "currency": "UZS"
+      }
+    },
+    "sizePriceMode": "shared_public_price"
   },
   {
     "id": "pont-650225411",
     "source": "pont",
     "category": "accessories",
-    "brand": "Unknown",
-    "name": "Balenciaga 3XL Grey, размер 42, Серый",
-    "article": "650225411",
-    "basePrice": 20585340.0,
+    "brand": "Balenciaga",
+    "name": "Balenciaga 3XL Grey",
+    "article": "778698W3XLL2097",
+    "basePrice": 25490950.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20240117/f8d635a9ef384d2099c742cb29f2f52d.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/9f230ae8aafa439383eed772e0aeec52.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/16c68a41ca3d4f6ba1164ad980997d8a.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/f899736862ae4d3f8812545e79273cf0.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/eb86a747a8bf46558fe85bef0b6d42db.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121718/b545c791d1b2f30f8a0c866923ddd13d.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/c63279c6b31a4beb9ff2c883a2319dfe.jpg"
     ],
     "sizes": [
       "42",
@@ -533760,11 +533836,15 @@ window.GD_FEED = [
       "42": {
         "price": 20585340.0,
         "currency": "UZS"
+      },
+      "43": {
+        "price": 25490950.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga 3XL Grey",
     "sourceUrl": "https://pont.uz/product/8408247",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -534897,20 +534977,26 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Unknown",
-    "name": "Balenciaga Cargo Pink, размер 36, Розовый",
-    "article": "649468403",
-    "basePrice": 13414540.0,
+    "name": "Balenciaga Cargo Pink, размер 35, Розовый",
+    "article": "649468402",
+    "basePrice": 10119450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251009/060f65bc87e6444bbe004c98970c4b4d.jpg"
     ],
     "sizes": [
       "36",
-      "38"
+      "38",
+      "35",
+      "37"
     ],
     "sizePrices": {
       "36": {
         "price": 13414540.0,
+        "currency": "UZS"
+      },
+      "35": {
+        "price": 10119450.0,
         "currency": "UZS"
       }
     },
@@ -535671,9 +535757,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Unknown",
-    "name": "Balenciaga 3XL, размер 36, Бежевый",
-    "article": "685584671",
-    "basePrice": 11003740.0,
+    "name": "Balenciaga 3XL, размер 34, Бежевый",
+    "article": "685584669",
+    "basePrice": 15234540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240723/a24b51944684467cb42d293b14c0e268.jpg"
@@ -535682,11 +535768,17 @@ window.GD_FEED = [
       "36",
       "37",
       "38",
-      "39"
+      "39",
+      "34",
+      "40"
     ],
     "sizePrices": {
       "36": {
         "price": 11003740.0,
+        "currency": "UZS"
+      },
+      "34": {
+        "price": 15234540.0,
         "currency": "UZS"
       }
     },
@@ -535702,7 +535794,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Track 1.0, размер 39",
     "article": "279228565",
-    "basePrice": 16326540.0,
+    "basePrice": 17294450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/27ceefa652144002bf1d3a896a30cf44.jpg"
@@ -535710,11 +535802,12 @@ window.GD_FEED = [
     "sizes": [
       "39",
       "40",
-      "44"
+      "44",
+      "41"
     ],
     "sizePrices": {
       "39": {
-        "price": 16326540.0,
+        "price": 17294450.0,
         "currency": "UZS"
       }
     },
@@ -536074,7 +536167,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Hoodie White, размер XS, Белый",
     "article": "767660840",
-    "basePrice": 9074540.0,
+    "basePrice": 12959540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250417/514654e74da2412cb5e69e4d4ffa8577.jpg"
@@ -536085,7 +536178,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 9074540.0,
+        "price": 12959540.0,
         "currency": "UZS"
       }
     },
@@ -536485,9 +536578,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "jackets",
     "brand": "Unknown",
-    "name": "Balenciaga Zip-Up Jacket Black, размер S, Черный",
-    "article": "642103422",
-    "basePrice": 15580340.0,
+    "name": "Balenciaga Zip-Up Jacket Black, размер XS, Черный",
+    "article": "642103421",
+    "basePrice": 15444450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250403/3a61be1c166b4d6a8b28bdfae0a73189.jpg"
@@ -536495,11 +536588,16 @@ window.GD_FEED = [
     "sizes": [
       "S",
       "M",
-      "L"
+      "L",
+      "XS"
     ],
     "sizePrices": {
       "S": {
         "price": 15580340.0,
+        "currency": "UZS"
+      },
+      "XS": {
+        "price": 15444450.0,
         "currency": "UZS"
       }
     },
@@ -537969,13 +538067,19 @@ window.GD_FEED = [
     "id": "pont-600042020",
     "source": "pont",
     "category": "tshirts",
-    "brand": "Unknown",
-    "name": "Balenciaga Logo Print T-Shirt Grey, размер S",
-    "article": "600042020",
-    "basePrice": 4834540.0,
+    "brand": "Balenciaga",
+    "name": "Balenciaga Logo Print T-Shirt Grey",
+    "article": "556104TYK281055",
+    "basePrice": 3683740.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20250410/00b6c4dc4ad447b4a4a6a47751b1e52b.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20250410/00b6c4dc4ad447b4a4a6a47751b1e52b.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240806/333cddf5d262489281fe5c958bda0cf7.jpg",
+      "https://cdn.poizon.com/pro-img/20201117/7472fb03b1144c2c987c03ca2e7eb255.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240912/afdc395db8214ab7a63657a16fd3dc12.jpeg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240912/b56f45d66ad74e03b0205e4fc32ba13d.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240912/5eeb51d22dc843508eb611fb572a6f77.jpeg",
+      "https://cdn.poizon.com/pro-img/20201117/ec20387f259d4306a1d86afb915d54ed.jpg"
     ],
     "sizes": [
       "S",
@@ -537985,11 +538089,15 @@ window.GD_FEED = [
       "S": {
         "price": 4834540.0,
         "currency": "UZS"
+      },
+      "XS": {
+        "price": 3683740.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga Logo Print T-Shirt Grey",
     "sourceUrl": "https://pont.uz/product/1006760",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -538397,7 +538505,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Track 1.0, размер 35",
     "article": "602457779",
-    "basePrice": 13578340.0,
+    "basePrice": 11422340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240724/2af8b78714224744acdbd60be2070d78.jpg"
@@ -538408,7 +538516,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 13578340.0,
+        "price": 11422340.0,
         "currency": "UZS"
       }
     },
@@ -539550,13 +539658,18 @@ window.GD_FEED = [
     "id": "pont-730194542",
     "source": "pont",
     "category": "accessories",
-    "brand": "Unknown",
-    "name": "Balenciaga Track Signature White, размер 35, Белый",
-    "article": "730194542",
-    "basePrice": 13780360.0,
+    "brand": "Balenciaga",
+    "name": "Balenciaga Track Signature White",
+    "article": "542436WTRHW9010",
+    "basePrice": 13960540.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20251016/d5e5288d7f48459fbc12fa4f552d7d12.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20260329/64cf133ea9b542e7ab48f3d216ee05cb.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260329/ff28437e8fa34305a877893929202fa9.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2026032910/8bee902e37af61d23dead358e330cefc.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260329/80bd33b0841e416b8bc955ff1a7bd498.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260329/aee25aa2b4f44e968aec43b740cff818.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2026032910/66a91d112baced1e723f200855cb27f7.jpg"
     ],
     "sizes": [
       "35",
@@ -539568,11 +539681,15 @@ window.GD_FEED = [
       "35": {
         "price": 13780360.0,
         "currency": "UZS"
+      },
+      "40": {
+        "price": 13960540.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga Track Signature White",
     "sourceUrl": "https://pont.uz/product/15264465",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -539610,10 +539727,10 @@ window.GD_FEED = [
     "id": "pont-612966TMVL46971",
     "source": "pont",
     "category": "tshirts",
-    "brand": "Balenciaga",
-    "name": "Balenciaga FW22 Logo T-Shirt",
-    "article": "612966TMVL46971",
-    "basePrice": 5307740.0,
+    "brand": "Unknown",
+    "name": "Balenciaga FW22 Logo T-Shirt, размер XS, Красный",
+    "article": "614766013",
+    "basePrice": 4089450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250707/805605e458ed487fa9d9af7fc9406838.png",
@@ -539629,17 +539746,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250919/dfa934e0a20143febd4644a959720324.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "XS"
     ],
     "sizePrices": {
       "S": {
         "price": 5307740.0,
         "currency": "UZS"
+      },
+      "XS": {
+        "price": 4089450.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga FW22 Logo T-Shirt",
     "sourceUrl": "https://pont.uz/product/3335217",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -541533,7 +541655,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Embroidered Logo Cap, размер M",
     "article": "617642521",
-    "basePrice": 5264450.0,
+    "basePrice": 5198540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240305/d5d5b674fa564bb1b8d976692ec689a0.png"
@@ -541544,7 +541666,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 5264450.0,
+        "price": 5198540.0,
         "currency": "UZS"
       }
     },
@@ -547058,10 +547180,10 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga Optical Frame Black",
     "article": "BB0308O001",
-    "basePrice": 4187500.0,
+    "basePrice": 4135000.0,
     "currency": "UZS",
-    "originalPrice": 4403950.0,
-    "discountPercent": 4.91,
+    "originalPrice": 4347940.0,
+    "discountPercent": 4.9,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231011/5c6fe2d14fb741669a3c4df6006e0f88.png",
       "https://cdn.poizon.com/trade/gondor/10747267/20250622-a4686905cf33e057-w1125h1125.png",
@@ -547073,7 +547195,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "54": {
-        "price": 4187500.0,
+        "price": 4135000.0,
         "currency": "UZS"
       }
     },
@@ -547871,7 +547993,7 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga Logo Cap Black",
     "article": "704097410B20107",
-    "basePrice": 3996950.0,
+    "basePrice": 3847540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220706/c14741c36ca54c70be2038edc68d5ca3.jpg",
@@ -547885,7 +548007,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 3996950.0,
+        "price": 3847540.0,
         "currency": "UZS"
       }
     },
@@ -547901,7 +548023,7 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga Track 1.0 White",
     "article": "736328W3SKC9010",
-    "basePrice": 10489450.0,
+    "basePrice": 10348540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251217/5ec1fcd7cf8a438899b7ae96d38b9e59.jpg",
@@ -547915,7 +548037,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 10489450.0,
+        "price": 10348540.0,
         "currency": "UZS"
       }
     },
@@ -549494,18 +549616,19 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga x PlayStation, размер M, Черный",
     "article": "603707054",
-    "basePrice": 5566180.0,
+    "basePrice": 5844540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030523/1b9ec3582697d01dc186f139f17ac3ad.jpg"
     ],
     "sizes": [
       "M",
-      "L"
+      "L",
+      "S"
     ],
     "sizePrices": {
       "M": {
-        "price": 5566180.0,
+        "price": 5844540.0,
         "currency": "UZS"
       }
     },
@@ -551008,7 +551131,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "adidas Originals x Balenciaga, размер 37",
     "article": "616545377",
-    "basePrice": 3769300.0,
+    "basePrice": 3721960.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20221107/5d583f0b155443679447d8ed588321d3.jpg"
@@ -551023,7 +551146,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "37": {
-        "price": 3769300.0,
+        "price": 3721960.0,
         "currency": "UZS"
       }
     },
@@ -552254,7 +552377,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Hand-Drawn T-Shirt Black Faded, размер XS, Черный",
     "article": "644512961",
-    "basePrice": 6145150.0,
+    "basePrice": 6066580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031016/c1aa2326837f32e79896ed2370cecd48.jpg"
@@ -552267,7 +552390,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 6145150.0,
+        "price": 6066580.0,
         "currency": "UZS"
       }
     },
@@ -552636,7 +552759,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga SS23, размер S, Чёрный",
     "article": "626493149",
-    "basePrice": 7903150.0,
+    "basePrice": 7804180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/b490c9fb155448cdbd63352ca9ba6f79.jpg"
@@ -552650,7 +552773,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 7903150.0,
+        "price": 7804180.0,
         "currency": "UZS"
       }
     },
@@ -554583,7 +554706,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga FW22 Repaired Logo T-Shirt Pink, размер 1, Розовый персик",
     "article": "612526263",
-    "basePrice": 4713150.0,
+    "basePrice": 4406180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030800/cdaa1e6eb9d236fc70aa971308d1619d.jpg"
@@ -554595,7 +554718,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "1": {
-        "price": 4713150.0,
+        "price": 4406180.0,
         "currency": "UZS"
       }
     },
@@ -556533,7 +556656,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga обувь (арт. 752335W0FOI1000), размер 42, Черный",
     "article": "635310850",
-    "basePrice": 10352180.0,
+    "basePrice": 10493150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251009/12ca86d4e5a0451499a28ec4e2f12a3d.jpg"
@@ -556544,7 +556667,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42": {
-        "price": 10352180.0,
+        "price": 10493150.0,
         "currency": "UZS"
       }
     },
@@ -559297,7 +559420,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Cap Black, размер S",
     "article": "668613215",
-    "basePrice": 5954600.0,
+    "basePrice": 5879120.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241202/14a90c7c353a48f29d52878a02642b63.jpg"
@@ -559308,7 +559431,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 5954600.0,
+        "price": 5879120.0,
         "currency": "UZS"
       }
     },
@@ -560069,7 +560192,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Boston Grey Brown, размер 36, Серый коричневый",
     "article": "673885844",
-    "basePrice": 1910500.0,
+    "basePrice": 1817680.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240426/40fb1617694548d7bdd634917065cf4f.png"
@@ -560087,7 +560210,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1910500.0,
+        "price": 1817680.0,
         "currency": "UZS"
       }
     },
@@ -560961,7 +561084,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock тапочки (арт. 1026181), размер 43, Карамельный коричневый",
     "article": "625298016",
-    "basePrice": 4038540.0,
+    "basePrice": 4089450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230612/33714c0df0c741a9ac3074dc59884c76.jpg"
@@ -560973,7 +561096,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "43": {
-        "price": 4038540.0,
+        "price": 4089450.0,
         "currency": "UZS"
       }
     },
@@ -561770,7 +561893,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock EVA Clogs Sky Blue, размер 36, Небесно-голубой",
     "article": "680632427",
-    "basePrice": 3146940.0,
+    "basePrice": 3756540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240517/b0b12147076b47a693f2da3e35a9d337.jpg"
@@ -561785,7 +561908,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 3146940.0,
+        "price": 3756540.0,
         "currency": "UZS"
       }
     },
@@ -562184,7 +562307,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Arizona Black, размер 40",
     "article": "602364579",
-    "basePrice": 1970560.0,
+    "basePrice": 1895940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230805/4f5edb2c929e4d7eb977b613224d1e2e.jpg"
@@ -562199,7 +562322,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1970560.0,
+        "price": 1895940.0,
         "currency": "UZS"
       }
     },
@@ -562606,7 +562729,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock обувь для спорта (арт. 1027686)",
     "article": "1027686",
-    "basePrice": 5264450.0,
+    "basePrice": 5198540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251212/18f65f197f634b0a99b9e16f7cd645b3.jpg",
@@ -562618,7 +562741,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "44": {
-        "price": 5264450.0,
+        "price": 5198540.0,
         "currency": "UZS"
       }
     },
@@ -564272,7 +564395,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Arizona Deep Purple, размер 37, Темно-фиолетовый",
     "article": "624599623",
-    "basePrice": 3808150.0,
+    "basePrice": 3760180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230531/6c95c293ecd8439c9ac20bbeca1a1c81.jpg"
@@ -564283,7 +564406,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "37": {
-        "price": 3808150.0,
+        "price": 3760180.0,
         "currency": "UZS"
       }
     },
@@ -566766,7 +566889,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock тапочки (арт. 0500588)",
     "article": "0500588",
-    "basePrice": 2313150.0,
+    "basePrice": 2286180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251212/2161c6cef05942fc881a785a579149c2.jpg",
@@ -566779,7 +566902,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 2313150.0,
+        "price": 2286180.0,
         "currency": "UZS"
       }
     },
@@ -574435,10 +574558,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Sunglasses",
     "article": "BURBERRY4291",
-    "basePrice": 1921420.0,
+    "basePrice": 2200300.0,
     "currency": "UZS",
-    "originalPrice": 4220540.0,
-    "discountPercent": 54.47,
+    "originalPrice": 4274450.0,
+    "discountPercent": 48.52,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241202/57d15e8832f244569e8e4ef8b36a22f9.jpg",
       "https://cdn.poizon.com/trade/gondor/10747267/20250611-d97d77a4d176bb5a-w1125h1125.png"
@@ -575547,7 +575670,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Classic Check Long Sleeve Shirt Black, размер 国际码XS, Черный",
     "article": "600355917",
-    "basePrice": 5489740.0,
+    "basePrice": 5180340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031915/816d4c2f917d50de36192aefb8a70617.jpg"
@@ -575557,7 +575680,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "国际码XS": {
-        "price": 5489740.0,
+        "price": 5180340.0,
         "currency": "UZS"
       }
     },
@@ -577031,7 +577154,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry FW23 Shirt",
     "article": "80735031",
-    "basePrice": 3390720.0,
+    "basePrice": 3432600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251109/5aadae0c0bc7449789eeae1f067c8c34.jpg",
@@ -577047,7 +577170,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 3390720.0,
+        "price": 3432600.0,
         "currency": "UZS"
       }
     },
@@ -577061,12 +577184,19 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Burberry",
-    "name": "Burberry SS26, размер 48, 黑色多色",
-    "article": "1086274763",
-    "basePrice": 20994450.0,
+    "name": "Burberry SS26",
+    "article": "81279711",
+    "basePrice": 16326540.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20260317/4ce2703a98ab41a78c52301871730df7.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20260317/4ce2703a98ab41a78c52301871730df7.jpg",
+      "https://cdn.poizon.com/materialPicPath/ea9ddafc2ceb4a6bb6959a9ff20afd53.jpg",
+      "https://cdn.poizon.com/materialPicPath/0b2a8a32d8314a7ba0d120bd40c4e5c0.png",
+      "https://cdn.poizon.com/materialPicPath/87ebda14c302432bac7109ba702f7fd2.jpg",
+      "https://cdn.poizon.com/materialPicPath/e5d6e55b49134b8684c8344fa9d84de5.jpg",
+      "https://cdn.poizon.com/materialPicPath/993324d5d33d4f159c7931329082174a.jpg",
+      "https://cdn.poizon.com/materialPicPath/1c22fa9b045d45529f0399a0fa1ffe34.jpg",
+      "https://cdn.poizon.com/materialPicPath/340bef9775414204ac9496918b591a42.png"
     ],
     "sizes": [
       "48",
@@ -577076,11 +577206,15 @@ window.GD_FEED = [
       "48": {
         "price": 20994450.0,
         "currency": "UZS"
+      },
+      "54": {
+        "price": 16326540.0,
+        "currency": "UZS"
       }
     },
     "description": "Burberry SS26",
     "sourceUrl": "https://pont.uz/product/39906986",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -577090,7 +577224,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry (арт. 3242653), 30 мл",
     "article": "614069409",
-    "basePrice": 1061520.0,
+    "basePrice": 1149300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241031/7f1e5579c50c453c9fce01003ac05272.jpg"
@@ -577438,7 +577572,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry FW22 Multicolor Check Shirt, размер XS, Многоцветный",
     "article": "627971551",
-    "basePrice": 3756540.0,
+    "basePrice": 3804450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250325/d9d640262ef24fbb80464647acfcb0b9.jpg"
@@ -577452,7 +577586,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 3756540.0,
+        "price": 3804450.0,
         "currency": "UZS"
       }
     },
@@ -578934,7 +579068,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Mf Regis",
     "article": "8046826",
-    "basePrice": 8166360.0,
+    "basePrice": 10170180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251217/1ca711ee3bbc4363aa7e6f4cbf77c90e.jpg",
@@ -578944,11 +579078,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251217/d8408a96d164458fa882b9de2873082a.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "41"
     ],
     "sizePrices": {
       "42": {
         "price": 8166360.0,
+        "currency": "UZS"
+      },
+      "41": {
+        "price": 10170180.0,
         "currency": "UZS"
       }
     },
@@ -579318,10 +579457,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry (арт. 1149400)",
     "article": "花与她",
-    "basePrice": 1245340.0,
+    "basePrice": 1354540.0,
     "currency": "UZS",
-    "originalPrice": 1861360.0,
-    "discountPercent": 33.1,
+    "originalPrice": 1828600.0,
+    "discountPercent": 25.92,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240707/acd806d303474f88a5df851c49c81ef5.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220828/71603d4691bc4d4991e2429d045b4585.jpg",
@@ -579371,7 +579510,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry одежда (арт. 80963831), размер M, Коричневый",
     "article": "758916373",
-    "basePrice": 17054540.0,
+    "basePrice": 16868900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/7ec1d6da9500420093cfd0c9dae47a17.jpg"
@@ -579384,7 +579523,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 17054540.0,
+        "price": 16868900.0,
         "currency": "UZS"
       }
     },
@@ -581292,7 +581431,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Logo Graphic Cotton Tshirt, размер XS, Серый",
     "article": "619135583",
-    "basePrice": 2842350.0,
+    "basePrice": 2808420.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030601/b8bafbe13c1ad20139cc6a7cde0e6078.jpg"
@@ -581307,7 +581446,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 2842350.0,
+        "price": 2808420.0,
         "currency": "UZS"
       }
     },
@@ -586941,12 +587080,17 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Burberry",
-    "name": "Burberry Animal Print Denim Skirt White, размер 6, Белый",
-    "article": "600196979",
+    "name": "Burberry Animal Print Denim Skirt White",
+    "article": "80245521",
     "basePrice": 3738340.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20250422/77e330a234c242c1be67bee44b454544.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20250422/77e330a234c242c1be67bee44b454544.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220528/0dd942f655c445d192c4a43dda499dcb.jpg",
+      "https://cdn.poizon.com/trade/gondor/10173139/20240805-02e2d142092cc780-w750h750.jpg",
+      "https://cdn.poizon.com/cut/node-common/JUU2JUE4JUExJUU3JTg5JUI5JUU0JUI4JUJCJUU1JTlCJUJFMTE1OTIxOTE3MzY1OTA=.jpg",
+      "https://cdn.poizon.com/cut/node-common/JUU2JUE4JUExJUU3JTg5JUI5JUU0JUI4JUJCJUU1JTlCJUJFMzE1OTIxOTE3MzY2MjQ=.jpg",
+      "https://cdn.poizon.com/cut/node-common/JUU2JUE4JUExJUU3JTg5JUI5JUU0JUI4JUJCJUU1JTlCJUJFMjE1OTIxOTE3MzY2MDc=.jpg"
     ],
     "sizes": [
       "6",
@@ -586960,7 +587104,7 @@ window.GD_FEED = [
     },
     "description": "Burberry Animal Print Denim Skirt White",
     "sourceUrl": "https://pont.uz/product/1031706",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "women"
   },
   {
@@ -587355,18 +587499,21 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry рубашка (арт. 80486751), размер XS, Теплый ореховый оттенок",
     "article": "608750864",
-    "basePrice": 4224180.0,
+    "basePrice": 5562540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250320/140e1664bef84d568cb50e36fe3641a1.jpg"
     ],
     "sizes": [
       "XS",
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "XS": {
-        "price": 4224180.0,
+        "price": 5562540.0,
         "currency": "UZS"
       }
     },
@@ -588097,7 +588244,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry TB Monogram Sweatshirt Brown",
     "article": "8018453",
-    "basePrice": 6104450.0,
+    "basePrice": 5990140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250413/14d677a7c1a34c33a5863933d5130800.jpg",
@@ -588111,7 +588258,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 6104450.0,
+        "price": 5990140.0,
         "currency": "UZS"
       }
     },
@@ -591131,7 +591278,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Crossbody Waist Bag",
     "article": "80834461",
-    "basePrice": 6085950.0,
+    "basePrice": 6008340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240124/f26f60732a7d473a9d3d8cfe0023483f.jpg",
@@ -592269,7 +592416,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Long Coat Brown, размер 50, Коричневый",
     "article": "642231945",
-    "basePrice": 9087150.0,
+    "basePrice": 8968980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/68df01cc54764e01a72d72e471c14524.jpeg"
@@ -592280,7 +592427,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "50": {
-        "price": 9087150.0,
+        "price": 8968980.0,
         "currency": "UZS"
       }
     },
@@ -595267,10 +595414,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry очки (арт. BE4475U)",
     "article": "BE4475U",
-    "basePrice": 4037650.0,
+    "basePrice": 3987580.0,
     "currency": "UZS",
-    "originalPrice": 4222650.0,
-    "discountPercent": 4.38,
+    "originalPrice": 4169580.0,
+    "discountPercent": 4.36,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251007/d3b355d8da7349509f0e432e94adede2.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251007/cd5a31ef85704b3b95d46e117214b890.jpg",
@@ -595281,7 +595428,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "53": {
-        "price": 4037650.0,
+        "price": 3987580.0,
         "currency": "UZS"
       }
     },
@@ -597505,9 +597652,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Burberry",
-    "name": "Burberry Polo Shirt White",
-    "article": "80171531",
-    "basePrice": 3376160.0,
+    "name": "Burberry Polo Shirt White, размер M, Белый",
+    "article": "600259999",
+    "basePrice": 3465340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250413/c18a3c651bbf4239ad7d542dd5f0394e.jpg",
@@ -597519,17 +597666,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240913/4323277731444b3fa946d244ea83c2b3.jpg"
     ],
     "sizes": [
-      "L"
+      "L",
+      "M"
     ],
     "sizePrices": {
       "L": {
         "price": 3376160.0,
         "currency": "UZS"
+      },
+      "M": {
+        "price": 3465340.0,
+        "currency": "UZS"
       }
     },
     "description": "Burberry Polo Shirt White",
     "sourceUrl": "https://pont.uz/product/1040372",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -599819,9 +599971,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "bags",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein сумки (арт. 3719513)",
-    "article": "DH3237001包",
-    "basePrice": 1079000.0,
+    "name": "Calvin Klein сумки (арт. 3719513), Ub1-черный космос",
+    "article": "617002925",
+    "basePrice": 1066980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20221124/bf37311daac6487faae5dd26c26856c7.jpg",
@@ -604716,7 +604868,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein Boxer Briefs 3-Pack, размер S, 3 штуки (черный + серый + белый)",
     "article": "731004291",
-    "basePrice": 994180.0,
+    "basePrice": 718600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240829/dbabcc02a67948649d9e0eac62419a2e.jpg"
@@ -604729,7 +604881,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 994180.0,
+        "price": 718600.0,
         "currency": "UZS"
       }
     },
@@ -606259,7 +606411,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein аксессуары (арт. K511158)",
     "article": "K511158",
-    "basePrice": 1373150.0,
+    "basePrice": 1354540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240315/9e21f14df65d45569fc9c4b8d6796b57.jpg",
@@ -606272,7 +606424,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "58": {
-        "price": 1373150.0,
+        "price": 1354540.0,
         "currency": "UZS"
       }
     },
@@ -606674,7 +606826,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein брюки (арт. J400173-YAF)",
     "article": "J400173-YAF",
-    "basePrice": 1885650.0,
+    "basePrice": 1863180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250409/e2993e038d994372a0731974c028dbb9.png",
@@ -606688,7 +606840,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 1885650.0,
+        "price": 1863180.0,
         "currency": "UZS"
       }
     },
@@ -610747,7 +610899,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein Logo Print Tank Top Black",
     "article": "QS6981-UB1",
-    "basePrice": 1184450.0,
+    "basePrice": 1172540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250414/e46a8bc48d03490c93771352fa330c55.jpg",
@@ -610761,7 +610913,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1184450.0,
+        "price": 1172540.0,
         "currency": "UZS"
       }
     },
@@ -612245,7 +612397,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein T, размер XXS, C1O-冰珀蓝",
     "article": "1023298078",
-    "basePrice": 1617480.0,
+    "basePrice": 1752160.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260123/18525e7e45ce4ecdb10a229ae35b9c76.jpg"
@@ -612260,7 +612412,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XXS": {
-        "price": 1617480.0,
+        "price": 1752160.0,
         "currency": "UZS"
       }
     },
@@ -616773,7 +616925,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein Hoodie Black, размер S, Черный",
     "article": "639607363",
-    "basePrice": 1626650.0,
+    "basePrice": 1608380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250322/599c4cebbc74442cb7bd94aebc3a1c17.jpg"
@@ -616787,7 +616939,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1626650.0,
+        "price": 1608380.0,
         "currency": "UZS"
       }
     },
@@ -619468,7 +619620,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein одежда (арт. NP2213O-5Q4), размер S, Комплект из 3 штук (темно-синий + серый + светло-синий)",
     "article": "615734560",
-    "basePrice": 1206650.0,
+    "basePrice": 1194380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20221009/600f4b6615dd4145b458e67d6e9131a4.jpg"
@@ -619481,7 +619633,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1206650.0,
+        "price": 1194380.0,
         "currency": "UZS"
       }
     },
@@ -623964,7 +624116,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein сумка (арт. DH3511-665)",
     "article": "DH3511-665",
-    "basePrice": 1101200.0,
+    "basePrice": 1090640.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240424/6ac0856ffff544d191033f6794292e7d.jpg",
@@ -625431,7 +625583,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Carhartt K126 White, размер S, Белый",
     "article": "600816519",
-    "basePrice": 1016020.0,
+    "basePrice": 994180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030500/141cf7a35dd065e2d7289a78bee437c1.jpg"
@@ -625445,7 +625597,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1016020.0,
+        "price": 994180.0,
         "currency": "UZS"
       }
     },
@@ -629478,7 +629630,7 @@ window.GD_FEED = [
     "brand": "Carhartt",
     "name": "Carhartt 106977 FW25 Loose Fit Waxed Cotton Active Jac - 1 Warm Rating Loose Fit 1",
     "article": "106977",
-    "basePrice": 6572540.0,
+    "basePrice": 6659450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251031/689d74d35bf34b26b53ad2575606732d.jpg",
@@ -629494,7 +629646,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 6572540.0,
+        "price": 6659450.0,
         "currency": "UZS"
       }
     },
@@ -629510,7 +629662,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Carhartt FW25 106992 Loose Straight Rugged Flex Duck Dungaree, размер 32, Хаки",
     "article": "996397783",
-    "basePrice": 1585950.0,
+    "basePrice": 1568340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251031/3efff23c57b34ac782ba0ef94e59f31e.jpg"
@@ -629522,7 +629674,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "32": {
-        "price": 1585950.0,
+        "price": 1568340.0,
         "currency": "UZS"
       }
     },
@@ -629779,7 +629931,7 @@ window.GD_FEED = [
     "brand": "Carhartt",
     "name": "Carhartt рубашка (арт. 105432-L04)",
     "article": "105432-L04",
-    "basePrice": 1369450.0,
+    "basePrice": 1354540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260317/25c846c43d4c4930a318ca1330768999.jpg"
@@ -629789,7 +629941,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1369450.0,
+        "price": 1354540.0,
         "currency": "UZS"
       }
     },
@@ -630873,9 +631025,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "jackets",
     "brand": "Carhartt WIP",
-    "name": "Carhartt WIP Detroit Jacket Silver Pine Green, размер M, 银松绿",
-    "article": "801991938",
-    "basePrice": 4111340.0,
+    "name": "Carhartt WIP Detroit Jacket Silver Pine Green, размер L, 银松绿",
+    "article": "801991939",
+    "basePrice": 3576360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040617/c7421beb5d2653b5f644129b3fec8d6b.jpg"
@@ -630883,11 +631035,16 @@ window.GD_FEED = [
     "sizes": [
       "M",
       "L",
-      "XL"
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "M": {
         "price": 4111340.0,
+        "currency": "UZS"
+      },
+      "L": {
+        "price": 3576360.0,
         "currency": "UZS"
       }
     },
@@ -634449,7 +634606,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Hoodie Black",
     "article": "I030230030D2XX",
-    "basePrice": 1336150.0,
+    "basePrice": 1321780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250315/571b54756eca492a9c48843b3db26bbc.jpg",
@@ -634462,7 +634619,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1336150.0,
+        "price": 1321780.0,
         "currency": "UZS"
       }
     },
@@ -637625,7 +637782,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP аксессуары (арт. CHXCPF23I135LBKX)",
     "article": "CHXCPF23I135LBKX",
-    "basePrice": 956900.0,
+    "basePrice": 798680.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230726/81424a7f45d646138b5382959040feaf.png",
@@ -637999,7 +638156,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Detroit Jacket White, размер M, Белый",
     "article": "651271910",
-    "basePrice": 5079450.0,
+    "basePrice": 5016540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040510/7083927a6bad1f4dfe676fbaa5fa3821.jpg"
@@ -638010,7 +638167,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 5079450.0,
+        "price": 5016540.0,
         "currency": "UZS"
       }
     },
@@ -639157,7 +639314,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP худи (арт. I029522-1NKGD)",
     "article": "I029522-1NKGD",
-    "basePrice": 2368650.0,
+    "basePrice": 2340780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031616/f24d9c08c5b08951f797e2742b376e13.jpg",
@@ -639171,7 +639328,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XL": {
-        "price": 2368650.0,
+        "price": 2340780.0,
         "currency": "UZS"
       }
     },
@@ -639510,7 +639667,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP рубашка (арт. I031661-1JR-XX), размер M, Черный",
     "article": "624025528",
-    "basePrice": 1789450.0,
+    "basePrice": 1768540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250322/e3d2e9a496be44f690fd8e97eb3a05c4.jpg"
@@ -639521,7 +639678,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1789450.0,
+        "price": 1768540.0,
         "currency": "UZS"
       }
     },
@@ -644426,7 +644583,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Rainer Shirt Jac White, размер S, Белый",
     "article": "659737136",
-    "basePrice": 3060650.0,
+    "basePrice": 3023180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040606/4aac1f01f3a3b2663e6d60cf2fc660b4.jpg"
@@ -644438,7 +644595,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 3060650.0,
+        "price": 3023180.0,
         "currency": "UZS"
       }
     },
@@ -649033,12 +649190,19 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Carhartt WIP",
-    "name": "Carhartt WIP Embroidered Logo V-Neck Sweater, размер S, Бежевый",
-    "article": "743206270",
-    "basePrice": 3055940.0,
+    "name": "Carhartt WIP Embroidered Logo V-Neck Sweater",
+    "article": "CHXCDA242028N",
+    "basePrice": 2191540.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20250329/2b715500f4c14401890199174e86c620.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20250329/2b715500f4c14401890199174e86c620.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240923/7cc7328ea14a4945838fabf0d072f70f.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250329/3ee0a5594b1c45eda29c01d0c58d880c.jpg",
+      "https://cdn.poizon.com/materialPicPath/b9dfe484117842249579d45aea2d991d.jpg",
+      "https://cdn.poizon.com/materialPicPath/071c647a27634a49a3debf8999103066.jpg",
+      "https://cdn.poizon.com/materialPicPath/27a36bceaa09438483797b4aa97ad25e.jpg",
+      "https://cdn.poizon.com/materialPicPath/288d0cb94eaa4c8daf841be55442e7db.jpg",
+      "https://cdn.poizon.com/materialPicPath/fd0d1af9e7e246dd896d9ebb923c6c02.jpg"
     ],
     "sizes": [
       "S",
@@ -649048,11 +649212,15 @@ window.GD_FEED = [
       "S": {
         "price": 3055940.0,
         "currency": "UZS"
+      },
+      "M": {
+        "price": 2191540.0,
+        "currency": "UZS"
       }
     },
     "description": "Carhartt WIP Embroidered Logo V-Neck Sweater",
     "sourceUrl": "https://pont.uz/product/16092765",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -653989,7 +654157,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP FW23 SS23 Logo",
     "article": "I031928-01-06",
-    "basePrice": 1830150.0,
+    "basePrice": 1808580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/dc5ee2e4b16e4f5f9cf0440f638fe16b.jpg",
@@ -654002,7 +654170,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1830150.0,
+        "price": 1808580.0,
         "currency": "UZS"
       }
     },
@@ -663690,7 +663858,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio GBD-100-1A7PR",
     "article": "GBD-100-1A7PR-person",
-    "basePrice": 1795840.0,
+    "basePrice": 2209740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/c9d07533df6849f88968bc4a60a13236.jpg",
@@ -669691,7 +669859,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio CASIORegular 100",
     "article": "WS-B1000-8BVDF",
-    "basePrice": 1045140.0,
+    "basePrice": 785940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240814/359d006d2ec14241b47eb653bcdca54f.jpg",
@@ -671441,7 +671609,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-SHOCK GM-110G-1A9",
     "article": "GM-110G-1A9",
-    "basePrice": 1662980.0,
+    "basePrice": 1841340.0,
     "currency": "UZS",
     "originalPrice": 1826780.0,
     "discountPercent": 8.97,
@@ -673030,13 +673198,17 @@ window.GD_FEED = [
     "id": "pont-616890259",
     "source": "pont",
     "category": "shoes",
-    "brand": "Unknown",
-    "name": "Cat Outdoor Ankle Boots Black, размер 39, Черный",
-    "article": "616890259",
-    "basePrice": 1608150.0,
+    "brand": "Cat",
+    "name": "Cat Outdoor Ankle Boots Black",
+    "article": "P725798L3EDC09",
+    "basePrice": 1841340.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20241201/59e9500e1fc9431abadd2bb00d86a558.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251212/1ae3688ac5044af5a1d8ab4ef63c23dd.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251212/03ea0014146d4448b575c0885812739e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251212/75682a21cffd49c19e7103056db00be5.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251212/86ea2bafd8f84fd4957369594344d835.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251212/6aa9a2cb27784f66ad1e2e62ec99201c.jpg"
     ],
     "sizes": [
       "39",
@@ -673046,12 +673218,16 @@ window.GD_FEED = [
       "39": {
         "price": 1608150.0,
         "currency": "UZS"
+      },
+      "44": {
+        "price": 1841340.0,
+        "currency": "UZS"
       }
     },
     "description": "Cat Outdoor Ankle Boots Black",
     "sourceUrl": "https://pont.uz/product/3698660",
-    "sizePriceMode": "exact_variant",
-    "gender": "women"
+    "sizePriceMode": "shared_public_price",
+    "gender": "unisex"
   },
   {
     "id": "pont-802582135",
@@ -675354,7 +675530,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Gap Logo V-Neck Sweatshirt, размер 175/96A(L), Базовый камень",
     "article": "661536026",
-    "basePrice": 698580.0,
+    "basePrice": 705150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/742e2e638657456a8a33cae1c0607efa.jpg"
@@ -675364,7 +675540,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "175/96A(L)": {
-        "price": 698580.0,
+        "price": 705150.0,
         "currency": "UZS"
       }
     },
@@ -677647,7 +677823,7 @@ window.GD_FEED = [
     "brand": "Levi’S",
     "name": "Levi’S Logo Cap",
     "article": "D7920-0001",
-    "basePrice": 727350.0,
+    "basePrice": 664000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231227/654ecc37e268466f9c36b332c6ff229c.png",
@@ -677845,7 +678021,7 @@ window.GD_FEED = [
     "brand": "Longchamp",
     "name": "Longchamp Le Pliage Xtra",
     "article": "10341987549",
-    "basePrice": 9009450.0,
+    "basePrice": 8892540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260127/f3f50ff9bab443a19a56ceb71d728998.jpg",
@@ -679027,7 +679203,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Mizuno Wave Lightning Neo 3 White Orange, размер 36, Белый/оранжевый",
     "article": "885140398",
-    "basePrice": 1841340.0,
+    "basePrice": 1768540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250613/c6c125cbec9740f6abbe6816fe684214.png"
@@ -679047,7 +679223,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1841340.0,
+        "price": 1768540.0,
         "currency": "UZS"
       }
     },
@@ -679469,7 +679645,7 @@ window.GD_FEED = [
     "brand": "New Era",
     "name": "New Era Embroidered Colorblock Cap Khaki Blue",
     "article": "13788884",
-    "basePrice": 704040.0,
+    "basePrice": 710700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231005/09502cef249a478db73f0df129374a32.jpg",
@@ -680009,7 +680185,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Onitsuka Tiger Mexico 66 Grey, размер 36",
     "article": "615628212",
-    "basePrice": 2271620.0,
+    "basePrice": 2351700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/cabb2004de6d4232908ed5e718610f4e.jpg"
@@ -680033,7 +680209,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 2271620.0,
+        "price": 2351700.0,
         "currency": "UZS"
       }
     },
@@ -681385,7 +681561,7 @@ window.GD_FEED = [
     "brand": "Reebok",
     "name": "Reebok аксессуары (арт. RB238001M)",
     "article": "RB238001M",
-    "basePrice": 423950.0,
+    "basePrice": 443780.0,
     "currency": "UZS",
     "originalPrice": 427650.0,
     "discountPercent": 0.87,
@@ -683816,7 +683992,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Thrasher Hometown Puffer Jacket, размер S, Черный",
     "article": "637560446",
-    "basePrice": 1743200.0,
+    "basePrice": 1723040.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/64be510da47148ff97ffee812e1b6c6d.jpg"
@@ -683830,7 +684006,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1743200.0,
+        "price": 1723040.0,
         "currency": "UZS"
       }
     },
@@ -683931,7 +684107,7 @@ window.GD_FEED = [
     "brand": "Tiffany & Co.",
     "name": "Tiffany & Co. Keys Necklace",
     "article": "33450281",
-    "basePrice": 40898180.0,
+    "basePrice": 41498150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/ee46875cd82b4b48924ea51b44485794.jpg"
@@ -684615,7 +684791,7 @@ window.GD_FEED = [
     "brand": "Under Armour",
     "name": "Under Armour обувь для спорта (арт. 3027718-001), размер 36, Черный коричневый",
     "article": "650106904",
-    "basePrice": 1730250.0,
+    "basePrice": 1710300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240116/6d5f65249d454b44ad9d2971fbd506b3.jpg"
@@ -684637,7 +684813,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1730250.0,
+        "price": 1710300.0,
         "currency": "UZS"
       }
     },
@@ -685075,10 +685251,10 @@ window.GD_FEED = [
     "brand": "Vivienne Westwood",
     "name": "Vivienne Westwood Hazel Black",
     "article": "4304006RL0039N401",
-    "basePrice": 6441500.0,
+    "basePrice": 7479500.0,
     "currency": "UZS",
-    "originalPrice": 7600340.0,
-    "discountPercent": 15.25,
+    "originalPrice": 7714450.0,
+    "discountPercent": 3.05,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250804/77fb047d8f2e4c6583fbe36bebd40886.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250804/bfd1dff426874db39f300e9114686fae.jpg",
@@ -713051,7 +713227,7 @@ window.GD_FEED = [
     "brand": "Zara",
     "name": "Zara худи (арт. 08054321-35)",
     "article": "08054321-35",
-    "basePrice": 1081540.0,
+    "basePrice": 1316320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250327/53d251495e284288b3ece11a90299617.jpg",
@@ -713389,9 +713565,9 @@ window.GD_FEED = [
     "id": "pont-AAPPTMB635XXN",
     "source": "pont",
     "category": "pants",
-    "brand": "Aape",
-    "name": "Aape Blue Pants",
-    "article": "AAPPTMB635XXN",
+    "brand": "Unknown",
+    "name": "Aape Blue Pants, размер L, Синий bll",
+    "article": "757561675",
     "basePrice": 2928540.0,
     "currency": "UZS",
     "images": [
@@ -713402,17 +713578,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/commodity/2025012214/7b14c5ff5d1d6ef09346b0014dbc3f10.jpg"
     ],
     "sizes": [
-      "XL"
+      "XL",
+      "L"
     ],
     "sizePrices": {
       "XL": {
+        "price": 2928540.0,
+        "currency": "UZS"
+      },
+      "L": {
         "price": 2928540.0,
         "currency": "UZS"
       }
     },
     "description": "Aape Blue Pants",
     "sourceUrl": "https://pont.uz/product/17030226",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -721311,7 +721492,7 @@ window.GD_FEED = [
     "brand": "Hugo Boss",
     "name": "Hugo Boss рюкзак (арт. 50536499)",
     "article": "50536499",
-    "basePrice": 3092340.0,
+    "basePrice": 2964940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250120/aa2fd9aac1cb40a7bc5c997d1d039ee0.jpg",
@@ -742843,8 +743024,8 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Unknown",
-    "name": "Tory Burch обувь для спорта (арт. 88900-700), размер 36.5",
-    "article": "609288296",
+    "name": "Tory Burch обувь для спорта (арт. 88900-700), размер 35.5",
+    "article": "609288294",
     "basePrice": 1950540.0,
     "currency": "UZS",
     "images": [
@@ -742852,10 +743033,16 @@ window.GD_FEED = [
     ],
     "sizes": [
       "36.5",
-      "39.5"
+      "39.5",
+      "35.5",
+      "38.5"
     ],
     "sizePrices": {
       "36.5": {
+        "price": 1950540.0,
+        "currency": "UZS"
+      },
+      "35.5": {
         "price": 1950540.0,
         "currency": "UZS"
       }
@@ -766750,7 +766937,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Dand vintage, размер S, Коричневый",
     "article": "974474975",
-    "basePrice": 666300.0,
+    "basePrice": 660360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250930/fdb7819384fd4844a1bdfe7110cf1f46.jpg"
@@ -766765,7 +766952,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 666300.0,
+        "price": 660360.0,
         "currency": "UZS"
       }
     },
@@ -770942,7 +771129,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "黛梦思 DAMOS·LOVE DAMOSLOVE, размер XL, Абрикосовый",
     "article": "613871611",
-    "basePrice": 578460.0,
+    "basePrice": 583050.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220818/ec4cf65393a642c4ba9ce846f52241b6.jpg"
@@ -770953,7 +771140,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XL": {
-        "price": 578460.0,
+        "price": 583050.0,
         "currency": "UZS"
       }
     },
@@ -772412,7 +772599,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Free Rabbit аксессуары (арт. FRB1014), размер F, розовый серый клетка",
     "article": "614905096",
-    "basePrice": 446150.0,
+    "basePrice": 443780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250324/3036045aab8342d190fc5b61f60d209d.jpg"
@@ -772422,7 +772609,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "F": {
-        "price": 446150.0,
+        "price": 443780.0,
         "currency": "UZS"
       }
     },
@@ -774216,7 +774403,7 @@ window.GD_FEED = [
     "brand": "Aape",
     "name": "Aape FW22 Logo",
     "article": "AAPSTM8426XXJ",
-    "basePrice": 3153150.0,
+    "basePrice": 3114180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/6c7e3df0068243d9b9fc05bbbcd217c3.jpg",
@@ -774229,7 +774416,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 3153150.0,
+        "price": 3114180.0,
         "currency": "UZS"
       }
     },
@@ -775762,7 +775949,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Sandro FW22, размер 34, Светло-коричневый",
     "article": "616844763",
-    "basePrice": 1793150.0,
+    "basePrice": 1772180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250423/0c056f795a0c48d58f0c213053cb27fb.jpg"
@@ -775774,7 +775961,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "34": {
-        "price": 1793150.0,
+        "price": 1772180.0,
         "currency": "UZS"
       }
     },
@@ -779434,7 +779621,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Stella Mccartney SS23, размер 4, Белый",
     "article": "619208222",
-    "basePrice": 1243650.0,
+    "basePrice": 1230780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250719/895eec14064445d8a417da3a6e38708a.jpg"
@@ -779448,7 +779635,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "4": {
-        "price": 1243650.0,
+        "price": 1230780.0,
         "currency": "UZS"
       }
     },
@@ -783641,7 +783828,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Baijuan аксессуары (арт. B2304BT2441), размер F, серый+чёрный",
     "article": "622469668",
-    "basePrice": 372150.0,
+    "basePrice": 370980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250325/5e165dc9336b4093a1fe0d6482f8a16e.jpg"
@@ -783651,7 +783838,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "F": {
-        "price": 372150.0,
+        "price": 370980.0,
         "currency": "UZS"
       }
     },
@@ -783760,7 +783947,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Performance Light Low Socks Logo 3, размер XS, 3双装 (белый)",
     "article": "622576726",
-    "basePrice": 599700.0,
+    "basePrice": 594840.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230428/1e69a73ba2b34de4a3552aee20c8928f.jpg"
@@ -783774,7 +783961,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 599700.0,
+        "price": 594840.0,
         "currency": "UZS"
       }
     },
@@ -784683,7 +784870,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "COSTS x Clarks, размер 42.5, Коричневый",
     "article": "623577453",
-    "basePrice": 5867650.0,
+    "basePrice": 5693580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240803/3e1fe8c58fd548eda8f520f262cb61dd.jpg"
@@ -784695,7 +784882,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42.5": {
-        "price": 5867650.0,
+        "price": 5693580.0,
         "currency": "UZS"
       }
     },
@@ -785930,7 +786117,7 @@ window.GD_FEED = [
     "brand": "Lululemon",
     "name": "Lululemon Fast and Free Nulux",
     "article": "LW7CH5S",
-    "basePrice": 1151150.0,
+    "basePrice": 1139780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250702/a78638883b4742409da1eac061becc0b.jpg",
@@ -785942,7 +786129,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "6": {
-        "price": 1151150.0,
+        "price": 1139780.0,
         "currency": "UZS"
       }
     },
@@ -789026,7 +789213,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "十二篮/XII BASKET XII BASKET, размер 42, Натуральный белый",
     "article": "642895528",
-    "basePrice": 1323600.0,
+    "basePrice": 1338000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250410/4881893df81446238ed87e7a140544e0.jpg"
@@ -789036,7 +789223,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42": {
-        "price": 1323600.0,
+        "price": 1338000.0,
         "currency": "UZS"
       }
     },
@@ -791141,7 +791328,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Boneless Wool Jacquard Pullover Sweater, размер S, Черный",
     "article": "631304506",
-    "basePrice": 638520.0,
+    "basePrice": 644100.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250328/b253bf5c699648d29eca45581be6ec2f.jpg"
@@ -791154,7 +791341,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 638520.0,
+        "price": 644100.0,
         "currency": "UZS"
       }
     },
@@ -793199,7 +793386,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Hoodie, размер S, Черный/белый",
     "article": "634947044",
-    "basePrice": 1070620.0,
+    "basePrice": 1097500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031916/6fed636900a0e4f069ae9cef149c8aa9.jpg"
@@ -793214,7 +793401,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1070620.0,
+        "price": 1097500.0,
         "currency": "UZS"
       }
     },
@@ -794691,7 +794878,7 @@ window.GD_FEED = [
     "brand": "Gentle Monster",
     "name": "Gentle Monster очки (арт. EVAN-01)",
     "article": "EVAN-01",
-    "basePrice": 2971850.0,
+    "basePrice": 2935820.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241202/731b45d3c9b24df4b669f80aea886276.jpg",
@@ -794704,7 +794891,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "52": {
-        "price": 2971850.0,
+        "price": 2935820.0,
         "currency": "UZS"
       }
     },
@@ -795269,7 +795456,7 @@ window.GD_FEED = [
     "brand": "C°Banner",
     "name": "C°Banner ботинки (арт. QG533218M20)",
     "article": "QG533218M20",
-    "basePrice": 1332450.0,
+    "basePrice": 1318140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251214/eeba40ec0430469f94828b067d7cfb50.jpg",
@@ -795284,7 +795471,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1332450.0,
+        "price": 1318140.0,
         "currency": "UZS"
       }
     },
@@ -796800,7 +796987,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Warrior ботинки (арт. 7495977), размер 39, бежевый тёмный синий",
     "article": "642430493",
-    "basePrice": 483150.0,
+    "basePrice": 498380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241130/230fc9152b0b4765a30bd2de0511eb01.jpg"
@@ -796815,7 +797002,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 483150.0,
+        "price": 498380.0,
         "currency": "UZS"
       }
     },
@@ -797478,7 +797665,7 @@ window.GD_FEED = [
     "brand": "Emporio Armani",
     "name": "Emporio Armani брюки (арт. 211835-3R471-6935), размер S, Синий",
     "article": "644123258",
-    "basePrice": 1811650.0,
+    "basePrice": 1790380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025041006/a31e660d2014fc0a33d37d6c304126de.jpg"
@@ -797489,7 +797676,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1811650.0,
+        "price": 1790380.0,
         "currency": "UZS"
       }
     },
@@ -798124,7 +798311,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein CKCalvin Klein, размер S, Хаки",
     "article": "645676235",
-    "basePrice": 3116150.0,
+    "basePrice": 3077780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250326/f482d146fc074e348609ed36b4ee0a53.jpg"
@@ -798136,7 +798323,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 3116150.0,
+        "price": 3077780.0,
         "currency": "UZS"
       }
     },
