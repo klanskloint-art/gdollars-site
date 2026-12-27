@@ -14579,3 +14579,9 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
  html body #app section.pont-listing .pont-toolbar.pont-toolbar-gender{gap:4px!important;grid-template-columns:minmax(0,.92fr) minmax(0,1.05fr) auto!important}
  html body #app section.pont-listing .pont-toolbar-gender .pont-filter{padding:0 6px!important}
 }
+
+/* Emergency visibility guard for the shoe-size bottom sheet */
+#shoeSizeOverlay{position:fixed!important;inset:0!important;z-index:2147483000!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;background:rgba(0,0,0,.58)!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+#shoeSizeOverlay>.shoe-size-backdrop{position:absolute!important;inset:0!important;z-index:0!important}
+#shoeSizeOverlay>.shoe-size-sheet{position:relative!important;z-index:2!important;display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:column!important;width:100%!important;max-width:760px!important;min-height:70dvh!important;max-height:90dvh!important;padding:42px 22px 22px!important;box-sizing:border-box!important;border-radius:28px 28px 0 0!important;background:#fff!important;color:#171717!important;box-shadow:0 -12px 50px rgba(0,0,0,.18)!important}
+#shoeSizeOverlay .shoe-size-empty{padding:20px 4px;color:#666;font-size:15px;line-height:1.5}
