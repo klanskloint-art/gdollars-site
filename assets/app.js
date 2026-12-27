@@ -424,7 +424,55 @@
   let revealObs = null;
 
   const $ = (sel, root) => (root || document).querySelector(sel);
-  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  const $ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  // Independent, capture-phase brand picker: keeps it isolated from the catalogue's legacy click handler.
+  document.addEventListener("click", function avenueBrandPicker(e) {
+    const trigger = e.target && e.target.closest ? e.target.closest('[data-action="brand-modal-open"]') : null;
+    const actionEl = e.target && e.target.closest ? e.target.closest('[data-brand-picker-action]') : null;
+    if (trigger) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      document.getElementById("brandSelectOverlay")?.remove();
+      const chosen = Array.isArray(state.filters.brands) ? state.filters.brands.slice() : (state.filters.brand !== "all" ? [state.filters.brand] : []);
+      const allBrands = brandsFor(state.filters.cat);
+      const overlay = document.createElement("div");
+      overlay.id = "brandSelectOverlay";
+      overlay.style.cssText = "position:fixed;inset:0;z-index:2147483647;display:flex;align-items:flex-end;background:rgba(0,0,0,.48)";
+      overlay.innerHTML = '<section style="width:100%;height:min(82dvh,760px);background:#fff;color:#171717;border-radius:28px 28px 0 0;display:flex;flex-direction:column;padding:34px 24px 20px;box-sizing:border-box;font-family:Arial,sans-serif;box-shadow:0 -8px 35px #0002"><header style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px"><h2 style="font-size:34px;margin:0">Бренды</h2><button type="button" data-brand-picker-action="close" style="border:0;background:none;font-size:36px">×</button></header><input id="avenueBrandSearch" type="search" placeholder="Поиск бренда" style="height:58px;flex:none;border:1px solid #ddd;border-radius:8px;padding:0 18px;font-size:18px;margin-bottom:14px"><nav style="display:flex;gap:7px;overflow-x:auto;padding-bottom:14px;border-bottom:1px solid #ddd"><button type="button" data-brand-picker-action="tab" data-tab="all" style="border:0;border-radius:22px;padding:9px 14px;background:#111;color:#fff;white-space:nowrap">⌘ Все</button><button type="button" data-brand-picker-action="tab" data-tab="top" style="border:0;border-radius:22px;padding:9px 14px;background:#eee;white-space:nowrap">♨ Топ</button><button type="button" data-brand-picker-action="tab" data-tab="premium" style="border:0;border-radius:22px;padding:9px 14px;background:#eee;white-space:nowrap">♛ Премиум</button><button type="button" data-brand-picker-action="tab" data-tab="budget" style="border:0;border-radius:22px;padding:9px 14px;background:#eee;white-space:nowrap">◇ Бюджетные</button></nav><div id="avenueBrandList" style="overflow:auto;flex:1;padding:10px 0"></div><footer style="display:flex;gap:14px;padding-top:14px"><button type="button" data-brand-picker-action="reset" style="height:64px;flex:1;border:1px solid #ddd;border-radius:16px;background:#fff;font-size:18px;font-weight:600">Сбросить</button><button type="button" data-brand-picker-action="apply" style="height:64px;flex:1;border:0;border-radius:16px;background:#c5ff32;font-size:18px;font-weight:700">Применить</button></footer></section>';
+      document.body.appendChild(overlay);
+      const model = {selected:chosen,tab:"all",query:""};
+      const top = ["Nike","Adidas","New Balance","Puma","Skechers","Crocs","The North Face","Salomon","Vans","UGG","Timberland","Under Armour","Hoka One One","Stone Island","Arc'teryx","Calvin Klein","A BATHING APE","YEEZY"];
+      const premium = ["Stone Island","Arc'teryx","Salomon","Hoka One One","The North Face","A BATHING APE","YEEZY"];
+      const budget = ["Skechers","Crocs","Vans","Puma","Adidas","Under Armour","Calvin Klein"];
+      const draw = () => {
+        const list = document.getElementById("avenueBrandList"); if (!list) return;
+        const pool = allBrands.filter(b => (!model.query || b.toLowerCase().includes(model.query.toLowerCase())) && (model.tab==="all" || (model.tab==="top" ? top.includes(b) : model.tab==="premium" ? premium.includes(b) : budget.includes(b))));
+        list.innerHTML = pool.map(b => '<label style="display:flex;align-items:center;gap:12px;min-height:38px;font-size:18px"><input type="checkbox" data-brand-picker-action="toggle" data-brand="'+esc(b)+'" '+(model.selected.includes(b)?"checked":"")+' style="width:24px;height:24px;accent-color:#111"><span>'+esc(b)+'</span></label>').join("") || '<p style="color:#777">Бренды не найдены</p>';
+        overlay.querySelectorAll('[data-brand-picker-action="tab"]').forEach(btn => {const active=btn.dataset.tab===model.tab;btn.style.background=active?"#111":"#eee";btn.style.color=active?"#fff":"#222";});
+      };
+      overlay._avenueBrandModel=model; overlay._avenueBrandDraw=draw; draw();
+      overlay.querySelector("#avenueBrandSearch").addEventListener("input",ev=>{model.query=ev.target.value;draw();});
+      document.body.classList.add("noscroll");
+      return;
+    }
+    const overlay = document.getElementById("brandSelectOverlay");
+    if (!overlay || !actionEl) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    const model=overlay._avenueBrandModel;
+    if (actionEl.dataset.brandPickerAction==="close") {overlay.remove();document.body.classList.remove("noscroll");return;}
+    if (actionEl.dataset.brandPickerAction==="tab") {model.tab=actionEl.dataset.tab;overlay._avenueBrandDraw();return;}
+    if (actionEl.dataset.brandPickerAction==="toggle") {
+      const b=actionEl.dataset.brand;
+      model.selected=actionEl.checked?[...new Set(model.selected.concat(b))]:model.selected.filter(x=>x!==b);
+      return;
+    }
+    if (actionEl.dataset.brandPickerAction==="reset") {model.selected=[];overlay._avenueBrandDraw();return;}
+    if (actionEl.dataset.brandPickerAction==="apply") {
+      state.filters.brands=model.selected.slice();
+      state.filters.brand=model.selected.length===1?model.selected[0]:"all";
+      overlay.remove();document.body.classList.remove("noscroll");state.keepFilters=true;rerender();return;
+    }
+  }, true);
+
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
