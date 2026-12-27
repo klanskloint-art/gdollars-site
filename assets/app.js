@@ -2356,7 +2356,7 @@
       : `<button type="button" class="psz-b sz${priceAt(p, z) === null ? " is-price-pending" : ""}" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}" title="${priceAt(p, z) === null ? (state.lang === "ru" ? "Цена для этого размера ещё проверяется" : "Price for this size is being checked") : ""}">${esc(sizeLabel(z))}</button>`
     ).join("");
     const statusHtml = p.source === "pont" && (!p.pontVariantsLoaded || p.pontVariantError)
-      ? `<p class="small muted" id="pontVariantStatus">${p.pontVariantError ? (state.lang === "ru" ? "PONT пока не подтвердил цену выбранного размера." : "PONT has not confirmed the selected size price yet.") : (state.lang === "ru" ? "Проверяем размеры и цены на PONT…" : "Checking sizes and prices on PONT…")}</p>` : "";
+      ? `<div class="small muted" id="pontVariantStatus">${p.pontVariantError ? (state.lang === "ru" ? "PONT не вернул размеры. Нажмите, чтобы повторить загрузку." : "PONT did not return sizes. Tap to retry.") : (state.lang === "ru" ? "Загружаем размеры и цены с PONT…" : "Loading sizes and prices from PONT…")}<button type="button" class="pont-size-retry" data-action="size-retry">${state.lang === "ru" ? "Повторить" : "Retry"}</button></div>` : "";
     const gallery = `<div class="pdp-editorial-gallery">
       <button type="button" class="pdp-photo-back" data-action="product-back" aria-label="${state.lang === "ru" ? "Назад к каталогу" : "Back to catalog"}"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
       ${media(p, "pdp-media", true)}
@@ -4579,9 +4579,22 @@
       }
       const err = $("#sizeErr");
       if (err) err.hidden = true;
+    } else if (action === "size-retry") {
+      const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
+      if (product && product.source === "pont") {
+        product.pontVariantError = false;
+        preparePontVariantData(product);
+        const status = $("#pontVariantStatus");
+        if (status) status.firstChild.textContent = state.lang === "ru" ? "Повторно загружаем размеры и цены с PONT…" : "Retrying PONT size and price lookup…";
+      }
     } else if (action === "size-more") {
       const sizeBar = $("#pdpSizeBar");
-      if (sizeBar) {
+      const product = byId[state.route.startsWith("p-") ? state.route.slice(2) : ""];
+      if (product && (!Array.isArray(product.sizes) || !product.sizes.length) && product.source === "pont") {
+        product.pontVariantError = false;
+        preparePontVariantData(product);
+        toast(state.lang === "ru" ? "Загружаем размеры с PONT…" : "Loading sizes from PONT…");
+      } else if (sizeBar) {
         const expanded = sizeBar.classList.toggle("is-expanded");
         el.setAttribute("aria-expanded", String(expanded));
       }
