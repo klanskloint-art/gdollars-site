@@ -2305,9 +2305,7 @@
     );
     const sizesHtml = p.sizes.map(z => isSoldOut(p, z)
       ? `<button type="button" class="psz-b sz is-out" data-action="size-out" aria-disabled="true"><s>${esc(sizeLabel(z))}</s></button>`
-      : priceAt(p, z) === null
-        ? `<button type="button" class="psz-b sz is-price-pending" disabled aria-disabled="true" title="${state.lang === "ru" ? "Цена для этого размера ещё не подтверждена" : "Price for this size is not verified"}">${esc(sizeLabel(z))}</button>`
-        : `<button type="button" class="psz-b sz" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}">${esc(sizeLabel(z))}</button>`
+      : `<button type="button" class="psz-b sz${priceAt(p, z) === null ? " is-price-pending" : ""}" data-action="size" data-id="${esc(p.id)}" data-size="${esc(z)}" aria-pressed="${sel === z}" title="${priceAt(p, z) === null ? (state.lang === "ru" ? "Цена для этого размера ещё проверяется" : "Price for this size is being checked") : ""}">${esc(sizeLabel(z))}</button>`
     ).join("");
     const statusHtml = p.source === "pont" && (!p.pontVariantsLoaded || p.pontVariantError)
       ? `<p class="small muted" id="pontVariantStatus">${p.pontVariantError ? (state.lang === "ru" ? "PONT пока не подтвердил цену выбранного размера." : "PONT has not confirmed the selected size price yet.") : (state.lang === "ru" ? "Проверяем размеры и цены на PONT…" : "Checking sizes and prices on PONT…")}</p>` : "";
@@ -4441,16 +4439,20 @@
       toast(state.lang === "ru" ? "Этого размера сейчас нет на Poizon" : "This size is sold out on Poizon");
     } else if (action === "size") {
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
-      if (!(pv > 0)) { toast(state.lang === "ru" ? "Для этого размера нет подтверждённой цены" : "No verified price for this size"); return; }
+      if (!pp) return;
       state.sizes[el.dataset.id] = el.dataset.size;
-      $$(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
-      const pe = $("#pdpPrice");
-      if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
-      const stickyPrice = $(".pdp-sticky-buy strong");
-      if (stickyPrice) stickyPrice.innerHTML = priceMarkup(pp, el.dataset.size, pv);
-      const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
-      const pb = $("#buyPrice"); if (pb) pb.textContent = money(pv);
-      $$(".pbuy-price").forEach(x => { x.textContent = money(pv); });
+      $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      if (pv > 0) {
+        const pe = $("#pdpPrice");
+        if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
+        const stickyPrice = $(".pdp-sticky-buy strong");
+        if (stickyPrice) stickyPrice.innerHTML = priceMarkup(pp, el.dataset.size, pv);
+        const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
+        const pb = $("#buyPrice"); if (pb) pb.textContent = money(pv);
+        $(".pbuy-price").forEach(x => { x.textContent = money(pv); });
+      } else {
+        toast(state.lang === "ru" ? "Размер выбран. Цена для него ещё проверяется." : "Size selected. Its price is still being checked.");
+      }
       const err = $("#sizeErr");
       if (err) err.hidden = true;
     } else if (action === "size-more") {
