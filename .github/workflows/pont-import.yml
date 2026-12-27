@@ -72,7 +72,7 @@ jobs:
           remote_text = subprocess.check_output(
               ["git", "show", "origin/main:data/feed.js"], text=True
           )
-          pattern = r"window\\.GD_FEED\\s*=\\s*(\\[.*\\])\\s*;?"
+          pattern = r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?"
           def load(text):
               match = re.search(pattern, text, re.S)
               if not match:
