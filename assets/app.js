@@ -424,7 +424,7 @@
   let revealObs = null;
 
   const $ = (sel, root) => (root || document).querySelector(sel);
-  const $ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
   // Independent, capture-phase brand picker: keeps it isolated from the catalogue's legacy click handler.
   document.addEventListener("click", function avenueBrandPicker(e) {
     const trigger = e.target && e.target.closest ? e.target.closest('[data-action="brand-modal-open"]') : null;
