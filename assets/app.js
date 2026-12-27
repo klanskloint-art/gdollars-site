@@ -195,6 +195,70 @@
     })
     .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (src.trim().startsWith("https://") || src.trim().startsWith("http://"))));
   const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+  // Load the large imported feed only after the storefront's first screen is painted.
+  // The app can open immediately with its built-in catalogue, then merge the imported feed.
+  window.__avenueAppendFeed = function (feed) {
+    if (!Array.isArray(feed) || !feed.length) return;
+    const offset = PRODUCTS.length;
+    const extra = feed.map(applyPP).map(p => Object.assign({}, p, {
+      brand: inferCatalogBrand(p),
+      gender: p.gender || (p.source === "pont" ? "unisex" : p.gender),
+      category: (window.GD_FEED_CATEGORY_OVERRIDES || {})[p.id] || accSub(Object.assign({}, p, { category: inferCatalogCategory(p) }))
+    }))
+    .map((p, i) => Object.assign({}, p, {
+      price: p.source === "pont" && typeof p.basePrice === "number"
+        ? (String(p.currency || "UZS").toUpperCase() === "UZS" ? p.basePrice : Math.ceil((p.basePrice * ((CFG.rates || {})[String(p.currency).toUpperCase()] || 0)) / CFG.roundTo) * CFG.roundTo || null)
+        : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
+      order: offset + i, tags: p.tags || [], images: p.images || [],
+      sizes: p.sizes && p.sizes.length ? p.sizes : (p.source === "pont" ? [] : ["One size"])
+    }))
+    .map(p => {
+      const sale = CFG.sale || {};
+      const pct = Number(p.sale || sale[p.id] || sale[p.brand] || sale[p.category] || 0);
+      if (!(pct > 0 && pct < 90) || p.price === null) return p;
+      return Object.assign(p, { oldPrice: p.price, salePct: pct, price: Math.ceil(p.price * (1 - pct / 100) / CFG.roundTo) * CFG.roundTo });
+    })
+    .map(p => {
+      const pontOverride = (window.GD_PONT_VARIANT_OVERRIDES || {})[p.id];
+      if (["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"].includes(p.id)) {
+        if (pontOverride && Array.isArray(pontOverride.variants)) {
+          p.sizePrices = {};
+          pontOverride.variants.forEach(v => {
+            if (v && v.verified === true && Number(v.price) > 0) p.sizePrices[String(v.size)] = { price: Number(v.price), currency: "UZS", verified: true };
+          });
+          p.sizes = pontOverride.variants.map(v => String(v.size));
+          p.sizePriceMode = "exact_variant";
+          p.defaultSize = String(pontOverride.defaultSize || p.sizes[0] || "");
+          p.pontVerifiedCount = pontOverride.variants.length;
+          const defaultPrice = p.sizePrices[p.defaultSize];
+          if (defaultPrice) p.price = defaultPrice.price;
+        } else {
+          p.sizePrices = {};
+          p.pontVerifiedCount = 0;
+        }
+        p.pontVariantsLoaded = false;
+        p.pontVariantError = false;
+        delete p.oldPrice;
+        delete p.salePct;
+      }
+      return p;
+    })
+    .filter(p => p.source === "pont" ? Number(p.price) > 0 : Number(p.price) > 0)
+    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (/^https?:\\/\\//i).test(src.trim())));
+    let added = 0;
+    extra.forEach(p => {
+      if (!p.id || byId[p.id]) return;
+      p.order = PRODUCTS.length;
+      PRODUCTS.push(p);
+      byId[p.id] = p;
+      added++;
+    });
+    if (added) {
+      state.keepScroll = true;
+      state.keepFilters = true;
+      rerender();
+    }
+  };
 
   // Price per size, like on Poizon: common sizes cost the base price, rare ones a bit more.
   // Exact per-size Poizon prices can be given per product as sizeCny: { "40": 689, "45": 799 }.
