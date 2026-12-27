@@ -107,8 +107,8 @@ jobs:
                   combined.pop("sizeDataVerified", None)
                   merged[item["id"]] = combined
           path.write_text(
-              "// Merged from permitted public PONT product pages.\\n"
-              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\\n",
+              "// Merged from permitted public PONT product pages.\n"
+              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\n",
               encoding="utf-8"
           )
           print(f"Merged catalog contains {len(merged)} unique products.")
