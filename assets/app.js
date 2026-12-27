@@ -4336,6 +4336,23 @@
       overlay.id = "shoeSizeOverlay";
       overlay.innerHTML = `<div class="shoe-size-backdrop" data-action="size-modal-close" style="position:absolute;inset:0;z-index:0"></div><section class="shoe-size-sheet" style="position:fixed!important;z-index:2147483001!important;left:0;right:0;bottom:0;display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:column!important;width:100%!important;min-height:70vh!important;max-height:90vh!important;overflow-y:auto!important;box-sizing:border-box!important;padding:42px 22px 22px!important;border-radius:28px 28px 0 0!important;background:#fff!important;color:#171717!important;box-shadow:0 -12px 50px rgba(0,0,0,.18)!important" role="dialog" aria-modal="true" aria-labelledby="shoeSizeTitle"><button type="button" class="shoe-size-close" data-action="size-modal-close" aria-label="Закрыть">×</button><h2 id="shoeSizeTitle">Размер</h2><div class="shoe-size-tabs" role="tablist"><button type="button" class="is-active" data-action="size-modal-tab" data-scale="EU">EU</button><button type="button" data-action="size-modal-tab" data-scale="US">US</button><button type="button" data-action="size-modal-tab" data-scale="RU">RU</button><button type="button" data-action="size-modal-tab" data-scale="UK">UK</button></div><div class="shoe-size-grid" id="shoeSizeGrid"></div><div class="shoe-size-actions"><button type="button" class="shoe-size-reset" data-action="size-modal-reset">Сбросить</button><button type="button" class="shoe-size-apply" data-action="size-modal-apply">Применить</button></div></section>`;
       document.body.appendChild(overlay);
+      const visibleSheet = overlay.querySelector(".shoe-size-sheet");
+      if (visibleSheet) {
+        visibleSheet.style.setProperty("position", "fixed", "important");
+        visibleSheet.style.setProperty("z-index", "2147483647", "important");
+        visibleSheet.style.setProperty("left", "0", "important");
+        visibleSheet.style.setProperty("right", "0", "important");
+        visibleSheet.style.setProperty("bottom", "0", "important");
+        visibleSheet.style.setProperty("display", "flex", "important");
+        visibleSheet.style.setProperty("visibility", "visible", "important");
+        visibleSheet.style.setProperty("opacity", "1", "important");
+        visibleSheet.style.setProperty("min-height", "70dvh", "important");
+        visibleSheet.style.setProperty("max-height", "90dvh", "important");
+        visibleSheet.style.setProperty("overflow-y", "auto", "important");
+        visibleSheet.style.setProperty("background", "#fff", "important");
+        visibleSheet.style.setProperty("color", "#171717", "important");
+        visibleSheet.style.setProperty("pointer-events", "auto", "important");
+      }
       state.sizeModal = { productId: "", scale: "EU", draft: state.filters.size === "all" ? "" : String(state.filters.size), values: available, mode: "filter" };
       const drawSizes = () => {
         const m = state.sizeModal, grid = $("#shoeSizeGrid");
@@ -4385,6 +4402,23 @@
       overlay.id = "shoeSizeOverlay";
       overlay.innerHTML = `<div class="shoe-size-backdrop" data-action="size-modal-close" style="position:absolute;inset:0;z-index:0"></div><section class="shoe-size-sheet" style="position:fixed!important;z-index:2147483001!important;left:0;right:0;bottom:0;display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:column!important;width:100%!important;min-height:70vh!important;max-height:90vh!important;overflow-y:auto!important;box-sizing:border-box!important;padding:42px 22px 22px!important;border-radius:28px 28px 0 0!important;background:#fff!important;color:#171717!important;box-shadow:0 -12px 50px rgba(0,0,0,.18)!important" role="dialog" aria-modal="true" aria-labelledby="shoeSizeTitle"><button type="button" class="shoe-size-close" data-action="size-modal-close" aria-label="Закрыть">×</button><h2 id="shoeSizeTitle">Размер</h2><div class="shoe-size-tabs" role="tablist"><button type="button" class="is-active" data-action="size-modal-tab" data-scale="EU">EU</button><button type="button" data-action="size-modal-tab" data-scale="US">US</button><button type="button" data-action="size-modal-tab" data-scale="RU">RU</button><button type="button" data-action="size-modal-tab" data-scale="UK">UK</button></div><div class="shoe-size-grid" id="shoeSizeGrid"></div><div class="shoe-size-actions"><button type="button" class="shoe-size-reset" data-action="size-modal-reset">Сбросить</button><button type="button" class="shoe-size-apply" data-action="size-modal-apply">Применить</button></div></section>`;
       document.body.appendChild(overlay);
+      const visibleSheet = overlay.querySelector(".shoe-size-sheet");
+      if (visibleSheet) {
+        visibleSheet.style.setProperty("position", "fixed", "important");
+        visibleSheet.style.setProperty("z-index", "2147483647", "important");
+        visibleSheet.style.setProperty("left", "0", "important");
+        visibleSheet.style.setProperty("right", "0", "important");
+        visibleSheet.style.setProperty("bottom", "0", "important");
+        visibleSheet.style.setProperty("display", "flex", "important");
+        visibleSheet.style.setProperty("visibility", "visible", "important");
+        visibleSheet.style.setProperty("opacity", "1", "important");
+        visibleSheet.style.setProperty("min-height", "70dvh", "important");
+        visibleSheet.style.setProperty("max-height", "90dvh", "important");
+        visibleSheet.style.setProperty("overflow-y", "auto", "important");
+        visibleSheet.style.setProperty("background", "#fff", "important");
+        visibleSheet.style.setProperty("color", "#171717", "important");
+        visibleSheet.style.setProperty("pointer-events", "auto", "important");
+      }
       state.sizeModal = { productId: product.id, scale: "EU", draft: current ? String(current) : "" };
       const drawSizes = () => {
         const m = state.sizeModal, p = byId[m.productId], grid = $("#shoeSizeGrid");
