@@ -1945,7 +1945,7 @@
       <div class="pont-quick">
         <button type="button" data-action="size-filter-open">${t("size")} <span>⌄</span></button>
         <button type="button" data-action="open-filters">${t("price")} <span>⌄</span></button>
-        <button type="button" data-action="open-filters">${t("brand")} <span>⌄</span></button>
+        <button type="button" data-action="brand-modal-open">${t("brand")} <span>⌄</span></button>
       </div>
 
       <nav class="chips pont-legacy-chips" aria-label="${t("categories")}">
@@ -2096,7 +2096,7 @@
       (q || (f.cat === "all" ? WEAR(p.category) : f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
       (!q || f.cat === "all" || (f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
       (f.gender === "all" || catalogAudience(p) === f.gender || catalogAudience(p) === "unisex") &&
-      (f.brand === "all" || p.brand === f.brand) &&
+      (f.brand === "all" || p.brand === f.brand) && (!Array.isArray(f.brands) || !f.brands.length || f.brands.includes(p.brand)) &&
       (f.color === "all" || p.colorGroup === f.color) &&
       (f.size === "all" || p.sizes.includes(f.size)) &&
       (f.price === "all" || (p.price >= PRICE_BANDS[f.price][0] && p.price < PRICE_BANDS[f.price][1])) &&
@@ -4329,6 +4329,48 @@
       if (state.showSlide) state.showSlide(Number(el.dataset.i));
     } else if (action === "go-checkout") {
       // not signed in: the checkout page itself shows the sign-in screen (like Pont)
+    } else if (action === "brand-modal-open") {
+      const old = document.getElementById("brandSelectOverlay");
+      if (old) old.remove();
+      const selected = Array.isArray(state.filters.brands) ? state.filters.brands.slice() : (state.filters.brand !== "all" ? [state.filters.brand] : []);
+      const brands = brandsFor(state.filters.cat);
+      const overlay = document.createElement("div");
+      overlay.id = "brandSelectOverlay";
+      overlay.className = "shoe-size-overlay brand-select-overlay";
+      overlay.innerHTML = `<div class="shoe-size-backdrop" data-action="brand-modal-close"></div><section class="shoe-size-sheet brand-select-sheet" role="dialog" aria-modal="true" aria-labelledby="brandSelectTitle"><button type="button" class="shoe-size-close" data-action="brand-modal-close" aria-label="Закрыть">×</button><h2 id="brandSelectTitle">Бренды</h2><input class="brand-select-search" id="brandSelectSearch" type="search" placeholder="Поиск бренда"><div class="brand-select-tabs"><button type="button" class="is-active" data-action="brand-modal-tab" data-tab="all">⌘ Все</button><button type="button" data-action="brand-modal-tab" data-tab="top">♨ Топ</button><button type="button" data-action="brand-modal-tab" data-tab="premium">♛ Премиум</button><button type="button" data-action="brand-modal-tab" data-tab="budget">◇ Бюджетные</button></div><div class="brand-select-list" id="brandSelectList"></div><div class="shoe-size-actions"><button type="button" class="shoe-size-reset" data-action="brand-modal-reset">Сбросить</button><button type="button" class="shoe-size-apply" data-action="brand-modal-apply">Применить</button></div></section>`;
+      document.body.appendChild(overlay);
+      const sheet = overlay.querySelector(".brand-select-sheet");
+      if (sheet) { sheet.style.setProperty("position","fixed","important"); sheet.style.setProperty("z-index","2147483647","important"); sheet.style.setProperty("left","0","important"); sheet.style.setProperty("right","0","important"); sheet.style.setProperty("bottom","0","important"); sheet.style.setProperty("display","flex","important"); sheet.style.setProperty("visibility","visible","important"); sheet.style.setProperty("opacity","1","important"); sheet.style.setProperty("background","#fff","important"); sheet.style.setProperty("color","#171717","important"); }
+      state.brandModal = { selected, tab:"all", query:"", brands };
+      const drawBrands = () => {
+        const m = state.brandModal, list = document.getElementById("brandSelectList");
+        if (!m || !list) return;
+        const top = ["Nike","Adidas","New Balance","Puma","Skechers","Crocs","The North Face","Salomon","Vans","UGG","Timberland","Under Armour","Hoka One One","Stone Island","Arcteryx","Calvin Klein","A BATHING APE","YEEZY"];
+        const premium = ["Stone Island","Arcteryx","Salomon","Hoka One One","The North Face","A BATHING APE","YEEZY"];
+        const budget = ["Skechers","Crocs","Vans","Puma","Adidas","Under Armour","Calvin Klein"];
+        const pool = m.brands.filter(b => (!m.query || b.toLowerCase().includes(m.query.toLowerCase())) && (m.tab === "all" || (m.tab === "top" ? top.includes(b) : m.tab === "premium" ? premium.includes(b) : budget.includes(b))));
+        list.innerHTML = pool.map(b => `<label class="brand-select-row"><input type="checkbox" data-action="brand-modal-toggle" data-brand="${esc(b)}" ${m.selected.includes(b) ? "checked" : ""}><span>${esc(b)}</span></label>`).join("") || '<p class="brand-select-empty">Бренды не найдены</p>';
+        $(".brand-select-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.tab === m.tab));
+      };
+      state.drawBrands = drawBrands;
+      drawBrands();
+      const search = document.getElementById("brandSelectSearch");
+      if (search) search.addEventListener("input", () => { state.brandModal.query = search.value || ""; drawBrands(); });
+    } else if (action === "brand-modal-tab") {
+      if (state.brandModal) { state.brandModal.tab = el.dataset.tab || "all"; state.drawBrands && state.drawBrands(); }
+    } else if (action === "brand-modal-toggle") {
+      if (state.brandModal) { const b = el.dataset.brand; state.brandModal.selected = el.checked ? [...new Set(state.brandModal.selected.concat(b))] : state.brandModal.selected.filter(x => x !== b); }
+    } else if (action === "brand-modal-reset") {
+      if (state.brandModal) { state.brandModal.selected = []; state.drawBrands && state.drawBrands(); }
+    } else if (action === "brand-modal-close") {
+      document.getElementById("brandSelectOverlay")?.remove(); delete state.brandModal; delete state.drawBrands;
+    } else if (action === "brand-modal-apply") {
+      if (state.brandModal) {
+        state.filters.brands = state.brandModal.selected.slice();
+        state.filters.brand = state.filters.brands.length === 1 ? state.filters.brands[0] : "all";
+        document.getElementById("brandSelectOverlay")?.remove(); delete state.brandModal; delete state.drawBrands;
+        state.keepFilters = true; rerender();
+      }
     } else if (action === "size-filter-open") {
       const available = sizesFor(state.filters.cat);
       const overlay = document.createElement("div");
