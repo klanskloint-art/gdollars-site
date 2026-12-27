@@ -14599,3 +14599,10 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 .brand-select-empty{padding:18px 0;color:#777!important}
 .brand-select-sheet .shoe-size-actions{flex:none!important;background:#fff!important;padding-top:14px!important}
 @media(max-width:600px){.brand-select-sheet{min-height:78dvh!important;max-height:91dvh!important;padding:42px 28px 20px!important}.brand-select-sheet h2{margin-bottom:28px!important}.brand-select-search{min-height:58px!important}.brand-select-row{min-height:38px!important;font-size:18px!important}}
+
+
+/* Reliable PONT size expansion: let the tray grow and wrap every size onto visible rows. */
+#app .pdp-pont-layout .pdp-pont-sizebar.is-expanded{flex-wrap:wrap!important;align-items:center!important;overflow:visible!important;height:auto!important;min-height:0!important}
+#app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .psz-row{flex:1 1 100%!important;order:3!important;width:100%!important;min-width:100%!important;flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;justify-content:flex-start!important}
+#app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .pdp-size-more{margin-left:auto!important;order:2!important;transform:rotate(180deg)!important}
+#app .pdp-pont-layout .pont-size-retry{display:inline-flex!important;margin:6px 0 0 8px!important;padding:5px 10px!important;border:1px solid #d8d8d8!important;border-radius:999px!important;background:#fff!important;color:#333!important;font:inherit!important;font-size:12px!important}
