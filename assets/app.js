@@ -443,8 +443,9 @@
         : known;
       const overlay = document.createElement("div");
       overlay.id = "shoeSizeOverlay";
-      overlay.style.cssText = "position:fixed;inset:0;z-index:2147483647;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.58)";
-      overlay.innerHTML = '<section role="dialog" aria-modal="true" aria-labelledby="avenueSizeTitle" style="position:relative;width:100%;max-width:760px;height:min(82dvh,900px);min-height:70dvh;box-sizing:border-box;display:flex;flex-direction:column;padding:42px 28px 20px;border-radius:30px 30px 0 0;background:#fff;color:#171717;box-shadow:0 -12px 50px #0002;font-family:Inter,Arial,sans-serif"><button type="button" data-avenue-size-action="close" aria-label="Закрыть" style="position:absolute;right:22px;top:16px;border:0;background:transparent;color:#171717;font-size:38px;font-weight:300">×</button><h2 id="avenueSizeTitle" style="font-size:34px;line-height:1.15;margin:0 0 44px;font-weight:700">Размер</h2><nav id="avenueSizeTabs" style="display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:28px"></nav><div id="avenueSizeGrid" style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;overflow:auto;align-content:start;flex:1;padding-bottom:16px"></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:16px;background:#fff"><button type="button" data-avenue-size-action="reset" style="height:62px;border:1px solid #e7e7e7;border-radius:15px;background:#fff;color:#171717;font-size:18px;font-weight:600">Сбросить</button><button type="button" data-avenue-size-action="apply" style="height:62px;border:1px solid #c6ff20;border-radius:15px;background:#c6ff20;color:#171717;font-size:18px;font-weight:600">Применить</button></div></section>';
+      overlay.style.cssText = "position:fixed;inset:0;z-index:2147483647;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.58);touch-action:manipulation";
+      overlay.innerHTML = '<button type="button" data-avenue-size-action="backdrop" aria-label="Закрыть выбор размера" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent"></button><section role="dialog" aria-modal="true" aria-labelledby="avenueSizeTitle" style="position:relative;z-index:1;width:100%;max-width:760px;height:min(82dvh,900px);min-height:70dvh;box-sizing:border-box;display:flex;flex-direction:column;padding:42px 28px 20px;border-radius:30px 30px 0 0;background:#fff;color:#171717;box-shadow:0 -12px 50px #0002;font-family:Inter,Arial,sans-serif"><button type="button" data-avenue-size-action="close" aria-label="Закрыть" style="position:absolute;right:22px;top:16px;border:0;background:transparent;color:#171717;font-size:38px;font-weight:300">×</button><h2 id="avenueSizeTitle" style="font-size:34px;line-height:1.15;margin:0 0 44px;font-weight:700">Размер</h2><nav id="avenueSizeTabs" style="display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:28px"></nav><div id="avenueSizeGrid" style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;overflow:auto;align-content:start;flex:1;padding-bottom:16px"></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:16px;background:#fff"><button type="button" data-avenue-size-action="reset" style="height:62px;border:1px solid #e7e7e7;border-radius:15px;background:#fff;color:#171717;font-size:18px;font-weight:600">Сбросить</button><button type="button" data-avenue-size-action="apply" style="height:62px;border:1px solid #c6ff20;border-radius:15px;background:#c6ff20;color:#171717;font-size:18px;font-weight:600">Применить</button></div></section>';
+      document.body.classList.add("noscroll");
       document.body.appendChild(overlay);
       state.avenueSizeDraft = state.filters.size && state.filters.size !== "all" ? String(state.filters.size) : "";
       state.avenueSizeScale = "EU";
@@ -471,8 +472,9 @@
     const action = modalAction.dataset.avenueSizeAction;
     const overlay = document.getElementById("shoeSizeOverlay");
     if (!overlay) return;
-    if (action === "close") {
+    if (action === "close" || action === "backdrop") {
       overlay.remove();
+      document.body.classList.remove("noscroll");
       delete state.avenueSizeDraft;
       delete state.avenueSizeScale;
     } else if (action === "tab") {
@@ -499,6 +501,7 @@
     } else if (action === "apply") {
       state.filters.size = state.avenueSizeDraft || "all";
       overlay.remove();
+      document.body.classList.remove("noscroll");
       delete state.avenueSizeDraft;
       delete state.avenueSizeScale;
       state.keepFilters = true;
