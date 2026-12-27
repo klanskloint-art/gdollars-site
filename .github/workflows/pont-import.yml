@@ -15,7 +15,7 @@ on:
       batch_size:
         description: "Maximum number of new public PONT products to add in this run"
         required: true
-        default: "7000"
+        default: "5000"
         type: string
   schedule:
     # Resume the public PONT catalog refresh in four sequential daily batches.
@@ -47,10 +47,10 @@ jobs:
         env:
           # Keep a modest per-request pause; do not parallelize without confirming PONT's crawl policy.
           PONT_DELAY: "0.3"
-          PONT_BATCH_SIZE: ${{ inputs.batch_size || '7000' }}
+          PONT_BATCH_SIZE: ${{ inputs.batch_size || (github.event_name == 'schedule' && '7000' || '5000') }}
           PONT_BATCH_OFFSET: auto
-          # Refresh existing products from public PONT pages; do not add or remove catalog items.
-          PONT_REFRESH_EXISTING_ONLY: "1"
+          # Scheduled runs refresh existing items; a manually requested/push batch adds new unique products.
+          PONT_REFRESH_EXISTING_ONLY: ${{ github.event_name == 'schedule' && '1' || '0' }}
           # Keep all existing catalog entries and verified size prices.
           PONT_FULL_SYNC: "0"
         run: python tools/pont_import.py
@@ -72,7 +72,7 @@ jobs:
           remote_text = subprocess.check_output(
               ["git", "show", "origin/main:data/feed.js"], text=True
           )
-          pattern = r"window\.GD_FEED\s*=\s*(\[.*\])\s*;?"
+          pattern = r"window\\.GD_FEED\\s*=\\s*(\\[.*\\])\\s*;?"
           def load(text):
               match = re.search(pattern, text, re.S)
               if not match:
@@ -107,8 +107,8 @@ jobs:
                   combined.pop("sizeDataVerified", None)
                   merged[item["id"]] = combined
           path.write_text(
-              "// Merged from permitted public PONT product pages.\n"
-              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\n",
+              "// Merged from permitted public PONT product pages.\\n"
+              + "window.GD_FEED = " + json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + ";\\n",
               encoding="utf-8"
           )
           print(f"Merged catalog contains {len(merged)} unique products.")
