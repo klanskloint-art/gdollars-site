@@ -424,7 +424,88 @@
   let revealObs = null;
 
   const $ = (sel, root) => (root || document).querySelector(sel);
-  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  const $ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+
+  // Reliable capture-phase catalogue size picker. It runs before legacy delegated
+  // handlers so the catalogue button always opens this modal on touch and desktop.
+  document.addEventListener("click", function avenueCatalogSizePicker(e) {
+    const trigger = e.target && e.target.closest ? e.target.closest('[data-action="size-filter-open"]') : null;
+    const modalAction = e.target && e.target.closest ? e.target.closest('[data-avenue-size-action]') : null;
+    if (trigger) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      document.getElementById("shoeSizeOverlay")?.remove();
+      const known = typeof sizesFor === "function" ? sizesFor(state.filters.cat) : [];
+      const shoeRange = ["34","34.5","35","35.5","36","36.5","37","37.5","38","38.5","39","39.5","40","40.5","41","41.5","42","42.5","43","43.5","44","44.5","45","45.5","46","46.5","47","47.5","48","48.5","49","49.5","50","51","52"];
+      const shoeCategory = ["shoes","footwear","sneakers","boots"].includes(String(state.filters.cat || "").toLowerCase()) || /обув|shoe|sneaker|boot/i.test(String(state.filters.cat || ""));
+      const values = shoeCategory || state.filters.cat === "all"
+        ? Array.from(new Set([...shoeRange, ...known])).sort((a,b) => Number(a)-Number(b))
+        : known;
+      const overlay = document.createElement("div");
+      overlay.id = "shoeSizeOverlay";
+      overlay.style.cssText = "position:fixed;inset:0;z-index:2147483647;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.58)";
+      overlay.innerHTML = '<section role="dialog" aria-modal="true" aria-labelledby="avenueSizeTitle" style="position:relative;width:100%;max-width:760px;height:min(82dvh,900px);min-height:70dvh;box-sizing:border-box;display:flex;flex-direction:column;padding:42px 28px 20px;border-radius:30px 30px 0 0;background:#fff;color:#171717;box-shadow:0 -12px 50px #0002;font-family:Inter,Arial,sans-serif"><button type="button" data-avenue-size-action="close" aria-label="Закрыть" style="position:absolute;right:22px;top:16px;border:0;background:transparent;color:#171717;font-size:38px;font-weight:300">×</button><h2 id="avenueSizeTitle" style="font-size:34px;line-height:1.15;margin:0 0 44px;font-weight:700">Размер</h2><nav id="avenueSizeTabs" style="display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:28px"></nav><div id="avenueSizeGrid" style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 8px;overflow:auto;align-content:start;flex:1;padding-bottom:16px"></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:16px;background:#fff"><button type="button" data-avenue-size-action="reset" style="height:62px;border:1px solid #e7e7e7;border-radius:15px;background:#fff;color:#171717;font-size:18px;font-weight:600">Сбросить</button><button type="button" data-avenue-size-action="apply" style="height:62px;border:1px solid #c6ff20;border-radius:15px;background:#c6ff20;color:#171717;font-size:18px;font-weight:600">Применить</button></div></section>';
+      document.body.appendChild(overlay);
+      state.avenueSizeDraft = state.filters.size && state.filters.size !== "all" ? String(state.filters.size) : "";
+      state.avenueSizeScale = "EU";
+      const convert = value => {
+        const n = Number(String(value).replace(",", "."));
+        if (!Number.isFinite(n)) return value;
+        if (state.avenueSizeScale === "RU") return String(n + 1).replace(/\.0$/, "");
+        if (state.avenueSizeScale === "US") return String(Math.max(1, n - 30.5)).replace(/\.0$/, "");
+        if (state.avenueSizeScale === "UK") return String(Math.max(1, n - 31.5)).replace(/\.0$/, "");
+        return String(value);
+      };
+      const draw = () => {
+        const tabs = overlay.querySelector("#avenueSizeTabs");
+        const grid = overlay.querySelector("#avenueSizeGrid");
+        tabs.innerHTML = ["EU","US","RU","UK"].map(scale => '<button type="button" data-avenue-size-action="tab" data-scale="'+scale+'" style="height:50px;border:0;border-bottom:'+(state.avenueSizeScale===scale?'3px solid #222':'3px solid transparent')+';background:#fff;color:#171717;font-size:21px">'+scale+'</button>').join("");
+        grid.innerHTML = values.length ? values.map(value => '<button type="button" data-avenue-size-action="pick" data-size="'+String(value).replace(/"/g,"&quot;")+'" style="min-height:52px;border:1px solid '+(state.avenueSizeDraft===String(value)?'#171717':'#e7e7e7')+';border-radius:999px;background:'+(state.avenueSizeDraft===String(value)?'#f5f5f5':'#fff')+';color:#222;font-size:17px;font-weight:'+(state.avenueSizeDraft===String(value)?'700':'400')+'">'+convert(value)+'</button>').join("") : '<p style="grid-column:1/-1;color:#777">Размеры для этой категории не найдены</p>';
+      };
+      draw();
+      return;
+    }
+    if (!modalAction) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    const action = modalAction.dataset.avenueSizeAction;
+    const overlay = document.getElementById("shoeSizeOverlay");
+    if (!overlay) return;
+    if (action === "close") {
+      overlay.remove();
+      delete state.avenueSizeDraft;
+      delete state.avenueSizeScale;
+    } else if (action === "tab") {
+      state.avenueSizeScale = modalAction.dataset.scale || "EU";
+      const grid = overlay.querySelector("#avenueSizeGrid");
+      const tabs = overlay.querySelector("#avenueSizeTabs");
+      const values = (typeof sizesFor === "function" ? sizesFor(state.filters.cat) : []);
+      const shoeRange = ["34","34.5","35","35.5","36","36.5","37","37.5","38","38.5","39","39.5","40","40.5","41","41.5","42","42.5","43","43.5","44","44.5","45","45.5","46","46.5","47","47.5","48","48.5","49","49.5","50","51","52"];
+      const all = Array.from(new Set([...shoeRange,...values])).sort((a,b)=>Number(a)-Number(b));
+      const cv = v => { const n=Number(v); if(!Number.isFinite(n))return v; if(state.avenueSizeScale==="RU")return String(n+1).replace(/\.0$/,""); if(state.avenueSizeScale==="US")return String(Math.max(1,n-30.5)).replace(/\.0$/,""); if(state.avenueSizeScale==="UK")return String(Math.max(1,n-31.5)).replace(/\.0$/,""); return v; };
+      tabs.innerHTML=["EU","US","RU","UK"].map(scale=>'<button type="button" data-avenue-size-action="tab" data-scale="'+scale+'" style="height:50px;border:0;border-bottom:'+(state.avenueSizeScale===scale?'3px solid #222':'3px solid transparent')+';background:#fff;color:#171717;font-size:21px">'+scale+'</button>').join("");
+      grid.innerHTML=all.map(v=>'<button type="button" data-avenue-size-action="pick" data-size="'+v+'" style="min-height:52px;border:1px solid '+(state.avenueSizeDraft===v?'#171717':'#e7e7e7')+';border-radius:999px;background:'+(state.avenueSizeDraft===v?'#f5f5f5':'#fff')+';color:#222;font-size:17px">'+cv(v)+'</button>').join("");
+    } else if (action === "pick") {
+      state.avenueSizeDraft = modalAction.dataset.size || "";
+      const tab = state.avenueSizeScale || "EU";
+      const tabs = overlay.querySelector("#avenueSizeTabs");
+      const grid = overlay.querySelector("#avenueSizeGrid");
+      const vals = Array.from(grid.querySelectorAll('[data-avenue-size-action="pick"]')).map(b=>b.dataset.size);
+      const cv = v => { const n=Number(v); if(!Number.isFinite(n))return v; if(tab==="RU")return String(n+1).replace(/\.0$/,""); if(tab==="US")return String(Math.max(1,n-30.5)).replace(/\.0$/,""); if(tab==="UK")return String(Math.max(1,n-31.5)).replace(/\.0$/,""); return v; };
+      grid.innerHTML=vals.map(v=>'<button type="button" data-avenue-size-action="pick" data-size="'+v+'" style="min-height:52px;border:1px solid '+(state.avenueSizeDraft===v?'#171717':'#e7e7e7')+';border-radius:999px;background:'+(state.avenueSizeDraft===v?'#f5f5f5':'#fff')+';color:#222;font-size:17px;font-weight:'+(state.avenueSizeDraft===v?'700':'400')+'">'+cv(v)+'</button>').join("");
+    } else if (action === "reset") {
+      state.avenueSizeDraft = "";
+      overlay.querySelectorAll('[data-avenue-size-action="pick"]').forEach(b=>{b.style.borderColor="#e7e7e7";b.style.background="#fff";b.style.fontWeight="400";});
+    } else if (action === "apply") {
+      state.filters.size = state.avenueSizeDraft || "all";
+      overlay.remove();
+      delete state.avenueSizeDraft;
+      delete state.avenueSizeScale;
+      state.keepFilters = true;
+      rerender();
+    }
+  }, true);
+
   // Independent, capture-phase brand picker: keeps it isolated from the catalogue's legacy click handler.
   document.addEventListener("click", function avenueBrandPicker(e) {
     const trigger = e.target && e.target.closest ? e.target.closest('[data-action="brand-modal-open"]') : null;
