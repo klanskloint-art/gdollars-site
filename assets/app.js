@@ -766,14 +766,15 @@
   function card(p) {
     if (!Array.isArray(p.images) || !p.images.some(src => typeof src === "string" && src.trim())) return "";
     const flag = p.tags.includes("new") ? t("flag_new") : "";
+    const originalLabel = state.lang === "ru" ? "Оригинал" : "Original";
     return `<div class="card">
       <a class="card-link" href="#p-${esc(p.id)}">
         <div class="card-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}</div>
         ${flag ? `<span class="card-label">${flag}</span>` : ""}
-        <span class="card-brand">${esc(p.brand)}<span class="card-brand-check" aria-label="Проверено">✓</span></span>
+        <span class="card-brand">${esc(p.brand)}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(shortCatalogName(p.name))}</span>
         <span class="card-price${p.oldPrice ? " is-sale" : ""}"${!p.price ? " hidden" : ""}>${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
-        
+        <span class="card-original" aria-label="${originalLabel}"><span class="card-original-check" aria-hidden="true">✓</span>${originalLabel}</span>
       </a>
     </div>`;
   }
