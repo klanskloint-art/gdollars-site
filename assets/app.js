@@ -1890,6 +1890,8 @@
     // A gender tab must never produce an empty category just because product
     // audience metadata is incomplete or the selected category has no tagged items.
     if (!all.length && g) {
+      f.gender = "all";
+      storage.set("gd_catalog_gender", "all");
       if (cat === "shoes") all = PRODUCTS.filter(p => DEPT(p) === "shoes");
       else if (cat === "acc") all = PRODUCTS.filter(p => ACC.includes(p.category));
       else if (cat === "wear") all = PRODUCTS.filter(p => DEPT(p) === "wear");
