@@ -2299,7 +2299,7 @@
       (!q || matchesQuery(p)));
     const lacks = (p, tag) => (p.tags.includes(tag) ? 0 : 1);
     const sorters = {
-      popular: (a, b) => lacks(a, "hit") - lacks(b, "hit") || a.order - b.order,
+      popular: (a, b) => vividFirst(a, b),
       new: (a, b) => lacks(a, "new") - lacks(b, "new") || a.order - b.order,
       asc: (a, b) => a.price - b.price || a.order - b.order,
       desc: (a, b) => b.price - a.price || a.order - b.order
