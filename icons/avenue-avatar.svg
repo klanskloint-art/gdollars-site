@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#fff"/>
-<path d="M112 342V112h58l86 96 86-96h58v230h-58V202l-86 96-86-96v140z" fill="#111"/>
-<text x="256" y="420" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700" letter-spacing="-2" fill="#111">M&amp;CO</text>
+  <rect width="512" height="512" rx="112" fill="#ffffff"/>
+  <path d="M256 72 94 410h72l30-66h120l30 66h72L256 72Zm0 142 34 76h-68l34-76Z" fill="#111111"/>
+  <text x="256" y="474" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" letter-spacing="5" fill="#111111">AVENUE</text>
 </svg>
