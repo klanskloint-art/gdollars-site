@@ -1103,7 +1103,7 @@
   function onRoute() {
     closeSearch();
     if (location.hash.startsWith("#tgAuthResult=")) { finishTelegramLogin(location.hash.slice(14)); return; }
-    const hash = decodeURIComponent(location.hash.slice(1)) || "home";
+    const hash = decodeURIComponent(location.hash.slice(1)) || "catalog";
     const previousRoute = state.route || "";
     if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
       productReturnScrollY = window.scrollY || document.documentElement.scrollTop || 0;
@@ -1882,6 +1882,15 @@
       tiles = CATS.filter(c => WEAR(c) && c !== "shoes").filter((c, i, a) => a.indexOf(c) === i).map(c => [c, catName(c), p => p.category === c]);
     }
     // Give every individual product category the same compact brand tiles used by Shoes.
+    // A gender tab must never produce an empty category just because product
+    // audience metadata is incomplete or the selected category has no tagged items.
+    if (!all.length && g) {
+      if (cat === "shoes") all = PRODUCTS.filter(p => DEPT(p) === "shoes");
+      else if (cat === "acc") all = PRODUCTS.filter(p => ACC.includes(p.category));
+      else if (cat === "wear") all = PRODUCTS.filter(p => DEPT(p) === "wear");
+      else if (cat === "all") all = PRODUCTS.slice();
+      else all = PRODUCTS.filter(p => p.category === cat);
+    }
     if (cat !== "all" && cat !== "wear" && cat !== "acc" && cat !== "shoes") {
       const seenBrands = new Set();
       const brandTiles = [];
