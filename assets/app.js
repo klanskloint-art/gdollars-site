@@ -1100,10 +1100,15 @@
   // Secondary visual enhancements must never block the first paint after a tab switch.
   let routeEnhanceToken = 0;
 
+  let initialRoute = true;
   function onRoute() {
     closeSearch();
     if (location.hash.startsWith("#tgAuthResult=")) { finishTelegramLogin(location.hash.slice(14)); return; }
-    const hash = decodeURIComponent(location.hash.slice(1)) || "catalog";
+    let hash = decodeURIComponent(location.hash.slice(1)) || "catalog";
+    if (initialRoute) {
+      initialRoute = false;
+      if (hash === "home") hash = "catalog";
+    }
     const previousRoute = state.route || "";
     if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
       productReturnScrollY = window.scrollY || document.documentElement.scrollTop || 0;
@@ -1826,7 +1831,7 @@
   // Catalog pages (Обувь / Одежда / Аксессуары / a category) in the same Pont layout, with sub-type tiles.
   function viewCatalogPont(hash) {
     const L = (r, e) => (state.lang === "ru" ? r : e);
-    const cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
+    let cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
     const f = state.filters, g = f.gender && f.gender !== "all" ? f.gender : "";
     // Infer audience from explicit product metadata and product-specific clues.
     // Unmarked basic items remain unisex instead of being incorrectly forced into one side.
@@ -1903,7 +1908,26 @@
       });
       tiles = brandTiles.slice(0, 24);
     }
-    if (!all.length) return viewCatalog(hash);
+    // Never send a visitor to the legacy empty-state page. If a category has no
+    // products at all, show the full catalogue; if a gender has no matches,
+    // clear that audience filter and persist the safe fallback before rendering.
+    if (!all.length && g) {
+      f.gender = "all";
+      storage.set("gd_catalog_gender", "all");
+      all = cat === "shoes" ? PRODUCTS.filter(p => DEPT(p) === "shoes")
+        : cat === "acc" ? PRODUCTS.filter(p => ACC.includes(p.category))
+        : cat === "wear" ? PRODUCTS.filter(p => DEPT(p) === "wear")
+        : cat === "all" ? PRODUCTS.slice()
+        : PRODUCTS.filter(p => p.category === cat);
+    }
+    if (!all.length && cat !== "all") {
+      cat = "all";
+      f.cat = "all";
+      all = PRODUCTS.slice();
+      h1 = L("Каталог", "Catalog");
+      tiles = [["shoes", L("Обувь", "Shoes"), p => DEPT(p) === "shoes"], ["wear", L("Одежда", "Clothing"), p => DEPT(p) === "wear"], ["acc", L("Аксессуары", "Accessories"), p => DEPT(p) === "acc"]];
+    }
+    if (!all.length) all = PRODUCTS.slice();
     return viewListing({
       key: "c:" + cat + ":" + g + ":" + (f.sort || ""), all, sort: f.sort === "new" ? "new" : "rel", title: h1,
       crumbs: `<a href="#home">${t("tab_home")}</a><span>›</span><a href="#catalog">${L("Каталог", "Catalog")}</a><span>›</span><span>${esc(h1)}</span>`,
