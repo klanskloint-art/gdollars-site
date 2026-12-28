@@ -1,8 +1,8 @@
 {
-  "total_urls": 582689,
-  "next_offset": 576622,
-  "last_scanned": 133509,
-  "last_refreshed": 7000,
-  "gallery_3plus": 7398,
-  "updated_at": 1798423651
+  "total_urls": 582651,
+  "next_offset": 580000,
+  "last_scanned": 5410,
+  "last_refreshed": 0,
+  "gallery_3plus": 10374,
+  "updated_at": 1798430665
 }
