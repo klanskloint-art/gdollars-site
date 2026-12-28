@@ -1,6 +1,5 @@
-// M&Co storefront service worker.
-// Keep cache versions isolated so stale CSS/JS from an older release cannot win.
-const CACHE = "mco-v109";
+// Madison & Co storefront service worker.
+const CACHE = "mco-v110";
 const PREFIX = "mco-v";
 
 self.addEventListener("install", event => {
@@ -30,10 +29,19 @@ self.addEventListener("fetch", event => {
     return response;
   });
 
-  if (request.mode === "navigate") {
+  // Always prefer the newest HTML, JavaScript and CSS. A stale script can keep
+  // the old loading screen visible even after a release has been published.
+  const freshFirst = request.mode === "navigate" ||
+    request.destination === "script" ||
+    request.destination === "style" ||
+    /\\.(?:js|css)(?:\\?|$)/i.test(url.pathname + url.search);
+
+  if (freshFirst) {
     event.respondWith(refresh.catch(async () => {
       const cache = await caches.open(CACHE);
-      return (await cache.match(request)) || (await cache.match(new URL("./", self.location).href)) || Response.error();
+      return (await cache.match(request)) ||
+        (request.mode === "navigate" ? (await cache.match(new URL("./", self.location).href)) : null) ||
+        Response.error();
     }));
     return;
   }
