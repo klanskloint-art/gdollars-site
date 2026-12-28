@@ -804,10 +804,15 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
     document.body.appendChild(feed);
   }
   function scheduleCatalogLoad() {
-    // Let the built-in storefront render and become interactive first.
-    // The imported feed is very large; start it only after the first screen
-    // has had time to paint, rather than competing with initial rendering.
-    setTimeout(loadImportedCatalog, 1500);
+    // Keep the first visit responsive: the imported feed is ~40 MB of JavaScript.
+    // Wait until the browser is idle and the visitor has had time to use the
+    // built-in catalogue. Never put this download/parse on the critical startup path.
+    var start = function () { loadImportedCatalog(); };
+    if ("requestIdleCallback" in window) {
+      requestIdleCallback(start, { timeout: 12000 });
+    } else {
+      setTimeout(start, 10000);
+    }
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", scheduleCatalogLoad, { once: true });
