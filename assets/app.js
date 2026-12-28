@@ -244,7 +244,7 @@
       return p;
     })
     .filter(p => p.source === "pont" ? Number(p.price) > 0 : Number(p.price) > 0)
-    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (/^https?:\\/\\//i).test(src.trim())));
+    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && /^https?:\/\//i.test(src.trim())));
     let added = 0;
     extra.forEach(p => {
       if (!p.id || byId[p.id]) return;
