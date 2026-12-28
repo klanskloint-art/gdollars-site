@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
   <title id="title">M&amp;Co</title>
-  <desc id="desc">M&amp;Co black wordmark, centered on a pure white background.</desc>
+  <desc id="desc">M&amp;Co wordmark, sharp black lettering on a clean white background.</desc>
   <rect width="1024" height="1024" rx="220" fill="#fff"/>
-  <text x="512" y="510" text-anchor="middle" dominant-baseline="central"
-        font-family="Arial, Helvetica, sans-serif" font-size="250"
-        font-weight="700" letter-spacing="-13" fill="#080808">M&amp;Co</text>
-  <rect x="414" y="665" width="196" height="12" rx="6" fill="#B8F21A"/>
+  <text x="512" y="500" text-anchor="middle" dominant-baseline="central"
+        font-family="Georgia, 'Times New Roman', serif" font-size="278"
+        font-weight="700" letter-spacing="-11" fill="#080808"
+        text-rendering="geometricPrecision">M&amp;Co</text>
+  <rect x="414" y="690" width="196" height="12" rx="6" fill="#B8F21A"/>
 </svg>
