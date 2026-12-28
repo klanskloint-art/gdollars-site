@@ -2,7 +2,7 @@ window.GD_CONFIG = {
   brand: "Madison & Co",
 
   // true shows the "demo catalog" notice; set false once data/products.js holds real items and prices
-  demo: true,
+  demo: false,
 
   // internal price-check page at #pricing; set false before launch so customers can't see markups
   pricingPage: false,
