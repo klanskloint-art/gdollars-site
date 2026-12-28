@@ -10,7 +10,7 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "icons/avenue-avatar.svg?v=4",
+      "src": "icons/avenue-avatar.svg?v=5",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
