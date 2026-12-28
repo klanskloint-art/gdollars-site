@@ -154,7 +154,7 @@
     })
     .map(p => {
       // Seed these four test cards with the latest browser-verified PONT pairs.
-      // The product detail page still refreshes them from the live PONT API.
+      // Verified local size/price pairs are immediately usable; no slow API refresh is needed for these test cards.
       const pontOverride = (window.GD_PONT_VARIANT_OVERRIDES || {})[p.id];
       if (["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"].includes(p.id)) {
         if (pontOverride && Array.isArray(pontOverride.variants)) {
@@ -174,8 +174,8 @@
           p.sizePrices = {};
           p.pontVerifiedCount = 0;
         }
-        p.pontVariantsLoaded = false;
-        p.pontVariantError = false;
+        p.pontVariantsLoaded = !!(pontOverride && Array.isArray(pontOverride.variants) && pontOverride.variants.some(v => v && v.verified === true && Number(v.price) > 0));
+        p.pontVariantError = !p.pontVariantsLoaded;
         delete p.oldPrice;
         delete p.salePct;
       }
@@ -199,6 +199,7 @@
   // The app can open immediately with its built-in catalogue, then merge the imported feed.
   window.__avenueAppendFeed = function (feed) {
     if (!Array.isArray(feed) || !feed.length) return;
+    window.__avenueFeedReady = true;
     const offset = PRODUCTS.length;
     const extra = feed.map(applyPP).map(p => Object.assign({}, p, {
       brand: inferCatalogBrand(p),
@@ -236,15 +237,15 @@
           p.sizePrices = {};
           p.pontVerifiedCount = 0;
         }
-        p.pontVariantsLoaded = false;
-        p.pontVariantError = false;
+        p.pontVariantsLoaded = !!(pontOverride && Array.isArray(pontOverride.variants) && pontOverride.variants.some(v => v && v.verified === true && Number(v.price) > 0));
+        p.pontVariantError = !p.pontVariantsLoaded;
         delete p.oldPrice;
         delete p.salePct;
       }
       return p;
     })
     .filter(p => p.source === "pont" ? Number(p.price) > 0 : Number(p.price) > 0)
-    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && /^https?:\/\//i.test(src.trim())));
+    .filter(p => Array.isArray(p.images) && p.images.some(src => typeof src === "string" && (src.trim().startsWith("https://") || src.trim().startsWith("http://"))));
     let added = 0;
     extra.forEach(p => {
       if (!p.id || byId[p.id]) return;
@@ -253,11 +254,12 @@
       byId[p.id] = p;
       added++;
     });
-    if (added) {
-      state.keepScroll = true;
-      state.keepFilters = true;
-      rerender();
-    }
+    // Publish one stable homepage only after the complete PONT feed has arrived.
+    // Never leave the temporary built-in products on screen after the feed is ready.
+    homeViewCache.clear();
+    state.keepScroll = true;
+    state.keepFilters = true;
+    rerender();
   };
 
   // Price per size, like on Poizon: common sizes cost the base price, rare ones a bit more.
@@ -766,14 +768,15 @@
   function card(p) {
     if (!Array.isArray(p.images) || !p.images.some(src => typeof src === "string" && src.trim())) return "";
     const flag = p.tags.includes("new") ? t("flag_new") : "";
+    const originalLabel = state.lang === "ru" ? "Оригинал" : "Original";
     return `<div class="card">
       <a class="card-link" href="#p-${esc(p.id)}">
         <div class="card-art-wrap">${media(p, "card-art")}${p.salePct ? `<span class="sale-badge">−${p.salePct}%</span>` : ""}${flag ? `<span class="flag${p.tags.includes("new") ? "" : " flag-hit"}">${flag}</span>` : ""}</div>
         ${flag ? `<span class="card-label">${flag}</span>` : ""}
-        <span class="card-brand">${esc(p.brand)}<span class="card-brand-check" aria-label="Проверено">✓</span></span>
+        <span class="card-brand">${esc(p.brand)}</span>
         <span class="card-name"><span class="cn-brand">${esc(p.brand)} </span>${esc(shortCatalogName(p.name))}</span>
         <span class="card-price${p.oldPrice ? " is-sale" : ""}"${!p.price ? " hidden" : ""}>${hasSizePrices(p) ? `<small class="from">${state.lang === "ru" ? "от" : "from"}</small> ` : ""}${money(p.price)}${p.oldPrice ? ` <s>${money(p.oldPrice)}</s>` : ""}</span>
-        
+        <span class="card-original" aria-label="${originalLabel}"><span class="card-original-check" aria-hidden="true">✓</span>${originalLabel}</span>
       </a>
     </div>`;
   }
@@ -1268,6 +1271,7 @@
 
   const homeViewCache = new Map();
   function viewHome() {
+    // Render the built-in storefront immediately. The large imported feed merges in the background.
     const cacheKey = state.lang + "|" + state.homeGender;
     if (homeViewCache.has(cacheKey)) return homeViewCache.get(cacheKey);
     const g = state.homeGender;
@@ -1357,14 +1361,20 @@
     };
     const categoryOrder = ["shoes", "jackets", "coats", "pants", "tshirts", "hoodies", "shorts", "backpacks", "bags", "socks", "underwear", "watches", "caps", "beanies", "eyewear", "belts", "luggage", "accessories"];
     const categorySections = categoryOrder.map(cat => {
+      const approvedHomeShoes = ["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"];
       const items = pool.filter(p => {
-        if (!Array.isArray(p.images) || !p.images.length || homeCategory(p) !== cat) return false;
-        if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
-        return true;
+        if (!Array.isArray(p.images) || !p.images.length) return false;
+        if (cat === "shoes") {
+          if (approvedHomeShoes.includes(p.id)) return true;
+          if (homeCategory(p) !== "shoes") return false;
+          return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
+        }
+        return homeCategory(p) === cat;
       }).sort((a, b) => {
-        const ai = HOME_REFERENCE_SHOES.indexOf(a.id), bi = HOME_REFERENCE_SHOES.indexOf(b.id);
-        const ar = ai < 0 ? 99 : ai, br = bi < 0 ? 99 : bi;
-        if (cat === "shoes" && ar !== br) return ar - br;
+        if (cat === "shoes") {
+          const ai = approvedHomeShoes.indexOf(a.id), bi = approvedHomeShoes.indexOf(b.id);
+          if (ai !== bi) return (ai < 0 ? 999 : ai) - (bi < 0 ? 999 : bi);
+        }
         return vividFirst(a, b);
       }).slice(0, cat === "shoes" ? 30 : 20);
       if (!items.length) return "";
@@ -2299,7 +2309,7 @@
       (!q || matchesQuery(p)));
     const lacks = (p, tag) => (p.tags.includes(tag) ? 0 : 1);
     const sorters = {
-      popular: (a, b) => lacks(a, "hit") - lacks(b, "hit") || a.order - b.order,
+      popular: (a, b) => vividFirst(a, b),
       new: (a, b) => lacks(a, "new") - lacks(b, "new") || a.order - b.order,
       asc: (a, b) => a.price - b.price || a.order - b.order,
       desc: (a, b) => b.price - a.price || a.order - b.order
@@ -4543,7 +4553,7 @@
         const budget = ["Skechers","Crocs","Vans","Puma","Adidas","Under Armour","Calvin Klein"];
         const pool = m.brands.filter(b => (!m.query || b.toLowerCase().includes(m.query.toLowerCase())) && (m.tab === "all" || (m.tab === "top" ? top.includes(b) : m.tab === "premium" ? premium.includes(b) : budget.includes(b))));
         list.innerHTML = pool.map(b => `<label class="brand-select-row"><input type="checkbox" data-action="brand-modal-toggle" data-brand="${esc(b)}" ${m.selected.includes(b) ? "checked" : ""}><span>${esc(b)}</span></label>`).join("") || '<p class="brand-select-empty">Бренды не найдены</p>';
-        $(".brand-select-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.tab === m.tab));
+        overlay.querySelectorAll(".brand-select-tabs button").forEach(b => b.classList.toggle("is-active", b.dataset.tab === m.tab));
       };
       state.drawBrands = drawBrands;
       drawBrands();
@@ -4717,7 +4727,7 @@
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
       if (!pp) return;
       state.sizes[el.dataset.id] = el.dataset.size;
-      $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      document.querySelectorAll(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       if (pv > 0) {
         const pe = $("#pdpPrice");
         if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
@@ -4725,7 +4735,7 @@
         if (stickyPrice) stickyPrice.innerHTML = priceMarkup(pp, el.dataset.size, pv);
         const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
         const pb = $("#buyPrice"); if (pb) pb.textContent = money(pv);
-        $(".pbuy-price").forEach(x => { x.textContent = money(pv); });
+        document.querySelectorAll(".pbuy-price").forEach(x => { x.textContent = money(pv); });
       } else {
         toast(state.lang === "ru" ? "Размер выбран. Цена для него ещё проверяется." : "Size selected. Its price is still being checked.");
       }
@@ -4946,8 +4956,9 @@
   window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
   window.addEventListener("appinstalled", () => { installEvt = null; const b = $("#appbar"); if (b) b.hidden = true; toast(state.lang === "ru" ? "Приложение установлено ✓" : "App installed ✓"); });
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) { const b = $("#appbar"); if (b) b.hidden = true; }
+  // Keep a versioned storefront cache; update it without deleting the active catalogue on every visit.
   if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    navigator.serviceWorker.register("sw.js?v=17", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
+    navigator.serviceWorker.register("sw.js?v=22", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
   }
   document.addEventListener("wheel", e => {
     const n = e.target.closest && e.target.closest(".hdr-links");
