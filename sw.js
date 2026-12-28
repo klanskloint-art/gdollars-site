@@ -13,7 +13,7 @@ self.addEventListener("activate", event => {
     const nextCache = await caches.open(CACHE);
     // Preserve every previously cached storefront asset, not only the feed.
     // This prevents blank screens while the new release refreshes in the background.
-    for (const key of keys.filter(name => (name.startsWith(PREFIX) && name !== CACHE) || LEGACY_PREFIXES.some(prefix => name.toLowerCase().startsWith(prefix)))) {
+    for (const key of keys.filter(name => name !== CACHE && ((name.startsWith(PREFIX) && name !== CACHE) || LEGACY_PREFIXES.some(prefix => name.toLowerCase().startsWith(prefix))))) {
       const oldCache = await caches.open(key);
       const requests = await oldCache.keys();
       for (const request of requests) {
@@ -25,7 +25,7 @@ self.addEventListener("activate", event => {
         if (response && !(await nextCache.match(request))) await nextCache.put(request, response);
       }
     }
-    await Promise.all(keys.filter(key => (key.startsWith(PREFIX) && key !== CACHE) || LEGACY_PREFIXES.some(prefix => key.toLowerCase().startsWith(prefix))).map(key => caches.delete(key)));
+    await Promise.all(keys.filter(key => key !== CACHE && ((key.startsWith(PREFIX) && key !== CACHE) || LEGACY_PREFIXES.some(prefix => key.toLowerCase().startsWith(prefix)))).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
