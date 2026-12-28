@@ -115,7 +115,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike обувь для спорта (арт. IR0447-001), размер 38.5, Чёрный",
     "article": "1201227328",
-    "basePrice": 1948720.0,
+    "basePrice": 2446340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260707/18b29efb98064ea89ee05acaa3b85c07.jpg"
@@ -151,7 +151,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/72856693",
     "sizePrices": {
       "38.5": {
-        "price": 1948720.0,
+        "price": 2446340.0,
         "currency": "UZS"
       }
     },
@@ -473,7 +473,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Gazelle Indoor, размер 35⅔",
     "article": "625444258",
-    "basePrice": 988720.0,
+    "basePrice": 959600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240415/8b65a1ad0895425598a660e76465d388.jpg"
@@ -492,7 +492,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5135135",
     "sizePrices": {
       "35⅔": {
-        "price": 988720.0,
+        "price": 959600.0,
         "currency": "UZS"
       }
     },
@@ -551,7 +551,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Campus 00s, размер 35⅔",
     "article": "617417275",
-    "basePrice": 1192560.0,
+    "basePrice": 1188920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240717/9cfc1361f0914f0e8784250ff83814b8.jpg"
@@ -571,7 +571,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3799085",
     "sizePrices": {
       "35⅔": {
-        "price": 1192560.0,
+        "price": 1188920.0,
         "currency": "UZS"
       }
     },
@@ -900,7 +900,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "adidas originals Samba OG Brown, размер 37⅓, Коричневый",
     "article": "743219315",
-    "basePrice": 791400.0,
+    "basePrice": 954140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241014/3a6767baee364d009db1576b18efb1e9.jpg"
@@ -920,7 +920,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/16106462",
     "sizePrices": {
       "37⅓": {
-        "price": 791400.0,
+        "price": 954140.0,
         "currency": "UZS"
       }
     },
@@ -1645,7 +1645,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Samba OG, размер 35⅔, Черный",
     "article": "644729649",
-    "basePrice": 1132500.0,
+    "basePrice": 1116120.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240826/476e4cea3ea142bfb18487b56d5c6887.jpg"
@@ -1664,7 +1664,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/7781342",
     "sizePrices": {
       "35⅔": {
-        "price": 1132500.0,
+        "price": 1116120.0,
         "currency": "UZS"
       }
     },
@@ -2999,7 +2999,7 @@ window.GD_FEED = [
     "brand": "Stone Island",
     "name": "Stone Island Hoodie Black, размер S",
     "article": "600038646",
-    "basePrice": 4945560.0,
+    "basePrice": 4920080.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030316/38ddbff8f02aaf56ad7c7f8da56f1209.jpg"
@@ -3017,7 +3017,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1006261",
     "sizePrices": {
       "S": {
-        "price": 4945560.0,
+        "price": 4920080.0,
         "currency": "UZS"
       }
     },
@@ -3573,7 +3573,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240811/1adf7b47ad80462db760582361a64ce5.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
     ],
     "description": "Nike ACG Therma-FIT",
     "sourceUrl": "https://pont.uz/product/3615406",
@@ -3583,7 +3587,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600947665",
@@ -4407,7 +4412,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025031603/f5c8c8e0f36dac6bcd882626572e236d.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "XL",
+      "XXL"
     ],
     "description": "Nike Tech Fleece Windrunner Olive",
     "sourceUrl": "https://pont.uz/product/7843900",
@@ -4417,7 +4425,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-627281909",
@@ -4457,7 +4466,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025031502/adddcc831018aa5e76a6deed192cbf6d.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
     ],
     "description": "Stone Island S22 Garment Dyed Crew Sweat",
     "sourceUrl": "https://pont.uz/product/2523409",
@@ -4467,7 +4480,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-605058259",
@@ -4672,7 +4686,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040807/43f8f9bf39819e922ec3e0d54897ed89.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
     ],
     "description": "Nike ACG Smith Summit",
     "sourceUrl": "https://pont.uz/product/5551252",
@@ -4682,7 +4701,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-668012252",
@@ -5253,15 +5273,14 @@ window.GD_FEED = [
     "brand": "Gucci",
     "name": "Gucci Logo Canvas Messenger Bag",
     "article": "474137-K5RLN-1095",
-    "basePrice": 9620540.0,
+    "basePrice": 9948140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240330/68e0bacd3aa14fbab7b46703a75823d8.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240330/4077a310a8e840c180016805cfe8e1a7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240330/d4cf2164b06b4f289fe20552f8047903.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240330/b72bfe8886f744f58e6f03f662ad925e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240330/3bd56b7c2bec411ba2884794a91a1128.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240330/40f97be1928244ecb8a4664b93673e9d.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20240330/d4cf2164b06b4f289fe20552f8047903.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240330/b72bfe8886f744f58e6f03f662ad925e.jpg"
     ],
     "sizes": [],
     "description": "Gucci Logo Canvas Messenger Bag",
@@ -5463,11 +5482,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251029/7a210c1d5f6e4be7a29449818722e719.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251029/de7d6242cd51408191b2cabb3fae1799.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251029/251c98fc595b431ca04365eaedf923a3.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251029/2b52422ef90e4cd792029da1a6480c4a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251029/b1e0af1a7d8247a99de258b8ee52ea4e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251029/9bce25dc4b274bdd865b50d70315f51d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251029/8a509831146f43068a014b03a86773c4.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251029/251c98fc595b431ca04365eaedf923a3.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251029/b1e0af1a7d8247a99de258b8ee52ea4e.jpg"
     ],
     "sizes": [],
     "description": "Prada Saffiano Camera Bag",
@@ -6093,7 +6111,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Force 1 '07, размер 38.5, Белый",
     "article": "601597137",
-    "basePrice": 1768540.0,
+    "basePrice": 1770360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/f1213edb65e24a37b39eeeb1b3f7420f.jpg"
@@ -6129,7 +6147,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1237506",
     "sizePrices": {
       "38.5": {
-        "price": 1768540.0,
+        "price": 1770360.0,
         "currency": "UZS"
       }
     },
@@ -6511,7 +6529,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max Correlate, размер 39",
     "article": "600904881",
-    "basePrice": 1804940.0,
+    "basePrice": 1602920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/2e54bea14b1c49b19e9608cd7c3b95f9.jpg"
@@ -6546,7 +6564,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1129146",
     "sizePrices": {
       "39": {
-        "price": 1804940.0,
+        "price": 1602920.0,
         "currency": "UZS"
       }
     },
@@ -6926,7 +6944,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike P-6000 White Silver, размер 38.5, 扁平白镴/轻质铁矿石/金属银/белый",
     "article": "626373387",
-    "basePrice": 1584720.0,
+    "basePrice": 1642960.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230703/c10436cd9de841bca345feada0ca3cff.jpg"
@@ -6961,7 +6979,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5321945",
     "sizePrices": {
       "38.5": {
-        "price": 1584720.0,
+        "price": 1642960.0,
         "currency": "UZS"
       }
     },
@@ -7015,7 +7033,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Force 1 Low Mini Gold, размер 35.5, Белое золото",
     "article": "627696864",
-    "basePrice": 1510100.0,
+    "basePrice": 1531940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230722/2f060fc0847a4c1c8057cf071116979f.jpg"
@@ -7050,7 +7068,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5527227",
     "sizePrices": {
       "35.5": {
-        "price": 1510100.0,
+        "price": 1531940.0,
         "currency": "UZS"
       }
     },
@@ -8695,7 +8713,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240429/907cd9332d3e4effb2c12227662a45f6.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "description": "Nike Air Zoom G.T. Jump 2",
     "sourceUrl": "https://pont.uz/product/11401049",
@@ -8705,7 +8731,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613227448",
@@ -9477,7 +9504,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Monarch 4 Black, размер 39",
     "article": "78960565",
-    "basePrice": 1310860.0,
+    "basePrice": 1441900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/615b8e96d56648c4b187edea2321162c.jpg"
@@ -9511,7 +9538,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/13161",
     "sizePrices": {
       "39": {
-        "price": 1310860.0,
+        "price": 1441900.0,
         "currency": "UZS"
       }
     },
@@ -9962,7 +9989,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low \"Light Smoke Grey\", размер 35.5",
     "article": "610238270",
-    "basePrice": 1265360.0,
+    "basePrice": 1252620.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220323/c0010295cba842f7803b489278575bb2.jpg"
@@ -9988,7 +10015,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2644176",
     "sizePrices": {
       "35.5": {
-        "price": 1265360.0,
+        "price": 1252620.0,
         "currency": "UZS"
       }
     },
@@ -10327,7 +10354,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max 90 Gore-Tex, размер 39",
     "article": "614601539",
-    "basePrice": 1732140.0,
+    "basePrice": 1750340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/957e330312244c2491458aba4da6b789.jpg"
@@ -10360,7 +10387,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3317212",
     "sizePrices": {
       "39": {
-        "price": 1732140.0,
+        "price": 1750340.0,
         "currency": "UZS"
       }
     },
@@ -10752,7 +10779,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Force 1 Low White Pink, размер 36.5, Розовый жемчуг / белый / пена розового цвета / игривая розовая",
     "article": "696533042",
-    "basePrice": 1852260.0,
+    "basePrice": 1812220.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240626/b8482fb78c5e41709c18becbd9d3fc6a.jpg"
@@ -10778,7 +10805,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/13173762",
     "sizePrices": {
       "36.5": {
-        "price": 1852260.0,
+        "price": 1812220.0,
         "currency": "UZS"
       }
     },
@@ -11066,23 +11093,28 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Zoom G.T. Jump 2, размер 40.5, Серо-голубой",
     "article": "642919133",
-    "basePrice": 2646540.0,
+    "basePrice": 3574540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231204/dc16d630feac48c0a4abad34a8f3e099.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "42",
+      "42.5",
+      "43",
+      "44.5"
     ],
     "description": "Nike Air Zoom G.T. Jump 2 обладает следующими особенностями: - Разработаны для игроков в баскетбол. - Обеспечивают высокую амортизацию благодаря двум подушкам Zoom в передней части и полной подушке Air Zoom Strobel. - Подходят для игры на открытых площадках благодаря прочной резиновой подошве. - Имеют уникальную систему шнуровки, обеспечивающую дополнительную поддержку передней части стопы. - Включают декоративные элементы с рисунком снежинок и праздничные шнурки в красном или зеленом цветах в рождественской версии. - Предлагают улучшенную стабильность благодаря полной TPU пластине. - Подходят для игроков, предпочитающих максимальную амортизацию без ощущения контакта с площадкой.",
     "sourceUrl": "https://pont.uz/product/7550247",
     "sizePrices": {
       "40.5": {
-        "price": 2646540.0,
+        "price": 3574540.0,
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610817988",
@@ -11921,7 +11953,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low \"Beige Brown Green\", размер 38",
     "article": "616577954",
-    "basePrice": 1381840.0,
+    "basePrice": 1380020.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/62d8a4682f8b44efb0ae533b4627baa7.jpg"
@@ -11954,7 +11986,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3642122",
     "sizePrices": {
       "38": {
-        "price": 1381840.0,
+        "price": 1380020.0,
         "currency": "UZS"
       }
     },
@@ -12832,7 +12864,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Killshot 2 Premium, размер 36, Черный",
     "article": "718620860",
-    "basePrice": 1074260.0,
+    "basePrice": 1066980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240808/620aacf5ea304de2af792fff2bd1aa5b.jpg"
@@ -12861,7 +12893,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/14618389",
     "sizePrices": {
       "36": {
-        "price": 1074260.0,
+        "price": 1066980.0,
         "currency": "UZS"
       }
     },
@@ -13648,7 +13680,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Force 1 Low Black White, размер 38.5, Черный/белый",
     "article": "628440638",
-    "basePrice": 1713940.0,
+    "basePrice": 1652060.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/8b282daafd4d441c8052a35bf26cad2e.jpg"
@@ -13684,7 +13716,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5633013",
     "sizePrices": {
       "38.5": {
-        "price": 1713940.0,
+        "price": 1652060.0,
         "currency": "UZS"
       }
     },
@@ -14482,7 +14514,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231101/d1609323c07d4ef19446b8596608e04c.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "36",
+      "36.5",
+      "44.5",
+      "46"
     ],
     "description": "Nike Air Max Plus Drift обладает следующими особенностями: - Разработаны для любителей уличной моды и активного образа жизни. - Включают технологию Air Max для обеспечения максимальной амортизации при ходьбе или беге. - Дизайн вдохновлён океанскими волнами, что видно в текстильных волнистых узорах на верхней части. - Цветовая гамма сочетает тёмные и светлые оттенки, создавая контраст и стильный внешний вид. - Подошва с дополнительными элементами стабилизации поддерживает стопу во время активных движений. - Легкие и дышащие материалы верха обеспечивают комфорт даже в тёплую погоду. - Подходят как для спортивных активностей, так и для повседневного ношения благодаря универсальному дизайну.",
     "sourceUrl": "https://pont.uz/product/6966655",
@@ -14492,7 +14528,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608204177",
@@ -14860,9 +14897,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Nike",
-    "name": "Nike Blazer 77 Vintage \"Voodoo\", размер 40",
-    "article": "609244820",
-    "basePrice": 1081540.0,
+    "name": "Nike Blazer 77 Vintage \"Voodoo\", размер 39",
+    "article": "609244819",
+    "basePrice": 1354540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/d4bef31cda004e70ba782d263b6d2c54.jpg"
@@ -14896,10 +14933,14 @@ window.GD_FEED = [
       "40": {
         "price": 1081540.0,
         "currency": "UZS"
+      },
+      "39": {
+        "price": 1354540.0,
+        "currency": "UZS"
       }
     },
     "sizePriceMode": "exact_variant",
-    "gender": "unisex"
+    "gender": "women"
   },
   {
     "id": "pont-611033028",
@@ -16122,7 +16163,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250110/3c01f66545ac4fb69bb235ce53dba3ae.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "36",
+      "37.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "45.5",
+      "46",
+      "47",
+      "47.5"
     ],
     "description": "Nike P-6000 Silver White",
     "sourceUrl": "https://pont.uz/product/19117092",
@@ -16132,7 +16189,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617503768",
@@ -16573,7 +16631,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Why So Sad? x Nike Dunk SB PRM, размер 38.5",
     "article": "612155782",
-    "basePrice": 2799320.0,
+    "basePrice": 2930360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220630/1ba32c4d612d471ca74ed18f23c62241.jpg"
@@ -16608,7 +16666,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2939550",
     "sizePrices": {
       "38.5": {
-        "price": 2799320.0,
+        "price": 2930360.0,
         "currency": "UZS"
       }
     },
@@ -16881,7 +16939,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max 95 \"Japan\", размер 38.5",
     "article": "603948338",
-    "basePrice": 1903220.0,
+    "basePrice": 1905040.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/040ecbbf7bac44d2b94efa64881604e6.jpg"
@@ -16916,7 +16974,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1631622",
     "sizePrices": {
       "38.5": {
-        "price": 1903220.0,
+        "price": 1905040.0,
         "currency": "UZS"
       }
     },
@@ -17707,7 +17765,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/a8f25701caad4d399049106ff8354560.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "L",
+      "XL",
+      "XXL"
     ],
     "description": "Nike Club Fleece Polo",
     "sourceUrl": "https://pont.uz/product/3928048",
@@ -17717,7 +17778,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600193486",
@@ -19546,9 +19608,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Nike",
-    "name": "Nike Dunk High Pink Denim, размер 39",
-    "article": "611079395",
-    "basePrice": 1577440.0,
+    "name": "Nike Dunk High Pink Denim, размер 40",
+    "article": "611079396",
+    "basePrice": 1334520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220503/b5430e92774c4f3e8f1474cf84d51733.jpg"
@@ -19583,10 +19645,14 @@ window.GD_FEED = [
       "39": {
         "price": 1577440.0,
         "currency": "UZS"
+      },
+      "40": {
+        "price": 1334520.0,
+        "currency": "UZS"
       }
     },
     "sizePriceMode": "exact_variant",
-    "gender": "women"
+    "gender": "unisex"
   },
   {
     "id": "pont-618401992",
@@ -20848,7 +20914,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Sacai x Nike Blazer Low Black Patent Leather, размер 38.5",
     "article": "609070224",
-    "basePrice": 1043320.0,
+    "basePrice": 1028760.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/4a34774b495a46f4815f063e794e8379.jpg"
@@ -20883,7 +20949,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2428174",
     "sizePrices": {
       "38.5": {
-        "price": 1043320.0,
+        "price": 1028760.0,
         "currency": "UZS"
       }
     },
@@ -21224,7 +21290,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Neckface x Nike Dunk Low SB Pro QS, размер 38.5",
     "article": "611780693",
-    "basePrice": 2258880.0,
+    "basePrice": 2244320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220807/b21e22a31d74485ba28ae91f9d185009.jpg"
@@ -21259,7 +21325,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2878905",
     "sizePrices": {
       "38.5": {
-        "price": 2258880.0,
+        "price": 2244320.0,
         "currency": "UZS"
       }
     },
@@ -21620,7 +21686,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Force 1 Mid \"Wheat\", размер 37.5",
     "article": "604408710",
-    "basePrice": 1763080.0,
+    "basePrice": 1761260.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/f45b0aac07a542dc8a765eaf37dd3229.jpg"
@@ -21656,7 +21722,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1701736",
     "sizePrices": {
       "37.5": {
-        "price": 1763080.0,
+        "price": 1761260.0,
         "currency": "UZS"
       }
     },
@@ -21962,7 +22028,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241113/bc00e5e410b445fd87709a45b3a13cc3.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "description": "Nike Air Zoom Spiridon Cage 2 Dark Brown",
     "sourceUrl": "https://pont.uz/product/17657939",
@@ -21972,7 +22047,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-770055220",
@@ -25135,7 +25211,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240104/60ebb82d82d543a19956092be48d482d.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "40.5",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "description": "Nike P-6000 Black",
     "sourceUrl": "https://pont.uz/product/8148251",
@@ -25145,7 +25227,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613935759",
@@ -27949,23 +28032,33 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Mind 001, размер 38.5, Черный",
     "article": "990535149",
-    "basePrice": 1870460.0,
+    "basePrice": 1857720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251023/e66d502e3b7a4af8b80d2c7036641e59.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "40",
+      "41",
+      "42.5",
+      "44",
+      "45",
+      "46",
+      "47.5",
+      "48.5",
+      "49.5"
     ],
     "description": "Nike Mind 001",
     "sourceUrl": "https://pont.uz/product/30749588",
     "sizePrices": {
       "38.5": {
-        "price": 1870460.0,
+        "price": 1857720.0,
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-619172573",
@@ -28354,7 +28447,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230522/fa6c6e3113af4278b97329b522f1f59c.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5"
     ],
     "description": "Nike Air Max Pulse White",
     "sourceUrl": "https://pont.uz/product/4870909",
@@ -28364,7 +28465,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-661327912",
@@ -28622,7 +28724,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240727/573ec1213b4143efab4a62473cbe11e5.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "47.5"
     ],
     "description": "Nike Air Max Plus \"Black Tea\"",
     "sourceUrl": "https://pont.uz/product/14215818",
@@ -28632,7 +28742,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618096364",
@@ -28688,23 +28799,37 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Zoom Fly 6 Black Grey, размер 39, Черный и серый",
     "article": "752157296",
-    "basePrice": 1423700.0,
+    "basePrice": 1427340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250605/fe7dfb83d0c84152b9631ac9b2f361a8.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "38.5",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47",
+      "47.5"
     ],
     "description": "Nike Zoom Fly 6 Black Grey",
     "sourceUrl": "https://pont.uz/product/16683894",
     "sizePrices": {
       "39": {
-        "price": 1423700.0,
+        "price": 1427340.0,
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-713280057",
@@ -30921,23 +31046,33 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max 1 Off Noir, размер 39, Темно-серый",
     "article": "784378079",
-    "basePrice": 1258080.0,
+    "basePrice": 1259900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241224/3babfc5f357347f8a19d653c50be7864.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "description": "Nike Air Max 1 Off Noir",
     "sourceUrl": "https://pont.uz/product/18630677",
     "sizePrices": {
       "39": {
-        "price": 1258080.0,
+        "price": 1259900.0,
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-636500131",
@@ -31271,7 +31406,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Giannis Immortality 3, размер 40, Черный",
     "article": "627839915",
-    "basePrice": 1065160.0,
+    "basePrice": 1059700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230725/2b621714ed604f21847b69cadce7476e.jpg"
@@ -31304,7 +31439,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5547903",
     "sizePrices": {
       "40": {
-        "price": 1065160.0,
+        "price": 1059700.0,
         "currency": "UZS"
       }
     },
@@ -32033,7 +32168,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike LeBron 20 EP, размер 40.5",
     "article": "621035335",
-    "basePrice": 1804940.0,
+    "basePrice": 1768540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/d2f67f5279a846e69d1d8f9edd88aff8.jpg"
@@ -32069,7 +32204,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4409474",
     "sizePrices": {
       "40.5": {
-        "price": 1804940.0,
+        "price": 1768540.0,
         "currency": "UZS"
       }
     },
@@ -32108,23 +32243,35 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike P-6000 Silver Blue, размер 38.5, Белый / металлический серебристый / светлый слоновая кость / эгейское штормовое",
     "article": "692144967",
-    "basePrice": 3363420.0,
+    "basePrice": 3197900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240616/48e59828b3f9493da514ba593435c43f.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "39",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47.5"
     ],
     "description": "Nike P-6000 Silver Blue",
     "sourceUrl": "https://pont.uz/product/12739524",
     "sizePrices": {
       "38.5": {
-        "price": 3363420.0,
+        "price": 3197900.0,
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618087684",
@@ -35497,7 +35644,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low Retro PRM \"Vast Grey\", размер 38.5",
     "article": "607855405",
-    "basePrice": 1950540.0,
+    "basePrice": 1895940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/b9c74460c90c4b65b184eb80c4002a1d.jpg"
@@ -35530,7 +35677,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2201008",
     "sizePrices": {
       "38.5": {
-        "price": 1950540.0,
+        "price": 1895940.0,
         "currency": "UZS"
       }
     },
@@ -35914,7 +36061,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/3dbde8ba58664423a9d8565983db9929.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37.5",
+      "38.5",
+      "39",
+      "40",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "45",
+      "46"
     ],
     "description": "Nike Freak 3 Zoom EP",
     "sourceUrl": "https://pont.uz/product/1714324",
@@ -35924,7 +36082,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610814464",
@@ -36631,7 +36790,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230920/63523057521b40f99dadd530b943eb3d.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37.5",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43"
     ],
     "description": "Nike ACG Air Zoom Gaiadome Gore-Tex",
     "sourceUrl": "https://pont.uz/product/6403230",
@@ -36641,7 +36809,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626280769",
@@ -37476,7 +37645,8 @@ window.GD_FEED = [
       "42",
       "43",
       "44",
-      "45"
+      "45",
+      "42.5"
     ],
     "description": "Nike Air Max Plus 3 PRM White Silver",
     "sourceUrl": "https://pont.uz/product/18370045",
@@ -38209,7 +38379,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Dunk Low Next Nature \"University Red\", размер 38.5",
     "article": "608205828",
-    "basePrice": 1619300.0,
+    "basePrice": 1732140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/f4ff2bd29da548f081a926724563b85a.png"
@@ -38237,7 +38407,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2267517",
     "sizePrices": {
       "38.5": {
-        "price": 1619300.0,
+        "price": 1732140.0,
         "currency": "UZS"
       }
     },
@@ -38297,7 +38467,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike SB Dunk Low \"Light Carbon\", размер 40, Коричневый",
     "article": "693891715",
-    "basePrice": 4329740.0,
+    "basePrice": 4293340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241215/37b1afe4d70747d8b957c7f6f7b4c8bb.jpg"
@@ -38331,7 +38501,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/12977529",
     "sizePrices": {
       "40": {
-        "price": 4329740.0,
+        "price": 4293340.0,
         "currency": "UZS"
       }
     },
@@ -38948,23 +39118,34 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike V2K Run Black White, размер 35.5, Бежевый с черным",
     "article": "691768974",
-    "basePrice": 1114300.0,
+    "basePrice": 1110660.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240615/bdfbe6d1e2834149aeb90bc429e73b4f.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5"
     ],
     "description": "Nike V2K Run Black White",
     "sourceUrl": "https://pont.uz/product/12746136",
     "sizePrices": {
       "35.5": {
-        "price": 1114300.0,
+        "price": 1110660.0,
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-660876657",
@@ -39315,7 +39496,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Zoom Vomero 5 Roam \"Elemental Pink\", размер 39, Розовый и черный",
     "article": "752704794",
-    "basePrice": 1445540.0,
+    "basePrice": 1553780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241013/2d81c30ca6dc4974a2490aae7da03f1d.jpg"
@@ -39343,7 +39524,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/16715349",
     "sizePrices": {
       "39": {
-        "price": 1445540.0,
+        "price": 1553780.0,
         "currency": "UZS"
       }
     },
@@ -40484,7 +40665,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/6fa5214820a44ddb9c522edf8a6fccf6.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "35.5",
+      "36.5",
+      "42"
     ],
     "description": "Nike Air Rift \"Triple Black\"",
     "sourceUrl": "https://pont.uz/product/8217650",
@@ -40494,7 +40678,8 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603858715",
@@ -41641,7 +41826,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Zoom Vomero 5, размер 36.5, Серо-белый",
     "article": "658163620",
-    "basePrice": 1161620.0,
+    "basePrice": 1252620.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/88aa959e89da4d8c8c56a61d28229ced.jpg"
@@ -41677,7 +41862,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/9482959",
     "sizePrices": {
       "36.5": {
-        "price": 1161620.0,
+        "price": 1252620.0,
         "currency": "UZS"
       }
     },
@@ -45173,23 +45358,24 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Metcon 9 Beige, размер 36, Цвет паруса / гранатово-льдовый / светло-фиолетовый / белый",
     "article": "627733764",
-    "basePrice": 1410960.0,
+    "basePrice": 2373540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230724/1d21b27d80234c47b1648d3860892042.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38"
     ],
     "description": "Nike Metcon 9 обладает следующими особенностями: - Разработаны специально для кроссфита и различных видов тренировок. - Включают технологию Nike Free для естественного движения стопы. - Увеличенная пластина Hyperlift и добавленная резиновая обмотка для каната улучшают функциональность. - Подошва с рисунком обеспечивает отличное сцепление в различных погодных условиях. - Верхняя часть из плотно сплетенного, долговечного, но дышащего текстиля. - Подходят для занятий силовыми тренировками, кардио и круговыми тренировками. - Обеспечивают поддержку и устойчивость благодаря жесткому заднику. - Предлагаются в различных цветовых решениях, доступных на момент запуска.",
     "sourceUrl": "https://pont.uz/product/5533319",
     "sizePrices": {
       "36": {
-        "price": 1410960.0,
+        "price": 2373540.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -45794,9 +45980,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Nike",
-    "name": "Nike Cortez, размер 36",
-    "article": "635457222",
-    "basePrice": 1925060.0,
+    "name": "Nike Cortez, размер 36.5",
+    "article": "635457223",
+    "basePrice": 2282540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230731/5ed68c45baee4644ba10733ae3c68cd2.jpg"
@@ -45823,6 +46009,10 @@ window.GD_FEED = [
     "sizePrices": {
       "36": {
         "price": 1925060.0,
+        "currency": "UZS"
+      },
+      "36.5": {
+        "price": 2282540.0,
         "currency": "UZS"
       }
     },
@@ -47306,7 +47496,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 2002R \"Refined Future\", размер 39.5, Темно-синий",
     "article": "603891206",
-    "basePrice": 1839520.0,
+    "basePrice": 2446340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220324/49c3d79f82814d03a7547d8053d6e525.jpg"
@@ -47338,7 +47528,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1622931",
     "sizePrices": {
       "39.5": {
-        "price": 1839520.0,
+        "price": 2446340.0,
         "currency": "UZS"
       }
     },
@@ -47808,7 +47998,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1906R White Grey, размер 38.5, Светло-серый",
     "article": "614169887",
-    "basePrice": 1350900.0,
+    "basePrice": 1501000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230203/720e08a502bc44b395cc138ffd2b12af.jpg"
@@ -47836,7 +48026,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3261045",
     "sizePrices": {
       "38.5": {
-        "price": 1350900.0,
+        "price": 1501000.0,
         "currency": "UZS"
       }
     },
@@ -48965,7 +49155,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1906R White Silver, размер 37, Серебристый",
     "article": "645488859",
-    "basePrice": 1278100.0,
+    "basePrice": 1269000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240809/c3046db8defa4fe19b221b31bae720af.jpg"
@@ -48999,7 +49189,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/7863624",
     "sizePrices": {
       "37": {
-        "price": 1278100.0,
+        "price": 1269000.0,
         "currency": "UZS"
       }
     },
@@ -50501,7 +50691,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1906R White Red, размер 38.5, Темно-синий",
     "article": "614170212",
-    "basePrice": 1768540.0,
+    "basePrice": 1804940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230425/1af5a3d303364e579184c91b45993dfc.jpg"
@@ -50533,7 +50723,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3261284",
     "sizePrices": {
       "38.5": {
-        "price": 1768540.0,
+        "price": 1804940.0,
         "currency": "UZS"
       }
     },
@@ -52596,7 +52786,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 2002R Grey White, размер 36, Светло-серый",
     "article": "644344109",
-    "basePrice": 1289020.0,
+    "basePrice": 1272640.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240222/72e08c2f8036489680df5d96f625a1d5.jpg"
@@ -52629,7 +52819,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/7729948",
     "sizePrices": {
       "36": {
-        "price": 1289020.0,
+        "price": 1272640.0,
         "currency": "UZS"
       }
     },
@@ -52888,23 +53078,39 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance бег (арт. M1906AD), размер 37, Серебристо-серый",
     "article": "661993718",
-    "basePrice": 1715760.0,
+    "basePrice": 1679360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250530/5075fe0791164fdeb1fdb5c13218576b.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "36",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46.5",
+      "47.5"
     ],
     "description": "New Balance бег (арт. M1906AD)",
     "sourceUrl": "https://pont.uz/product/10120695",
     "sizePrices": {
       "37": {
-        "price": 1715760.0,
+        "price": 1679360.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -54067,7 +54273,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240628/36da3337262c41c2b6af7a3001e57065.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "38.5",
+      "39.5",
+      "40.5",
+      "41.5",
+      "42",
+      "43"
     ],
     "description": "New Balance 1000 Grey Silver",
     "sourceUrl": "https://pont.uz/product/11187939",
@@ -54077,7 +54289,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -54784,9 +54996,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "New Balance",
-    "name": "niko and ... x New Balance 725 Cream Grey, размер 37, Темно-синий",
-    "article": "609465829",
-    "basePrice": 1172540.0,
+    "name": "niko and ... x New Balance 725 Cream Grey, размер 36, Темно-синий",
+    "article": "609465828",
+    "basePrice": 1092460.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230923/b3aa1aff7ae34adebc181ea3fd85363f.jpg"
@@ -54817,6 +55029,10 @@ window.GD_FEED = [
       },
       "37": {
         "price": 1172540.0,
+        "currency": "UZS"
+      },
+      "36": {
+        "price": 1092460.0,
         "currency": "UZS"
       }
     },
@@ -56318,7 +56534,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 327 Grey White Green, размер 36, Темно-синий",
     "article": "612987693",
-    "basePrice": 1110660.0,
+    "basePrice": 1090640.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220725/a61e5d90ac1f454d85a3ba4860780923.jpg"
@@ -56347,7 +56563,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3076971",
     "sizePrices": {
       "36": {
-        "price": 1110660.0,
+        "price": 1090640.0,
         "currency": "UZS"
       }
     },
@@ -56403,12 +56619,16 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "New Balance",
-    "name": "New Balance 9060 White Black, размер 41.5, Темно-синий",
-    "article": "619663155",
-    "basePrice": 3392540.0,
+    "name": "New Balance 9060 White Black",
+    "article": "U9060AAB",
+    "basePrice": 2264340.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20230301/1d31460b203b485792c1d339a68563a8.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/6004efd7b57046ac9a3bb9f983375fed.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/e641ed25288a469ba73848dd7fa37b69.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121118/3695e9abdfef9539484d9ff190b11060.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121118/265eb232c9d201f40834e2b77ae6a62f.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/448299f0dc10433e8a27e7766386f5d2.jpg"
     ],
     "sizes": [
       "41.5",
@@ -56441,9 +56661,13 @@ window.GD_FEED = [
       "41.5": {
         "price": 3392540.0,
         "currency": "UZS"
+      },
+      "42.5": {
+        "price": 2264340.0,
+        "currency": "UZS"
       }
     },
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -57498,7 +57722,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 5740 Navy, размер 36, Темно-синий",
     "article": "602972302",
-    "basePrice": 1148880.0,
+    "basePrice": 1125220.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/d534e537032f40adb2ed98103115bc1d.jpg"
@@ -57528,7 +57752,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1476330",
     "sizePrices": {
       "36": {
-        "price": 1148880.0,
+        "price": 1125220.0,
         "currency": "UZS"
       }
     },
@@ -57872,7 +58096,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance обувь для спорта (арт. M1906RQA), размер 36, Белый/серебристо-серый",
     "article": "659975905",
-    "basePrice": 1513740.0,
+    "basePrice": 1445540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/81c0fc12b3a04739bb83610b3c001fa0.jpg"
@@ -57900,7 +58124,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/9690761",
     "sizePrices": {
       "36": {
-        "price": 1513740.0,
+        "price": 1445540.0,
         "currency": "UZS"
       }
     },
@@ -60093,7 +60317,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1906R Black Grey, размер 36, Черный",
     "article": "631201682",
-    "basePrice": 1103380.0,
+    "basePrice": 1208940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230831/b15b40941088465691e6a568cb7395ee.jpg"
@@ -60123,7 +60347,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6063876",
     "sizePrices": {
       "36": {
-        "price": 1103380.0,
+        "price": 1208940.0,
         "currency": "UZS"
       }
     },
@@ -61393,7 +61617,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250107/a429a79ea76b450fad3dad66a66cf316.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "description": "New Balance 1906R Cordura",
     "sourceUrl": "https://pont.uz/product/19039138",
@@ -61403,7 +61640,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -62443,7 +62680,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance бег (арт. MW880OF3), размер 40, 2e широкий",
     "article": "464448589",
-    "basePrice": 1088820.0,
+    "basePrice": 1083360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240415/72d2780824f345978d80523755416ea4.jpg"
@@ -62464,7 +62701,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/77409",
     "sizePrices": {
       "40": {
-        "price": 1088820.0,
+        "price": 1083360.0,
         "currency": "UZS"
       }
     },
@@ -62522,23 +62759,38 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 1906L Black, размер 36, Черный",
     "article": "789720862",
-    "basePrice": 1245340.0,
+    "basePrice": 1227140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250124/52291315cb404de0a3c87ca3bbe41159.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 1906L Black",
     "sourceUrl": "https://pont.uz/product/18966133",
     "sizePrices": {
       "36": {
-        "price": 1245340.0,
+        "price": 1227140.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -63189,7 +63441,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230706/17e36193b6cf4fdaa280266447ce0ba7.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "36",
+      "38",
+      "39.5",
+      "41.5",
+      "42",
+      "42.5",
+      "44"
     ],
     "description": "New Balance 990 V3 Black Brown",
     "sourceUrl": "https://pont.uz/product/4039498",
@@ -63199,7 +63458,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -63242,12 +63501,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/0a6f828d99cd43c4adcce1e9e523864e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/bd973474df8240f8a84b24bdfa742a7f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/e929524794ad44ab8a39b6b006c04ff6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025120919/4d32e2834ae46cd34c3c1e98ad97e0fe.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240717/5bf1a71e1967452396fadcd9df9ca33c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061120/86bc0f087e95e73ea281c74fc2889481.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240717/4489e9dd13e0491b8876ae590c915f1e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061120/610926f31d18bc6f0fdf99bdea7c006a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240717/ebef538b58da451b810cab6451cb917c.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025120919/4d32e2834ae46cd34c3c1e98ad97e0fe.jpg"
     ],
     "sizes": [
       "35.5",
@@ -64434,7 +64688,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240913/3e413cc9d3c9445b9486b360d7eaadf9.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "description": "New Balance 327 Beige",
     "sourceUrl": "https://pont.uz/product/15807216",
@@ -64444,7 +64711,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -66787,7 +67054,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241023/93453e42bcbb4cb28c353f8e1d1e84ba.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "45",
+      "46.5"
     ],
     "description": "XLIM x New Balance U509 Brown",
     "sourceUrl": "https://pont.uz/product/16731854",
@@ -66797,7 +67077,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -68400,7 +68680,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250219/908c86a61e4b4781baa42719988c1bf8.jpg"
     ],
     "sizes": [
-      "42.5"
+      "42.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "description": "New Balance 1906R Light Beige",
     "sourceUrl": "https://pont.uz/product/19858523",
@@ -68410,7 +68703,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -69662,7 +69955,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 998 Grey Blue, размер 39.5, Темно-синий",
     "article": "622223681",
-    "basePrice": 3017720.0,
+    "basePrice": 3161500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230423/d99552b7d4934fba99b1a9e1602eebea.jpg"
@@ -69693,7 +69986,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4596098",
     "sizePrices": {
       "39.5": {
-        "price": 3017720.0,
+        "price": 3161500.0,
         "currency": "UZS"
       }
     },
@@ -70043,23 +70336,37 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance 990 V6 Black, размер 37, Черный",
     "article": "649260343",
-    "basePrice": 2264340.0,
+    "basePrice": 2244320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240911/924842e4d7364494a3f7ad2070ac78f9.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "36",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 990 V6 Black",
     "sourceUrl": "https://pont.uz/product/8272890",
     "sizePrices": {
       "37": {
-        "price": 2264340.0,
+        "price": 2244320.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -70668,7 +70975,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230901/e330c5faad8a4866b0bbc00a41f5bfd8.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5"
     ],
     "description": "New Balance NB 997R обладает следующими особенностями: - Обновленная версия классической модели 997, впервые выпущенной в 1991 году. - Дизайн сочетает элементы стиля и технологии, включая уникальные детали, такие как скрытые логотипы \"N\" на боковых сторонах. - Верх выполнен из смеси сетки, кожи и замши, что обеспечивает дышащие свойства и комфорт. - Подошва с \"старинным\" внешним видом отходит от использования топовых амортизационных технологий. - Предназначены для повседневного ношения, сочетая функциональность и классический стиль. - Ориентированы на молодую и бюджетно-осознанную аудиторию. - Предлагаются в различных цветовых решениях, включая оттенки белого, желтого и зеленого. - Включают в себя улучшенные материалы и пересмотренный дизайн по сравнению с предыдущими моделями. - Подходят для длительной ходьбы благодаря комфорту и поддержке. - Отражают наследие бренда New Balance, сочетая его с современным уличным стилем.",
     "sourceUrl": "https://pont.uz/product/6079074",
@@ -70678,7 +70993,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -71978,7 +72293,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250208/3c606e36e0de45138af61c96800a034d.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42.5",
+      "43",
+      "44.5",
+      "45"
     ],
     "description": "New Balance 1906 W Black",
     "sourceUrl": "https://pont.uz/product/18973685",
@@ -71988,7 +72315,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -72705,7 +73032,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250319/3f4612243ff746f88cb91fe6e4523266.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 2010 \"Vintage Khaki\"",
     "sourceUrl": "https://pont.uz/product/21162297",
@@ -72715,7 +73057,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -75637,7 +75979,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/683fc736358c492292c4130a2c18197c.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "description": "New Balance бег (арт. MS237RCS)",
     "sourceUrl": "https://pont.uz/product/2000268",
@@ -75647,7 +76002,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -77186,7 +77541,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/6ee3e943005f411295c925cd476314d7.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "description": "New Balance 991 V2",
     "sourceUrl": "https://pont.uz/product/8576899",
@@ -77196,7 +77565,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -78999,7 +79368,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240601/dedf31026dc24830ab3a6c5f6ec41c43.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "44",
+      "44.5",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 990 V6 Purple",
     "sourceUrl": "https://pont.uz/product/12330499",
@@ -79009,7 +79391,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -80810,16 +81192,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/dd07db2fec4c498a963352fa2215bc6f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/488202c9a8f84f609ce9c8625837ad04.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121001/61ccb286ab748791d333a312c72fae98.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/45df562c063a4fc1b590e301eb1cc88a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/047e111f9cb947aba98c0d074cf00b05.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025121001/61ccb286ab748791d333a312c72fae98.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025121001/6c04fd07a415d20cbe768a732ca7e918.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/6c8353f18c8e43d7b744ef4bd19b3177.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061202/79a69d4c184de23dfdbb09fdd1ee9cd1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061202/ee179f87033139ca330eecce24c9746f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/73fad8be25344c9da680a5a4f146da1e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/5a15715f82c9468ba38e41a83601f6ac.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/819db481ba594984b56a2563ee9ab936.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025121001/6c04fd07a415d20cbe768a732ca7e918.jpg"
     ],
     "sizes": [
       "36",
@@ -81355,12 +81731,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/e85eace980b542c4b1f2d975c41e3c99.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/cd9cf51e2ed14c62a758a8963906f0c6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121001/96c460027ffed20fecd1fcc252d4a235.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025121001/a966b5c60a2c54967875708096ba518f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230707/b3ad554331624e3e8f6fd732ef94736e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061121/af755326d768722eba4eb81bf945f951.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230707/f6cfcf84354b4f35b26cdc03bb2145fd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231221/7ad4c9a189354208a10edb7abb28c943.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061121/989f95422bf9b36b85cd235deeac203b.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025121001/a966b5c60a2c54967875708096ba518f.jpg"
     ],
     "sizes": [
       "39.5",
@@ -82691,16 +83062,19 @@ window.GD_FEED = [
     "id": "pont-727529503",
     "source": "pont",
     "category": "accessories",
-    "brand": "New Balance",
-    "name": "Loro Piana x New Balance 990 V6, размер 40.5, Серый",
-    "article": "727529503",
-    "basePrice": 73694540.0,
+    "brand": "Loro Piana",
+    "name": "Loro Piana x New Balance 990 V6, размер 42, Серый",
+    "article": "727529505",
+    "basePrice": 79573140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240920/0c38202c3ba843bb83f599df04cf3cb1.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "42",
+      "36",
+      "37"
     ],
     "description": "Loro Piana x New Balance 990 V6",
     "sourceUrl": "https://pont.uz/product/15110171",
@@ -82708,9 +83082,13 @@ window.GD_FEED = [
       "40.5": {
         "price": 73694540.0,
         "currency": "UZS"
+      },
+      "42": {
+        "price": 79573140.0,
+        "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -84420,7 +84798,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250603/a7b9ed6b280949ba8133247a3558c1ce.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45",
+      "46.5"
     ],
     "description": "New Balance ABZORB 2000 White Grey Blue",
     "sourceUrl": "https://pont.uz/product/24326150",
@@ -84430,7 +84822,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -84758,7 +85150,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/d2812868a37b42d881e84edcbc65eddc.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37.5",
+      "38.5",
+      "40"
     ],
     "description": "New Balance NCLAY Black",
     "sourceUrl": "https://pont.uz/product/1438024",
@@ -84768,7 +85163,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -85514,7 +85909,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250208/c79d4c7731be4ac39a663f0a214a2221.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 740 White",
     "sourceUrl": "https://pont.uz/product/19533200",
@@ -85524,7 +85934,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -85810,7 +86220,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250626/68444079b4404c6dbbf68daad36ea3b0.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 740 Silver Grey",
     "sourceUrl": "https://pont.uz/product/25313610",
@@ -85820,7 +86245,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -86441,7 +86866,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250407/652a1667d0f548b4abde46420d9d17ae.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45",
+      "46.5"
     ],
     "description": "New Balance 860 v2",
     "sourceUrl": "https://pont.uz/product/14201811",
@@ -86451,7 +86890,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -86817,7 +87256,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Campus 00s, размер 36",
     "article": "617283189",
-    "basePrice": 1076080.0,
+    "basePrice": 1110660.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/f8a1c28ac5f14f6b921df1bb27f6c77a.png"
@@ -86836,7 +87275,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3771716",
     "sizePrices": {
       "36": {
-        "price": 1076080.0,
+        "price": 1110660.0,
         "currency": "UZS"
       }
     },
@@ -87106,7 +87545,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas SL 72 Brown Beige, размер 35⅔, Коричневый",
     "article": "644206944",
-    "basePrice": 1243520.0,
+    "basePrice": 1205300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/3ddd1c9ceb124b45b5bf8a73f51faae3.jpg"
@@ -87124,7 +87563,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/7714807",
     "sizePrices": {
       "35⅔": {
-        "price": 1243520.0,
+        "price": 1205300.0,
         "currency": "UZS"
       }
     },
@@ -87325,9 +87764,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Adidas",
-    "name": "Adidas Puffylette Green Grey, размер 36⅔, Зеленый/темно-серый",
-    "article": "634875835",
-    "basePrice": 1336340.0,
+    "name": "Adidas Puffylette Green Grey, размер 38, Зеленый/темно-серый",
+    "article": "634875836",
+    "basePrice": 1225320.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231007/c5d8d46b1268450f85db425185f988df.jpg"
@@ -87347,6 +87786,10 @@ window.GD_FEED = [
     "sizePrices": {
       "36⅔": {
         "price": 1336340.0,
+        "currency": "UZS"
+      },
+      "38": {
+        "price": 1225320.0,
         "currency": "UZS"
       }
     },
@@ -87604,7 +88047,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Ozweego Pearl Grey, размер 36",
     "article": "601528400",
-    "basePrice": 1014200.0,
+    "basePrice": 1032400.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/b1a81aba2ab6410c97bc3e0d8dc2a113.jpg"
@@ -87622,7 +88065,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1226226",
     "sizePrices": {
       "36": {
-        "price": 1014200.0,
+        "price": 1032400.0,
         "currency": "UZS"
       }
     },
@@ -88245,7 +88688,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Handball Spzl, размер 37⅓",
     "article": "625095151",
-    "basePrice": 1232600.0,
+    "basePrice": 1228960.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/a1e947f0941e4f2fae970c204c729465.png"
@@ -88264,7 +88707,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5090355",
     "sizePrices": {
       "37⅓": {
-        "price": 1232600.0,
+        "price": 1228960.0,
         "currency": "UZS"
       }
     },
@@ -90257,7 +90700,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Samba OG White Green, размер 37⅓",
     "article": "623017147",
-    "basePrice": 1258080.0,
+    "basePrice": 1252620.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230509/ac0c17fe131d47f184215f1ebb730faa.jpg"
@@ -90276,7 +90719,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4722150",
     "sizePrices": {
       "37⅓": {
-        "price": 1258080.0,
+        "price": 1252620.0,
         "currency": "UZS"
       }
     },
@@ -91192,7 +91635,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Samba W, размер 36⅔, Белый",
     "article": "640695158",
-    "basePrice": 1105200.0,
+    "basePrice": 1110660.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240124/ae9f920f4578451c94cfc2ad213e5803.jpg"
@@ -91209,7 +91652,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/7272364",
     "sizePrices": {
       "36⅔": {
-        "price": 1105200.0,
+        "price": 1110660.0,
         "currency": "UZS"
       }
     },
@@ -92172,7 +92615,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Yeezy Boost 350 V2 \"Beluga Reflective\", размер 36",
     "article": "604408660",
-    "basePrice": 1245340.0,
+    "basePrice": 1236240.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/f046b404858d445db506e6b858e70982.jpg"
@@ -92191,7 +92634,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1701730",
     "sizePrices": {
       "36": {
-        "price": 1245340.0,
+        "price": 1236240.0,
         "currency": "UZS"
       }
     },
@@ -92447,7 +92890,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Samba XLG White Black, размер 35⅔, Белый черный",
     "article": "629860030",
-    "basePrice": 988720.0,
+    "basePrice": 985080.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/53cea6f033ce4715930f6591d846bb0c.jpg"
@@ -92466,7 +92909,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5840544",
     "sizePrices": {
       "35⅔": {
-        "price": 988720.0,
+        "price": 985080.0,
         "currency": "UZS"
       }
     },
@@ -92678,7 +93121,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/aa1a59d28a554e5bb81ed93f4662e573.jpg"
     ],
     "sizes": [
-      "XS"
+      "XS",
+      "S",
+      "M"
     ],
     "description": "adidas Originals",
     "sourceUrl": "https://pont.uz/product/2155668",
@@ -92688,7 +93133,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -92728,7 +93173,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Ozweego Black, размер 40⅔",
     "article": "603843945",
-    "basePrice": 3963920.0,
+    "basePrice": 3965740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/46031173ac5143d3a33b38070f40ca72.jpg"
@@ -92747,7 +93192,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1614886",
     "sizePrices": {
       "40⅔": {
-        "price": 3963920.0,
+        "price": 3965740.0,
         "currency": "UZS"
       }
     },
@@ -93605,7 +94050,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240703/c52ebed8e13a47c4a5e30e809a2255ab.jpg"
     ],
     "sizes": [
-      "38⅔"
+      "38⅔",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "description": "Adidas Handball Spezial White Black",
     "sourceUrl": "https://pont.uz/product/13410024",
@@ -93615,7 +94064,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -93876,23 +94325,27 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "SPORTY & RICH x adidas Handball Spzl Pink, размер 38, Розовый",
     "article": "675099240",
-    "basePrice": 1732140.0,
+    "basePrice": 1713940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240618/c08b8dbb77a54fc589195e96556d6005.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "36",
+      "40",
+      "42",
+      "46"
     ],
     "description": "SPORTY & RICH x adidas Handball Spzl Pink",
     "sourceUrl": "https://pont.uz/product/11418996",
     "sizePrices": {
       "38": {
-        "price": 1732140.0,
+        "price": 1713940.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -95037,7 +95490,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Prophere Green Grey, размер 36",
     "article": "622369987",
-    "basePrice": 740440.0,
+    "basePrice": 738620.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230425/adc83bce06cb4cbaa532bbc8739d1bac.jpg"
@@ -95055,7 +95508,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4620025",
     "sizePrices": {
       "36": {
-        "price": 740440.0,
+        "price": 738620.0,
         "currency": "UZS"
       }
     },
@@ -97011,7 +97464,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Forum 84 Low White Green, размер 35⅔",
     "article": "617199563",
-    "basePrice": 1354540.0,
+    "basePrice": 1227140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/5ea1074d7164400d933ec986b88a0680.jpg"
@@ -97029,7 +97482,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3757300",
     "sizePrices": {
       "35⅔": {
-        "price": 1354540.0,
+        "price": 1227140.0,
         "currency": "UZS"
       }
     },
@@ -97389,23 +97842,29 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas City, размер 35⅔, Коричневый",
     "article": "788494598",
-    "basePrice": 1096100.0,
+    "basePrice": 1099740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241231/4d8ba03e13d64d24bce4c67198651a22.jpg"
     ],
     "sizes": [
-      "35⅔"
+      "35⅔",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
     ],
     "description": "Adidas City",
     "sourceUrl": "https://pont.uz/product/18885014",
     "sizePrices": {
       "35⅔": {
-        "price": 1096100.0,
+        "price": 1099740.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -98189,7 +98648,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Gazelle Indoor, размер 36",
     "article": "621671696",
-    "basePrice": 2317120.0,
+    "basePrice": 2295280.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230413/648709271580429eadf78062625ce704.jpg"
@@ -98207,7 +98666,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4500945",
     "sizePrices": {
       "36": {
-        "price": 2317120.0,
+        "price": 2295280.0,
         "currency": "UZS"
       }
     },
@@ -99098,7 +99557,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240422/9ba7400d9dae47b0a5b3ca7338bb6bc5.jpg"
     ],
     "sizes": [
-      "39⅓"
+      "39⅓",
+      "40",
+      "42",
+      "44",
+      "48"
     ],
     "description": "Adidas Dame 9",
     "sourceUrl": "https://pont.uz/product/11180821",
@@ -99108,7 +99571,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -99665,7 +100128,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230911/42e57230e3914e57a110c2f2f7930847.jpg"
     ],
     "sizes": [
-      "36⅔"
+      "36⅔",
+      "38",
+      "40",
+      "42",
+      "48"
     ],
     "description": "Adidas Ozweego",
     "sourceUrl": "https://pont.uz/product/6262547",
@@ -99675,7 +100142,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -99934,9 +100401,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Adidas",
-    "name": "Adidas AE1, размер 38⅔, Красный черный",
-    "article": "653993737",
-    "basePrice": 1172540.0,
+    "name": "Adidas AE1, размер 39⅓, Красный черный",
+    "article": "653993738",
+    "basePrice": 1294480.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240723/07e87cfeaa104d46be8f9eed558c90f3.png"
@@ -100547,7 +101014,7 @@ window.GD_FEED = [
     "id": "pont-729204986",
     "source": "pont",
     "category": "accessories",
-    "brand": "Adidas Originals",
+    "brand": "Adidas",
     "name": "adidas originals HANDBALL SPEZIAL, размер 36, Красный",
     "article": "729204986",
     "basePrice": 994180.0,
@@ -100556,7 +101023,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240826/4b70feca236f49e6a04af54b6d335f13.png"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "42"
     ],
     "description": "adidas originals HANDBALL SPEZIAL",
     "sourceUrl": "https://pont.uz/product/15192961",
@@ -100566,7 +101035,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -100889,7 +101358,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Yeezy Boost 350 V2 \"MX OAT\", размер 36",
     "article": "603815778",
-    "basePrice": 1504640.0,
+    "basePrice": 1445540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/501cc28420d04042ae07c65029a22677.jpg"
@@ -100907,7 +101376,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1610573",
     "sizePrices": {
       "36": {
-        "price": 1504640.0,
+        "price": 1445540.0,
         "currency": "UZS"
       }
     },
@@ -101713,9 +102182,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Adidas",
-    "name": "Adidas Nite Jogger, размер 42",
-    "article": "603805456",
-    "basePrice": 2599220.0,
+    "name": "Adidas Nite Jogger, размер 41⅓",
+    "article": "603805455",
+    "basePrice": 2227940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/13c81e82e7f6404dbd256d9548481cea.jpg"
@@ -101726,7 +102195,8 @@ window.GD_FEED = [
       "44",
       "46",
       "38",
-      "36"
+      "36",
+      "41⅓"
     ],
     "description": "Кроссовки adidas Originals Nite Jogger обладают следующими особенностями: - Верх выполнен из комбинации легкого нейлона Ripstop, мягкой сетки и замшевых накладок. - Оснащены светоотражающими деталями, которые улучшают видимость в темное время суток. - Используют технологию BOOST в подошве для улучшенной амортизации и комфорта. - Подошва снабжена надписью \"speed of nite\" на азбуке Морзе, что добавляет уникальности. - Предназначены для творческих людей, работающих ночью, и подчеркивают их стиль. - Представлены в различных цветовых решениях, включая тонкие серые, пастельные зеленые и яркие оранжевые оттенки. - Разработаны для комфортного ношения в течение всего дня и ночи. - Включают элементы ретро-дизайна, вдохновленные моделями 1970-х годов. - Сотрудничество с 3M Scotchlite Reflective Material усиливает их светоотражающие свойства. - Подходят для активного образа жизни и уличного стиля.",
     "sourceUrl": "https://pont.uz/product/1608589",
@@ -101734,10 +102204,14 @@ window.GD_FEED = [
       "42": {
         "price": 2599220.0,
         "currency": "UZS"
+      },
+      "41⅓": {
+        "price": 2227940.0,
+        "currency": "UZS"
       }
     },
     "sizePriceMode": "exact_variant",
-    "gender": "men"
+    "gender": "unisex"
   },
   {
     "id": "pont-613232682",
@@ -102274,23 +102748,28 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Climacool, размер 36⅔",
     "article": "610000465",
-    "basePrice": 1016020.0,
+    "basePrice": 1172540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220312/5abc19ceeaff4e3d9aec9f0ba8f3c617.jpg"
     ],
     "sizes": [
-      "36⅔"
+      "36⅔",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
     ],
     "description": "Adidas Climacool",
     "sourceUrl": "https://pont.uz/product/2601407",
     "sizePrices": {
       "36⅔": {
-        "price": 1016020.0,
+        "price": 1172540.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -104310,7 +104789,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/ae23adefd3cd4feb949bedda32b827ff.jpg"
     ],
     "sizes": [
-      "XS"
+      "XS",
+      "XXS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
     ],
     "description": "adidas Originals",
     "sourceUrl": "https://pont.uz/product/5355339",
@@ -104320,7 +104806,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -105488,7 +105974,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Terrex Eastrail 2.0",
     "article": "HP8601",
-    "basePrice": 1065160.0,
+    "basePrice": 1170720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/5d1c882222504c4a99e80a254e5d2d3d.png",
@@ -105496,18 +105982,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/d712a9d861704cc294ae7fec5e93caec.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/700b95d475a14ab399afc39d2a398898.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/9d90fc4590094145adead1833e336e49.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/36c2aa9415a8442593fe63a6f079d5a8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/6b08de0f495f40ddbe93d23a01cec64b.png",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062011/de025c2d80cde27c38d6fde343180d81.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062011/c5f976efa0f5806153e0640598b4a284.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/7530c80eb3fc4382aa243dea1b039555.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/4f8ab97ae598424685be2b4829174a6b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/ad2c3b3778174282b831a68927629f6d.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/36c2aa9415a8442593fe63a6f079d5a8.jpg"
     ],
-    "sizes": [],
+    "sizes": [
+      "40"
+    ],
     "description": "Adidas Terrex Eastrail 2.0",
     "sourceUrl": "https://pont.uz/product/15167996",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePrices": {
+      "40": {
+        "price": 1170720.0,
+        "currency": "UZS"
+      }
+    },
+    "sizePriceMode": "shared_public_price"
   },
   {
     "id": "pont-609909045",
@@ -105704,7 +106193,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220826/df3f5e28ec2848a59f5b5fdd9416a9ef.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38"
     ],
     "description": "Adidas Forum Bonega X",
     "sourceUrl": "https://pont.uz/product/3271483",
@@ -105714,7 +106204,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -105762,7 +106252,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/ded83b8b02b04d1ea6d904127931dac3.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42",
+      "44",
+      "46",
+      "50"
     ],
     "description": "Adidas D Rose Son Of Chi Mint Green",
     "sourceUrl": "https://pont.uz/product/1746872",
@@ -105772,7 +106266,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -105972,7 +106466,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Melting Sadness x Adidas Originals Superstar, размер 36⅔, Белый",
     "article": "637504041",
-    "basePrice": 1786740.0,
+    "basePrice": 1932340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240321/fad615deee36401693bd8429c2911238.jpg"
@@ -105992,7 +106486,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/6857298",
     "sizePrices": {
       "36⅔": {
-        "price": 1786740.0,
+        "price": 1932340.0,
         "currency": "UZS"
       }
     },
@@ -106600,23 +107094,27 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas XLG Runner Deluxe, размер 36, Галька серебристо-серый/угольный черный",
     "article": "697794588",
-    "basePrice": 1584720.0,
+    "basePrice": 1593820.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240629/e6b013b31a734affa48a775fc8962989.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
     ],
     "description": "Adidas XLG Runner Deluxe",
     "sourceUrl": "https://pont.uz/product/13277111",
     "sizePrices": {
       "36": {
-        "price": 1584720.0,
+        "price": 1593820.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -107782,7 +108280,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240611/e9e5b0d3dfc9479e9e17c9c3a40cbd5b.jpg"
     ],
     "sizes": [
-      "38⅔"
+      "38⅔",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
     ],
     "description": "Adidas A.E. 1 Low \"Mural\"",
     "sourceUrl": "https://pont.uz/product/11160013",
@@ -107792,7 +108296,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -108059,7 +108563,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231120/36349fcd51c24aafab1b95e4a9150b62.jpeg"
     ],
     "sizes": [
-      "35⅔"
+      "35⅔",
+      "36",
+      "40",
+      "42"
     ],
     "description": "Adidas Response CL White Green Purple",
     "sourceUrl": "https://pont.uz/product/7293988",
@@ -108069,7 +108576,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -108329,7 +108836,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240321/3cb692972e4c445d8bbf3bf6de696666.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "36",
+      "38",
+      "42",
+      "44",
+      "46"
     ],
     "description": "Adidas Adimatic",
     "sourceUrl": "https://pont.uz/product/5595838",
@@ -108339,7 +108851,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -109127,7 +109639,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Yeezy Boost 380 Yecoraite Reflective, размер 36",
     "article": "601928638",
-    "basePrice": 1914140.0,
+    "basePrice": 1877740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/f317c57ff1c34c6db897a60fb884a6fc.jpg"
@@ -109145,7 +109657,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1294924",
     "sizePrices": {
       "36": {
-        "price": 1914140.0,
+        "price": 1877740.0,
         "currency": "UZS"
       }
     },
@@ -109976,10 +110488,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/commodity/2024122916/33d920ded5ea7552ff5709f9fa703a71.png",
       "https://cdn.poizon.com/pro-img/commodity/2025011416/404f865c76833574f2bfd31c06ca7dbf.png"
     ],
-    "sizes": [],
+    "sizes": [
+      "XS"
+    ],
     "description": "adidas Originals x C.P. Company FW24 White",
     "sourceUrl": "https://pont.uz/product/17214329",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePrices": {
+      "XS": {
+        "price": 1586540.0,
+        "currency": "UZS"
+      }
+    },
+    "sizePriceMode": "shared_public_price"
   },
   {
     "id": "pont-861828438",
@@ -110296,7 +110817,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Yeezy Boost 350 V2 Core Black Red, размер 36",
     "article": "611894348",
-    "basePrice": 1281740.0,
+    "basePrice": 1294480.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220803/addbb6d243544e249a67778a16cbca33.jpg"
@@ -110315,7 +110836,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2895995",
     "sizePrices": {
       "36": {
-        "price": 1281740.0,
+        "price": 1294480.0,
         "currency": "UZS"
       }
     },
@@ -110574,7 +111095,7 @@ window.GD_FEED = [
     "id": "pont-634493986",
     "source": "pont",
     "category": "accessories",
-    "brand": "Adidas Originals",
+    "brand": "Adidas",
     "name": "The Grinch x adidas Originals Forum Low, размер 41⅓, Белый, зеленый, красный",
     "article": "634493986",
     "basePrice": 3392540.0,
@@ -110583,7 +111104,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230927/aa6d49af26154698a0b8f383df7c5fe8.jpg"
     ],
     "sizes": [
-      "41⅓"
+      "41⅓",
+      "44"
     ],
     "description": "The Grinch x adidas Originals Forum Low",
     "sourceUrl": "https://pont.uz/product/6503173",
@@ -110593,7 +111115,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -111071,7 +111593,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Samba OG Brown, размер 35⅔, Коричневый",
     "article": "789283191",
-    "basePrice": 1059700.0,
+    "basePrice": 1192560.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250103/cc778dd8b09041cd835e0a07da316dce.jpg"
@@ -111088,7 +111610,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/18935668",
     "sizePrices": {
       "35⅔": {
-        "price": 1059700.0,
+        "price": 1192560.0,
         "currency": "UZS"
       }
     },
@@ -111697,7 +112219,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/0bb7c117fa604a5295de14ec2b14b7aa.jpg"
     ],
     "sizes": [
-      "35⅔"
+      "35⅔",
+      "36",
+      "42"
     ],
     "description": "Adidas Ozweego Brown",
     "sourceUrl": "https://pont.uz/product/2309359",
@@ -111707,7 +112231,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -112794,7 +113318,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Trae Young 3.0, размер 40",
     "article": "624861259",
-    "basePrice": 1183460.0,
+    "basePrice": 1165260.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240414/7d087d9e15a04859aa9be1510a7b9809.jpg"
@@ -112808,7 +113332,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5050315",
     "sizePrices": {
       "40": {
-        "price": 1183460.0,
+        "price": 1165260.0,
         "currency": "UZS"
       }
     },
@@ -113375,7 +113899,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Adizero Select, размер 40⅔",
     "article": "622721288",
-    "basePrice": 787760.0,
+    "basePrice": 785940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/db80f9e6afb34b5da66ff7c3b497a42a.png"
@@ -113392,7 +113916,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4679633",
     "sizePrices": {
       "40⅔": {
-        "price": 787760.0,
+        "price": 785940.0,
         "currency": "UZS"
       }
     },
@@ -113438,7 +113962,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240417/31e30096d2f143c6bc35c7cb1caf0400.jpg"
     ],
     "sizes": [
-      "35⅔"
+      "35⅔",
+      "36",
+      "40",
+      "42"
     ],
     "description": "Adidas Adimatic",
     "sourceUrl": "https://pont.uz/product/11041938",
@@ -113448,7 +113975,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -114239,7 +114766,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240912/a3004ec62f974ca6b0505f40aa546928.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "40",
+      "44"
     ],
     "description": "Adidas Tokyo",
     "sourceUrl": "https://pont.uz/product/15766289",
@@ -114249,7 +114779,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -114509,23 +115039,26 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Taekwondo Mei W, размер 36, Белый, черный",
     "article": "792608810",
-    "basePrice": 1026940.0,
+    "basePrice": 1034220.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250110/54b6acd0129d4697a4583693414848a0.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "description": "Adidas Taekwondo Mei W",
     "sourceUrl": "https://pont.uz/product/19123525",
     "sizePrices": {
       "36": {
-        "price": 1026940.0,
+        "price": 1034220.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -115034,7 +115567,7 @@ window.GD_FEED = [
     "id": "pont-621229075",
     "source": "pont",
     "category": "accessories",
-    "brand": "Adidas Originals",
+    "brand": "Adidas",
     "name": "adidas Originals ZX 1K Boost 2.0 Brown, размер 36",
     "article": "621229075",
     "basePrice": 1568340.0,
@@ -115043,7 +115576,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250831/fe1b72a2118442d6b9d4c0eda27c5f1f.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "42"
     ],
     "description": "adidas Originals ZX 1K Boost 2.0 Brown",
     "sourceUrl": "https://pont.uz/product/4440848",
@@ -115053,7 +115588,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -115390,7 +115925,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240827/f5b14ae6210f430a8aad542729e6db5b.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "36",
+      "38",
+      "44"
     ],
     "description": "Adidas SL 72 RTN",
     "sourceUrl": "https://pont.uz/product/15228533",
@@ -115400,7 +115938,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -115668,7 +116206,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231129/d716c70bd44a4245875c769a0ea4415a.jpg"
     ],
     "sizes": [
-      "35⅔"
+      "35⅔",
+      "36",
+      "38",
+      "40",
+      "44"
     ],
     "description": "Adidas Handball Spzl Green",
     "sourceUrl": "https://pont.uz/product/7476660",
@@ -115678,7 +116220,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -115929,12 +116471,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/5df443361a6145b2bfb7f6794dd1582f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/d1770c1f8f3c494abbb67746cba57e8a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/9be782124ec04a10bd79a562fd879fec.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/519ec63f5d274810af373a40c387c2bc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240821/19c3eb10c9064b38be9a68833014b484.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062011/e3e86e3dee75dfdb36958447423c2ce6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062011/7a09db52463486b7714a435923c84291.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240821/7cd70338eb34407f973c580ee28e077f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240821/ea7f045e84c1440b9837a2d99ea7f74f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/519ec63f5d274810af373a40c387c2bc.jpg"
     ],
     "sizes": [],
     "description": "Adidas Supernova",
@@ -116746,7 +117283,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 1 Low \"Wolf Grey\", размер 40, Серо-белый",
     "article": "603699994",
-    "basePrice": 1950540.0,
+    "basePrice": 1948720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/38671b5450d5461ba1951fd00172697b.jpg"
@@ -116777,7 +117314,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1591929",
     "sizePrices": {
       "40": {
-        "price": 1950540.0,
+        "price": 1948720.0,
         "currency": "UZS"
       }
     },
@@ -119296,7 +119833,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 1 Low White Brown Purple, размер 40, Белый, коричневый, фиолетовый",
     "article": "630137435",
-    "basePrice": 2928540.0,
+    "basePrice": 2926720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230821/0ee24bd2404f43e0acd0ac139865012f.jpg"
@@ -119328,7 +119865,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/5889404",
     "sizePrices": {
       "40": {
-        "price": 2928540.0,
+        "price": 2926720.0,
         "currency": "UZS"
       }
     },
@@ -119617,7 +120154,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 3 \"Fear\", размер 40",
     "article": "618391503",
-    "basePrice": 2890320.0,
+    "basePrice": 2892140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231116/6aa95d072bf64ec6aec3c829512577b0.jpg"
@@ -119650,7 +120187,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3971820",
     "sizePrices": {
       "40": {
-        "price": 2890320.0,
+        "price": 2892140.0,
         "currency": "UZS"
       }
     },
@@ -121247,7 +121784,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan Courtside 23 Concord, размер 40",
     "article": "418704589",
-    "basePrice": 1748520.0,
+    "basePrice": 1757620.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/693167a59e2140ad81813d92129c9042.jpg"
@@ -121282,7 +121819,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/69785",
     "sizePrices": {
       "40": {
-        "price": 1748520.0,
+        "price": 1757620.0,
         "currency": "UZS"
       }
     },
@@ -122540,15 +123077,20 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Jordan",
-    "name": "Jordan Courtside 23, размер 42",
-    "article": "111918612",
-    "basePrice": 3110540.0,
+    "name": "Jordan Courtside 23, размер 42.5",
+    "article": "111918613",
+    "basePrice": 3156040.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/9d6e85218064400db53fbfcc33abb9db.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "42.5",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "description": "Jordan Courtside 23",
     "sourceUrl": "https://pont.uz/product/18654",
@@ -122556,9 +123098,13 @@ window.GD_FEED = [
       "42": {
         "price": 3110540.0,
         "currency": "UZS"
+      },
+      "42.5": {
+        "price": 3156040.0,
+        "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -123198,15 +123744,21 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Jordan",
-    "name": "Jordan одежда (арт. DX6596-010), размер XS, Черный",
-    "article": "616147016",
-    "basePrice": 2282540.0,
+    "name": "Jordan одежда (арт. DX6596-010), размер S, Черный",
+    "article": "616147017",
+    "basePrice": 1950540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/ff169cd8e9694f10a08d8d78dabffdda.png"
     ],
     "sizes": [
-      "XS"
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
     ],
     "description": "Jordan одежда (арт. DX6596-010)",
     "sourceUrl": "https://pont.uz/product/3565551",
@@ -123214,9 +123766,13 @@ window.GD_FEED = [
       "XS": {
         "price": 2282540.0,
         "currency": "UZS"
+      },
+      "S": {
+        "price": 1950540.0,
+        "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -124433,7 +124989,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan Zion 2 PF, размер 42.5",
     "article": "617760622",
-    "basePrice": 1692100.0,
+    "basePrice": 1673900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/71a1e8a6591348339d7e4456de1895c0.jpg"
@@ -124465,7 +125021,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/3858766",
     "sizePrices": {
       "42.5": {
-        "price": 1692100.0,
+        "price": 1673900.0,
         "currency": "UZS"
       }
     },
@@ -128061,7 +128617,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 3 \"Ivory\", размер 40",
     "article": "623881372",
-    "basePrice": 3008620.0,
+    "basePrice": 2988600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240122/0ffe68e722cb4dae82fd81813739ed86.jpg"
@@ -128097,7 +128653,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/4866624",
     "sizePrices": {
       "40": {
-        "price": 3008620.0,
+        "price": 2988600.0,
         "currency": "UZS"
       }
     },
@@ -128857,7 +129413,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240622/40d421d51f9d4b12b8e1ad08443d85d9.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "description": "Jordan Luka 3 PF",
     "sourceUrl": "https://pont.uz/product/13045878",
@@ -128867,7 +129432,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -133671,7 +134236,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240720/104980fd19bb4060bc572b4ffa6c9049.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "description": "Jordan Luka 3 PF TEAM BANK",
     "sourceUrl": "https://pont.uz/product/13985139",
@@ -133681,7 +134255,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -134862,23 +135436,34 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan Luka 77 PF Black, размер 40, Черный",
     "article": "809386539",
-    "basePrice": 1116120.0,
+    "basePrice": 1112480.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250326/3bafea15d60941c98acb5ef923846fe4.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "45.5",
+      "46",
+      "47.5"
     ],
     "description": "Jordan Luka 77 PF Black",
     "sourceUrl": "https://pont.uz/product/20507776",
     "sizePrices": {
       "40": {
-        "price": 1116120.0,
+        "price": 1112480.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -136812,7 +137397,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 1 Low OG \"Mystic Navy\", размер 39",
     "article": "611840287",
-    "basePrice": 2573740.0,
+    "basePrice": 2497300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/42ad202dff0c4b9a89b860656c103f52.jpg"
@@ -136848,7 +137433,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/2886407",
     "sizePrices": {
       "39": {
-        "price": 2573740.0,
+        "price": 2497300.0,
         "currency": "UZS"
       }
     },
@@ -136909,7 +137494,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Air Jordan 6 Retro \"Mint Foam\", размер 35.5",
     "article": "604275048",
-    "basePrice": 1506460.0,
+    "basePrice": 1445540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/167ea3d3277d439fae5a70404e8ba383.jpg"
@@ -136940,7 +137525,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/1680641",
     "sizePrices": {
       "35.5": {
-        "price": 1506460.0,
+        "price": 1445540.0,
         "currency": "UZS"
       }
     },
@@ -137617,7 +138202,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan Jumpman Hustle PF, размер 40",
     "article": "331206589",
-    "basePrice": 1299940.0,
+    "basePrice": 1279920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/e2e4bc536fd341059efd824dfab93b5e.jpg"
@@ -137642,7 +138227,7 @@ window.GD_FEED = [
     "sourceUrl": "https://pont.uz/product/55202",
     "sizePrices": {
       "40": {
-        "price": 1299940.0,
+        "price": 1279920.0,
         "currency": "UZS"
       }
     },
@@ -140137,7 +140722,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240619/f068ab76720c45f989d2cc14c4b562c6.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "40",
+      "40.5",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47.5"
     ],
     "description": "Jordan Tatum 2 GPX PF",
     "sourceUrl": "https://pont.uz/product/11899015",
@@ -140147,7 +140741,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -150949,9 +151543,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240426/a07d25eccdbf48f0aaeddcc509525533.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240426/42977a0294314ae3878a140661f11136.jpg",
+      "https://cdn.poizon.com/node-common/JUU2JTlDJUFBJUU2JUEwJTg3JUU5JUEyJTk4LTEtJUU2JTgxJUEyJUU1JUE0JThEJUU3JTlBJTg0LSVFNiU4MSVBMiVFNSVBNCU4RCVFNyU5QSU4NC0lRTYlODElQTIlRTUlQTQlOEQlRTclOUElODQtJUU2JTgxJUEyJUU1JUE0JThEJUU3JTlBJTg0MTY4Mzg1NTMxMTkxOA==.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240426/deab4670f1264416a1331f76cc128c82.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230512/462ab64222fc4bb2b708745fb7947e2c.jpg",
-      "https://cdn.poizon.com/node-common/JUU2JTlDJUFBJUU2JUEwJTg3JUU5JUEyJTk4LTEtJUU2JTgxJUEyJUU1JUE0JThEJUU3JTlBJTg0LSVFNiU4MSVBMiVFNSVBNCU4RCVFNyU5QSU4NC0lRTYlODElQTIlRTUlQTQlOEQlRTclOUElODQtJUU2JTgxJUEyJUU1JUE0JThEJUU3JTlBJTg0MTY4Mzg1NTMxMTkxOA==.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20230512/462ab64222fc4bb2b708745fb7947e2c.jpg"
     ],
     "sizes": [],
     "description": "Jordan Backpack China Red",
@@ -154331,23 +154925,29 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan 6 Rings \"Fitness Red\", размер 40",
     "article": "601750689",
-    "basePrice": 1914140.0,
+    "basePrice": 1877740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/3a441c3bfa1a430e95aff85c21c4ea70.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "description": "Jordan 6 Rings \"Fitness Red\"",
     "sourceUrl": "https://pont.uz/product/1263141",
     "sizePrices": {
       "40": {
-        "price": 1914140.0,
+        "price": 1877740.0,
         "currency": "UZS"
       }
     },
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -159237,9 +159837,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Jordan",
-    "name": "Air Jordan 13 Retro \"Black Flint\", размер 40.5",
-    "article": "614498094",
-    "basePrice": 3392540.0,
+    "name": "Air Jordan 13 Retro \"Black Flint\", размер 41",
+    "article": "614498095",
+    "basePrice": 2937640.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/d8959e1a5d2747f2b3fb32ae713e8869.jpg"
@@ -159265,6 +159865,10 @@ window.GD_FEED = [
     "sizePrices": {
       "40.5": {
         "price": 3392540.0,
+        "currency": "UZS"
+      },
+      "41": {
+        "price": 2937640.0,
         "currency": "UZS"
       }
     },
@@ -159671,7 +160275,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan x Travis Scott Hoodie Brown, размер S, Коричневый",
     "article": "675724920",
-    "basePrice": 1156160.0,
+    "basePrice": 1152520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/0f18d7561c9c484ab8b8ca3d145f3b16.jpeg"
@@ -159687,7 +160291,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1156160.0,
+        "price": 1152520.0,
         "currency": "UZS"
       }
     },
@@ -160428,12 +161032,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251211/d48791cda91245e183f46d055e7ce337.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/31ce8fc1ed8c482c81e5d3496be4b403.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/5958731375724a76af0e1da46bb2b224.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/8eb0adb23a314b4aad60c4f78b932aaf.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230608/0bc7c3f37bd644dc8661cdc1c3edbaf1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061214/abd1854e4534690f194088d5bd030cc2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061214/0fd656034a0918fb13a3fde04c8e8cf2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230608/a7c577a6cad74d50a1dae376a051127b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230608/373be871dff244a3baef451877cd8139.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/8eb0adb23a314b4aad60c4f78b932aaf.jpg"
     ],
     "sizes": [
       "40",
@@ -161616,7 +162215,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240729/ef8f978afd4e4b0aa66513869c4f2fa9.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "40",
+      "40.5",
+      "42",
+      "42.5",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "39.5": {
@@ -161626,7 +162232,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Kahana 8 Black White",
     "sourceUrl": "https://pont.uz/product/14249321",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-649344293",
@@ -161923,23 +162530,37 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Court Mz, размер 37",
     "article": "603285866",
-    "basePrice": 1066980.0,
+    "basePrice": 1056060.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/38022a01e0b443c8b0ec40e5e40f872a.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "36",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "37": {
-        "price": 1066980.0,
+        "price": 1056060.0,
         "currency": "UZS"
       }
     },
     "description": "ASICS Court Mz",
     "sourceUrl": "https://pont.uz/product/1527395",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-622283791",
@@ -163054,16 +163675,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/17f0fb7a6a24429ba229956cec00397a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120809/ef8db99af3490f04218960ab11befcfd.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025120809/2c43937976dbcdb7f6105ed0b145a787.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/5557e6bd99994beb957bc73b21ab206d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/6d3a277b52964ea7b8460fbb60ecec8e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025120809/2c43937976dbcdb7f6105ed0b145a787.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/01220ca24df544f09838b9ddbffb88fa.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/ddc6dc3f48584c90acff9d856751f993.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061305/5ed9013f3ac53ff46b346a920f20566b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061305/642f51659475de68ce5677ceaddbae4d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/4ab643adc29841a9840d55c40c5650a6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/10121c15be8544a69fca7a2f42ae2891.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/cc48e291c7384272b8cea86455552d9e.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/01220ca24df544f09838b9ddbffb88fa.jpg"
     ],
     "sizes": [
       "39",
@@ -163470,25 +164085,34 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Asics",
-    "name": "ASICS Court Mz 2.0 White Red, размер 37, Белый",
-    "article": "627004066",
-    "basePrice": 1063340.0,
+    "name": "ASICS Court Mz 2.0 White Red, размер 37.5, Белый",
+    "article": "627004067",
+    "basePrice": 1272640.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230713/afe7a7f8c08b4c4aa7248590397eb8af.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "36",
+      "38",
+      "41.5"
     ],
     "sizePrices": {
       "37": {
         "price": 1063340.0,
         "currency": "UZS"
+      },
+      "37.5": {
+        "price": 1272640.0,
+        "currency": "UZS"
       }
     },
     "description": "ASICS Court Mz 2.0 White Red",
     "sourceUrl": "https://pont.uz/product/5427134",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-643462849",
@@ -163823,7 +164447,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-170, размер 37",
     "article": "601296925",
-    "basePrice": 1083360.0,
+    "basePrice": 1081540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/083bedd9302e4e50916ba66b808210f7.jpg"
@@ -163849,7 +164473,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "37": {
-        "price": 1083360.0,
+        "price": 1081540.0,
         "currency": "UZS"
       }
     },
@@ -164973,7 +165597,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240208/e15ff8511d8e4a33ad1c5c6e18905abe.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "45",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "39": {
@@ -164983,7 +165621,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Rocket 11 White Black",
     "sourceUrl": "https://pont.uz/product/8932012",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-650078916",
@@ -165333,7 +165972,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Contend 4, размер 39",
     "article": "601207331",
-    "basePrice": 1056060.0,
+    "basePrice": 1059700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/d19f6c9a00164870b6bafd4688de9e96.jpg"
@@ -165356,7 +165995,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1056060.0,
+        "price": 1059700.0,
         "currency": "UZS"
       }
     },
@@ -166060,7 +166699,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250118/f408fbe8501347afb118e6aab4e6119c.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "46.5"
     ],
     "sizePrices": {
       "36": {
@@ -166070,7 +166724,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Kahana TR V4 White Green",
     "sourceUrl": "https://pont.uz/product/18877040",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-869955948",
@@ -166498,7 +167153,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Venture 6, размер 36",
     "article": "618439718",
-    "basePrice": 1023300.0,
+    "basePrice": 1021480.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/3c4a5652044a4e3684d87a9c8539d55e.jpg"
@@ -166517,7 +167172,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1023300.0,
+        "price": 1021480.0,
         "currency": "UZS"
       }
     },
@@ -167015,7 +167670,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240824/612de10c6661447aacc35e7c15af63bb.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "46"
     ],
     "sizePrices": {
       "36": {
@@ -167025,7 +167694,8 @@ window.GD_FEED = [
     },
     "description": "ASICS GT-2160 Silver White Green",
     "sourceUrl": "https://pont.uz/product/15144606",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-707030319",
@@ -167441,7 +168111,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230711/9fd8cc2ba60f475fb2e0860a4283ecdf.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "37": {
@@ -167451,7 +168134,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Sonoma SE",
     "sourceUrl": "https://pont.uz/product/5402427",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-795454167",
@@ -167694,7 +168378,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/07cab2365943440fa2e27c00f5182b85.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -167704,7 +168396,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/1073375",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1011B831-250",
@@ -168411,16 +169104,11 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/47b52cedc3d7445aa336ceb2e86e07f3.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120909/202dbaced0931aa5b2931aeeb27b9b14.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/d442ea05a71b493e890588f88a1c3f3c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/813a6cf4812a428e93d13f08cf45a361.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/f60b55d2ed8c44b5a0e244025863aada.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120909/8549daf786a8826e62293f519b11d19c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/d442ea05a71b493e890588f88a1c3f3c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/9ee2440c2fae4dcf825794fa5f2511d6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231207/fdc1a567987246a58ba09c0e4767702d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/e92db9fb572d67260368ad8b25c48797.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/9a3b668b07c3acaf490c98d66aea46b7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231207/255bd19292ff4212b4b2e6839aed488e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231207/c08d9c4453d340459357264d6043f4c5.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/9ee2440c2fae4dcf825794fa5f2511d6.jpg"
     ],
     "sizes": [
       "35",
@@ -168897,7 +169585,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240203/103e0e2a92464f9cab6c5f38b722e627.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "39": {
@@ -168907,7 +169603,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Exalt 2 Beige",
     "sourceUrl": "https://pont.uz/product/8861136",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617809057",
@@ -170053,7 +170750,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230918/0d0a92a0de094939b1e8350112adb00e.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "40"
     ],
     "sizePrices": {
       "36": {
@@ -170063,7 +170761,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Fuse OG Deep Blue",
     "sourceUrl": "https://pont.uz/product/6324204",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602099019",
@@ -170416,7 +171115,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-1090 V2, размер 40",
     "article": "612063720",
-    "basePrice": 1586540.0,
+    "basePrice": 1919600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220805/5581899b757348d0ad6fd439ab6aae8c.jpg"
@@ -170447,7 +171146,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1586540.0,
+        "price": 1919600.0,
         "currency": "UZS"
       }
     },
@@ -170668,7 +171367,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241211/d158d2f574954d7485130b5da696e637.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "46",
+      "48",
+      "48.5"
     ],
     "sizePrices": {
       "40.5": {
@@ -170678,7 +171385,8 @@ window.GD_FEED = [
     },
     "description": "ASICS GEL-NIMBUS 27 Black",
     "sourceUrl": "https://pont.uz/product/18413025",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-693141093",
@@ -171092,16 +171800,11 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251207/a99d5e203e794ffc9833be4a748bd416.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/9836353ade6b433aa46448a9c25401ba.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251207/48307781750d4b83815b8493d681cfcf.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/74e9bddf9e9f450fa3922875280fa9b9.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/79cf0614845c476b92ac1ae3270b6153.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/ba54ce5b534840c7a4c0859d67f829d5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251207/48307781750d4b83815b8493d681cfcf.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251207/99f498525f9947daa08fbd20d5f6982f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231206/bb1f7a9a8355497b80ea1763b80dd60f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/47750d895be6cf12b3c78b32844ee3ed.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/0dbb8fd99d8a2ad17fce077e7425ee25.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231206/fb3fcd3e60ff47ca8b7d49e69159ba26.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231206/75ab8152692b4c14a14ff1db7bbc9e12.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251207/99f498525f9947daa08fbd20d5f6982f.jpg"
     ],
     "sizes": [
       "39",
@@ -172056,7 +172759,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240802/4b3c54f663d24987ab3fce4320d5fb55.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "46.5"
     ],
     "sizePrices": {
       "37.5": {
@@ -172066,7 +172782,8 @@ window.GD_FEED = [
     },
     "description": "KIKO KOSTADINOV x Asics GEL-Quantum Kinetic",
     "sourceUrl": "https://pont.uz/product/14425306",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602435926",
@@ -172439,14 +173156,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/40f435aa69a64330b4b579006e3b37e7.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120603/d84ae38917e961550876f9538313393f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/b12d391512a64e478725f9674f383ed0.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/1d24272d050d41928413e7646af6d9a3.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/b50efc44e3d541838cc4a279677765fd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231201/64ba9617df684336ae2616bd4c409995.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/7a3142c7d190e0fa2946194837c5ccc4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/15b194066621397f61466c99e0a136ca.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231201/9f01f3b40b4040e29630dacc7133feb0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231201/33d1ab54f42b4a428c8997747e93135a.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/b12d391512a64e478725f9674f383ed0.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/b50efc44e3d541838cc4a279677765fd.jpg"
     ],
     "sizes": [
       "37",
@@ -173077,7 +173789,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231216/0edc3489a3ac42679e9057c07f92b4f6.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "39",
+      "40.5",
+      "42",
+      "44"
     ],
     "sizePrices": {
       "37": {
@@ -173087,7 +173803,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Fuse",
     "sourceUrl": "https://pont.uz/product/7801787",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604523607",
@@ -173696,7 +174413,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20260214/1d74e9f207f64bbb8f3c0e3971490d9c.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "45",
+      "46",
+      "46.5",
+      "47"
     ],
     "sizePrices": {
       "36": {
@@ -173706,7 +174439,8 @@ window.GD_FEED = [
     },
     "description": "ASICS SUPERBLAST 3",
     "sourceUrl": "https://pont.uz/product/37571735",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1201A440-300",
@@ -174144,23 +174878,26 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Kahana 8, размер 36, Серый коричневый",
     "article": "638093456",
-    "basePrice": 1586540.0,
+    "basePrice": 1513740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231031/67155fc58e0849ed873177c9401fd0bb.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5"
     ],
     "sizePrices": {
       "36": {
-        "price": 1586540.0,
+        "price": 1513740.0,
         "currency": "UZS"
       }
     },
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/6945387",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-692661425",
@@ -174383,7 +175120,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220803/5689dd2a2d4f4614a814cb46ebaebea0.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "46.5",
+      "47"
     ],
     "sizePrices": {
       "39": {
@@ -174393,7 +175143,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/3130883",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-625063304",
@@ -174732,23 +175483,26 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "KIKO x Asics Gel-Sonoma 15-50 Brown, размер 39",
     "article": "616290535",
-    "basePrice": 1586540.0,
+    "basePrice": 1568340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/408c78c309074251a409d23be8e38e0a.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40.5",
+      "42"
     ],
     "sizePrices": {
       "39": {
-        "price": 1586540.0,
+        "price": 1568340.0,
         "currency": "UZS"
       }
     },
     "description": "KIKO x Asics Gel-Sonoma 15-50 Brown",
     "sourceUrl": "https://pont.uz/product/3591563",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-682883152",
@@ -175777,7 +176531,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250123/e545076bb37641b38bfc5d90c73960c0.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "45",
+      "46",
+      "46.5",
+      "47"
     ],
     "sizePrices": {
       "40.5": {
@@ -175787,7 +176550,8 @@ window.GD_FEED = [
     },
     "description": "ASICS GEL-NIMBUS 27",
     "sourceUrl": "https://pont.uz/product/19405304",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1201A688-001",
@@ -176218,7 +176982,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/3ccdbdeaa2f64af4a9194be7ce63409d.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "40.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "37.5": {
@@ -176228,7 +177000,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Spotlyte Low V2",
     "sourceUrl": "https://pont.uz/product/3126840",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-917274851",
@@ -177543,7 +178316,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220722/7ba1c4f8e4064d4bb910f519d8ff937a.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "39.5"
     ],
     "sizePrices": {
       "38": {
@@ -177553,7 +178327,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Lyte 3 OG Brown Red",
     "sourceUrl": "https://pont.uz/product/3079662",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612064350",
@@ -177944,23 +178719,25 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS Gel-Tactic 12, размер 41.5, Белый и оранжевый",
     "article": "691260425",
-    "basePrice": 1245340.0,
+    "basePrice": 1239880.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240706/41643152a8d74dc08ac8e3326058af35.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "42"
     ],
     "sizePrices": {
       "41.5": {
-        "price": 1245340.0,
+        "price": 1239880.0,
         "currency": "UZS"
       }
     },
     "description": "ASICS Gel-Tactic 12",
     "sourceUrl": "https://pont.uz/product/12703728",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608122469",
@@ -178288,25 +179065,39 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Asics",
-    "name": "ASICS Gel-1090 V2, размер 37.5, Темно-серый",
-    "article": "727118922",
-    "basePrice": 1281740.0,
+    "name": "ASICS Gel-1090 V2, размер 37, Темно-серый",
+    "article": "727118921",
+    "basePrice": 1352720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240822/e4d1839ed9df42a78d53032c233b612c.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "37",
+      "36",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "44",
+      "46"
     ],
     "sizePrices": {
       "37.5": {
         "price": 1281740.0,
         "currency": "UZS"
+      },
+      "37": {
+        "price": 1352720.0,
+        "currency": "UZS"
       }
     },
     "description": "ASICS Gel-1090 V2",
     "sourceUrl": "https://pont.uz/product/15083985",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-795371497",
@@ -178741,7 +179532,7 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "ASICS GEL-Nimbus 10.1, размер 36, Темно-синий с черным оттенком",
     "article": "693439035",
-    "basePrice": 2464540.0,
+    "basePrice": 1768540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240619/a803f7a97a6d4206a031abb6213245d1.jpg"
@@ -178768,7 +179559,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 2464540.0,
+        "price": 1768540.0,
         "currency": "UZS"
       }
     },
@@ -179515,7 +180306,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230926/10eeb6fb585f4bdfa1e39112a4e4b4b3.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "36": {
@@ -179525,7 +180318,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Fuse",
     "sourceUrl": "https://pont.uz/product/6493018",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609056878",
@@ -179804,7 +180598,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240306/2967281fb53447c1bb3bc3243409aad3.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5"
     ],
     "sizePrices": {
       "36": {
@@ -179814,7 +180613,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/9415691",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-704854344",
@@ -180396,7 +181196,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250519/6b29bb4b7e084f41a1ea4d966f48fa30.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5"
     ],
     "sizePrices": {
       "36": {
@@ -180406,7 +181213,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/11339737",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1201A807-001",
@@ -181025,7 +181833,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241209/405ab275a1fd42668cc9b8a960428b30.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38",
+      "44"
     ],
     "sizePrices": {
       "37": {
@@ -181035,7 +181846,8 @@ window.GD_FEED = [
     },
     "description": "ASICS SUPERBLAST 2",
     "sourceUrl": "https://pont.uz/product/18324130",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600892505",
@@ -181302,23 +182114,37 @@ window.GD_FEED = [
     "brand": "Asics",
     "name": "KIKO KOSTADINOV x Asics, размер 37.5, Коричневый",
     "article": "638209424",
-    "basePrice": 4347940.0,
+    "basePrice": 4402540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231031/416f5908f9ba4a2d941ad8c19a01f5de.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "36",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "46"
     ],
     "sizePrices": {
       "37.5": {
-        "price": 4347940.0,
+        "price": 4402540.0,
         "currency": "UZS"
       }
     },
     "description": "KIKO KOSTADINOV x Asics",
     "sourceUrl": "https://pont.uz/product/6955419",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602435194",
@@ -181610,7 +182436,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240614/7bc02381113d4e8b81a281304b13fd46.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "36",
+      "37",
+      "39.5"
     ],
     "sizePrices": {
       "37.5": {
@@ -181620,7 +182449,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Resolution 9",
     "sourceUrl": "https://pont.uz/product/12733064",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-656883414",
@@ -181660,7 +182490,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250108/19a5159e076346be9152e39ba919db8e.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "37.5": {
@@ -181670,7 +182512,8 @@ window.GD_FEED = [
     },
     "description": "ASICS GEL-Quantum Kinetic Black Brown",
     "sourceUrl": "https://pont.uz/product/19071443",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617230868",
@@ -181997,14 +182840,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/bea5c802bae04564a6b05d4e334cfe2d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120913/b11bd57bdda9296bc4dfb550b6b45e8e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2026033116/7939a904c227560d18fab708a8e67bc8.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/05e5434847fa48ca8492c21e630bd08e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/e1fabbb37e9748a99509561566a228ca.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240419/2c4258a4a8a24489b4d6f06e453131ec.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061719/ab239be5b4327b8b0ffab9e827e4df1d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061719/f7c4deba8214ba1ec09607cf244155bc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240419/9a0fdf85c6904eaebcd0fcded9400558.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240419/5a2176ebf22149268069f66cbdc34249.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2026033116/7939a904c227560d18fab708a8e67bc8.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/e1fabbb37e9748a99509561566a228ca.jpg"
     ],
     "sizes": [
       "36",
@@ -182956,12 +183794,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/e0b70e80a8d14d2096c44ee7ee98e0de.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/6b03bf289ca648fe8c8e1a1d2687a782.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/d7b2945c005f4a2a97d9ca9aa576e7c5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231221/839168fed96e4678951ef141c345a3c7.png",
-      "https://cdn.poizon.com/pro-img/origin-img/20231221/958962c79f5a42be95adea5411807074.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061714/74010a92171ed4e929d441c66d97402c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061714/3b0b27bf06b6c384f1758e63d59b7a12.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231221/7fb7398ac870468f93694175d23ebde8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231221/eeee24ff57624637a7876f824cbc7f87.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20231221/839168fed96e4678951ef141c345a3c7.png"
     ],
     "sizes": [
       "39",
@@ -183315,7 +184148,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240701/f75d28709d3e44cdbc484fced8d25184.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "45"
     ],
     "sizePrices": {
       "37": {
@@ -183325,7 +184160,8 @@ window.GD_FEED = [
     },
     "description": "KIKO KOSTADINOV x Asics GEL-NOVALIS Black Red",
     "sourceUrl": "https://pont.uz/product/7186954",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-624768660",
@@ -183957,7 +184793,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240808/a67a5d85047e4accb364a10dee8c468b.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "47"
     ],
     "sizePrices": {
       "41.5": {
@@ -183967,7 +184804,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Netburner Ballistic FF 3 White",
     "sourceUrl": "https://pont.uz/product/14599011",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1201A291-500",
@@ -184459,7 +185297,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230928/4bb72b6c719c4b5598862af913b48a53.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "36": {
@@ -184469,7 +185318,8 @@ window.GD_FEED = [
     },
     "description": "Above The Clouds x Asics GT-2160 Silver Green",
     "sourceUrl": "https://pont.uz/product/6524021",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-795457493",
@@ -185123,7 +185973,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220317/7122a01d7fd54bad93e09ab5b2e28c70.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "43.5"
     ],
     "sizePrices": {
       "41.5": {
@@ -185133,7 +185984,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Nandi White Green",
     "sourceUrl": "https://pont.uz/product/2622429",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626958988",
@@ -185454,7 +186306,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250302/e309c36329af41b3b17a423a74b612aa.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "39",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "36": {
@@ -185464,7 +186328,8 @@ window.GD_FEED = [
     },
     "description": "ASICS GEL-KINETIC FLUENT White Silver",
     "sourceUrl": "https://pont.uz/product/20563100",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1051A080-600",
@@ -186714,13 +187579,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025121109/538821da168571a4871d33b51a25a86e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/c14afcfeb28e4fb7bbf8094f69848ca9.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/1560a2abe8be47aaa43c447b4f84812c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/c784c3d1d034449a8298166ad3a6e6f8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/ecc52d6e041e46ea8ad1fe7aa73720d6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061520/5c615771dd2b499c8f306153ba2b1907.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061520/318f5b1d7953dd49afacdda19168ad04.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/2be319b1f60b471ea9441c22d37b78d9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/c77a7132e0394a2895e51205f36c18da.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/423fc663ddf442a9af5ce951083eda76.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/c784c3d1d034449a8298166ad3a6e6f8.jpg"
     ],
     "sizes": [
       "35",
@@ -188041,7 +188900,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240111/73344bd0356c4aa4bb2a9440530417d3.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "47",
+      "49"
     ],
     "sizePrices": {
       "41.5": {
@@ -188051,7 +188912,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Lyte 3",
     "sourceUrl": "https://pont.uz/product/8264741",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1203A168-002",
@@ -188387,12 +189249,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120911/fb7a1ff566b9e23cc1cf5b510cc448f8.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120911/c763582449174a387c45e802bb6b01dc.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/a6f502bdd3c14ad3a67d8174ade38381.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/13ceda0088c647b9bde887499a4e9429.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/a6842553e3734daca7eacffb296aac11.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061220/d2d2348b28e166aae2344bab6a229449.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061220/d77e3fa5d68c045d3399865ad9a52fdc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/8f45313510ea4a0787d4c7aa70681c9e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/3b23f3941d894bc3aad829294686c84c.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/13ceda0088c647b9bde887499a4e9429.jpg"
     ],
     "sizes": [
       "39",
@@ -188828,7 +189685,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230802/f8d66929708b4ab58c42990d4c256b5d.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "45",
+      "46.5"
     ],
     "sizePrices": {
       "39.5": {
@@ -188838,7 +189701,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Kinsei Max",
     "sourceUrl": "https://pont.uz/product/5647736",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-621410508",
@@ -189201,7 +190065,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240120/a19ac6ee97bf4e0f8ea3172adb9d90f7.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "44"
     ],
     "sizePrices": {
       "42": {
@@ -189211,7 +190076,8 @@ window.GD_FEED = [
     },
     "description": "KIKO KOSTADINOV x Asics GEL-Terrain US4-S",
     "sourceUrl": "https://pont.uz/product/8482756",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608992255",
@@ -190414,7 +191280,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250621/a437592463cd4b2daaa8ba0b76b7e32a.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "39.5": {
@@ -190424,7 +191297,8 @@ window.GD_FEED = [
     },
     "description": "ASICS NETBURNER BALLISTIC FF 4 Black",
     "sourceUrl": "https://pont.uz/product/25142046",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618767133",
@@ -191069,7 +191943,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231216/f98ccff50ab2402ab51c014b23932ddd.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "40.5",
+      "44"
     ],
     "sizePrices": {
       "36": {
@@ -191079,7 +191956,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Fuse \"New Year Edition\"",
     "sourceUrl": "https://pont.uz/product/7801567",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-653663437",
@@ -191527,7 +192405,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240815/f1293c84b53d416eba979b73fe0b26d9.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "46.5"
     ],
     "sizePrices": {
       "40.5": {
@@ -191537,7 +192421,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Burst 28",
     "sourceUrl": "https://pont.uz/product/14837645",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-650481706",
@@ -191844,25 +192729,42 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Asics",
-    "name": "ASICS GEL-KINETIC FLUENT Black, размер 36, Черный",
-    "article": "793078813",
-    "basePrice": 2408120.0,
+    "name": "ASICS GEL-KINETIC FLUENT Black, размер 37, Черный",
+    "article": "793078814",
+    "basePrice": 3092340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250112/4bd8a99ef9ce41a88305a8613dc7283d.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "39.5",
+      "40",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "36": {
         "price": 2408120.0,
         "currency": "UZS"
+      },
+      "37": {
+        "price": 3092340.0,
+        "currency": "UZS"
       }
     },
     "description": "ASICS GEL-KINETIC FLUENT Black",
     "sourceUrl": "https://pont.uz/product/19145246",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-783517456",
@@ -192128,7 +193030,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230925/1fdb718a8d414c00b4d26818f06ce676.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -192138,7 +193046,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Venture 8 Brown Grey",
     "sourceUrl": "https://pont.uz/product/6469487",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-691516015",
@@ -193293,7 +194202,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220315/ada9f3a70cd3466ea4f226addb91e5f3.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "42",
+      "42.5",
+      "44"
     ],
     "sizePrices": {
       "41.5": {
@@ -193303,7 +194215,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Quantum 360 6 Black Yellow Silver",
     "sourceUrl": "https://pont.uz/product/2596962",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-951766825",
@@ -193771,16 +194684,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/28e550851ccf4a8abf24cbf84f255e70.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121005/ab002864d1e840636d50db690f7a67da.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/19b637b641d247a9844b5303bb2b9fb6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121005/0447ed002a047b03672f7a0fdafd552f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/2fc13ccde2684be78b5b8e5e6467c607.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/19b637b641d247a9844b5303bb2b9fb6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/25d4fda2255d4f95b7e9ba5a9853995f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220614/b0c6f96f2bef4e8780c30500df6a3815.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061305/e1e17cbb7d0caf44adaef318c109bb12.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061305/a9acf13ff5ae6659a09abe389201e707.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220614/e61e580362564ab898c6c4260ff79700.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220614/fa37782238f34ddc951dfbbaea1b6d5c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220614/517600da3c1c4776b46bf8f57c74c6e7.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/25d4fda2255d4f95b7e9ba5a9853995f.jpg"
     ],
     "sizes": [
       "35.5",
@@ -194946,7 +195853,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250621/cf65839238f44a5885137df433a23a8b.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "41.5": {
@@ -194956,7 +195870,8 @@ window.GD_FEED = [
     },
     "description": "ASICS MAGIC SPEED 4",
     "sourceUrl": "https://pont.uz/product/25129449",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609855622",
@@ -195562,7 +196477,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220213/a1530e85644649f2b4fd5af2ecb7617f.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42"
     ],
     "sizePrices": {
       "40": {
@@ -195572,7 +196488,8 @@ window.GD_FEED = [
     },
     "description": "Kiko Kostadinov x Asics Gel Burz 2",
     "sourceUrl": "https://pont.uz/product/1354266",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1023A009-500",
@@ -196065,7 +196982,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241213/066794ecf68b46f1ad6d4c2f962b2114.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "40.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "39.5": {
@@ -196075,7 +197001,8 @@ window.GD_FEED = [
     },
     "description": "ASICS MAGIC SPEED 4",
     "sourceUrl": "https://pont.uz/product/18461739",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-883463561",
@@ -196932,7 +197859,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220822/9998229d718843b293800fbeb11a2041.jpg"
     ],
     "sizes": [
-      "39.5"
+      "39.5",
+      "40"
     ],
     "sizePrices": {
       "39.5": {
@@ -196942,7 +197870,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-1090 Blue Brown",
     "sourceUrl": "https://pont.uz/product/3230288",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-905809035",
@@ -197899,12 +198828,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/f78e56c8fd7d4a22b5bf7fae3b005bb3.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/3d30cfd8121b4955af0e0b057fa2c470.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/81d058d758c644a98897dc022c712e39.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/baa8c3748386456d8194d5773a7d13c6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231219/fc514a223fa747c8954e18efa4ecac75.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061714/78f9b48023118f8abfe62954059d67d0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061714/3374db08a7711d35e4d873a595bb3cc5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231219/0eb0f35e03eb4cf6ab3a7db0facc154f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231219/b956b413aec24c86a1a88ff0d4ec4b8a.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/baa8c3748386456d8194d5773a7d13c6.jpg"
     ],
     "sizes": [
       "35",
@@ -198631,7 +199555,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/7dc43ac877c44ff9947bf472e5b63633.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "36": {
@@ -198641,7 +199575,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gel-Kahana TR",
     "sourceUrl": "https://pont.uz/product/2191298",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-704081061",
@@ -198967,7 +199902,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/971d7e1b4a5540d0a345af2626113b1f.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "39.5",
+      "43.5"
     ],
     "sizePrices": {
       "38": {
@@ -198977,7 +199914,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Court Trail",
     "sourceUrl": "https://pont.uz/product/1510454",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-633469397",
@@ -199201,7 +200139,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231010/74806435b0734691b0af0c3da8d27279.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "36",
+      "42",
+      "42.5",
+      "43.5",
+      "44",
+      "46"
     ],
     "sizePrices": {
       "41.5": {
@@ -199211,7 +200155,8 @@ window.GD_FEED = [
     },
     "description": "KIKO x Asics Gel-Flexkee OTTO 958",
     "sourceUrl": "https://pont.uz/product/5913496",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-898913465",
@@ -199251,7 +200196,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/3de166197611490caff563927ef2bea9.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "39.5",
+      "41.5",
+      "42",
+      "42.5",
+      "43.5"
     ],
     "sizePrices": {
       "39": {
@@ -199261,7 +200211,8 @@ window.GD_FEED = [
     },
     "description": "ASICS Gelburst 26 Black Green",
     "sourceUrl": "https://pont.uz/product/2942286",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604326360",
@@ -199561,12 +200512,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/d9d9ff476db1420c88d9f0093150bfcf.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/95df9c238d9241b1ba5753ccad84ca1d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/4263182c3afc4e9c8fa8e6530b00aaa5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/f9b7281c8b7d4a569db1e0a621b9c687.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240424/0340b43917454e1382dba387acd72a79.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061202/552b29a6029a90c5e868c90e0ac1b919.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061202/76ed7195652be9b7f89b37e618f06ff4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240424/49a405f8b7c54d90909169e085054841.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240424/28e0447c856c4bd8a2fb5421319663bb.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/f9b7281c8b7d4a569db1e0a621b9c687.jpg"
     ],
     "sizes": [
       "37",
@@ -200328,7 +201274,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025030315/9a9e9ff1d62a7240577eb9a9103fab28.jpg"
     ],
     "sizes": [
-      "L"
+      "L",
+      "S",
+      "M",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "L": {
@@ -200338,7 +201288,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Garment Dyed Crew Sweat Bright White",
     "sourceUrl": "https://pont.uz/product/76492",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-7315N10B5V0029",
@@ -202157,7 +203108,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025031320/7eecbcc4126fe2c52655bd4143a27fee.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "XS",
+      "M",
+      "L",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "S": {
@@ -202167,7 +203123,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Garment Dyed Crew Sweat",
     "sourceUrl": "https://pont.uz/product/1307396",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-798285948",
@@ -205779,11 +206736,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250329/79ae3ef0b0124e43a4edaba7395848f7.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240829/6209c4edd23e45eab0854ce63b768b59.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260428/f20e04a3e7144c10beb18c5ece5a7556.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240829/44c760dc63f84b2cb85cf72e0c7a4d4f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240829/47b4f4ac807948ee9319cfc066d5a2e3.jpg",
-      "https://cdn.poizon.com/materialPicPath/06fd799a4fff46b19447fe5d7ac07e03.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20260428/f20e04a3e7144c10beb18c5ece5a7556.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20260428/1d8e45abcd814bf5ba9fadb2bad456a0.jpg"
+      "https://cdn.poizon.com/materialPicPath/06fd799a4fff46b19447fe5d7ac07e03.jpg"
     ],
     "sizes": [
       "XS",
@@ -206163,8 +207119,8 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250403/965dd2110375460880710ff9b4ca0890.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240820/f6bdde3f1d9b44518ce38cc2061ecde4.jpg",
       "https://cdn.poizon.com/materialPicPath/8917d754d6744e19b364d948c9969150.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240820/f6bdde3f1d9b44518ce38cc2061ecde4.jpg",
       "https://cdn.poizon.com/materialPicPath/f9e479a4e9d74c4cbaf4f34fb4c048ef.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251024/d566291e2e6f423283ac703ecf62aa02.jpg"
     ],
@@ -207074,7 +208030,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250329/bbc4a0114d5849018de3a9319f4010be.jpg"
     ],
     "sizes": [
-      "L"
+      "L",
+      "XXL",
+      "XXXL"
     ],
     "sizePrices": {
       "L": {
@@ -207084,7 +208042,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island топы (арт. 8115547A3-V0097)",
     "sourceUrl": "https://pont.uz/product/14629511",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-771543619-V0058",
@@ -209418,10 +210377,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250328/6797559b346440c98d3bab6d690a2b31.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220521/d156e932aab446d4b0a7a9c94b762d21.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220521/13fd3e62dd1c426fa2c308af42d4e58e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250420/1d45b643a6414f91aba11d8988974e2b.jpg",
-      "https://cdn.poizon.com/trade/gondor/10574848/20251208-c54ffdfc08c41503-w750h750.jpg",
-      "https://cdn.poizon.com/pro-img/20210204/af97e3a56c3f470bbf3db605e5cc3cd1.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20220521/13fd3e62dd1c426fa2c308af42d4e58e.jpg",
+      "https://cdn.poizon.com/trade/gondor/10574848/20251208-c54ffdfc08c41503-w750h750.jpg"
     ],
     "sizes": [
       "S",
@@ -209505,7 +210463,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040623/23183504e403a44ac9500d097533eec0.jpg"
     ],
     "sizes": [
-      "M"
+      "M",
+      "L"
     ],
     "sizePrices": {
       "M": {
@@ -209515,7 +210474,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island SS25 Ghost",
     "sourceUrl": "https://pont.uz/product/19845390",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1021886318",
@@ -210944,10 +211904,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025011717/3c6082a6c275cecb0b9c145fdf485416.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260420/f26d3b402cc14823b12a7aa7415fecce.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260420/c6bf241da6da415189ded479af37efeb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20260420/36909ff06c3d4112a1aa809a0b948e18.jpg",
-      "https://cdn.poizon.com/pro-img/commodity/2025030413/f4dacfc7fedb26d91b0d11f2796a7cbb.jpg",
-      "https://cdn.poizon.com/pro-img/commodity/2025030413/e2aa689f1f46b1659cfdc5b9c68cd2fa.jpg",
-      "https://cdn.poizon.com/pro-img/commodity/2025030413/450804a6765caff0644371fcbadeb14d.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20260420/36909ff06c3d4112a1aa809a0b948e18.jpg"
     ],
     "sizes": [
       "S",
@@ -212813,10 +213770,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250829/3fb6276dbc064e75a867a5c50c389d59.jpg",
       "https://cdn.poizon.com/materialPicPath/0fae78e9fefe44ba8073c1d32a006192.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250813/6beb063943234147adb281a5c5338d77.jpg",
       "https://cdn.poizon.com/materialPicPath/98d9ae47bb8b435988dca6ed43067a1b.jpg",
       "https://cdn.poizon.com/materialPicPath/f933e864803e4a6b98a24df50fd2fb52.jpg",
-      "https://cdn.poizon.com/materialPicPath/d4013d160d7741f1a0b7e6421b061cc0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250813/6beb063943234147adb281a5c5338d77.jpg"
+      "https://cdn.poizon.com/materialPicPath/d4013d160d7741f1a0b7e6421b061cc0.jpg"
     ],
     "sizes": [
       "S",
@@ -214562,9 +215519,8 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250420/1cf60b821d054c6ab619e1b264a7ed28.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250420/75187370b9d74564b3453e336dd5e7db.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250420/c85e497005a74c73ba0b0ee2593b5918.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250420/834c489818954f65a5cf88cfdd4217b9.jpg",
-      "https://cdn.poizon.com/materialPicPath/e947adc038a6486f82c75d2c6763400d.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20250420/c85e497005a74c73ba0b0ee2593b5918.jpg"
     ],
     "sizes": [
       "XS",
@@ -216304,7 +217260,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040811/1168b774f12d85fcc41f750c77cbcd93.jpg"
     ],
     "sizes": [
-      "31"
+      "31",
+      "32"
     ],
     "sizePrices": {
       "31": {
@@ -216314,7 +217271,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Stellina Series Sage Green",
     "sourceUrl": "https://pont.uz/product/5936203",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-79152NS82-V0029",
@@ -216645,7 +217603,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250801/86da7c7b43f54ba49252834542d1926d.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
     ],
     "sizePrices": {
       "S": {
@@ -216655,7 +217618,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Hooded Parka",
     "sourceUrl": "https://pont.uz/product/26858653",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-731511303-V0029",
@@ -218302,9 +219266,8 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025041010/2ed37dd815f1c0d839a0ec65a1c5897f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240301/ef80ccb4f4634b648b20a2d6e5bd0f25.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240301/c0c560d9953c4164b5f08d815fbeedf7.jpg",
       "https://cdn.poizon.com/materialPicPath/42900ac2cc9d4eefbc5c4000e3a8b8e1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20260429/7c08413212ac4d8d9186c08b2706bb44.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20240301/c0c560d9953c4164b5f08d815fbeedf7.jpg"
     ],
     "sizes": [
       "29",
@@ -219135,9 +220098,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250329/9642f239810e4fb5b1419441e5fe855c.jpg",
       "https://cdn.poizon.com/materialPicPath/062433053d7e4435a3c0ce9243b90861.jpg",
+      "https://cdn.poizon.com/materialPicPath/590e4217577146198104f2e6ed0899aa.jpg",
       "https://cdn.poizon.com/materialPicPath/f74af183e63d4ea4941e4934aa9814bd.jpg",
-      "https://cdn.poizon.com/materialPicPath/e9623cd4908b48348cae9e4b41fbeef2.jpg",
-      "https://cdn.poizon.com/materialPicPath/590e4217577146198104f2e6ed0899aa.jpg"
+      "https://cdn.poizon.com/materialPicPath/e9623cd4908b48348cae9e4b41fbeef2.jpg"
     ],
     "sizes": [
       "XS",
@@ -220075,7 +221038,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250721/fa807f35b6ac436a9735eec7192ac700.jpg"
     ],
     "sizes": [
-      "M"
+      "M",
+      "L"
     ],
     "sizePrices": {
       "M": {
@@ -220085,7 +221049,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Long Sleeve Zip Polo Shirt",
     "sourceUrl": "https://pont.uz/product/25658743",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-983402718",
@@ -220378,7 +221343,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/6fc9e2f16c0044038d982da237b09282.jpg"
     ],
     "sizes": [
-      "XXL"
+      "XXL",
+      "XXXL"
     ],
     "sizePrices": {
       "XXL": {
@@ -220388,7 +221354,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island SS23",
     "sourceUrl": "https://pont.uz/product/4577964",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-623413986",
@@ -221642,7 +222609,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20260303/567605f18a7145bdaa17c6e3945d2a78.jpg"
     ],
     "sizes": [
-      "28"
+      "28",
+      "29",
+      "30",
+      "31",
+      "33",
+      "34"
     ],
     "sizePrices": {
       "28": {
@@ -221652,7 +222624,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island SS26 Ghost",
     "sourceUrl": "https://pont.uz/product/39327666",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-616684388",
@@ -222058,11 +223031,11 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250405/fad6f351b8bd43a082eb9d3d8810283c.jpg",
       "https://cdn.poizon.com/materialPicPath/fbd328feb23442f9a4ef85071171e8bf.jpg",
-      "https://cdn.poizon.com/materialPicPath/e31ac26ba9c44c8c80d972a330de82a4.jpg",
-      "https://cdn.poizon.com/materialPicPath/4f1417c5417240b3b831f1c653c25b2c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260423/6d86233f7e9d41a48181a01ce67455d2.jpg",
       "https://cdn.poizon.com/materialPicPath/7d23da8e54ba44669118f5fd7e24aaa7.jpg",
-      "https://cdn.poizon.com/materialPicPath/216d05654d0b4a9985b10cf42059bee7.jpg"
+      "https://cdn.poizon.com/materialPicPath/e31ac26ba9c44c8c80d972a330de82a4.jpg",
+      "https://cdn.poizon.com/materialPicPath/216d05654d0b4a9985b10cf42059bee7.jpg",
+      "https://cdn.poizon.com/materialPicPath/4f1417c5417240b3b831f1c653c25b2c.jpg"
     ],
     "sizes": [
       "28",
@@ -223517,7 +224490,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250806/ba63988c6c694442a514b5977b8a3d05.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "L",
+      "XL",
+      "XXXL"
     ],
     "sizePrices": {
       "S": {
@@ -223527,7 +224503,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island одежда (арт. K2S154100010S0A23-V006B)",
     "sourceUrl": "https://pont.uz/product/27186903",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-731510404-V0029",
@@ -224267,11 +225244,10 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251007/6413556526f34c5fb4a54d375a086708.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251007/418cb3b33a414f159df7fa98faf2cffa.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260430/8f564229509140c485a7f089ea98bf67.jpg",
-      "https://cdn.poizon.com/materialPicPath/025f04e23ac44e13814eb3053f39f4a0.jpeg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251007/418cb3b33a414f159df7fa98faf2cffa.jpg",
       "https://cdn.poizon.com/materialPicPath/92ba1debcb264cd6835de998bc183d58.jpeg",
-      "https://cdn.poizon.com/materialPicPath/11aa6e2a583c4bd1ad8fa2ea3de840f4.jpeg"
+      "https://cdn.poizon.com/materialPicPath/025f04e23ac44e13814eb3053f39f4a0.jpeg"
     ],
     "sizes": [
       "XS",
@@ -224726,9 +225702,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025041008/71e19909099c22e5588d963289fb6e43.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240901/b2da039924104cd6ae5838a17bcb9902.jpg",
+      "https://cdn.poizon.com/materialPicPath/2b13904b624e450cb600389e50de6b86.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240901/077ec5cb3f724f6ca8ed6081a8fda3bd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240901/ee886e2ee16f4d25812a457e7188263f.jpg",
-      "https://cdn.poizon.com/materialPicPath/2b13904b624e450cb600389e50de6b86.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20240901/ee886e2ee16f4d25812a457e7188263f.jpg"
     ],
     "sizes": [
       "32",
@@ -226551,9 +227527,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/e17ff027d0644e6a8294fbfe72b1b540.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240830/dae579aea54d4b22b8d66e2d03fdaa36.jpg",
+      "https://cdn.poizon.com/materialPicPath/d9d15248c9e54466ab8e32d6040d75ae.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240830/be1ff2591334413f962e6f70c5ced1bd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240830/88f5fb323bdb4c1ebaac627550ef1c2f.jpg",
-      "https://cdn.poizon.com/materialPicPath/d9d15248c9e54466ab8e32d6040d75ae.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20240830/88f5fb323bdb4c1ebaac627550ef1c2f.jpg"
     ],
     "sizes": [
       "XS",
@@ -227292,8 +228268,8 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/c69e5d0f8e55441c87f442beda93de8a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241011/55156311c0664330ac749a85c3ecc21d.jpg",
       "https://cdn.poizon.com/materialPicPath/81d267a8d18a47468e2318a22d83140c.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20241011/55156311c0664330ac749a85c3ecc21d.jpg",
       "https://cdn.poizon.com/materialPicPath/adec21ced0c64dabb709f8d7742b21be.jpg",
       "https://cdn.poizon.com/materialPicPath/f7b4d75d86354f248fc116c2a59f72b9.jpg"
     ],
@@ -229048,8 +230024,7 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/ff46c0077c8f43dd9a7a01414f729036.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250320/41691aa5ef824444aeb369b6eafd7258.jpg",
-      "https://cdn.poizon.com/pro-img/commodity/2025030515/69829fe21977b7ef83a603ee8addc1a6.jpeg",
-      "https://cdn.poizon.com/pro-img/commodity/2025030515/f7a6e3d4e033ad4d0ecca258e2446d7d.jpeg"
+      "https://cdn.poizon.com/pro-img/commodity/2025030515/69829fe21977b7ef83a603ee8addc1a6.jpeg"
     ],
     "sizes": [
       "XS",
@@ -231221,7 +232196,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Logo",
     "sourceUrl": "https://pont.uz/product/15987961",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-K1S155100023S00B4-V0029",
@@ -231300,8 +232276,8 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250415/fdfe283d6ed8420e86b339793c304b74.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250415/61e5c8855d2e48b29a3bcc828cc4daf5.jpg",
       "https://cdn.poizon.com/trade/gondor/10798766/20251017-b4acecb0b9bda371-w796h796.jpeg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250415/61e5c8855d2e48b29a3bcc828cc4daf5.jpg",
       "https://cdn.poizon.com/trade/gondor/10798766/20251017-001946b3d51b5a4f-w856h856.jpeg",
       "https://cdn.poizon.com/trade/gondor/10798766/20251017-c4049a03d17679bc-w856h856.jpeg"
     ],
@@ -231638,7 +232614,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251023/a657d6bac41c45cda52ad7ec16791f99.jpg"
     ],
     "sizes": [
-      "29"
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "36"
     ],
     "sizePrices": {
       "29": {
@@ -231648,7 +232630,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island Straight Leg Jeans",
     "sourceUrl": "https://pont.uz/product/29146859",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-974059569",
@@ -232380,8 +233363,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040713/4702c3ca4512c6d0f688b5ab15c25014.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260430/f5c4a0ef1cd74e4ca7904fce91ee3fb1.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250328/9cb3a0c22e354103846378d47dfb3ca0.jpg",
-      "https://cdn.poizon.com/materialPicPath/8738df7f26cf4c3ba9cd9904a386eac1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230223/07124b4bff9449ea85322a847fae957a.jpg"
+      "https://cdn.poizon.com/materialPicPath/8738df7f26cf4c3ba9cd9904a386eac1.jpg"
     ],
     "sizes": [
       "28",
@@ -233819,8 +234801,8 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250329/ab4d329cad4945f68c3e311b20f98ef4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240819/be31f13cf0f24a44af582d9de02b5033.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251024/8e41c976b236469197491beecf3ddf01.jpeg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240819/be31f13cf0f24a44af582d9de02b5033.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251024/010d5bcd7d254fe1a403b283eeae9ab2.jpeg",
       "https://cdn.poizon.com/pro-img/origin-img/20251024/35c912f2137c447dabfc65f598d8d01d.jpeg"
     ],
@@ -235186,7 +236168,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/0b40a064fe704547b5fe8eff22657454.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "S": {
@@ -235196,7 +236182,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island FW23",
     "sourceUrl": "https://pont.uz/product/5597807",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-791511311-V0041",
@@ -235982,7 +236969,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040804/ee0499b2d922167c46709029a1942d92.jpg"
     ],
     "sizes": [
-      "31"
+      "31",
+      "33"
     ],
     "sizePrices": {
       "31": {
@@ -235992,7 +236980,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island SS25",
     "sourceUrl": "https://pont.uz/product/19433615",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-K1S15B100006S0043-V0055",
@@ -236427,12 +237416,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251025/d9134a84f60442ad895582fc6306067d.jpg",
       "https://cdn.poizon.com/materialPicPath/dce56f7524e94f77bc477f132bc5030f.jpg",
-      "https://cdn.poizon.com/materialPicPath/a5956657eb6c478da6f94fde4453dd0a.jpg",
-      "https://cdn.poizon.com/materialPicPath/c303e7bc40664d05aa55f0c368e47967.jpg",
       "https://cdn.poizon.com/materialPicPath/638a5b3ace7a43378ac7191ce3f49fa1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251025/60b38a432cb446b8a84c442e4da71878.jpg",
-      "https://cdn.poizon.com/materialPicPath/22be6c34bf214c03a521ce5cb1508096.jpg",
-      "https://cdn.poizon.com/materialPicPath/9ad7a5eaedd348ab89c577f59f7eec45.jpg"
+      "https://cdn.poizon.com/materialPicPath/a5956657eb6c478da6f94fde4453dd0a.jpg",
+      "https://cdn.poizon.com/materialPicPath/c303e7bc40664d05aa55f0c368e47967.jpg"
     ],
     "sizes": [
       "XS",
@@ -238153,10 +239139,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20260430/b859e47dd3e844a8a0ef2facf60a86a4.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260430/9d9c3ed293244397bbbd292048302aa0.jpg",
       "https://cdn.poizon.com/materialPicPath/074ad76b40354a8aa60593c71baf9e6c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20260430/6b3cd9f76e5d40b8b86ecc4fdbef5f40.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025031002/918ea45cea988066cf83ac99eae9c056.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240810/be61dc1813ec4e49938f8cea88da6c2f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240810/e5a33600e99d40ff9ec3ca354ac898c3.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20260430/6b3cd9f76e5d40b8b86ecc4fdbef5f40.jpg"
     ],
     "sizes": [
       "XS",
@@ -239077,7 +240060,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250929/b09dc2f3d39545728ec16e2208e38932.jpg"
     ],
     "sizes": [
-      "M"
+      "M",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "M": {
@@ -239087,7 +240072,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island одежда (арт. K2S154100123S0J10-V0021)",
     "sourceUrl": "https://pont.uz/product/29274349",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-983470896",
@@ -240358,10 +241344,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250325/0052e03d688044659258ad06786c133a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251024/8e670a29e58e448f8cfd959e230d9db0.jpeg",
       "https://cdn.poizon.com/pro-img/origin-img/20251024/feb1e0529c1248b89a542d15f29c3402.jpeg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251024/8461519daa1c42ac934e5902de58ac2a.jpeg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/ab3be1809681460c81a74ef575d6855c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/7507634cad9e49ecb10986e05ee8a4fc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240825/3a1f83ab071643ef8ab133e897276616.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251024/8461519daa1c42ac934e5902de58ac2a.jpeg"
     ],
     "sizes": [
       "XS",
@@ -240495,7 +241478,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040902/759a26988cbb8a696f25f35e20fe1338.jpg"
     ],
     "sizes": [
-      "31"
+      "31",
+      "33"
     ],
     "sizePrices": {
       "31": {
@@ -240505,7 +241489,8 @@ window.GD_FEED = [
     },
     "description": "Stone Island FW23",
     "sourceUrl": "https://pont.uz/product/6696791",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-637716571",
@@ -241275,7 +242260,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250203/879e99df04214423b9e2a05089e4f7b4.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -241285,7 +242280,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede XL",
     "sourceUrl": "https://pont.uz/product/19467513",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-654132318",
@@ -241580,7 +242576,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Suede Archive Remastered, размер 35.5",
     "article": "617623646",
-    "basePrice": 1076080.0,
+    "basePrice": 1136140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/42ec139b12e64b9c9360f73aaa7c4cba.jpg"
@@ -241606,7 +242602,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 1076080.0,
+        "price": 1136140.0,
         "currency": "UZS"
       }
     },
@@ -241927,7 +242923,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241203/b181e5b756314927befc3324cdf8abe3.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "35.5": {
@@ -241937,7 +242946,8 @@ window.GD_FEED = [
     },
     "description": "Puma Palermo Brown",
     "sourceUrl": "https://pont.uz/product/18169394",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-808188220",
@@ -241992,7 +243002,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241102/8e03869eed3744b0b31247fcfddafc36.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "35.5",
+      "36",
+      "37",
+      "40.5",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "39": {
@@ -242002,7 +243018,8 @@ window.GD_FEED = [
     },
     "description": "Puma Inhale Essentials Shadow Grey",
     "sourceUrl": "https://pont.uz/product/17338316",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-616011763",
@@ -242284,7 +243301,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Carina Street, размер 35.5",
     "article": "618124421",
-    "basePrice": 769560.0,
+    "basePrice": 765920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/3b6e13a1d161485c998ba77d2a7aae17.jpg"
@@ -242305,7 +243322,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 769560.0,
+        "price": 765920.0,
         "currency": "UZS"
       }
     },
@@ -242533,23 +243550,33 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Speedcat TTF Brown, размер 38, Коричневый",
     "article": "813603523",
-    "basePrice": 2240680.0,
+    "basePrice": 2206100.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250424/2d91fa6f1fed467dae62bd89cc7cf366.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38.5",
+      "39",
+      "40",
+      "44.5",
+      "46"
     ],
     "sizePrices": {
       "38": {
-        "price": 2240680.0,
+        "price": 2206100.0,
         "currency": "UZS"
       }
     },
     "description": "Puma Speedcat TTF Brown",
     "sourceUrl": "https://pont.uz/product/20652150",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-788095877",
@@ -243250,23 +244277,29 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Tuff Padded 3.0 Black, размер 35.5, Черный",
     "article": "747179615",
-    "basePrice": 988720.0,
+    "basePrice": 986900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241001/cc035c58eddb4abb95d41f059ebd71dd.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37",
+      "38",
+      "39",
+      "40.5",
+      "42"
     ],
     "sizePrices": {
       "35.5": {
-        "price": 988720.0,
+        "price": 986900.0,
         "currency": "UZS"
       }
     },
     "description": "Puma Tuff Padded 3.0 Black",
     "sourceUrl": "https://pont.uz/product/16386927",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609042119",
@@ -243587,7 +244620,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231026/e23b85b87914481b93030d0e5cad4ceb.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -243597,7 +244637,8 @@ window.GD_FEED = [
     },
     "description": "Puma Slipstream Grey",
     "sourceUrl": "https://pont.uz/product/6868625",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-738574438",
@@ -243963,7 +245004,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241026/8b54f1ecb75c44d78930aa1bee702b2c.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "35.5": {
@@ -243973,7 +245027,8 @@ window.GD_FEED = [
     },
     "description": "Puma-180 Winterized Brown",
     "sourceUrl": "https://pont.uz/product/17118316",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-635534455",
@@ -244320,7 +245375,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250205/7597370dc1e74ce0817729d862d4ffc0.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -244330,7 +245395,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat Premium",
     "sourceUrl": "https://pont.uz/product/19484579",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-646697898",
@@ -244691,7 +245757,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231123/a3bcbe67d16a4b959c71a75ee5ed2673.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "48"
     ],
     "sizePrices": {
       "35.5": {
@@ -244701,7 +245778,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede XL Green White",
     "sourceUrl": "https://pont.uz/product/7370723",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612626986",
@@ -245769,23 +246847,30 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma TUFF PADDED 3.0 MID White, размер 35.5, Белый",
     "article": "747208957",
-    "basePrice": 784120.0,
+    "basePrice": 785940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241001/da62daf983e24e6fa4086a88a49e35fe.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37",
+      "38",
+      "39",
+      "40.5",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "35.5": {
-        "price": 784120.0,
+        "price": 785940.0,
         "currency": "UZS"
       }
     },
     "description": "Puma TUFF PADDED 3.0 MID White",
     "sourceUrl": "https://pont.uz/product/16389247",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-647526841",
@@ -245843,7 +246928,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/2cb9232bdc6242c88d09f9ac8a8e08cf.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "44.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -245853,7 +246949,8 @@ window.GD_FEED = [
     },
     "description": "Puma Milenio White Silver",
     "sourceUrl": "https://pont.uz/product/3134674",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617648825",
@@ -246401,7 +247498,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/b4c5244a89094a7b9c5b2ca8cd999e03.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -246411,7 +247515,8 @@ window.GD_FEED = [
     },
     "description": "Puma Basket Platform Grey",
     "sourceUrl": "https://pont.uz/product/1779450",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-628510190",
@@ -246713,23 +247818,34 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Speedcat Go Red, размер 35.5, Красный",
     "article": "814958655",
-    "basePrice": 1054240.0,
+    "basePrice": 1048780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250308/0ca2f6c5084649078b2d79e0f1fe295f.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42.5"
     ],
     "sizePrices": {
       "35.5": {
-        "price": 1054240.0,
+        "price": 1048780.0,
         "currency": "UZS"
       }
     },
     "description": "Puma Speedcat Go Red",
     "sourceUrl": "https://pont.uz/product/20772163",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-647943425",
@@ -246789,11 +247905,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251211/6b237007819b44e49c61ebfc5cfc95b7.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/888bdf09f9084eed8851bae1dfda5d0d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121111/8ad5146056a35ec69d4cc5ca464e1cee.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025121111/0f301b79fed96de0f56856410e630524.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250213/8206ff0f991d441fb5c0504ce57c580e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062419/daaf9c60346911ebfafa8c353b37c388.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062419/abac7079b72523609c6f90618c9c11c3.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250213/08a7507700f94ec3b501735d044f9e1d.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025121111/0f301b79fed96de0f56856410e630524.jpg"
     ],
     "sizes": [
       "35",
@@ -247904,7 +249016,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250630/ba201ea63d2145fea945b00e1b1d08a1.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "42"
     ],
     "sizePrices": {
       "36": {
@@ -247914,7 +249031,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat Faded",
     "sourceUrl": "https://pont.uz/product/25226505",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-317562537",
@@ -248212,7 +249330,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/a7d0e0bf2a27477886de7d0349756b9d.jpg"
     ],
     "sizes": [
-      "44.5"
+      "44.5",
+      "36",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "44.5": {
@@ -248222,7 +249352,8 @@ window.GD_FEED = [
     },
     "description": "Puma Vlado Stenzel Pl White Green",
     "sourceUrl": "https://pont.uz/product/3490475",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-636666231",
@@ -248260,23 +249391,33 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Park Lifestyle Graffiti Beige, размер 35.5, Бежевый",
     "article": "898570666",
-    "basePrice": 1036040.0,
+    "basePrice": 1063340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250701/a7d4d7d9baac4b47b17db2a89a4be07a.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37.5",
+      "38",
+      "38.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "35.5": {
-        "price": 1036040.0,
+        "price": 1063340.0,
         "currency": "UZS"
       }
     },
     "description": "Puma Park Lifestyle Graffiti Beige",
     "sourceUrl": "https://pont.uz/product/25498999",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615972367",
@@ -248823,7 +249964,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240621/5717d2aef21b4be7bef6da37830e6602.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "42.5",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "41": {
@@ -248833,7 +249979,8 @@ window.GD_FEED = [
     },
     "description": "Puma MB.03 \"Be You\"",
     "sourceUrl": "https://pont.uz/product/11982591",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615407651",
@@ -248890,12 +250037,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120820/e3d74c374f31f5ecbc835ef15e2ad0a6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/4bef9db6c584416b9a1361b3e6b12e1d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120820/15b5598aee5fc52eef4960bc553f2744.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/b94d7f7071d346be8656c9a76bb618d3.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/57e9addeda97436a89e0a08554a47acb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061121/b6c426f335f7448ad1bae8fd9db5ad9c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061121/f76a0bf873558e73c171ffa68f00158a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/27fe118f7ac2485a8b0e0d36067216f6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/41ad189d4bb14e11930fef1da98a1fb0.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/b94d7f7071d346be8656c9a76bb618d3.jpg"
     ],
     "sizes": [
       "35.5",
@@ -249287,7 +250429,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/93c45222e9684fc7977f8001b5296885.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -249297,7 +250446,8 @@ window.GD_FEED = [
     },
     "description": "Puma Carina Lift",
     "sourceUrl": "https://pont.uz/product/1311207",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-778139340",
@@ -249510,12 +250660,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251211/31f826f9dead4b12be47883dd4d5fc7b.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/f249dd84a39f411caa528ef9567eedeb.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/64a17b733d5d49a5a2b5a1509707e528.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/91f98ebe96b94518af0d26b533e424d4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/bba7adaffeba410a90f98b95bd10a7b8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/bf4a16f81131a0da31b60b07230cad76.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/736b3a80842566626f4fa6de6c9238ac.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/742eb1c701cc4ff4a8048b162481286c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220212/0e54832ad11d486c9ef2d1b0dbea5f11.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/91f98ebe96b94518af0d26b533e424d4.jpg"
     ],
     "sizes": [
       "35.5",
@@ -250047,7 +251192,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/ee91b4f66c4f46c79400735d8f549e43.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "35.5": {
@@ -250057,7 +251209,8 @@ window.GD_FEED = [
     },
     "description": "Puma Nitefox Urban",
     "sourceUrl": "https://pont.uz/product/3489731",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-884558740",
@@ -250340,7 +251493,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250521/df1fbdec1b624eb4b01e3d2116b6a558.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -250350,7 +251513,8 @@ window.GD_FEED = [
     },
     "description": "Puma Mostro Silver Black",
     "sourceUrl": "https://pont.uz/product/22793337",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608828507",
@@ -250801,7 +251965,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240904/3c33d53883ad45139efc97a443e64c65.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38.5",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "36": {
@@ -250811,7 +251983,8 @@ window.GD_FEED = [
     },
     "description": "Puma REBOUND Abrupt WTR",
     "sourceUrl": "https://pont.uz/product/15492775",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-616401316",
@@ -251104,7 +252277,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/c4155d2a17724fcfbf4169ee7dac5557.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38"
     ],
     "sizePrices": {
       "37": {
@@ -251114,7 +252289,8 @@ window.GD_FEED = [
     },
     "description": "Puma RS 2.0 Winterized",
     "sourceUrl": "https://pont.uz/product/1169743",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608841655",
@@ -251856,7 +253032,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Joy Fur Corduroy Beige, размер 36",
     "article": "607188585",
-    "basePrice": 685840.0,
+    "basePrice": 771380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/283ef82e946b43139808f3e4d18950a0.jpg"
@@ -251881,7 +253057,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 685840.0,
+        "price": 771380.0,
         "currency": "UZS"
       }
     },
@@ -252090,7 +253266,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/99d32836beeb44389b341c70c8feaa5a.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -252100,7 +253291,8 @@ window.GD_FEED = [
     },
     "description": "Puma Court Legend Lo White",
     "sourceUrl": "https://pont.uz/product/1057640",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-614095594",
@@ -252139,14 +253331,9 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251211/44337e539a884feca7223f8dbdae3c69.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121106/fb9f1e38001ec0c849dfd26830683114.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/f59d2ce094e44ed399559d5e58bec044.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121106/f08b1f57d1aaf654ba0865f7ef54163e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/87dbdfab77384b4e95d0f25d6f10f814.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230921/c56d8415131a4da880b50f5d5a52114a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061610/446002304790461a29f8b23669aef649.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061610/8a31fe976c3cef9e7a6e881c8de6c46f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230921/fbb8544eebf24e3da22adcc494e849e9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230921/8a8bfc64e3d14c5185a9f8dfa7a3aae5.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/f59d2ce094e44ed399559d5e58bec044.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/87dbdfab77384b4e95d0f25d6f10f814.jpg"
     ],
     "sizes": [
       "36",
@@ -252865,7 +254052,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250424/7b5104ddcdbf46429b56dd90e6a11734.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "36",
+      "37",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "38": {
@@ -252875,7 +254070,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat TTF Brown",
     "sourceUrl": "https://pont.uz/product/20734343",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-644886348",
@@ -253130,7 +254326,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230310/e140842a627a4e28a2c409436ee788c9.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "39"
     ],
     "sizePrices": {
       "37": {
@@ -253140,7 +254337,8 @@ window.GD_FEED = [
     },
     "description": "Puma Velophasis Technisch Black",
     "sourceUrl": "https://pont.uz/product/4268119",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-629095723",
@@ -253188,7 +254386,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240221/d9f025f48f9c42d2a01b03f034577ee9.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "43"
     ],
     "sizePrices": {
       "42": {
@@ -253198,7 +254397,8 @@ window.GD_FEED = [
     },
     "description": "Puma MB.03",
     "sourceUrl": "https://pont.uz/product/9044665",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-650482000",
@@ -253497,7 +254697,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240319/87ab3860a17c45bcb0d56177787cd759.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "41",
+      "43"
     ],
     "sizePrices": {
       "35.5": {
@@ -253507,7 +254713,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat",
     "sourceUrl": "https://pont.uz/product/8725681",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608774956",
@@ -253871,7 +255078,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240827/1e5c4f1502d040ed9c1bd83115089e52.jpeg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "41": {
@@ -253881,7 +255091,8 @@ window.GD_FEED = [
     },
     "description": "Puma MB.04 LaFrance",
     "sourceUrl": "https://pont.uz/product/15232505",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617685371",
@@ -254139,7 +255350,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250328/01f476d24b4b4e43ba096ed603c3c852.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "35.5": {
@@ -254149,7 +255365,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat OG Blue White",
     "sourceUrl": "https://pont.uz/product/21526808",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-380462-02",
@@ -255242,7 +256459,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250916/e417a541f6604aeea0018802a244f967.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "38": {
@@ -255252,7 +256478,8 @@ window.GD_FEED = [
     },
     "description": "Puma Hali 1",
     "sourceUrl": "https://pont.uz/product/27568822",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-829476377",
@@ -255292,7 +256519,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250726/07d7bc560c664de9ab8ec5116c9e752c.jpg"
     ],
     "sizes": [
-      "42.5"
+      "42.5",
+      "35.5",
+      "36",
+      "37",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "42.5": {
@@ -255302,7 +256534,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede XL",
     "sourceUrl": "https://pont.uz/product/26634857",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-605317637",
@@ -255577,7 +256810,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240703/88df1a9c703043ed815c584d803a1682.png"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "35.5",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "40.5"
     ],
     "sizePrices": {
       "38.5": {
@@ -255587,7 +256827,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede XL Lace Wns Pink",
     "sourceUrl": "https://pont.uz/product/13408260",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601062601",
@@ -255855,7 +257096,24 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/b5a6694d45124e509103d11dd68d4778.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "35.5": {
@@ -255865,7 +257123,8 @@ window.GD_FEED = [
     },
     "description": "Puma Rebound Layup Locamo",
     "sourceUrl": "https://pont.uz/product/1291121",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-636675878",
@@ -256144,7 +257403,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240108/026a43a5330b466997f80bf805d55fa6.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -256154,7 +257424,8 @@ window.GD_FEED = [
     },
     "description": "Puma Hypnotic LS",
     "sourceUrl": "https://pont.uz/product/8199705",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600223014",
@@ -256532,7 +257803,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220715/a0cb24c9bc4549d8b4d91ceacf9bcdda.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -256542,7 +257820,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede Mayu Heart",
     "sourceUrl": "https://pont.uz/product/3049880",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609041445",
@@ -257035,7 +258314,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250630/799bcfb15d3f4ecbb19e836dc14af4a7.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "35.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "42"
     ],
     "sizePrices": {
       "37": {
@@ -257045,7 +258332,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat Faded Pink",
     "sourceUrl": "https://pont.uz/product/25382011",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609300394",
@@ -257748,7 +259036,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230824/9179374b6c374b6eaf47293b88026191.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "40": {
@@ -257758,7 +259050,8 @@ window.GD_FEED = [
     },
     "description": "Puma MB.03 La France",
     "sourceUrl": "https://pont.uz/product/5953351",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613801891",
@@ -259149,7 +260442,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240106/82bb0f9d87264a5e9692417644678225.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "40.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -259159,7 +260460,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede \"For The Fanbase\" Black Cream",
     "sourceUrl": "https://pont.uz/product/8177226",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601134361",
@@ -259447,13 +260749,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251205/38da3d7a37e2441cb06043107a69356c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251205/052728fd82dc47fc8a7596afc9e98ae5.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120521/96b3e09c0544ebc17e277c619f6df54f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251205/ad69dcb4e8c443ac82061a847d3d491d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/02be4da0195b45b5b8d863dd67546278.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/7b8e005de61a59d4a2b62b4dcdf54ae3.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/7b88ab149872256a0e814dd688efb3f6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/7fb79302e89a485795f90e51418a091f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/56773ff25db1468086ca73b5e87c420c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/eebf5bd515184f2c98b244e019f0315f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251205/ad69dcb4e8c443ac82061a847d3d491d.jpg"
     ],
     "sizes": [
       "35.5",
@@ -259551,7 +260847,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/58c6f8320f3c4628b721cc3a239cf88a.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "42.5",
+      "46"
     ],
     "sizePrices": {
       "41": {
@@ -259561,7 +260860,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat Ls",
     "sourceUrl": "https://pont.uz/product/1283624",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-794460698",
@@ -259850,7 +261150,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/c88525027f804ab08716f8113a301b0f.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "S": {
@@ -259860,7 +261162,8 @@ window.GD_FEED = [
     },
     "description": "Puma Classics Oversized Down Puffer",
     "sourceUrl": "https://pont.uz/product/3400514",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602766745",
@@ -260103,7 +261406,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/5fcbd8d73db141a0a2e97485f92c8a99.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "35.5": {
@@ -260113,7 +261420,8 @@ window.GD_FEED = [
     },
     "description": "Puma Mayze Triplex White Beige Pink",
     "sourceUrl": "https://pont.uz/product/2378148",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-796491051",
@@ -260423,7 +261731,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231227/eb23a8857b074867bb682a10c57eab35.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -260433,7 +261755,8 @@ window.GD_FEED = [
     },
     "description": "Puma Ca Pro White Grey",
     "sourceUrl": "https://pont.uz/product/8004571",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604091374",
@@ -261501,7 +262824,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231019/93afa0be48b0416a80543e26f5a938f2.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "35.5": {
@@ -261511,7 +262837,8 @@ window.GD_FEED = [
     },
     "description": "Puma Mayra",
     "sourceUrl": "https://pont.uz/product/6764606",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-797443013",
@@ -261855,12 +263182,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120616/6b0a6c6bbea231d25cab42ef2d761e22.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/65822d4ae3924cb98afa32df940036f0.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120616/0c28991f31ff1751ffcf7363b99dac02.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/6964283d1c69474d9a63c17df288a841.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220802/76e39e3ed93e49d5a1362df5d5ad1263.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061510/d25937564a64c22aec3c646fcc02a308.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061510/392588298fd331f92e1b0c520862e777.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220802/75737d24a8264abda8c8b9004ddf4a71.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20220802/3cdea1b064ef45e7a70d9ace2787d4d6.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/6964283d1c69474d9a63c17df288a841.jpg"
     ],
     "sizes": [
       "35.5",
@@ -262120,7 +263442,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241221/f3dc0969e5724271a329103f6b1fd76d.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "40.5"
     ],
     "sizePrices": {
       "37": {
@@ -262130,7 +263457,8 @@ window.GD_FEED = [
     },
     "description": "Puma Bella UT",
     "sourceUrl": "https://pont.uz/product/18234962",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-371777-01",
@@ -262937,7 +264265,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220316/6b9b4b0de9b5451e8e8a43428aa28eb2.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "35.5": {
@@ -262947,7 +264277,8 @@ window.GD_FEED = [
     },
     "description": "AMIPARIS x PUMA Suede Mayu Deconstruct",
     "sourceUrl": "https://pont.uz/product/2588292",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618124127",
@@ -263338,12 +264669,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/ae80f9a3b85b4c3bb33792303a4f8ad9.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120608/997081817fc19a19706169845d38c485.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/b08e9a4337014351b5e4efc9163754fe.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025120608/db267546242890b5c1ab3800c483fe12.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240413/08c7117a1e934d56b7fbe6d6229b43ad.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061812/d519555434e0d40a6f467cdc535b3629.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061812/e9723ebbad88ce5a9fbe2ecb4bca87f6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240413/e3aeb34fcfad4f8e8d038dc6703bfcc1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240413/637fec6f1462412288a7ca86afd75a4c.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025120608/db267546242890b5c1ab3800c483fe12.jpg"
     ],
     "sizes": [
       "35.5",
@@ -264024,7 +265350,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240624/1320fe2a72f349e79427206896304939.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "41",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -264034,7 +265364,8 @@ window.GD_FEED = [
     },
     "description": "Puma Caven 2.0 White Red",
     "sourceUrl": "https://pont.uz/product/12394396",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-369633-02",
@@ -264165,12 +265496,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/4320f7386e384a90bf69224c79aeef26.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120606/d270529bbdabbb16c827135a1813e6ce.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/3a73221f4fb74afd84f1f81b33cff5d5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/7adf8e97b684427e9f08f8a772335a1d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240620/e6e71647e0974f168ac1e32f7c3aac46.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061818/201f6e2325c520a4ec606de3fd6d4102.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061818/a525a5d26cf6896a777a43a31b637f3a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240620/82fe63c076d54730a756b0617ce50eaf.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240620/f47130bd598d41c8af459cb1b06b57d7.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/7adf8e97b684427e9f08f8a772335a1d.jpg"
     ],
     "sizes": [
       "35.5",
@@ -264924,7 +266250,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/fc2e7e257c0b4b918fb9c73322413a90.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "40.5"
     ],
     "sizePrices": {
       "37": {
@@ -264934,7 +266261,8 @@ window.GD_FEED = [
     },
     "description": "Puma Thunder Spectra Black White Pink",
     "sourceUrl": "https://pont.uz/product/36482",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612648681",
@@ -265381,7 +266709,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231112/fef09aee6dac4c1ab45077fbdfc83e8e.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "41": {
@@ -265391,7 +266726,8 @@ window.GD_FEED = [
     },
     "description": "Puma MB.01 \"Golden Child\"",
     "sourceUrl": "https://pont.uz/product/7172766",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-830042381",
@@ -265590,7 +266926,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/8dabbb4a74354a9da7f1df1ef303b601.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "39"
     ],
     "sizePrices": {
       "36": {
@@ -265600,7 +266939,8 @@ window.GD_FEED = [
     },
     "description": "Puma Rs-Connect Splash",
     "sourceUrl": "https://pont.uz/product/1798118",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-731577002",
@@ -265877,7 +267217,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/49fd0ce46e5d4412abeb16f270fd68a2.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "43"
     ],
     "sizePrices": {
       "40": {
@@ -265887,7 +267228,8 @@ window.GD_FEED = [
     },
     "description": "Puma RS-2K",
     "sourceUrl": "https://pont.uz/product/1230194",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-620186914",
@@ -265931,7 +267273,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/67f56ac96bae45e5b6e5adb6e234bd31.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "39": {
@@ -265941,7 +267290,8 @@ window.GD_FEED = [
     },
     "description": "Puma Clyde Hardwood White Green",
     "sourceUrl": "https://pont.uz/product/54698",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-761679110",
@@ -266220,7 +267570,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250327/b4a314b3a4b4460ba9025c85a25cc3e4.jpg"
     ],
     "sizes": [
-      "M"
+      "M",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "M": {
@@ -266230,7 +267582,8 @@ window.GD_FEED = [
     },
     "description": "Puma Mix Badge Long Cardigan",
     "sourceUrl": "https://pont.uz/product/2394860",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-723378916",
@@ -266863,7 +268216,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230627/2d2ddff935be4132ba3b2d2dedb21b25.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "38.5",
+      "44.5"
     ],
     "sizePrices": {
       "37": {
@@ -266873,7 +268228,8 @@ window.GD_FEED = [
     },
     "description": "Puma Blktop Rider Pop",
     "sourceUrl": "https://pont.uz/product/5252074",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626335414",
@@ -267176,7 +268532,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/2009ef8a65064ebfa7e0e7f64c3fc616.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "35.5": {
@@ -267186,7 +268550,8 @@ window.GD_FEED = [
     },
     "description": "Puma Saab Pro Suede",
     "sourceUrl": "https://pont.uz/product/3715940",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601922234",
@@ -267228,7 +268593,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/2f44fc992fff48c3a3d9cd9d34534607.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "35.5": {
@@ -267238,7 +268611,8 @@ window.GD_FEED = [
     },
     "description": "Puma Rebound Street V2 Black",
     "sourceUrl": "https://pont.uz/product/1091460",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-667644923",
@@ -267976,7 +269350,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230329/3a6b7e7741c84e17ab8ad2fd68d79317.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "38",
+      "38.5",
+      "39",
+      "40.5",
+      "41",
+      "42.5",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -267986,7 +269368,8 @@ window.GD_FEED = [
     },
     "description": "Puma Rider FV Pop Fs",
     "sourceUrl": "https://pont.uz/product/4390564",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-687730657",
@@ -268214,7 +269597,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250715/01250028807945c4bf451c75364658e3.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "35.5": {
@@ -268224,7 +269623,8 @@ window.GD_FEED = [
     },
     "description": "Puma Park Lifestyle Brown White",
     "sourceUrl": "https://pont.uz/product/26072664",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-346056537",
@@ -268417,7 +269817,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/135a182ebfc24a06a822bc1bd69010de.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -268427,7 +269841,8 @@ window.GD_FEED = [
     },
     "description": "Puma Rider Future Vintage White Grey",
     "sourceUrl": "https://pont.uz/product/3447135",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-855650867",
@@ -268695,7 +270110,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250628/76b0c05fdaca45549383aa987a797f50.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -268705,7 +270133,8 @@ window.GD_FEED = [
     },
     "description": "Puma RS Surge Black",
     "sourceUrl": "https://pont.uz/product/25396616",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-634504098",
@@ -268752,7 +270181,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/b4cbd6739ced40aa91d77ca31a8fc519.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -268762,7 +270198,8 @@ window.GD_FEED = [
     },
     "description": "Puma Smash Platform SD Peach Pink",
     "sourceUrl": "https://pont.uz/product/1079547",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-13926561",
@@ -269119,7 +270556,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250619/6b702b586f0b499caab85a2b2543b1f5.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -269129,7 +270577,8 @@ window.GD_FEED = [
     },
     "description": "Puma Palermo Brown",
     "sourceUrl": "https://pont.uz/product/25054125",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-625105381",
@@ -269464,7 +270913,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/d82a10908cac4287a7dfc6d00a1c522b.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38.5",
+      "41"
     ],
     "sizePrices": {
       "35.5": {
@@ -269474,7 +270928,8 @@ window.GD_FEED = [
     },
     "description": "Puma Thunder",
     "sourceUrl": "https://pont.uz/product/36469",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-711871947",
@@ -269776,7 +271231,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231226/1c7d87c967c94ac9b1ede52278cdece0.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -269786,7 +271248,8 @@ window.GD_FEED = [
     },
     "description": "Puma Platform Trace V",
     "sourceUrl": "https://pont.uz/product/60072",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-838867303",
@@ -270177,7 +271640,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250603/4077ee1aa5214b34a40a43e2868223b8.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "42.5"
     ],
     "sizePrices": {
       "37": {
@@ -270187,7 +271652,8 @@ window.GD_FEED = [
     },
     "description": "Puma Mostro OG Black",
     "sourceUrl": "https://pont.uz/product/24291849",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600053478",
@@ -270728,7 +272194,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240813/4179c2fd18164bc1a81b7762f9053720.png"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -270738,7 +272211,8 @@ window.GD_FEED = [
     },
     "description": "Puma Suede Platform Core",
     "sourceUrl": "https://pont.uz/product/13400484",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-648638542",
@@ -270783,7 +272257,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/5adc99fb64c7424a80ad5da2696572e2.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "37",
+      "38.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -270793,7 +272269,8 @@ window.GD_FEED = [
     },
     "description": "Puma C-skate Vulc",
     "sourceUrl": "https://pont.uz/product/1469373",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-632213266",
@@ -271142,7 +272619,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250712/70335bf759e84fb7a56aa51807656b9b.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "39",
+      "40",
+      "42",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35.5": {
@@ -271152,7 +272636,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat White Yellow Brown",
     "sourceUrl": "https://pont.uz/product/25921735",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-605374023",
@@ -271433,7 +272918,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/e81ab8ba647945ed85554931cb37a0c4.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -271443,7 +272929,8 @@ window.GD_FEED = [
     },
     "description": "Puma Rs-Connect White Blue Yellow",
     "sourceUrl": "https://pont.uz/product/1531917",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604282561",
@@ -271711,7 +273198,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/79aa667e6fae4d5a93cafdb1c3cbc5ab.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "35.5": {
@@ -271721,7 +273223,8 @@ window.GD_FEED = [
     },
     "description": "Puma Court Legend Mid White Black",
     "sourceUrl": "https://pont.uz/product/78602",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-225090537",
@@ -271775,7 +273278,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240614/165d8bb31b734f938eaf23e7353790ec.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "38",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -271785,7 +273297,8 @@ window.GD_FEED = [
     },
     "description": "Puma Milenio Black",
     "sourceUrl": "https://pont.uz/product/12726282",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604311627",
@@ -272429,7 +273942,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240811/c4248f46b1534f89af1adb5eca20720f.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38",
+      "41",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "37": {
@@ -272439,7 +273957,8 @@ window.GD_FEED = [
     },
     "description": "Puma Porsche Legacy Speedfusion",
     "sourceUrl": "https://pont.uz/product/14692876",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601408444",
@@ -272807,7 +274326,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250425/7696431465b04a7b899cbbe917a5d909.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5"
     ],
     "sizePrices": {
       "36": {
@@ -272817,7 +274343,8 @@ window.GD_FEED = [
     },
     "description": "Puma Speedcat Go",
     "sourceUrl": "https://pont.uz/product/22660070",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602109600",
@@ -273162,7 +274689,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250619/29ddfae766954a7d892937fb27a3df3b.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "36": {
@@ -273172,7 +274715,8 @@ window.GD_FEED = [
     },
     "description": "Puma Catch SD Brown",
     "sourceUrl": "https://pont.uz/product/25048712",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-646698791",
@@ -273231,7 +274775,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230329/1d4c12b9e9cb4073b771efcb861a8c30.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "39",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -273241,7 +274793,8 @@ window.GD_FEED = [
     },
     "description": "Puma RBD Game Low White Green",
     "sourceUrl": "https://pont.uz/product/4391067",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-642232510",
@@ -273719,7 +275272,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/dd084c491cf049fd8e4f0e35c17ec276.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35.5": {
@@ -273729,7 +275289,8 @@ window.GD_FEED = [
     },
     "description": "Puma Carina White",
     "sourceUrl": "https://pont.uz/product/1007955",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-905228751",
@@ -273769,7 +275330,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220808/a7c9eb8187f346c4bcd3a48d28834c3f.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "43"
     ],
     "sizePrices": {
       "41": {
@@ -273779,7 +275341,8 @@ window.GD_FEED = [
     },
     "description": "Puma Deviete Nitro 2",
     "sourceUrl": "https://pont.uz/product/3149426",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-701325519",
@@ -274122,7 +275685,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/f837aa0825bb45b8ac0260c6d89f4b1b.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38.5",
+      "39"
     ],
     "sizePrices": {
       "35.5": {
@@ -274132,7 +275700,8 @@ window.GD_FEED = [
     },
     "description": "Puma Pwrframe X-Ray Silver White",
     "sourceUrl": "https://pont.uz/product/3748153",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-731013193",
@@ -274350,7 +275919,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/485a276131dc4931b5c7bb55f46149fa.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "47"
     ],
     "sizePrices": {
       "37.5": {
@@ -274360,7 +275941,8 @@ window.GD_FEED = [
     },
     "description": "Puma Court Rider 1.0 Eggshell Blue",
     "sourceUrl": "https://pont.uz/product/1835082",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-640321209",
@@ -274654,7 +276236,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240414/057f95a797a04fa881fbc674155909d2.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47",
+      "48"
     ],
     "sizePrices": {
       "40": {
@@ -274664,7 +276257,8 @@ window.GD_FEED = [
     },
     "description": "Puma MB.03 CNY",
     "sourceUrl": "https://pont.uz/product/7916516",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602006245",
@@ -274719,7 +276313,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240702/02448540e0cb4966bf9d7a2e64141647.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "35.5": {
@@ -274729,7 +276336,8 @@ window.GD_FEED = [
     },
     "description": "Fenty x Puma Creeper Phatty Red White",
     "sourceUrl": "https://pont.uz/product/13380888",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600528865",
@@ -275165,23 +276773,34 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Ultra Match MG Yellow Red, размер 39, Жёлтый солнце-чёрный-закатный красный",
     "article": "663157708",
-    "basePrice": 1263540.0,
+    "basePrice": 994180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240325/9cd5126c20994f6294cbe352c715c887.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "39": {
-        "price": 1263540.0,
+        "price": 994180.0,
         "currency": "UZS"
       }
     },
     "description": "Puma Ultra Match MG Yellow Red",
     "sourceUrl": "https://pont.uz/product/10440903",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-620235170",
@@ -275429,7 +277048,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/908edd0d516c479bba3c96b5979203a2.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36"
     ],
     "sizePrices": {
       "35.5": {
@@ -275439,7 +277059,8 @@ window.GD_FEED = [
     },
     "description": "Puma RS-0 Core",
     "sourceUrl": "https://pont.uz/product/1067666",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601992028",
@@ -275791,13 +277412,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251205/c025500bd649416185e005b9f12bb3fe.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251205/3442aab8bbeb4606a46cbfc9ae1b7f2c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251205/e0ef7cad60724f3d99bf8aa3ca855094.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251205/9ed7887c226b4d9db1e29c46dd58d3b5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/1b326094003646c8afb3cbf63429d042.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061201/37ee0f8db9fe9b5ed7eedf21740ca004.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061201/9ae7dad29b594f2eba9eeb78775138da.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/d310e21166184851ad12592fde387b2b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/618a4d328f574aa29324eb99f93a0e07.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/f2f60418c5724cd1876e425366ef3cc2.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251205/9ed7887c226b4d9db1e29c46dd58d3b5.jpg"
     ],
     "sizes": [
       "36",
@@ -276244,23 +277859,28 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Ferrari Racing Polo Deep Red, размер XS, Темно-красный",
     "article": "828621009",
-    "basePrice": 1679360.0,
+    "basePrice": 1588360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/78a0c4c3128f43cd899aff8cfb6953af.jpg"
     ],
     "sizes": [
-      "XS"
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "XS": {
-        "price": 1679360.0,
+        "price": 1588360.0,
         "currency": "UZS"
       }
     },
     "description": "Puma Ferrari Racing Polo Deep Red",
     "sourceUrl": "https://pont.uz/product/19786645",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-665997886",
@@ -276885,7 +278505,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250819/9c641c16bb354c1da4a18bc898a6bec7.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -276895,7 +278526,8 @@ window.GD_FEED = [
     },
     "description": "Speedcat Rose x PUMA",
     "sourceUrl": "https://pont.uz/product/27478964",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600933622",
@@ -276935,7 +278567,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a55111f65e5d4969920e6ba6668dd689.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "36": {
@@ -276945,7 +278579,8 @@ window.GD_FEED = [
     },
     "description": "Puma Capri Raw Cut",
     "sourceUrl": "https://pont.uz/product/1440935",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-627343504",
@@ -277192,7 +278827,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240117/ecaf13c4f8a547a483549d2b6c3e7de5.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38"
     ],
     "sizePrices": {
       "36": {
@@ -277202,7 +278838,8 @@ window.GD_FEED = [
     },
     "description": "Puma Ca Pro LUX III White Pink",
     "sourceUrl": "https://pont.uz/product/8422033",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600243942",
@@ -277821,7 +279458,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse 1970s All Star Retro Black, размер 35",
     "article": "59820534",
-    "basePrice": 1336340.0,
+    "basePrice": 1334520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/5fbeec4b21d9457d96cb60cd6c4d8b91.jpg"
@@ -277853,7 +279490,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 1336340.0,
+        "price": 1334520.0,
         "currency": "UZS"
       }
     },
@@ -278692,7 +280329,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck Taylor All Star Low White, размер 35",
     "article": "191082534",
-    "basePrice": 968700.0,
+    "basePrice": 970520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/9fef8c24b9ab46dc988027241aee8173.jpg"
@@ -278722,7 +280359,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 968700.0,
+        "price": 970520.0,
         "currency": "UZS"
       }
     },
@@ -279410,7 +281047,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck Taylor All Star \"Black Warrior\", размер 35",
     "article": "600929104",
-    "basePrice": 576640.0,
+    "basePrice": 569360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/4f96f85ce22340f2bc14f591a6d00031.jpg"
@@ -279440,7 +281077,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 576640.0,
+        "price": 569360.0,
         "currency": "UZS"
       }
     },
@@ -279501,7 +281138,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Run Star Motion Black White, размер 35",
     "article": "608684466",
-    "basePrice": 1234420.0,
+    "basePrice": 1221680.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/5547e464d3a24e67b661c700dfa5512b.jpg"
@@ -279530,7 +281167,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 1234420.0,
+        "price": 1221680.0,
         "currency": "UZS"
       }
     },
@@ -279869,7 +281506,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck Taylor All Star Low Pure White, размер 35",
     "article": "378978534",
-    "basePrice": 1063340.0,
+    "basePrice": 1041500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/6e8efcae03c64b369c1c2370a93c77a5.jpg"
@@ -279898,7 +281535,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 1063340.0,
+        "price": 1041500.0,
         "currency": "UZS"
       }
     },
@@ -280622,7 +282259,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Rick Owens DRKSHDW x Converse Weapon Chocolate, размер 35",
     "article": "611060321",
-    "basePrice": 3536320.0,
+    "basePrice": 3055940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/2e9d38b4c1fe48d98ebc483ab4aa921f.jpg"
@@ -280651,7 +282288,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 3536320.0,
+        "price": 3055940.0,
         "currency": "UZS"
       }
     },
@@ -281268,7 +282905,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240415/e0174d7f819c46939858931c0cdca848.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -281278,7 +282931,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s High Top White",
     "sourceUrl": "https://pont.uz/product/5159077",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-349914534",
@@ -281708,7 +283362,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/bafc743812114417a7fb73ed423bef83.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41.5",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -281718,7 +283383,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s High Top",
     "sourceUrl": "https://pont.uz/product/51268",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612545461",
@@ -282131,7 +283797,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck 70 Low Burgundy, размер 35",
     "article": "614279287",
-    "basePrice": 2155140.0,
+    "basePrice": 1784920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/6930760b7be44d2987d5b2a89e9141ca.jpg"
@@ -282162,7 +283828,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 2155140.0,
+        "price": 1784920.0,
         "currency": "UZS"
       }
     },
@@ -282503,7 +284169,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250906/fe3ce074c0014a93b97564ae0df6b418.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "46.5"
     ],
     "sizePrices": {
       "40": {
@@ -282513,7 +284189,8 @@ window.GD_FEED = [
     },
     "description": "Converse SHAI 001",
     "sourceUrl": "https://pont.uz/product/28495992",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-93318534",
@@ -282836,7 +284513,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240724/4a8dd43861e24ceaa7d1dff9104f44de.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -282846,7 +284539,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 AT-CX White",
     "sourceUrl": "https://pont.uz/product/8260083",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-745492287",
@@ -282888,7 +284582,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/a804d15f230f47cca315f7e990416ef5.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -282898,7 +284596,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 70 Hi Black Pink",
     "sourceUrl": "https://pont.uz/product/55399",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610199326",
@@ -283489,23 +285188,42 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck 70 Sketch Black, размер 36.5, Черный",
     "article": "693786189",
-    "basePrice": 1768540.0,
+    "basePrice": 1586540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240620/32aad08c7219471691ca5e39579c0ecb.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "35",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "50",
+      "51.5"
     ],
     "sizePrices": {
       "36.5": {
-        "price": 1768540.0,
+        "price": 1586540.0,
         "currency": "UZS"
       }
     },
     "description": "Converse Chuck 70 Sketch Black",
     "sourceUrl": "https://pont.uz/product/12968735",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610101107",
@@ -283545,7 +285263,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240416/c1bf179fe7bc471f817878c3375f8777.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -283555,7 +285286,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star White Black",
     "sourceUrl": "https://pont.uz/product/1997351",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601520783",
@@ -283879,7 +285611,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/2f4f471088ac47a09a5814fa99d233c5.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35",
+      "38",
+      "41"
     ],
     "sizePrices": {
       "36": {
@@ -283889,7 +285624,8 @@ window.GD_FEED = [
     },
     "description": "Thesoloist x Converse ERX 260 HI",
     "sourceUrl": "https://pont.uz/product/26694",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A03275C",
@@ -284212,7 +285948,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/cee30b743f2f4497bf1be49892b68e6a.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "41"
     ],
     "sizePrices": {
       "35": {
@@ -284222,7 +285962,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star High Top Black White",
     "sourceUrl": "https://pont.uz/product/55532",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-685451027",
@@ -285364,7 +287105,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "Converse Chuck Taylor All Star Run Star Legacy CX, размер 37.5",
     "article": "619701396",
-    "basePrice": 1387300.0,
+    "basePrice": 1369100.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240408/b43bab44f4b74151835a3a2f06033b44.jpeg"
@@ -285393,7 +287134,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "37.5": {
-        "price": 1387300.0,
+        "price": 1369100.0,
         "currency": "UZS"
       }
     },
@@ -285905,7 +287646,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240416/e00df3c7ea9843d4b4d0df9475d3b6a4.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "39",
+      "39.5",
+      "41",
+      "44.5"
     ],
     "sizePrices": {
       "35": {
@@ -285915,7 +287663,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s High Top Canvas",
     "sourceUrl": "https://pont.uz/product/6331321",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606419651",
@@ -286918,13 +288667,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/a0e77edd65b64ba288456183693f7269.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/39fc07e99f4b467d92331853142b8e99.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/33643a2e70434c1e87ff52c05208a056.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/bcf8e473b02542efb0006c6242f36fb8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/f69faba33fd247f79fdfc0c75200493b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061223/b6c76da4845b03156a73c9396af84dfd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061223/f3849149450851c89edfe7ef943f1ffc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/81132e5f9fd74d599dbf49917e7468ba.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/77d81f55e29c464197dcca7d16e94905.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/336749ae8c98444881e7a0fedf94bcab.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/bcf8e473b02542efb0006c6242f36fb8.jpg"
     ],
     "sizes": [
       "35",
@@ -287092,7 +288835,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/6afd6af63a9e42f1b363d690a64d7afc.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "36.5": {
@@ -287102,7 +288849,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s High Top Pink",
     "sourceUrl": "https://pont.uz/product/4461263",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618010371",
@@ -287446,7 +289194,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240416/150bb7cfcdf344abbd9dffe21d65ff77.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "40",
+      "41.5",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -287456,7 +289214,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s High Dark Brown",
     "sourceUrl": "https://pont.uz/product/1067456",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601224062",
@@ -287682,7 +289441,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/01e27aa195624df5a1c19478f86f0bc2.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "41",
+      "41.5",
+      "43"
     ],
     "sizePrices": {
       "36.5": {
@@ -287692,7 +289455,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star Brown",
     "sourceUrl": "https://pont.uz/product/1256817",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608560114",
@@ -288457,7 +290221,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251216/489156f0d82a41a8987417ae07c3b44e.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39"
     ],
     "sizePrices": {
       "36": {
@@ -288467,7 +290237,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor SEASONAL",
     "sourceUrl": "https://pont.uz/product/33204492",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-607099121",
@@ -288760,7 +290531,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/4471dbf4ca6a432a91786efc4316ceb4.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42.5",
+      "43",
+      "44.5",
+      "45",
+      "46.5"
     ],
     "sizePrices": {
       "35": {
@@ -288770,7 +290554,8 @@ window.GD_FEED = [
     },
     "description": "Fear of God Essentials x Converse Chuck 1970s Black",
     "sourceUrl": "https://pont.uz/product/78003",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606197283",
@@ -289032,7 +290817,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251205/dc515767f39343088ba2f3235b2b0e15.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "35"
     ],
     "sizePrices": {
       "37": {
@@ -289042,7 +290828,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star Malden Black",
     "sourceUrl": "https://pont.uz/product/6695219",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601458186",
@@ -289341,12 +291128,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120520/cab2264f0ad2f46aa05066e9d7519f38.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251205/c73f0472737b445dbe9260080ae3f398.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251205/bd7d6d6817624dd6be00e76540377eaa.jpg",
-      "https://cdn.poizon.com/node-common/JUU3JUE5JUJGJUU2JTkwJUFEJUU2JTk1JTg4JUU2JTlFJTlDJUU1JTlCJUJFMTYyNTc0MTgwOTAzOQ==.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/b7c36f589ffc4f91880805db17003ffd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/8cea5f5f64d2482684aa6605587db509.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/2570a25ce4fd4ea793c909dcb336777c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/b09e8857d6a1405a9439694b1768f683.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/d8a830f734e642e080168054d5d9b091.jpg"
+      "https://cdn.poizon.com/node-common/JUU3JUE5JUJGJUU2JTkwJUFEJUU2JTk1JTg4JUU2JTlFJTlDJUU1JTlCJUJFMTYyNTc0MTgwOTAzOQ==.jpg"
     ],
     "sizes": [
       "35",
@@ -289513,7 +291295,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/210a6283f5264571b0d2063197850fd0.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "39.5",
+      "40"
     ],
     "sizePrices": {
       "36": {
@@ -289523,7 +291308,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star Unt1tl3d Black",
     "sourceUrl": "https://pont.uz/product/1214812",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602659611",
@@ -289799,7 +291585,7 @@ window.GD_FEED = [
     "brand": "Converse",
     "name": "FENG CHEN WANG x Converse 1970s 2-in-1 Chuck Taylor All Star, размер 36.5",
     "article": "601117004",
-    "basePrice": 2571920.0,
+    "basePrice": 2480920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/f44b2738b244428e832121d89931f175.jpg"
@@ -289816,7 +291602,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36.5": {
-        "price": 2571920.0,
+        "price": 2480920.0,
         "currency": "UZS"
       }
     },
@@ -290166,7 +291952,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240321/98c9d5fde406410f9dc3fd4f42bfa429.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "35": {
@@ -290176,7 +291975,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 High Black",
     "sourceUrl": "https://pont.uz/product/7727168",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-621039133",
@@ -290782,8 +292582,8 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250327/92ffbe1dbf924be0a8e4078138c69e3c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250327/e6e9bdc9d6bf4c03960de0c304bc4aa8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250327/dbde6b3764934f56a300d85351555ad0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250327/6651b259f5c7493c9b58aff61d3e823f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20250327/6651b259f5c7493c9b58aff61d3e823f.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250327/dbde6b3764934f56a300d85351555ad0.jpg"
     ],
     "description": "Converse Backpack",
     "sourceUrl": "https://pont.uz/product/3902824",
@@ -291650,12 +293450,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/bb522a6a59a84a05816583bb95e1142e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120810/b06c770103a03ebc445128a0970197fc.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/14cf4011700446f69f6d8ccc3fa5428c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/cc6ae143e990466c9837887ff6e492fe.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231229/7764d9eabc8547ddae36d6f67aa85951.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061612/1ddc0fc2d01bdc9e405f622092050672.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061612/b35c9e048072b792d256d1cb72087726.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231229/ecfdf9d63e6341fdaa4500fc9925d5ec.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231229/41ae94d9c35749ad9d29d8fe4938bf29.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/cc6ae143e990466c9837887ff6e492fe.jpg"
     ],
     "sizes": [
       "35",
@@ -292079,7 +293874,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/df2e15fcb83e4288b123d02785320003.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5"
     ],
     "sizePrices": {
       "35": {
@@ -292089,7 +293886,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s Gore-Tex Low Purple Print",
     "sourceUrl": "https://pont.uz/product/1153237",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-607903041",
@@ -292399,7 +294197,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/eb4c0db2bf7843028ea612b237c67fa9.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -292409,7 +294217,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 Black",
     "sourceUrl": "https://pont.uz/product/4721193",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602523922",
@@ -292711,7 +294520,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/e659f109459444219ac0e6d3d7d08540.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "41"
     ],
     "sizePrices": {
       "35": {
@@ -292721,7 +294532,8 @@ window.GD_FEED = [
     },
     "description": "Converse All Star High Top Red",
     "sourceUrl": "https://pont.uz/product/38499",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-611912851",
@@ -292777,7 +294589,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240926/23178a47dc894de8987c86d3ffa9debb.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "46.5",
+      "48",
+      "49"
     ],
     "sizePrices": {
       "36": {
@@ -292787,7 +294609,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor Mid Brown",
     "sourceUrl": "https://pont.uz/product/16203006",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609372859",
@@ -293277,7 +295100,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250714/7013f68762c34b63be0b49cd6c252a25.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "36": {
@@ -293287,7 +295121,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 High Top White Red Black",
     "sourceUrl": "https://pont.uz/product/22265592",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602155899",
@@ -293327,7 +295162,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231229/a9c1b83c97d14b5aab7a1dccc45d59fc.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -293337,7 +295184,8 @@ window.GD_FEED = [
     },
     "description": "Converse One Star Pro OX Purple",
     "sourceUrl": "https://pont.uz/product/3471988",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-614786520",
@@ -293634,7 +295482,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231008/a6d7d4c2dc2446a8b3f538cac6d8a48b.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "41"
     ],
     "sizePrices": {
       "36": {
@@ -293644,7 +295493,8 @@ window.GD_FEED = [
     },
     "description": "Converse All Star High Top Grey",
     "sourceUrl": "https://pont.uz/product/6571293",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602201964",
@@ -293888,7 +295738,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040605/ab06b0e69156c1eb61004d5bc397b454.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
     ],
     "sizePrices": {
       "S": {
@@ -293898,7 +295753,8 @@ window.GD_FEED = [
     },
     "description": "Converse одежда (арт. 10027260-A03)",
     "sourceUrl": "https://pont.uz/product/15979159",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-620331484",
@@ -294358,12 +296214,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251207/bc0ba3d01c3b4059b87ff10917440a4c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120721/db71338990fb4a41372071d613474472.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/78d3419bfd494ae0866ed555356e0d92.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025120721/25142de4ab475579e50b4d4cf0b3ff42.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/963c6d4159b747bbb15b3dec00f0aa86.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061523/a7ea0827f1df77e197a9312adad9bf58.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061523/cd380bd0d1d8562972a832404dde5dc7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/78546428278b49929e18ecf1e1d4782f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/09b87b890d4445ce9f993b7efd9e6265.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025120721/25142de4ab475579e50b4d4cf0b3ff42.jpg"
     ],
     "sizes": [
       "35",
@@ -294798,7 +296649,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/1ac100b9bbc8467381e91b33f3f1ea79.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37"
     ],
     "sizePrices": {
       "36": {
@@ -294808,7 +296660,8 @@ window.GD_FEED = [
     },
     "description": "Converse Jack Purcell Zip Red",
     "sourceUrl": "https://pont.uz/product/76257",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-416622534",
@@ -295079,7 +296932,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/7c82219a7d0048b1a82998d989a11d87.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "35": {
@@ -295089,7 +296952,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s Light Blue",
     "sourceUrl": "https://pont.uz/product/2609667",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-112128534",
@@ -295403,7 +297267,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/2eb4083756fa47f9b66b14c8910bd065.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "39.5",
+      "40"
     ],
     "sizePrices": {
       "36.5": {
@@ -295413,7 +297279,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star Valentine's Day Black",
     "sourceUrl": "https://pont.uz/product/28855",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-621362164",
@@ -295788,7 +297655,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240416/8e791ad4678343d480dfcdb161bcf613.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "42"
     ],
     "sizePrices": {
       "35": {
@@ -295798,7 +297673,8 @@ window.GD_FEED = [
     },
     "description": "Converse All Star Lift White",
     "sourceUrl": "https://pont.uz/product/10179265",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602018723",
@@ -295861,7 +297737,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/8413654f56cc45f0b0ea66e5cde7ebeb.jpg"
     ],
     "sizes": [
-      "37.5"
+      "37.5",
+      "38",
+      "40",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "37.5": {
@@ -295871,7 +297751,8 @@ window.GD_FEED = [
     },
     "description": "Converse Love Fearlessly Chuck Taylor All Star High Top Black",
     "sourceUrl": "https://pont.uz/product/76292",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-10023062-A04",
@@ -296443,7 +298324,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231229/a12d0dda3c324ae8a66c79cd62bcd753.jpg"
     ],
     "sizes": [
-      "44"
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "44": {
@@ -296453,7 +298335,8 @@ window.GD_FEED = [
     },
     "description": "GOLF WANG x Converse One Star Pro",
     "sourceUrl": "https://pont.uz/product/7117875",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600035476",
@@ -296493,7 +298376,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231124/086372a445394e5082985bf1c71f196f.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35",
+      "36.5",
+      "37",
+      "37.5",
+      "38"
     ],
     "sizePrices": {
       "36": {
@@ -296503,7 +298391,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 High Top Navy",
     "sourceUrl": "https://pont.uz/product/7386012",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601116914",
@@ -297054,7 +298943,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231214/b4185770b028438c8f7cc821fc2dcd71.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36"
     ],
     "sizePrices": {
       "35": {
@@ -297064,7 +298955,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star High Top Black",
     "sourceUrl": "https://pont.uz/product/7770293",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606867198",
@@ -297259,7 +299151,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/34893281eb104ed69427112629d46062.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "S": {
@@ -297269,7 +299165,8 @@ window.GD_FEED = [
     },
     "description": "Converse рубашка (арт. 10023803-A02)",
     "sourceUrl": "https://pont.uz/product/3448076",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-735855125",
@@ -297642,15 +299539,10 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/079d96d6aa2e4630a57745f13980f4e5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/8cff469e4664410f86656c1aadeb0a47.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120612/abe442f4d987f1fa89a339a8a3733520.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/8cff469e4664410f86656c1aadeb0a47.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120612/d38ec6232da7576591bfbc11e480fc50.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/ef6bbbecd811437a9ca7620b31b9049e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/e2157c70adc84e4bbae1a3706a777223.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/e73f4f9a01114c9788424a73b9c551ae.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025102416/752b5477dd86715e83c499bbe0653c61.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025102416/4a5f5af23523ca604f87c338236c7f49.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/b523cd35ce4b4e818b472e9c090fb10a.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/ef6bbbecd811437a9ca7620b31b9049e.jpg"
     ],
     "sizes": [
       "35",
@@ -297813,7 +299705,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/cddc01ce00b945c180a39eabcd4b1f43.png"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "46.5"
     ],
     "sizePrices": {
       "35": {
@@ -297823,7 +299726,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s \"Year of the Rabbit\"",
     "sourceUrl": "https://pont.uz/product/3832709",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1010714027",
@@ -298099,7 +300003,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/6d046a090f36468b8475caa6059e887c.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "40",
+      "51.5"
     ],
     "sizePrices": {
       "37": {
@@ -298109,7 +300015,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s Navy",
     "sourceUrl": "https://pont.uz/product/2429390",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-620922750",
@@ -298387,7 +300294,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/4e7fb17600214ef9bb55d306f6701c32.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "40.5",
+      "41",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "46.5",
+      "47.5",
+      "49"
     ],
     "sizePrices": {
       "38.5": {
@@ -298397,7 +300315,8 @@ window.GD_FEED = [
     },
     "description": "Converse All Star BB Shift White Green Purple",
     "sourceUrl": "https://pont.uz/product/2646476",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600565400",
@@ -298717,7 +300636,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240630/fa072d0a53144cb6b009b4513f2701c5.jpeg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "40",
+      "42",
+      "45"
     ],
     "sizePrices": {
       "37": {
@@ -298727,7 +300649,8 @@ window.GD_FEED = [
     },
     "description": "Converse Star Player White Brown",
     "sourceUrl": "https://pont.uz/product/13309376",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-209082534",
@@ -299039,7 +300962,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/379522b66b98457e94d5b7ea3f027efd.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "38"
     ],
     "sizePrices": {
       "35.5": {
@@ -299049,7 +300973,8 @@ window.GD_FEED = [
     },
     "description": "Converse Run Star Hike",
     "sourceUrl": "https://pont.uz/product/2460119",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601775919",
@@ -299103,7 +301028,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240321/e6964458b837416fa3dbffcb864d815e.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "42",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -299113,7 +301042,8 @@ window.GD_FEED = [
     },
     "description": "Joshua Vides x Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/2579848",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-616713543",
@@ -299649,7 +301579,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/6185041037bb4c62a49150b0878c25a6.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "38.5",
+      "40",
+      "40.5",
+      "41",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -299659,7 +301597,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star Brown White",
     "sourceUrl": "https://pont.uz/product/4002292",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606677686",
@@ -299699,7 +301638,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/245e28e14ebc49929f0daa3a4a99dc46.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -299709,7 +301650,8 @@ window.GD_FEED = [
     },
     "description": "Converse Run Star Hike",
     "sourceUrl": "https://pont.uz/product/2460115",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603352229",
@@ -300418,7 +302360,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230802/14d8c63376e34af39f7930ac0041de23.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38.5"
     ],
     "sizePrices": {
       "35": {
@@ -300428,7 +302375,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star Cruise Leather White",
     "sourceUrl": "https://pont.uz/product/5647808",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-10020533-A03",
@@ -300766,7 +302714,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240410/04be798645634f858cd162317956ec78.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37.5",
+      "38.5",
+      "40.5",
+      "41",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -300776,7 +302730,8 @@ window.GD_FEED = [
     },
     "description": "Converse G4",
     "sourceUrl": "https://pont.uz/product/1176623",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-669802064",
@@ -301596,7 +303551,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/e75f5fff7df24cc4ab0e8c82f0b03b91.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "44.5",
+      "46.5",
+      "47.5"
     ],
     "sizePrices": {
       "41": {
@@ -301606,7 +303564,8 @@ window.GD_FEED = [
     },
     "description": "Converse All Star BB Prototype CX Monster Clash",
     "sourceUrl": "https://pont.uz/product/3578473",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-113874534",
@@ -301854,7 +303813,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/6d106a2c043e460bb46db7ca56c391b9.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "41"
     ],
     "sizePrices": {
       "37": {
@@ -301864,7 +303824,8 @@ window.GD_FEED = [
     },
     "description": "Converse Jack Purcell Zip Black",
     "sourceUrl": "https://pont.uz/product/1121068",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-639143070",
@@ -301907,7 +303868,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/85dddf843262430fb57829926c318177.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "44"
     ],
     "sizePrices": {
       "42": {
@@ -301917,7 +303879,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star E260 Green",
     "sourceUrl": "https://pont.uz/product/83019",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601825186",
@@ -302589,7 +304552,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250320/31c4014fa468450a8aed5d1bdd510fa3.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -302599,7 +304573,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 Silver",
     "sourceUrl": "https://pont.uz/product/21208291",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609246058",
@@ -302640,12 +304615,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/d2df741d6f7c49f294a47b08a6f24beb.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120622/bed15a23a825bc0a70c5b637e212fd07.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120622/e1dd7b161e0c03becd354a44db9a88ee.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/d4a8f1c4ccf94d44af344bba325ca90a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/fb154ca5ea444f2ab3c8bf4e1509835b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061201/2a4013ae63a4720d7449e4f9ae179efb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061201/80f90df15e6e64ad3ade3e004ac3f5f4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/f528a4676a524dbcb76ff0458ad1646c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/19b272c0253a4a8580a89ba775d086b0.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/d4a8f1c4ccf94d44af344bba325ca90a.jpg"
     ],
     "sizes": [
       "35",
@@ -303035,7 +305005,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231223/597c7589ec224076a7ff2504a3912ad3.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "49"
     ],
     "sizePrices": {
       "35": {
@@ -303045,7 +305031,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/34826",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-191856534",
@@ -303257,7 +305244,24 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/5268d6f3fe5446ae810d4617c206e0e8.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -303267,7 +305271,8 @@ window.GD_FEED = [
     },
     "description": "Converse Star Player 76 Low White Black",
     "sourceUrl": "https://pont.uz/product/2840257",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608680198",
@@ -303684,12 +305689,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251207/9e3c903f817f488a8c1a79a2ae56db8e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20230801/830b4a0e7c12428db54536e624baedaf.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120718/063fed2eb90e3d5c23f1c82429b5a331.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251207/0e0d414a518b4982951dbb95864a2bc1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/027960f143244625bb86bfc6b18f8705.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061306/40dcf51b72e077ef95b2e609ef7959aa.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061306/2a89283b9388c585c96e55cfb1280e8c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/70c04a9fc8ed43a59c41a48cc482bda4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/d7d097cc799044608db8f42a69678d5f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251207/0e0d414a518b4982951dbb95864a2bc1.jpg"
     ],
     "sizes": [
       "35",
@@ -304065,7 +306065,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/ae24069744654269b9088219cec59122.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "41",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -304075,7 +306083,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s",
     "sourceUrl": "https://pont.uz/product/1220428",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626934797",
@@ -304438,7 +306447,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/993b249171904593b76dca9517ca544b.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -304448,7 +306460,8 @@ window.GD_FEED = [
     },
     "description": "Converse Cons Pro Leather High \"Black Ice Black Clear\"",
     "sourceUrl": "https://pont.uz/product/1176531",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603868456",
@@ -304720,7 +306733,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/586c0ca831124a3cba9c6dd140a18a68.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "37.5",
+      "38",
+      "38.5",
+      "44"
     ],
     "sizePrices": {
       "35": {
@@ -304730,7 +306747,8 @@ window.GD_FEED = [
     },
     "description": "Converse Run Star Hike Military Green",
     "sourceUrl": "https://pont.uz/product/1644450",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618306792",
@@ -305037,7 +307055,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/5b986230d159408f9f59ed115567b59d.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37.5",
+      "38",
+      "41",
+      "51.5"
     ],
     "sizePrices": {
       "36.5": {
@@ -305047,7 +307069,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s Low Dusty Pink",
     "sourceUrl": "https://pont.uz/product/1036291",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-741361641",
@@ -305092,7 +307115,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/79a99a64b9b04e90a4eaa3f4110b9bd4.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -305102,7 +307133,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s",
     "sourceUrl": "https://pont.uz/product/18068",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600151167",
@@ -305734,7 +307766,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/5ef680ec6be347beaf6c1475c0c0752e.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "39.5"
     ],
     "sizePrices": {
       "39": {
@@ -305744,7 +307777,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star Lift Double Stack Platform Charms",
     "sourceUrl": "https://pont.uz/product/30960397",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600146352",
@@ -306101,7 +308135,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/22aa25dee3a64f9fac3630b1a14a3a32.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "37.5",
+      "39.5",
+      "41.5",
+      "42",
+      "44"
     ],
     "sizePrices": {
       "35": {
@@ -306111,7 +308150,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Hi Chateau Rose Pink",
     "sourceUrl": "https://pont.uz/product/11955",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-664864557",
@@ -306368,7 +308408,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/79e26d6c7a894c9abb778d13acf20287.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "39"
     ],
     "sizePrices": {
       "35": {
@@ -306378,7 +308421,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star CX",
     "sourceUrl": "https://pont.uz/product/3286434",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-365520534",
@@ -306785,7 +308829,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/8fb27b21a71b4358b1b949c8b0be8446.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37",
+      "41.5"
     ],
     "sizePrices": {
       "36": {
@@ -306795,7 +308842,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Brown",
     "sourceUrl": "https://pont.uz/product/5373164",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604187198",
@@ -306837,7 +308885,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250416/72f6475895a0439ab222b962e376d091.jpeg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -306847,7 +308906,8 @@ window.GD_FEED = [
     },
     "description": "Converse Jack Purcell White",
     "sourceUrl": "https://pont.uz/product/22239988",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-629132505",
@@ -307116,7 +309176,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/7486c1abc213486e87120e4551254e58.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -307126,7 +309188,8 @@ window.GD_FEED = [
     },
     "description": "Converse Run Star Hike Beige",
     "sourceUrl": "https://pont.uz/product/1641927",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-611100028",
@@ -307363,13 +309426,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120813/1a08ebd8a5fca29555124e6f25c5adbb.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/105d27aec9034b8982fcf58e3f85ffbf.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120813/50417235b96af4a2833c2bb823e4857e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/f8272e2e1fe34b9d85ffe4827b812e52.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/fdb4c2a1aa8a4d9ab68a68b749e0236e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061520/eba1d210329d9879c56041eda9bd16cb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061520/c06279c540705f319e038bfc6aa9cf2d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/fd1aea527c354563b5fac747dbd1d87a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c7359470988f4e30bcf19d821a98f020.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/9c729b69cb374d0dbc9ce355b40b105b.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/f8272e2e1fe34b9d85ffe4827b812e52.jpg"
     ],
     "sizes": [
       "35",
@@ -307762,7 +309819,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240415/9d7bbfe5cc2c447a857e310e2216462a.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "41"
     ],
     "sizePrices": {
       "36": {
@@ -307772,7 +309837,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star Blue",
     "sourceUrl": "https://pont.uz/product/3048512",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-692595660",
@@ -308039,7 +310105,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/eb91dddaf7684c16b385da08e1c083f8.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "42",
+      "42.5",
+      "44.5",
+      "46.5",
+      "48"
     ],
     "sizePrices": {
       "35": {
@@ -308049,7 +310129,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s",
     "sourceUrl": "https://pont.uz/product/3443653",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601520511",
@@ -308102,7 +310183,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/872f038dccae4168b17a107c77d4388f.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
     "sizePrices": {
       "S": {
@@ -308112,7 +310197,8 @@ window.GD_FEED = [
     },
     "description": "Converse одежда (арт. 10020541-A05)",
     "sourceUrl": "https://pont.uz/product/6301037",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600024150",
@@ -308710,7 +310796,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/81c8b387c08e4e5e897fc58540237006.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "45",
+      "48",
+      "51.5"
     ],
     "sizePrices": {
       "36": {
@@ -308720,7 +310809,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star CX",
     "sourceUrl": "https://pont.uz/product/3226380",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-753082106",
@@ -308760,7 +310850,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250213/2301521fc98d4247868be7f15afc1279.jpg"
     ],
     "sizes": [
-      "42.5"
+      "42.5",
+      "35",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39.5",
+      "43",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "42.5": {
@@ -308770,7 +310869,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor High Top Black Brown",
     "sourceUrl": "https://pont.uz/product/19667398",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-636047268",
@@ -309129,13 +311229,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/c553103cce684324ad70a8263cc19e04.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/0a3d7a44cc034b398f6365b4cbaef363.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120809/26ba594adfdb92f65b98f9a414d55e23.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/ed5c8f50bc9c4abab95853e909d265f4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/b9d55f35420747b380c8975013842b29.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061302/85025502a616c9a6da12d91a61b7b5fa.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061302/fd7250f260b6a5aa325411d3f1ce59e1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240413/8edb0d66a3354ab5bcaa058b3dbb3da9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c67c8ba67a264b388866807d3ba1f859.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/7c1d0c6eb89f4f7cb0c01d5aa7bc449f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/ed5c8f50bc9c4abab95853e909d265f4.jpg"
     ],
     "sizes": [
       "35",
@@ -309432,7 +311526,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250922/16bf6bb04aec443586094ec1c6fe461f.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "39.5"
     ],
     "sizePrices": {
       "36.5": {
@@ -309442,7 +311537,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70",
     "sourceUrl": "https://pont.uz/product/29235442",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-702673736",
@@ -309739,7 +311835,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/89973223458045aa87b77c0a9d5e459b.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37.5"
     ],
     "sizePrices": {
       "35": {
@@ -309749,7 +311847,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star 1970s Grey Black",
     "sourceUrl": "https://pont.uz/product/2361943",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A00853C",
@@ -309890,7 +311989,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240415/644788fec0a1460a9c5c06ae207294a4.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "39",
+      "41",
+      "41.5",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -309900,7 +312009,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star Navy",
     "sourceUrl": "https://pont.uz/product/36028",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615909638",
@@ -310291,7 +312401,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a1653fc782dc4f328f6fdcf09a5e17e0.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "35",
+      "36",
+      "37",
+      "37.5",
+      "39",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "35.5": {
@@ -310301,7 +312418,8 @@ window.GD_FEED = [
     },
     "description": "Converse Cons Pro Leather High Black",
     "sourceUrl": "https://pont.uz/product/69434",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610182525",
@@ -310643,7 +312761,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240321/4b5c38ac4cc0449296a61948c1c36f33.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "40",
+      "42",
+      "44",
+      "45",
+      "46.5"
     ],
     "sizePrices": {
       "35": {
@@ -310653,7 +312781,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 Plus Blue",
     "sourceUrl": "https://pont.uz/product/5159132",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-457854534",
@@ -310939,7 +313068,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240704/3fd3fac9ebb0411cbce114e68e3eea06.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "35"
     ],
     "sizePrices": {
       "37": {
@@ -310949,7 +313079,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 70 High Top Black",
     "sourceUrl": "https://pont.uz/product/13446379",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-643979829",
@@ -311354,7 +313485,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/879ffac1e7e1479d89104ddf85bb5500.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "38",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "36": {
@@ -311364,7 +313500,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck 1970s All Star Plaid",
     "sourceUrl": "https://pont.uz/product/50003",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601000307",
@@ -311408,7 +313545,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/3150db6980d84ab6b756570967643d52.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "37.5"
     ],
     "sizePrices": {
       "35": {
@@ -311418,7 +313558,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star High Top Black Brown",
     "sourceUrl": "https://pont.uz/product/1176267",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-746131510",
@@ -311905,7 +314046,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/ca4e423815694d9382251cd8fc01cab8.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -311915,7 +314066,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star Low Off White",
     "sourceUrl": "https://pont.uz/product/2507246",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626504277",
@@ -311955,7 +314107,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240821/2d82132792c24296a0c633ebf2f706f8.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "38",
+      "38.5",
+      "43",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -311965,7 +314122,8 @@ window.GD_FEED = [
     },
     "description": "Converse Star Player 76 Beige",
     "sourceUrl": "https://pont.uz/product/15040361",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602227874",
@@ -312471,7 +314629,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/2aacbbe3bdce4791a024b18a392dbfdb.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "39.5"
     ],
     "sizePrices": {
       "36": {
@@ -312481,7 +314643,8 @@ window.GD_FEED = [
     },
     "description": "THE SOLOIST x Converse Disrupt CX Hi Black",
     "sourceUrl": "https://pont.uz/product/83217",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604302584",
@@ -312765,7 +314928,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240410/33d5ae5d3117420ab6802c6b7392e080.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "35.5",
+      "37.5",
+      "38",
+      "38.5",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -312775,7 +314943,8 @@ window.GD_FEED = [
     },
     "description": "Converse Run Star Legacy Blue",
     "sourceUrl": "https://pont.uz/product/6341371",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-631099236",
@@ -312821,7 +314990,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/94d6006cdc8d466287de7c9c8b75ae4f.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "41",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -312831,7 +315003,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/1443281",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-163337C",
@@ -313198,7 +315371,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/334d7e4bec89465697d9dd051ed83398.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "35",
+      "41",
+      "41.5",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "38": {
@@ -313208,7 +315386,8 @@ window.GD_FEED = [
     },
     "description": "Converse Disrupt Cx Hi Black",
     "sourceUrl": "https://pont.uz/product/1051496",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-419706542",
@@ -313519,7 +315698,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/1dc3c9107a7540fd9f5898a8eb2f927e.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "38",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -313529,7 +315716,8 @@ window.GD_FEED = [
     },
     "description": "Converse Chuck Taylor All Star HI Peacock Green",
     "sourceUrl": "https://pont.uz/product/1266838",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615732565",
@@ -313777,7 +315965,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/d1526e420b73470b93360bc1ed3791be.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "40",
+      "41.5",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46.5"
     ],
     "sizePrices": {
       "36.5": {
@@ -313787,7 +315983,8 @@ window.GD_FEED = [
     },
     "description": "Converse 1970s Chuck Taylor All Star Brown",
     "sourceUrl": "https://pont.uz/product/3048658",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A11966C",
@@ -314131,7 +316328,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/5b599dbe7b65407f993c10b54835be32.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M"
     ],
     "sizePrices": {
       "S": {
@@ -314141,7 +316339,8 @@ window.GD_FEED = [
     },
     "description": "Converse SS24 LOGO",
     "sourceUrl": "https://pont.uz/product/11076937",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-236862534",
@@ -314655,7 +316854,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans Knu Skool, размер 35, Черный/белый",
     "article": "637086828",
-    "basePrice": 1128860.0,
+    "basePrice": 1117940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231226/6aeec16fd1d946f199796da5dd728ab6.jpg"
@@ -314683,7 +316882,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 1128860.0,
+        "price": 1117940.0,
         "currency": "UZS"
       }
     },
@@ -314743,7 +316942,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans Old Skool Black, размер 34.5",
     "article": "52242523",
-    "basePrice": 1330880.0,
+    "basePrice": 1117940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/8d0f31152760487f969b8a0ba88dd59a.jpg"
@@ -314772,7 +316971,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "34.5": {
-        "price": 1330880.0,
+        "price": 1117940.0,
         "currency": "UZS"
       }
     },
@@ -315998,25 +318197,33 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Vans",
-    "name": "Stranger Things x Vans SK8 Reissue, размер 42",
-    "article": "613890734",
-    "basePrice": 2646540.0,
+    "name": "Stranger Things x Vans SK8 Reissue, размер 41",
+    "article": "613890733",
+    "basePrice": 2464540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/e27794a5484b4990bd65c229a7cb6e12.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "41",
+      "42.5",
+      "46"
     ],
     "sizePrices": {
       "42": {
         "price": 2646540.0,
         "currency": "UZS"
+      },
+      "41": {
+        "price": 2464540.0,
+        "currency": "UZS"
       }
     },
     "description": "Stranger Things x Vans SK8 Reissue",
     "sourceUrl": "https://pont.uz/product/3220408",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612303696",
@@ -316753,7 +318960,19 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230517/751528053f3b4b93a9d6d086eab936ee.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40.5",
+      "41",
+      "42",
+      "43",
+      "44.5",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "35": {
@@ -316763,7 +318982,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool White",
     "sourceUrl": "https://pont.uz/product/4807368",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612881434",
@@ -317066,7 +319286,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/5a80af973ba44ea6a0b9beef16b48c1a.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "35": {
@@ -317076,7 +319300,8 @@ window.GD_FEED = [
     },
     "description": "Vans Wayvee Low Black",
     "sourceUrl": "https://pont.uz/product/3298308",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613567773",
@@ -317379,7 +319604,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240519/dae784be00384a5b9a16f4d62e8ef28d.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "36",
+      "38",
+      "41",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "34.5": {
@@ -317389,7 +319619,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Brown White",
     "sourceUrl": "https://pont.uz/product/11889354",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-765014272",
@@ -317438,7 +319669,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231017/2475d272790541bb864fb3a5baf8f36f.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "42",
+      "42.5",
+      "43",
+      "45"
     ],
     "sizePrices": {
       "36": {
@@ -317448,7 +319687,8 @@ window.GD_FEED = [
     },
     "description": "Vibram x Vans Authentic Blue Green",
     "sourceUrl": "https://pont.uz/product/6730879",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-662684341",
@@ -319476,7 +321716,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241114/f504ebd315f84d4cb2a495410a58aab8.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -319486,7 +321733,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool",
     "sourceUrl": "https://pont.uz/product/15709532",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-622374414",
@@ -320056,7 +322304,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240422/597a27fd6bd1412591f3f1a57df058a7.jpeg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "36": {
@@ -320066,7 +322319,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool CL",
     "sourceUrl": "https://pont.uz/product/10124003",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-607466035",
@@ -320364,7 +322618,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240312/2cc593bba549452097d268265c31915d.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "41"
     ],
     "sizePrices": {
       "37": {
@@ -320374,7 +322629,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool",
     "sourceUrl": "https://pont.uz/product/9607124",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604803577",
@@ -320667,7 +322923,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/06aac6e21d4a414580d7973c259aee81.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "36",
+      "36.5",
+      "37"
     ],
     "sizePrices": {
       "34.5": {
@@ -320677,7 +322936,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8 Tapered",
     "sourceUrl": "https://pont.uz/product/1041382",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613851537",
@@ -321923,7 +324183,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/2dcc4abbcc574a15bdd942e8985ac446.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "34.5",
+      "36",
+      "37",
+      "38",
+      "38.5"
     ],
     "sizePrices": {
       "35": {
@@ -321933,7 +324198,8 @@ window.GD_FEED = [
     },
     "description": "Vans Slip-On Checkerboard",
     "sourceUrl": "https://pont.uz/product/27168",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602306958",
@@ -323737,7 +326003,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250322/0419910047fb41909a3ffcf2485e9199.jpg"
     ],
     "sizes": [
-      "M"
+      "M",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "M": {
@@ -323747,7 +326015,8 @@ window.GD_FEED = [
     },
     "description": "Vans x Asian Artist Collection Oatmeal Shirt",
     "sourceUrl": "https://pont.uz/product/11559833",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-736581358",
@@ -324041,7 +326310,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/6881f0e075ec45deb424dcdbbf2ad73e.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "38.5": {
@@ -324051,7 +326326,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool ONE PIECE",
     "sourceUrl": "https://pont.uz/product/3523647",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-458220534",
@@ -324410,7 +326686,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231230/848f927729544e0398f065aaa51def9f.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -324420,7 +326704,8 @@ window.GD_FEED = [
     },
     "description": "Vans Half Cab Red",
     "sourceUrl": "https://pont.uz/product/8069480",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615631375",
@@ -325107,7 +327392,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240326/7e302c3793104d28b44ab477d76d41fe.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37",
+      "38.5",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "36": {
@@ -325117,7 +327407,8 @@ window.GD_FEED = [
     },
     "description": "Vans Half Cab Pink",
     "sourceUrl": "https://pont.uz/product/6562880",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-607096743",
@@ -325175,7 +327466,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/bd79ffb7948344d1a5072d930834778f.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "38",
+      "38.5"
     ],
     "sizePrices": {
       "35": {
@@ -325185,7 +327479,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool 2-tone Suede Avocado Green",
     "sourceUrl": "https://pont.uz/product/1365259",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-729134772",
@@ -325400,7 +327695,11 @@ window.GD_FEED = [
       "40.5",
       "42",
       "42.5",
-      "45"
+      "45",
+      "40",
+      "41",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "36.5": {
@@ -325469,7 +327768,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/5f1b28c9dfee4d398c5094ee7afd01fc.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "44.5"
     ],
     "sizePrices": {
       "37": {
@@ -325479,7 +327779,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool MTE-1 Black White Checkerboard",
     "sourceUrl": "https://pont.uz/product/2032375",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-196764544",
@@ -326054,23 +328355,36 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans Style 36 Classics Blue, размер 34.5, Павлиньий синий",
     "article": "622640202",
-    "basePrice": 603940.0,
+    "basePrice": 594840.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230501/4d6b954cf73c4373b76d532bfe5aea8b.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "38",
+      "38.5",
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "43",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "34.5": {
-        "price": 603940.0,
+        "price": 594840.0,
         "currency": "UZS"
       }
     },
     "description": "Vans Style 36 Classics Blue",
     "sourceUrl": "https://pont.uz/product/4669465",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601027313",
@@ -326545,7 +328859,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240509/1f197e1856ab4d74b7e064f9b2dac97e.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "36.5": {
@@ -326555,7 +328871,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic White Pink",
     "sourceUrl": "https://pont.uz/product/11605677",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602922392",
@@ -326831,7 +329148,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/90b53920f79841b6a06248da8eb4df45.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37"
     ],
     "sizePrices": {
       "36": {
@@ -326841,7 +329160,8 @@ window.GD_FEED = [
     },
     "description": "Vans Wayvee Black Grey White",
     "sourceUrl": "https://pont.uz/product/1890494",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603066062",
@@ -327098,7 +329418,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240724/7d25dcc1fdd64b7e8fcf7b826b02c476.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "42": {
@@ -327108,7 +329429,8 @@ window.GD_FEED = [
     },
     "description": "BAPE x Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/13924822",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615634387",
@@ -328005,7 +330327,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/d0f4a95a3ee649eb9dc920284227f5d5.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "34.5",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "35": {
@@ -328015,7 +330347,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8-Hi",
     "sourceUrl": "https://pont.uz/product/19556",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-661391766",
@@ -328076,7 +330409,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241018/858a4502492c47db885bfa493bc6ac20.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "39": {
@@ -328086,7 +330428,8 @@ window.GD_FEED = [
     },
     "description": "Vans Ward Red",
     "sourceUrl": "https://pont.uz/product/6523886",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609188962",
@@ -328433,7 +330776,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/15e71ae11f1447ba86bef4cad097cc72.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -328443,7 +330788,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Black Yellow",
     "sourceUrl": "https://pont.uz/product/1563919",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-VN0A7Q2JY6Z",
@@ -329181,7 +331527,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240406/a8d723ba67744546bf44a3e9f34f8b22.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "37",
+      "38",
+      "41",
+      "42.5",
+      "46"
     ],
     "sizePrices": {
       "34.5": {
@@ -329191,7 +331544,8 @@ window.GD_FEED = [
     },
     "description": "Vans Rowley Classics Black",
     "sourceUrl": "https://pont.uz/product/8253674",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-833367970",
@@ -329238,7 +331592,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/3e368cc168ae42d8a901e56420114101.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "40",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -329248,7 +331606,8 @@ window.GD_FEED = [
     },
     "description": "Vans Half Cab Skate '92 Light Brown",
     "sourceUrl": "https://pont.uz/product/2337558",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610034947",
@@ -330303,11 +332662,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/e90adc28767a4fc78f81804c7319f446.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/fb8ebfb6716346c2b625a4b391cd6e82.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120602/ba9b2e569c0cddcf8d8d5f2ad2f8e654.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025120602/f8f6fde289db1b480e865bdb3b7488b3.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240729/1f7fa75651a347379e5bd7419521ed69.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061920/c977e41fb2f9902b2092171d275f3c8d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061920/81eca05a1a4d71418ce5d5f7d17126db.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240729/a702a9f2a156462f801a2434433574f9.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025120602/f8f6fde289db1b480e865bdb3b7488b3.jpg"
     ],
     "sizes": [
       "34.5",
@@ -330687,11 +333042,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/016ae07d38fc41f9979a87568666d470.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/87374a4df45b4fa69230d2ccb09cf2ec.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/bd43fee6f9034e24abaa1aaa26a294b2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/7ca5949558c34600bbf533231f1b8338.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250905/f39b418535fb43b79c82071b078d234a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250905/e794faf6e5d6407fa068f28387ba8d4e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250905/46a2fab287bf429c89e8e8a0d9c7f502.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250905/da655ea5669644958b117214f1db9453.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/7ca5949558c34600bbf533231f1b8338.jpg"
     ],
     "sizes": [
       "38",
@@ -330833,7 +333184,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240311/810f11baaa814aed8556c3963d86adbc.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "38"
     ],
     "sizePrices": {
       "34.5": {
@@ -330843,7 +333195,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8",
     "sourceUrl": "https://pont.uz/product/9567769",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-635262079",
@@ -331330,7 +333683,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250109/9f3a8ab47bce47aaa948cada859cc7f1.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -331340,7 +333709,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Black/White",
     "sourceUrl": "https://pont.uz/product/19090647",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-611635224",
@@ -331380,7 +333750,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/18d0d91e8a1349c4a360236a921710e7.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40.5",
+      "41",
+      "43"
     ],
     "sizePrices": {
       "34.5": {
@@ -331390,7 +333767,8 @@ window.GD_FEED = [
     },
     "description": "Vans Style 36 Retro Sports Low Yellow",
     "sourceUrl": "https://pont.uz/product/13054",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606623378",
@@ -332190,7 +334568,23 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241227/0c720a92133b4241be849057aff1ff96.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "34.5": {
@@ -332200,7 +334594,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Black Silver",
     "sourceUrl": "https://pont.uz/product/18797138",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-741246999",
@@ -332676,7 +335071,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231124/11458546bde9483283006ad80aa91f2f.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "43",
+      "44",
+      "44.5",
+      "46"
     ],
     "sizePrices": {
       "39": {
@@ -332686,7 +335089,8 @@ window.GD_FEED = [
     },
     "description": "Vans Filmore Decon Checkerboard Low",
     "sourceUrl": "https://pont.uz/product/1028976",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-622375076",
@@ -332735,7 +335139,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/4b5059397a8042f7b579b42226ef8077.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "38.5",
+      "40",
+      "40.5",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "36": {
@@ -332745,7 +335156,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic Black White",
     "sourceUrl": "https://pont.uz/product/1505625",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604643773",
@@ -333042,7 +335454,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/650a02cd0bd244e387b8699952d2ba40.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "38.5"
     ],
     "sizePrices": {
       "36.5": {
@@ -333052,7 +335465,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic Hc Black",
     "sourceUrl": "https://pont.uz/product/1038850",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615683922",
@@ -333385,7 +335799,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240913/8f585c32e4a24e99804c3fa123c260a7.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "38",
+      "41",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -333395,7 +335812,8 @@ window.GD_FEED = [
     },
     "description": "Vans Sport Low Green",
     "sourceUrl": "https://pont.uz/product/15796689",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617503312",
@@ -333833,7 +336251,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/0ecf9b8c4aa841e4b0580d4455894069.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "42",
+      "44.5"
     ],
     "sizePrices": {
       "36.5": {
@@ -333843,7 +336264,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8",
     "sourceUrl": "https://pont.uz/product/3414812",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-356160523",
@@ -334177,7 +336599,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/99b4637fe7424bc5893d5d9c65b9f081.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "35": {
@@ -334187,7 +336612,8 @@ window.GD_FEED = [
     },
     "description": "Vans Style 36 White Blue",
     "sourceUrl": "https://pont.uz/product/2130101",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-610451196",
@@ -334245,11 +336671,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251206/70cde424828243b3bedf2a45a4b3ada2.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120608/3a6e1e43d03075126884fe59eb83b21c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120608/3bfc5a2f5877575899a22b175fba19b4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/682a1662c54f4751b5402dea5f4c8be1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/3b0db4de4f57498ea2db6176090bdd5a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061512/bbcc482556ca496b2d79bc52b5d98583.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061512/e1c7f9972f2cd23b09520b858dd64885.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/4e011dc1ff414974a581b21a9e02c6a6.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/682a1662c54f4751b5402dea5f4c8be1.jpg"
     ],
     "sizes": [
       "34.5",
@@ -334879,7 +337301,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250328/1a9b0f1e89f249b7886d3840caafa23f.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M"
     ],
     "sizePrices": {
       "S": {
@@ -334889,7 +337312,8 @@ window.GD_FEED = [
     },
     "description": "Vans x Realtree",
     "sourceUrl": "https://pont.uz/product/1060172",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-617738006",
@@ -334929,7 +337353,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/2f8f031cf26440e595d6658713fc8fa3.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "34.5": {
@@ -334939,7 +337369,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8-Hi Tapered Black",
     "sourceUrl": "https://pont.uz/product/1010882",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-735953061",
@@ -335426,7 +337857,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/3594397fe0cb4eb1b95920f07c105e33.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "40",
+      "40.5",
+      "41"
     ],
     "sizePrices": {
       "34.5": {
@@ -335436,7 +337875,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic MOCA",
     "sourceUrl": "https://pont.uz/product/2148895",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606698326",
@@ -335786,7 +338226,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240718/d639db5c75df425fabe6e1f4b4918916.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "39"
     ],
     "sizePrices": {
       "38": {
@@ -335796,7 +338237,8 @@ window.GD_FEED = [
     },
     "description": "RÆBURN x Vans SK8 GTX VR3 Black Green Camo",
     "sourceUrl": "https://pont.uz/product/3570793",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-634081750",
@@ -335843,12 +338285,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120702/c01594d6c61618f771811bfc2003951c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/83ce7afdb68245c283e62ee1158e65c1.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/110749c83cc1475b90243019f8c0a941.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251207/f217523a56aa44ebb5aad91d15116495.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/f7186d58f7204db6bd4d80837b0bb528.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/b325c124259353a04eddcd2085c3b3bd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/ce2b5fc43204490db325880c5e458c69.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/503740a22a4b4abe8d932dac6f889a3e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/980218240b0942a19413d602f7f665ec.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251207/f217523a56aa44ebb5aad91d15116495.jpg"
     ],
     "sizes": [
       "34.5",
@@ -336207,7 +338644,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/a5d27e45214540c98a28285bb93db396.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -336217,7 +338655,8 @@ window.GD_FEED = [
     },
     "description": "Vans Style 36 White Blue",
     "sourceUrl": "https://pont.uz/product/1738307",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603586999",
@@ -336476,7 +338915,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/78839de21dd94b12b90301430655aee0.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "39": {
@@ -336486,7 +338934,8 @@ window.GD_FEED = [
     },
     "description": "Vans Asher Checkerboard",
     "sourceUrl": "https://pont.uz/product/1091663",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-962975416",
@@ -336920,7 +339369,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/1ec0b43b4fca496da703a6849e613aef.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "38",
+      "42"
     ],
     "sizePrices": {
       "37": {
@@ -336930,7 +339381,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Black",
     "sourceUrl": "https://pont.uz/product/70694",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615908438",
@@ -337256,7 +339708,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231008/188b273172cd42858560ee3aa445e54e.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "36.5": {
@@ -337266,7 +339720,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Green Grey",
     "sourceUrl": "https://pont.uz/product/6566308",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-VN0A3QXY5VF",
@@ -337390,23 +339845,40 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans Era Red Yellow, размер 34.5",
     "article": "600215120",
-    "basePrice": 591200.0,
+    "basePrice": 589380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/ab1b2b6436784109a29987f27dcdb70a.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "46"
     ],
     "sizePrices": {
       "34.5": {
-        "price": 591200.0,
+        "price": 589380.0,
         "currency": "UZS"
       }
     },
     "description": "Vans Era Red Yellow",
     "sourceUrl": "https://pont.uz/product/1034249",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603511908",
@@ -337991,7 +340463,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250610/09f1ac7fc2674a67a6cbe0411d661173.jpeg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "38",
+      "40",
+      "42",
+      "42.5"
     ],
     "sizePrices": {
       "35": {
@@ -338001,7 +340479,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Orange",
     "sourceUrl": "https://pont.uz/product/24686920",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-973313397",
@@ -338244,7 +340723,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241031/f6d9f296f7f44a85bd07d0f1ad0f8381.jpeg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "38",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "43",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "36": {
@@ -338254,7 +340742,8 @@ window.GD_FEED = [
     },
     "description": "Vans Upland",
     "sourceUrl": "https://pont.uz/product/17274600",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600621816",
@@ -338498,7 +340987,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/189819bb728340c6826151531fefb331.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -338508,7 +340999,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8 Alien Ghosts",
     "sourceUrl": "https://pont.uz/product/48798",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-397794523",
@@ -338772,7 +341264,21 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250929/f92d7d6fd3eb4fad90a869db9706643b.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "36": {
@@ -338782,7 +341288,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Forest Storm",
     "sourceUrl": "https://pont.uz/product/29527354",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-681929440",
@@ -338825,7 +341332,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240529/d9e5d1c5c647410e8010d833ddfc0967.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "36",
+      "37"
     ],
     "sizePrices": {
       "34.5": {
@@ -338835,7 +341344,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8-Hi Comfy Black White",
     "sourceUrl": "https://pont.uz/product/12158604",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-750516229",
@@ -339126,7 +341636,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250218/62ef0425afc3455db4cba40a56c8db56.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "44.5"
     ],
     "sizePrices": {
       "38": {
@@ -339136,7 +341647,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool 36 Blue",
     "sourceUrl": "https://pont.uz/product/19607156",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-692677809",
@@ -339395,7 +341907,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/5404d290e49e433b8256e2d84b7af6d4.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -339405,7 +341920,8 @@ window.GD_FEED = [
     },
     "description": "Vans x The Simpsons SK8 Low Black Red",
     "sourceUrl": "https://pont.uz/product/1085219",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604761605",
@@ -339946,7 +342462,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/d9ec05252be94c98bb45cf817cdc65bc.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -339956,7 +342483,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic Skate Classics Black",
     "sourceUrl": "https://pont.uz/product/1363184",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-809110369",
@@ -340005,7 +342533,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250519/b52b6ff7203e475ab7ea13a93ee28a53.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35": {
@@ -340015,7 +342550,8 @@ window.GD_FEED = [
     },
     "description": "Vans Ward",
     "sourceUrl": "https://pont.uz/product/23674165",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-728915412",
@@ -340460,7 +342996,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/cf9557145d254e9491761de7e2fe0578.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "40",
+      "41",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "36": {
@@ -340470,7 +343012,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8",
     "sourceUrl": "https://pont.uz/product/1493187",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-658782734",
@@ -340510,7 +343053,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250519/ff76c9daee3f4f2183abac36210bf416.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "42",
+      "43",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -340520,7 +343067,8 @@ window.GD_FEED = [
     },
     "description": "Vans Caldrone",
     "sourceUrl": "https://pont.uz/product/23672241",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-681906988",
@@ -340848,7 +343396,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240809/bddcdd62459f46f48f8c51f7be7d8ac3.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36.5",
+      "37",
+      "38",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -340858,7 +343414,8 @@ window.GD_FEED = [
     },
     "description": "Vans MTE Crosspath Light Brown",
     "sourceUrl": "https://pont.uz/product/14641925",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-392460542",
@@ -341404,7 +343961,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241019/b42d69af58194a099f7f3f8851782191.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "37",
+      "38.5",
+      "46"
     ],
     "sizePrices": {
       "36.5": {
@@ -341414,7 +343974,8 @@ window.GD_FEED = [
     },
     "description": "Vans UA Rowley Classic",
     "sourceUrl": "https://pont.uz/product/16901475",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601637075",
@@ -341458,7 +344019,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250310/f697470cb4014251b5ecd690f6a7cd9a.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "39",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "35": {
@@ -341468,7 +344037,8 @@ window.GD_FEED = [
     },
     "description": "Vans Upland Black",
     "sourceUrl": "https://pont.uz/product/20864479",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-VN0A5JIC6BT",
@@ -341899,7 +344469,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/3762fc8b94d945c79a1354c39d31c318.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "35": {
@@ -341909,7 +344483,8 @@ window.GD_FEED = [
     },
     "description": "MoMA x Vans Old Skool Comfycush",
     "sourceUrl": "https://pont.uz/product/1158283",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603543546",
@@ -342335,7 +344910,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240414/8ae4c101ac18454887364cc3a77fd9c8.jpg"
     ],
     "sizes": [
-      "36.5"
+      "36.5",
+      "35",
+      "37",
+      "38",
+      "40",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "36.5": {
@@ -342345,7 +344926,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Pink",
     "sourceUrl": "https://pont.uz/product/8994113",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601224473",
@@ -342583,7 +345165,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/4dac82adbcc147f5b8952ae0327d9acd.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "42"
     ],
     "sizePrices": {
       "36": {
@@ -342593,7 +345176,8 @@ window.GD_FEED = [
     },
     "description": "Vans Style 36 Pink White",
     "sourceUrl": "https://pont.uz/product/1855366",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615127382",
@@ -342840,8 +345424,7 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/2f19064ed5534322a9c4d8cfb5d49b38.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220521/a8449c16b1d74a36a00e9fb82916bdd9.jpg",
-      "https://cdn.poizon.com/node-common/NzE2NDc1NzAyMzA2MDc=.jpg",
-      "https://cdn.poizon.com/node-common/ODE2NDc1NzAyMzA2MDg=.jpg"
+      "https://cdn.poizon.com/node-common/NzE2NDc1NzAyMzA2MDc=.jpg"
     ],
     "sizes": [
       "XS",
@@ -342928,7 +345511,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240625/0c58c93523cf4ca484d6e20b07354e85.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "35": {
@@ -342938,7 +345532,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Black",
     "sourceUrl": "https://pont.uz/product/13128327",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-603489904",
@@ -343499,7 +346094,20 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250606/de5c4d0389e64fd9afa7c6afff568866.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -343509,7 +346117,8 @@ window.GD_FEED = [
     },
     "description": "Vans MTE Crosspath XC",
     "sourceUrl": "https://pont.uz/product/24443778",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-650088719",
@@ -343549,7 +346158,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/3b2b272c0de7479e8f63344b78263e87.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5",
+      "41",
+      "42",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "36": {
@@ -343559,7 +346173,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic Washed",
     "sourceUrl": "https://pont.uz/product/1067963",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-49818542",
@@ -344061,7 +346676,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/64124b56e4084663912e16d0f80cf22f.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "38"
     ],
     "sizePrices": {
       "37": {
@@ -344071,7 +346687,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Tapered Black",
     "sourceUrl": "https://pont.uz/product/1753075",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-448716523",
@@ -344409,7 +347026,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/989ce8c105c24592ad2f24706c2cae06.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40.5",
+      "44"
     ],
     "sizePrices": {
       "39": {
@@ -344419,7 +347038,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8-Hi Green",
     "sourceUrl": "https://pont.uz/product/1221090",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-602022287",
@@ -344795,12 +347415,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251207/b99238bbbff342989729e22c8d8fb342.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120709/cc9e6c4abd03de958ad332d3dd7efca6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/c5d8e7597ce249c1a35d325c12da6472.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251207/2d41ee74834f46b3b20ead7d842c60c9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/974482cb536c48e7b813b6daeae31386.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061201/4219d2f7d191ead2d7e64ad9cabe193b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061201/a5839bec757be4793f1877c9def9a549.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/a46140e0bc5d43be9883c041d0254360.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/bc756b892b6048bdad0206d5943b1caa.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251207/2d41ee74834f46b3b20ead7d842c60c9.jpg"
     ],
     "sizes": [
       "34.5",
@@ -345347,12 +347962,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251205/f4003c0be6f14d52acafcd66738d8321.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120520/18bfac20256519d07dee5b618131a97f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120520/2114a5dd6a5eaf9ab577c133a9bec06e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251205/e8b9063f7e374ce0a9be3ab6edf74377.jpeg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/7edfc86c296b42459537b61964a22ac0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061121/ba1fa9d2f7c634d0e2f292a634ece91b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/c95b148b036f455db439665260202fba.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061121/ca2e61c3c8771d2c61d5cd2e13daf6c6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240407/3a3fdf42d4d742c78f20e9d25ae292f4.jpeg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251205/e8b9063f7e374ce0a9be3ab6edf74377.jpeg"
     ],
     "sizes": [
       "34.5",
@@ -345679,7 +348289,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220429/743550f3615749b2b28867f4e285daa5.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "40",
+      "42",
+      "42.5",
+      "43"
     ],
     "sizePrices": {
       "36": {
@@ -345689,7 +348305,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic Paisley Light Brown",
     "sourceUrl": "https://pont.uz/product/2767229",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-736123006",
@@ -346118,7 +348735,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/99ebc3defde64cd385273b0dea6deddd.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -346128,7 +348748,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8 Anaheim",
     "sourceUrl": "https://pont.uz/product/1764188",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-298248534",
@@ -346172,7 +348793,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a24bf3deaffa403abae6662bb429f56e.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -346182,7 +348804,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool White Purple",
     "sourceUrl": "https://pont.uz/product/57119",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-445962565",
@@ -346782,7 +349405,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/554ddfd797114e8fbe794a24a0ece349.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "40",
+      "43"
     ],
     "sizePrices": {
       "35": {
@@ -346792,7 +349419,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Pig Suede",
     "sourceUrl": "https://pont.uz/product/1195300",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-629697318",
@@ -346832,7 +349460,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/0198cf5501a14de6957e1aabf52b2f10.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "38"
     ],
     "sizePrices": {
       "35": {
@@ -346842,7 +349473,8 @@ window.GD_FEED = [
     },
     "description": "HORROR x Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/2058195",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-193224542",
@@ -347115,7 +349747,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a9bb1577d63b4d5bad34007506b343fb.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
     ],
     "sizePrices": {
       "34.5": {
@@ -347125,7 +349765,8 @@ window.GD_FEED = [
     },
     "description": "Vans SK8 Reissue Cap",
     "sourceUrl": "https://pont.uz/product/1272858",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-624595784",
@@ -347392,7 +350033,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/53f02ebad89f4bbd91e3318eb7f3aeab.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "36.5"
     ],
     "sizePrices": {
       "36": {
@@ -347402,7 +350044,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Pig Suede Stormy Weather",
     "sourceUrl": "https://pont.uz/product/12922",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601144302",
@@ -347825,7 +350468,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220817/a06dadf6e579497ab3cebdeb1c166f56.jpg"
     ],
     "sizes": [
-      "34.5"
+      "34.5",
+      "35",
+      "36",
+      "36.5",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "34.5": {
@@ -347835,7 +350483,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Color Theory Green White",
     "sourceUrl": "https://pont.uz/product/3200212",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-729737856",
@@ -347878,7 +350527,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240502/3edd7085537e478e878e7b8886eed2f8.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -347888,7 +350542,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Black",
     "sourceUrl": "https://pont.uz/product/11446460",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600070243",
@@ -348250,7 +350905,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231222/89ad48f3c1f148c1ba07423f3b0efc96.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "43"
     ],
     "sizePrices": {
       "42": {
@@ -348260,7 +350916,8 @@ window.GD_FEED = [
     },
     "description": "Supreme x Vans Skate Grosso Mid Pink Green",
     "sourceUrl": "https://pont.uz/product/4986832",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-627159797",
@@ -348575,7 +351232,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240311/3342b0d1e8cb482a82498014f6d5f1e2.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "40",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "36": {
@@ -348585,7 +351251,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Blue White",
     "sourceUrl": "https://pont.uz/product/9567625",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-762102491",
@@ -348845,7 +351512,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/a84945795ac446918c765ffbe1f3013f.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37"
     ],
     "sizePrices": {
       "35": {
@@ -348855,7 +351524,8 @@ window.GD_FEED = [
     },
     "description": "Napapijri x Vans Old Skool Black White",
     "sourceUrl": "https://pont.uz/product/2134680",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-729483036",
@@ -349271,7 +351941,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/570331b943244a0b9d43ab33922540da.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38.5",
+      "39",
+      "41"
     ],
     "sizePrices": {
       "35": {
@@ -349281,7 +351957,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Yellow Green",
     "sourceUrl": "https://pont.uz/product/53835",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-360702607",
@@ -349323,7 +352000,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/3fdcfac3651b4fd5b45f7352090b2878.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "40",
+      "42"
     ],
     "sizePrices": {
       "35": {
@@ -349333,7 +352016,8 @@ window.GD_FEED = [
     },
     "description": "Opening Ceremony x Vans Authentic Red White",
     "sourceUrl": "https://pont.uz/product/1351476",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-156486534",
@@ -349854,7 +352538,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250206/12e9a0b61b0b409ba1b1417f1feba1fd.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35",
+      "36.5",
+      "37",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "36": {
@@ -349864,7 +352553,8 @@ window.GD_FEED = [
     },
     "description": "Vans Old Skool Black White",
     "sourceUrl": "https://pont.uz/product/19502441",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606253383",
@@ -349904,7 +352594,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241203/9b46c9412e164d45a54af12279f3ea15.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "40.5",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "35": {
@@ -349914,7 +352614,8 @@ window.GD_FEED = [
     },
     "description": "Vans Knu Skool Black",
     "sourceUrl": "https://pont.uz/product/18179976",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606056267",
@@ -350139,7 +352840,18 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/f61f91085de14a50b113dc9049386f3c.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "34.5",
+      "36",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "35": {
@@ -350149,7 +352861,8 @@ window.GD_FEED = [
     },
     "description": "Vans Authentic Blue White",
     "sourceUrl": "https://pont.uz/product/37719",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600665564",
@@ -350323,7 +353036,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/334b01b099204d32a0359c21e3fe8bff.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "38",
+      "38.5",
+      "41",
+      "42.5",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "35": {
@@ -350333,7 +353055,8 @@ window.GD_FEED = [
     },
     "description": "NASA x Vans SK8 46 MTE DX Space Voyager Black",
     "sourceUrl": "https://pont.uz/product/18041",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-609855071",
@@ -350380,7 +353103,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland 6 Inch Black Wide, размер 40",
     "article": "601988915",
-    "basePrice": 1599280.0,
+    "basePrice": 1595640.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240710/d1d2ec7f87a543f4858f9f5bc97a019e.jpg"
@@ -350402,7 +353125,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 1599280.0,
+        "price": 1595640.0,
         "currency": "UZS"
       }
     },
@@ -350639,7 +353362,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland Premium, размер 35.5",
     "article": "14640537",
-    "basePrice": 1624760.0,
+    "basePrice": 1521020.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/786449da9b484577809e86a2a1c407de.jpg"
@@ -350661,7 +353384,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 1624760.0,
+        "price": 1521020.0,
         "currency": "UZS"
       }
     },
@@ -351767,7 +354490,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland обувь для спорта (арт. A5UJ1), размер 42, Загорелый",
     "article": "618722768",
-    "basePrice": 1768540.0,
+    "basePrice": 3074140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230208/8345964090b04bd1a8f6070b456479c5.jpg"
@@ -351788,7 +354511,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42": {
-        "price": 1768540.0,
+        "price": 3074140.0,
         "currency": "UZS"
       }
     },
@@ -352222,7 +354945,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland Premium Black, размер 41.5",
     "article": "606288930",
-    "basePrice": 3672820.0,
+    "basePrice": 3665540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220211/75a61746bf4f4476949ae2aad6af8089.jpg"
@@ -352246,7 +354969,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "41.5": {
-        "price": 3672820.0,
+        "price": 3665540.0,
         "currency": "UZS"
       }
     },
@@ -352846,11 +355569,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/1159bc012862410eaad6f93785aa9557.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121002/9e48aae644f703fa61c2e32e269fdb0e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121002/8bf8b2817867ee1bed86f9454a238e57.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/e3ea11d09954496f9a516f0a7b81811b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231219/c2eb183395d64eb3a69d373931d31773.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231219/4f24a3c1937e490b995614ab58c67ce9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025092221/2150a9decae925694654c03d9e766bf9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231219/101b529e0cbc47c594b57dd6d382b1d0.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/e3ea11d09954496f9a516f0a7b81811b.jpg"
     ],
     "sizes": [
       "41",
@@ -353586,7 +356305,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240413/4bbaf76e605143338c79aae2a11844e3.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "40": {
@@ -353596,7 +356321,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Crestfield WP Oxford Black",
     "sourceUrl": "https://pont.uz/product/3081062",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-624502905",
@@ -354148,16 +356874,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/33e7e42bc09e441589ea291e274ed9fe.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/a76aaea46b134e91912317695df8b22e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/e444918b41a34385af80dcb8095704d5.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/bc5430924ac74a929f28d4a1f6c6c8e6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/7b9429e13ae749aabff6f33530d4a918.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/e444918b41a34385af80dcb8095704d5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/471ac20153ae49d79df13eedbdb443f4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240404/f60ee9dfc59c4b169616f5e959a1f9a7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061220/fab4e6df88e642a0d143befc41328a22.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061220/479a49563ae1114eee93f4bc786656a1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240404/bac99c385cc74e42b7f34764cdee49c2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240404/3dabeddd923b44788e7643273d4fdcd0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240404/d53ed20f67844f99afabde9dbe47b3d1.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/471ac20153ae49d79df13eedbdb443f4.jpg"
     ],
     "sizes": [
       "35",
@@ -355553,12 +358273,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120904/55a148d7f3e71da14dd1d6069f55b3a2.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/6a0c0caea59b4279bfb6487c3266758b.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/fcfc381942b5436b99d6b6a4fc5f49af.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c658441d1eb54f2092ad17eaff46fc31.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/98fa88278b734a5fbe72fedd4f5bcb89.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061214/d81d67308d9baedd06855b5bd4a88f0f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061214/6c3f48fdc14569184e01686520ddcd48.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/45e98785deda4a1891e1907dd6606567.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c8da164fcce14f8b959c6a1a5677764f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20230801/c658441d1eb54f2092ad17eaff46fc31.jpg"
     ],
     "sizes": [
       "36",
@@ -355655,7 +358370,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240122/b7b6ce0c6fa342759f6a768ead2fa2ed.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "41.5",
+      "42"
     ],
     "sizePrices": {
       "41": {
@@ -355665,7 +358382,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Euro Hiker Black",
     "sourceUrl": "https://pont.uz/product/8503750",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-625295775",
@@ -356243,11 +358961,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/8a97687789054416879981d51f76ed1e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/73f90ee0f7944356a1c0e9cf570cd7cc.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240218/2eac73c861824e1d8295ef11efbc150a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/bdf663465d234e16a2b58b6040ca50c0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240218/4f1fd19d6f364ce6af9d2cad718bcecb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061720/f4dcd8ce1a694dff2a187577407247b1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061720/60c2d6b75e2c7f39a672f731b291af4f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240218/f46a5b1a39c14a56b8e5136d76dfcf3a.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/bdf663465d234e16a2b58b6040ca50c0.jpg"
     ],
     "sizes": [
       "39.5",
@@ -356398,7 +359112,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250123/f184edc28f614141b06ac3bfd440e859.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "40",
+      "42",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "41": {
@@ -356408,7 +359126,8 @@ window.GD_FEED = [
     },
     "description": "Timberland x CNSTNT DVLPMNT Premium Brown",
     "sourceUrl": "https://pont.uz/product/19395747",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-707669952",
@@ -357103,7 +359822,7 @@ window.GD_FEED = [
     "brand": "Timberland",
     "name": "Timberland Britton Road Mid Rust, размер 40, Ржавый",
     "article": "737243601",
-    "basePrice": 3054120.0,
+    "basePrice": 2311660.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240910/919eb8f8cc58402c8fdbd14a100c42d3.jpg"
@@ -357122,7 +359841,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 3054120.0,
+        "price": 2311660.0,
         "currency": "UZS"
       }
     },
@@ -357548,7 +360267,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250307/c73fdb89afba4e5095a6df3cdcb7e78e.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5"
     ],
     "sizePrices": {
       "40": {
@@ -357558,7 +360279,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Premium Black",
     "sourceUrl": "https://pont.uz/product/20755138",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601936085",
@@ -358511,7 +361233,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/640ef166b6a745dca319eb5c57e6aff5.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5"
     ],
     "sizePrices": {
       "36": {
@@ -358521,7 +361249,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Kinsley 6 Inch Wheat",
     "sourceUrl": "https://pont.uz/product/1109454",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A285AF13",
@@ -358863,7 +361592,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230816/af0eda6efc9540a08c63277255e6b222.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "42",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "41.5": {
@@ -358873,7 +361605,8 @@ window.GD_FEED = [
     },
     "description": "A-COLD-WALL x Timberland Future73",
     "sourceUrl": "https://pont.uz/product/5814976",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606273901",
@@ -358919,7 +361652,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240809/76d960a798c54c7bbfd2b1401a83d067.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40"
     ],
     "sizePrices": {
       "37": {
@@ -358929,7 +361668,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Field Brown",
     "sourceUrl": "https://pont.uz/product/14654291",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-620633498",
@@ -359538,7 +362278,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025041006/8de72872c83c63c54184e3b769e2f6db.jpg"
     ],
     "sizes": [
-      "XL"
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "XL": {
@@ -359548,7 +362289,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A22G1-U31)",
     "sourceUrl": "https://pont.uz/product/1906259",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-607360079",
@@ -359893,7 +362635,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250822/169e5b65a5ed4caea4a879355f37a51f.jpeg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "35.5",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40"
     ],
     "sizePrices": {
       "36": {
@@ -359903,7 +362653,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Nellie",
     "sourceUrl": "https://pont.uz/product/1097619",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-960671870",
@@ -360582,13 +363333,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/c43a837d35e548fea08ed961db72608a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/3a9420b4f01745e48d5607a421c65943.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/62f1fc6c0ba5471b9b27fb3a763c3f6e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/fec179958ff04d41be0964f99a592b17.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c6b83795bb384588ae54c493d0b2cc97.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061514/4202fbe148e31aa30ff7873eb0c332cd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061514/0a21e593ae9ec79f21187d70fe41c525.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/d301ab87021540d3bfcf18cb5d57b4e0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/1af87800ace3422e884529cbdca0f843.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/69d95a149bda43eda58cb6c2364bdebf.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/fec179958ff04d41be0964f99a592b17.jpg"
     ],
     "sizes": [
       "35.5",
@@ -360695,7 +363440,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250627/7c57a8993bf9479983851c8d2deaccdb.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42"
     ],
     "sizePrices": {
       "40": {
@@ -360705,7 +363453,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Motion Access",
     "sourceUrl": "https://pont.uz/product/25388121",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-600587560",
@@ -361322,7 +364071,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/b2c4de7f6fcb45b690045e1f0a99ebd1.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "41.5",
+      "43.5",
+      "44.5"
     ],
     "sizePrices": {
       "41": {
@@ -361332,7 +364084,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Tree Vault 6 Brown",
     "sourceUrl": "https://pont.uz/product/3271415",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A415N201",
@@ -361975,8 +364728,8 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/52ea851a1ab24469aa46bde241c893a6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20230721/4c3d373d20a94034b88814dac0a69b7c.jpg",
-      "https://cdn.poizon.com/trade/gondor/10662756/20241107-c3ab0dd2c4c33097-w800h800.png",
-      "https://cdn.poizon.com/trade/gondor/10662756/20241107-c29633f5fd09d15f-w800h800.png"
+      "https://cdn.poizon.com/trade/gondor/10662756/20241107-c29633f5fd09d15f-w800h800.png",
+      "https://cdn.poizon.com/trade/gondor/10662756/20241107-c3ab0dd2c4c33097-w800h800.png"
     ],
     "sizes": [
       "XS",
@@ -362651,7 +365404,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/d1c2cd5458804c41a486dd4602181c0d.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "41.5",
+      "43",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "41": {
@@ -362661,7 +365418,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Bradstreet Rust",
     "sourceUrl": "https://pont.uz/product/1769971",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-TB091566231",
@@ -363121,12 +365879,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/5106cac6bd07462e84fb14b5ade732a0.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121011/416c4e3d527f19cb63bddc59436d9418.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/3ba5421369d94605bccb6b08a01d179e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025121011/49f845225c03ff9718628e84a20c2caa.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230817/229254c182724253b54aabafa2492c3e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061602/a892bd781a06ec0c601095a4738f2682.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061602/84e5cfd89f7e3039e240bcfbef80d970.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231127/ee9cc0ede5c145ef8ce2a420d0ff56b6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231127/a8cbfa24d48d47baa25ce05965286b32.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025121011/49f845225c03ff9718628e84a20c2caa.jpg"
     ],
     "sizes": [
       "40",
@@ -364216,12 +366969,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/dafc35b3c24847418c7108883198487c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/e018aeb8a31e473c97ad08ec314577ff.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/001559d536f54db5977ca372b5caf01e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/aaae1595d2b4411cad4a82e25db80801.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/db258551ffa844578bb390d8c94976ca.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061511/ca0e7c83f268f7696d3d21ba1c6520ec.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061511/df09c6bd7e1a18cb012b6ae38a4d7071.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/9770256592c24be1a4f530886f71d230.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/28a82daf28b6407fb008917ae94c64de.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/aaae1595d2b4411cad4a82e25db80801.jpg"
     ],
     "sizes": [
       "40",
@@ -364567,17 +367315,11 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/0b194955302644b7b8b5552cf958c15a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/209e154817dc42d2b3271e355ac799c7.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/badbb58de7c0465d9f7641ef38cfe929.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/209e154817dc42d2b3271e355ac799c7.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/6f430a9ff7354ec995f739de93272111.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/e8fc034759e74c28b74e254fddfd0139.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/b12f482191464305b6c788c9a32116bc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/850e1ec591344078b4de8813ab99a336.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061511/b8cfbd251619234600c5bd84c388feb5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061511/c794bccc0981e39bf586a0f2289748d6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/0d17abdb4ee94e4d966622fecbaee1f5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/2aa4d79449b94a8e884248705e1c67ef.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c92d9b0fa6ac49a8878dd99301894f27.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/b12f482191464305b6c788c9a32116bc.jpg"
     ],
     "sizes": [
       "39",
@@ -365424,7 +368166,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240703/c34da1961a0e48b0a8105f4a4eb55b87.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37.5",
+      "38",
+      "38.5"
     ],
     "sizePrices": {
       "36": {
@@ -365434,7 +368179,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Loafers Brown",
     "sourceUrl": "https://pont.uz/product/13393834",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-719255180",
@@ -365476,11 +368222,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/9394ee4c18004e6e8045ea883d1a00b7.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/dba6159dcaa945c6961780b8a8ee2ed4.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/5152f600f346429389c7aec2512a92c4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/ea4bb11d00154ba4b140ece7964a0706.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250509/4328409c6c4e41658a0b2da271f74a8a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062512/9eb7b0f101dfb80723adaea4793aa058.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062512/73fd483c753abea0f55659ebc14935ae.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250515/b68e129b2c4b420b9a5fa4efaf659000.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/ea4bb11d00154ba4b140ece7964a0706.jpg"
     ],
     "sizes": [
       "40",
@@ -366181,7 +368923,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240810/e1a62bee204743b489b9fa10efb8f3f8.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "40": {
@@ -366191,7 +368941,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Motion Scramble",
     "sourceUrl": "https://pont.uz/product/14671015",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-632445974",
@@ -367688,7 +370439,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220826/c0189a887df44299b3409d71beafde77.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "42",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "41.5": {
@@ -367698,7 +370452,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Turbo",
     "sourceUrl": "https://pont.uz/product/3270145",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-814506018",
@@ -368033,7 +370788,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/887f455ebbf24ba381db5197932fb45e.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L"
     ],
     "sizePrices": {
       "S": {
@@ -368043,7 +370800,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A4392-U31)",
     "sourceUrl": "https://pont.uz/product/2133910",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-800839799",
@@ -368877,13 +371635,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/45b51d2617d84e5e806160958b719e73.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/d51bd18d57a74e139661e10114f10eb4.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/ceceeda13ac8402b96f3e93a7703281a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/f3d68fc192394922820b7effd9fbea5a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/0641b667ce9b4c4c9f7ba6bb51cca819.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061301/e91f38f1fe5a82d840934d4e75005eb2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061301/e510014b00764788030916669281f2e7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c4c1a46f26044cf7a5448081bbfeb637.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/a03edfd191d449fda0282950951fb00d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c9fff39ec631468f87a387d81a7954a8.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/f3d68fc192394922820b7effd9fbea5a.jpg"
     ],
     "sizes": [
       "35.5",
@@ -368980,7 +371732,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240810/c7adde40ae2d4ad28ce15eb8d719de8d.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39.5"
     ],
     "sizePrices": {
       "36": {
@@ -368990,7 +371747,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Greenstride Motion",
     "sourceUrl": "https://pont.uz/product/14669713",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-614890306",
@@ -369600,16 +372358,10 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/caad280838ef406fbfae53d347d23362.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/c46571ec3ed34a19bc88d2eced8f7478.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/0d279c3b5e744e46a44152b16df49594.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/9ef95e04b9b84e12aa4f452a499913a3.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/7b646826d56f40fda56e10f9be7477f4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/0d279c3b5e744e46a44152b16df49594.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/e9d0df7c603b43ddbbdd8f383fc36bab.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240606/55d628ac89cf49d9a87e870b7a3a5980.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061513/6a4af276f832788bdb2e654a60d9fa72.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061513/ff9cbb301c8f652bfc2d8435ec49d261.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240606/b4b7a9df5cae4979ab50ca5c7120f751.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240606/9cee042de8c24dfa876c939c6d116a22.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240606/48796a454c46435ca4ecb072a29e5ed1.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/e9d0df7c603b43ddbbdd8f383fc36bab.jpg"
     ],
     "sizes": [
       "35.5",
@@ -370169,8 +372921,8 @@ window.GD_FEED = [
     "discountPercent": 7.69,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241123/891c4415efe347818af731fa47468b98.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241123/33f23254b54846f487268d841c16d669.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20241123/0d27bd102a2941b3aff04af35eda710e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20241123/33f23254b54846f487268d841c16d669.jpg",
       "https://cdn.poizon.com/stark/stark-web/1245498223/0cbd008a40154c9e469e4a84c383ca95.jpg",
       "https://cdn.poizon.com/stark/stark-web/1245498223/4ce8e2c3e3380df878fa332cdca95a23.jpg"
     ],
@@ -371161,11 +373913,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/0e394ebf25ae4b39a6c2deb8f858a573.jpeg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/dddb9062f3e642c496500698698e7e2d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121021/599c0e869407cd0e69c65cd434996594.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/2a4f6307af9e42e1b9df98f9907e731f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250521/29aa3cb18a6a43f9a5494152a12cd1c3.jpeg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062514/51bdfc9f4bf211e10f32a9c13b44ee34.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062514/58420d39a803e00135cc155a50d01905.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250521/ff508de3599045369791aee189e20eaf.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/2a4f6307af9e42e1b9df98f9907e731f.jpg"
     ],
     "sizes": [
       "38",
@@ -371598,7 +374346,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250408/dd9ab2e09ff94a94958198be7e8138db.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "40": {
@@ -371608,7 +374362,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Greenstride Motion 6",
     "sourceUrl": "https://pont.uz/product/21897581",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-961934539",
@@ -371939,7 +374694,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240919/1d794563d7d14877a6b20ab1ef8a19eb.jpg"
     ],
     "sizes": [
-      "43"
+      "43",
+      "43.5"
     ],
     "sizePrices": {
       "43": {
@@ -371949,7 +374705,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Newmarket 2 Brown",
     "sourceUrl": "https://pont.uz/product/15981267",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-853701523",
@@ -372202,7 +374959,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250522/88e3b78ab0124c9686c275cff9bd9411.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "41.5",
+      "43.5",
+      "45"
     ],
     "sizePrices": {
       "41": {
@@ -372212,7 +374972,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Emerson Street",
     "sourceUrl": "https://pont.uz/product/21868146",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-754591778",
@@ -372262,7 +375023,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250620/26c5afdaa4f540ee9ff8f55080ec879b.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5"
     ],
     "sizePrices": {
       "41": {
@@ -372272,7 +375037,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Vibram",
     "sourceUrl": "https://pont.uz/product/25102968",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601023110",
@@ -372831,11 +375597,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/fd77df77f5c7482b86ca3bab15986b29.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/70214f1fecdc400bb6e93d523bd1c5a8.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120808/1eed630f1280b77673fbcf76e18fceb6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025120808/a9eab085e76913e2514e03339db085b6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230707/7c0fc6b19ffb41e593defe2d79ca76cb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061523/ad224bcb4a439746c76b3b803b143cd4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061523/62df4fd639ff6e23a1a2b8c7f8a0a7c5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230707/d32ab05e651b484ca2f51b8b6ae73e36.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025120808/a9eab085e76913e2514e03339db085b6.jpg"
     ],
     "sizes": [
       "40",
@@ -372934,7 +375696,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240710/9756df8487bb46c7b28a1f104eee42ab.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "40": {
@@ -372944,7 +375711,8 @@ window.GD_FEED = [
     },
     "description": "Timberland A2QWX Rust",
     "sourceUrl": "https://pont.uz/product/13635485",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-959531241",
@@ -373273,7 +376041,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250318/fc096ba5e9db4da48450c7bfbbb2ac3b.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "40",
+      "41",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "41.5": {
@@ -373283,7 +376058,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Motion Access Brown",
     "sourceUrl": "https://pont.uz/product/21094740",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-604401979",
@@ -373942,7 +376718,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230211/570ece516cc8453a824e628d5925a479.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "41.5"
     ],
     "sizePrices": {
       "41": {
@@ -373952,7 +376729,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Chukka Rust",
     "sourceUrl": "https://pont.uz/product/1570256",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-618379719",
@@ -375494,7 +378272,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/d6c733f64ec945d4b1bf9e0a5c1c1420.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L"
     ],
     "sizePrices": {
       "S": {
@@ -375504,7 +378284,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A2EYQ-P47)",
     "sourceUrl": "https://pont.uz/product/2239343",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608592853",
@@ -376103,7 +378884,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250322/86cf3359c7514352800847bb32873ea5.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "S": {
@@ -376113,7 +378896,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Polo Shirt Blue",
     "sourceUrl": "https://pont.uz/product/8240387",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-656267442",
@@ -376160,11 +378944,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251211/e58dba52ac214c56800889fdea01a18a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121111/38c639eb4e47ab720904c537a0b35b3a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/8d74f8ed4c4f4defa1e5308ec4d05248.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/ddc07ba48dfa45e39905868919062b0d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241226/5a75753d90024bb7a350278f7b362841.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062413/e7d0d7088d54f92dcdfe57a2375473e5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025062413/e0483a6a59f615bae7266c28424c7291.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241226/9f019266ea33481c87355ec92354265c.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/ddc07ba48dfa45e39905868919062b0d.jpg"
     ],
     "sizes": [
       "40",
@@ -377086,7 +379866,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241011/4b740e77d43d4ec2aa70717298cb1c58.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "41": {
@@ -377096,7 +379882,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Arbor Road Mid LC Waterproof Chukka Wheat",
     "sourceUrl": "https://pont.uz/product/16637302",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-754696536",
@@ -377146,7 +379933,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241222/d26e2b2869f8445482b9197240c879f8.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44"
     ],
     "sizePrices": {
       "40": {
@@ -377156,7 +379949,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Greenstride Motion 6",
     "sourceUrl": "https://pont.uz/product/18667035",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-935834610",
@@ -377414,7 +380208,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/c6abcdd1a8044ebb81f97b19e0ffffd9.jpg"
     ],
     "sizes": [
-      "M"
+      "M",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "M": {
@@ -377424,7 +380220,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A41UB918)",
     "sourceUrl": "https://pont.uz/product/15305737",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-738309988",
@@ -377660,7 +380457,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241226/0af5efd59dca47ce9e607667fbb5e3d4.jpg"
     ],
     "sizes": [
-      "35.5"
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5"
     ],
     "sizePrices": {
       "35.5": {
@@ -377670,7 +380474,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Premium Women's Yellow",
     "sourceUrl": "https://pont.uz/product/18763544",
-    "gender": "women"
+    "gender": "women",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-787692982",
@@ -379113,11 +381918,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/be3ab1c35bde4782b5695ec00aaeba30.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121009/2007bb23e943ccc02965b9b46c37ea92.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/cda536093f654923b8c3266c475e335f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/b5a35a226b4c43b5b7ba50da8d87e7cc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/518066eea8ce4288beaf31fc0d2e63a5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061520/df54d266eff0894ed7c19334576b0a56.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061520/3bcd149081930994c47ae8681877144a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/f65d79190fd241269ea71dd194d9f334.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/b5a35a226b4c43b5b7ba50da8d87e7cc.jpg"
     ],
     "sizes": [
       "40",
@@ -379226,7 +382027,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231219/2caf97c5f74443a9864cbd06fd5a7e02.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "41": {
@@ -379236,7 +382039,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Redwood Falls",
     "sourceUrl": "https://pont.uz/product/7841568",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-800794181",
@@ -380173,7 +382977,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040715/b0a8733ac7807dc890ad0baef75e3df1.jpg"
     ],
     "sizes": [
-      "L"
+      "L",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "L": {
@@ -380183,7 +382989,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A5XFF-590)",
     "sourceUrl": "https://pont.uz/product/8921879",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-719792311",
@@ -380230,7 +383037,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/b0fc0f37ca554aac91a6ac9335ce9986.jpg"
     ],
     "sizes": [
-      "L"
+      "L",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "L": {
@@ -380240,7 +383049,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A2M6X-001)",
     "sourceUrl": "https://pont.uz/product/15805364",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-748172933",
@@ -380521,11 +383331,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/a29a11e283b440adbdb5e94b8eacf012.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121012/a17dd35d8896c58ba676dc8c35ec293a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121012/d688ac9ca99ca89b0ce30ea0318eaa28.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/7e763971bbbe4c4c9a50695311fffc09.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/91e809995fb944f9b4a2d19b7dc762c0.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061202/051099f6d6bfc431398da5d2b5be813d.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061202/1786ed82a715ba5adfd61b16c1bdecc7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/e3178fbf977c4d44b18edb71fd60b7e8.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/7e763971bbbe4c4c9a50695311fffc09.jpg"
     ],
     "sizes": [
       "36",
@@ -381635,15 +384441,10 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251210/cfb6177a4f0d49a4b7d7219bd3db5afc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/40c9b40eb45e48d9bd8d8c4b4119b94c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121017/7576ad202ee6f718e40db85a14ac4c3d.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/40c9b40eb45e48d9bd8d8c4b4119b94c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121017/56009b40ad0168f539aa28bb1c8942f5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251210/76a5767315844b09827dcaa4e1fadbef.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/bd268d6fc81c4d12abe301685ccbab69.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061216/080f25999c0c3cd69eca714a4e05af13.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061216/c28c19769b4b0409f7a82ca49bd56be4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/c50c71fe482146fe86c2ead6c233f538.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/1a3904fb916e471ba81e99da8180281f.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251210/76a5767315844b09827dcaa4e1fadbef.jpg"
     ],
     "sizes": [
       "40",
@@ -382229,7 +385030,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A6N3YP47)",
     "sourceUrl": "https://pont.uz/product/28165416",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-957187525",
@@ -382269,7 +385071,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250914/bf1ceaf85e204aac87e4a29431089762.jpg"
     ],
     "sizes": [
-      "S"
+      "S",
+      "M",
+      "L",
+      "XL"
     ],
     "sizePrices": {
       "S": {
@@ -382279,7 +385084,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A41FB-451)",
     "sourceUrl": "https://pont.uz/product/28873129",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-1044940378",
@@ -382952,7 +385758,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250326/07aa492f286d4c4193dfe3b72000dca3.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37.5",
+      "38",
+      "40"
     ],
     "sizePrices": {
       "36": {
@@ -382962,7 +385771,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Delphiville",
     "sourceUrl": "https://pont.uz/product/21380172",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A61Z9",
@@ -383226,17 +386036,11 @@ window.GD_FEED = [
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/9288b9c5995b4fca9348a001ca73ba2c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/c10a1a4298824b6e917b31f0ee2099c6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/f307ce915ad746208e41ebda1ae10ef8.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/c10a1a4298824b6e917b31f0ee2099c6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/eb3b8cf3985b4517967fd67ec2230e1a.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/a6286615017b4748bc13f85772d5cb93.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/5127ca25af0241229943538b3d52845b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/a57f7131b1ca4476a5fc6069a84c8145.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/abd63c7acc59340a03745b318e3821b7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061300/a7aa6074b9c5ebc067ee34061e639870.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/94a3f7816a364118ba0b550e674a03c5.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/def77f68c3844a2dbb408c2fd5e5b2bd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/3024b8231d324e7189360d8b0d2885d4.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/5127ca25af0241229943538b3d52845b.jpg"
     ],
     "sizes": [
       "35.5",
@@ -383605,7 +386409,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/9ce4167046414694ace9a07e7be277b9.jpg"
     ],
     "sizes": [
-      "L"
+      "L",
+      "XL",
+      "XXL"
     ],
     "sizePrices": {
       "L": {
@@ -383615,7 +386421,8 @@ window.GD_FEED = [
     },
     "description": "Timberland одежда (арт. A5PX6-CL4)",
     "sourceUrl": "https://pont.uz/product/4317879",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626171568",
@@ -385484,7 +388291,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250813/2d9145ecbfe14a0fb2992b8540b4bb52.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "44.5"
     ],
     "sizePrices": {
       "40": {
@@ -385494,7 +388308,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Portofino Pier",
     "sourceUrl": "https://pont.uz/product/27476822",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-TB0A6DVDEEQ1",
@@ -386122,7 +388937,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20220220/7acc1b1f94854b03a46fe00ccbbbd94f.jpg"
     ],
     "sizes": [
-      "41.5"
+      "41.5",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "41.5": {
@@ -386132,7 +388949,8 @@ window.GD_FEED = [
     },
     "description": "Timberland Bradsreet Ultra",
     "sourceUrl": "https://pont.uz/product/2510642",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-A2ERT-590",
@@ -386524,25 +389342,40 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Unknown",
-    "name": "361° Youjing 2 Milk Grey, размер 37, Молочно-серый",
-    "article": "654764222",
+    "name": "361° Youjing 2 Milk Grey, размер 36, Молочно-серый",
+    "article": "654764221",
     "basePrice": 534780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240430/d794e96485bc433fa0e2d0e3243fdc5f.jpg"
     ],
     "sizes": [
-      "37"
+      "37",
+      "36",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "37": {
+        "price": 534780.0,
+        "currency": "UZS"
+      },
+      "36": {
         "price": 534780.0,
         "currency": "UZS"
       }
     },
     "description": "361° Youjing 2 Milk Grey",
     "sourceUrl": "https://pont.uz/product/9070202",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-572321103-10",
@@ -386829,7 +389662,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240322/7ef1f4c9160a4709b7969a07733b3bfc.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -386839,7 +389678,8 @@ window.GD_FEED = [
     },
     "description": "361° AG4 SE",
     "sourceUrl": "https://pont.uz/product/10201810",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-606087360",
@@ -387079,7 +389919,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/96751595d2004b5e8f197accfecc1ad0.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "40": {
@@ -387089,7 +389934,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 2.0",
     "sourceUrl": "https://pont.uz/product/79595",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601685146",
@@ -387354,7 +390200,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231229/e70181c721934ba0bb6e1fc727157781.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35": {
@@ -387364,7 +390215,8 @@ window.GD_FEED = [
     },
     "description": "361° Soft Step 3.0 Black",
     "sourceUrl": "https://pont.uz/product/8065719",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-678711407",
@@ -387411,12 +390263,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251207/5f496ea022be418a81c723ce0ab0c4d9.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/0f2346ec11b14344abe4993c4fe3b722.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251207/bac4335fe2b74c0e9a3b0264fa70870c.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251207/682815f236564b2aa91f070adc5a675a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230526/dcbc9c9985d840db816fd2fa75291165.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061516/ca53e52d7a05e3d163abaea82ec153b7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061516/6a417be07c88cf1d329183e9ad13f244.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230526/691478ac86484781980bf02f3254507f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230526/a2415973b1c244529385967bc4dada84.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251207/682815f236564b2aa91f070adc5a675a.jpg"
     ],
     "sizes": [
       "39",
@@ -387944,7 +390791,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/6b89bcaa71274965b8aa43b5b31023fe.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "41": {
@@ -387954,7 +390806,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 4.0",
     "sourceUrl": "https://pont.uz/product/4565656",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-608298320",
@@ -387995,25 +390848,38 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Unknown",
-    "name": "361° AG 4, размер 40",
-    "article": "628977814",
-    "basePrice": 758640.0,
+    "name": "361° AG 4, размер 39",
+    "article": "628977813",
+    "basePrice": 1170720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230808/631e65039d3c4dc69554ad8f7d16eac5.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "39",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "40": {
         "price": 758640.0,
         "currency": "UZS"
+      },
+      "39": {
+        "price": 1170720.0,
+        "currency": "UZS"
       }
     },
     "description": "361° AG 4",
     "sourceUrl": "https://pont.uz/product/5714495",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-682958769",
@@ -388510,7 +391376,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240603/75faf7d24dfb46428e158e6ee2564f7a.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40"
     ],
     "sizePrices": {
       "39": {
@@ -388520,7 +391387,8 @@ window.GD_FEED = [
     },
     "description": "361° Sand Dune Oat Milk Black",
     "sourceUrl": "https://pont.uz/product/12371000",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-635406944",
@@ -388768,7 +391636,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250418/8a844edcda594578baff614ca64ce669.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "47"
     ],
     "sizePrices": {
       "40": {
@@ -388778,7 +391652,8 @@ window.GD_FEED = [
     },
     "description": "361° Joker 1 GT",
     "sourceUrl": "https://pont.uz/product/22360437",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-647895715",
@@ -388826,7 +391701,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/6ae352900fcb4e47b72747244a6ce549.jpg"
     ],
     "sizes": [
-      "43"
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "43": {
@@ -388836,7 +391714,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 4.0",
     "sourceUrl": "https://pont.uz/product/4128034",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-672236152",
@@ -389098,7 +391977,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250327/0ed3f10bbf974ad499c09a03892655ea.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "45",
+      "46",
+      "47.5"
     ],
     "sizePrices": {
       "40": {
@@ -389108,7 +391995,8 @@ window.GD_FEED = [
     },
     "description": "361° Joker 1 SE",
     "sourceUrl": "https://pont.uz/product/21519256",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-654576288",
@@ -389356,7 +392244,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240426/5750d93f9a294d589854b338d28a61dd.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "41",
+      "42.5",
+      "43",
+      "44.5"
     ],
     "sizePrices": {
       "40.5": {
@@ -389366,7 +392258,8 @@ window.GD_FEED = [
     },
     "description": "361° BIG3 5.0 Quick PRO",
     "sourceUrl": "https://pont.uz/product/11324200",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-619227189",
@@ -389658,7 +392551,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250412/ee758744e10f4632a5f1af2baacc29cb.jpg"
     ],
     "sizes": [
-      "XS"
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
     ],
     "sizePrices": {
       "XS": {
@@ -389668,7 +392568,8 @@ window.GD_FEED = [
     },
     "description": "361° одежда (арт. 652520703F)",
     "sourceUrl": "https://pont.uz/product/21508393",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-640299497",
@@ -389913,7 +392814,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230718/778b91ce35114143ab2bdb616eb7e64a.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "39": {
@@ -389923,7 +392829,8 @@ window.GD_FEED = [
     },
     "description": "361° AG 3 Black",
     "sourceUrl": "https://pont.uz/product/5473037",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-751162111",
@@ -389970,11 +392877,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251205/816b9c7acef849f3aac74da66a1db299.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120520/24e5ef89381858f666d0c57233c2547e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120520/993434bbae1e205791d2d2c2d38df4d9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251205/19067a541a514531b21cae228d69dbf8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/fbef5ccb9afe4f97b000ba46ff764bc8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061217/7e38def93e8ac76f6b2fbd8e0651e51e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061217/cafb35a6dfdc804fb813a03dcc309265.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230721/9585ee75da7d4a0f9e5acba03ad02939.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251205/19067a541a514531b21cae228d69dbf8.jpg"
     ],
     "sizes": [
       "39",
@@ -390493,7 +393396,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240322/830fed05ff7b4f178ac18de7ea94b65d.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "39": {
@@ -390503,7 +393411,8 @@ window.GD_FEED = [
     },
     "description": "361° AG4 SE White Purple",
     "sourceUrl": "https://pont.uz/product/10198342",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-685145026",
@@ -390543,7 +393452,14 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240425/f28a93627d634dc8b44868fe2adee312.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "46"
     ],
     "sizePrices": {
       "40": {
@@ -390553,7 +393469,8 @@ window.GD_FEED = [
     },
     "description": "361° BIG3 5.0 Quick",
     "sourceUrl": "https://pont.uz/product/11284538",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-691522179",
@@ -390804,12 +393721,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/1891c20b71694498891c28774045a805.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/2dd3fa9125384a6e8f57f77c30d51fbb.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/fb16b4c01e854870806d5ef53159f304.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/e93f3a57907d4b43bd02e62555e77ff7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231023/012fb2bf6b5d428c8b27ef47216dbbbc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061613/99b1b8cfd998045f3bd74921f7f6b6b7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061613/ee60102d2bb44aa48506a33652cde96a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231023/8fb8ebd6130d4723bf1341409eb939de.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20231023/9919d0cf824b4180971ed8da2ad8c117.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/e93f3a57907d4b43bd02e62555e77ff7.jpg"
     ],
     "sizes": [
       "39",
@@ -391406,7 +394318,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240222/b923f5717f824be581fd37c4a77f1486.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42.5"
     ],
     "sizePrices": {
       "40": {
@@ -391416,7 +394329,8 @@ window.GD_FEED = [
     },
     "description": "361° Centauri SE",
     "sourceUrl": "https://pont.uz/product/9066540",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-572411104-7",
@@ -391496,7 +394410,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240329/3d89e2d8b89148baa3296ed0cd50f3d3.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35": {
@@ -391506,7 +394425,8 @@ window.GD_FEED = [
     },
     "description": "361° Fengyi Black Grey",
     "sourceUrl": "https://pont.uz/product/10590882",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-778110356",
@@ -391745,7 +394665,7 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "361°",
-    "name": "361° обувь для спорта (арт. 672336710烟灰/锌铁灰)",
+    "name": "361° обувь для спорта (арт. 4956210)",
     "article": "672336710烟灰/锌铁灰",
     "basePrice": 571180.0,
     "currency": "UZS",
@@ -391754,12 +394674,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025121106/c1e6d928bdccd4462b55c8856a627bd6.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121106/e6957ffb7b094f549c43ea21d1bd503f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/153bf62a1c0641519dd2b4d8f5f7b9d8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251211/4f2a228c1cce445a961e06477f9251fd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/3b33d59abe274fca974dd14268720528.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061521/b855d7e2f8606410b930543005f779a7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061521/b5c3d651e18f48ecd068eafeb5435cf7.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/341ccacc1bad4f8aaf5d52efa5abc03e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230529/1397af72466a490582283d870741f593.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251211/4f2a228c1cce445a961e06477f9251fd.jpg"
     ],
     "sizes": [
       "39",
@@ -391771,7 +394686,7 @@ window.GD_FEED = [
       "45",
       "46"
     ],
-    "description": "361° обувь для спорта (арт. 672336710烟灰/锌铁灰)",
+    "description": "361° обувь для спорта (арт. 4956210)",
     "sourceUrl": "https://pont.uz/product/4956210",
     "sizePrices": {
       "39": {
@@ -392045,7 +394960,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240226/cffc0e9374c34a218e165e86515d81db.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "42",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "39": {
@@ -392055,7 +394974,8 @@ window.GD_FEED = [
     },
     "description": "361° Karst Grey Black",
     "sourceUrl": "https://pont.uz/product/8919926",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-682421125-1",
@@ -392312,7 +395232,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240323/d454d2fcf07d4a399c3f3b2a5597c4b1.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "36": {
@@ -392322,7 +395252,8 @@ window.GD_FEED = [
     },
     "description": "361° Fei Ran 2ET",
     "sourceUrl": "https://pont.uz/product/10320591",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-695457939",
@@ -392592,7 +395523,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231024/8de5b0daa8b24316b6c5fcd97e4bfea1.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "41": {
@@ -392602,7 +395535,8 @@ window.GD_FEED = [
     },
     "description": "361° AG",
     "sourceUrl": "https://pont.uz/product/6820761",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-637141679",
@@ -392646,7 +395580,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231206/777ab37ebf3049f8a1a915ad687dcd12.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45"
     ],
     "sizePrices": {
       "40": {
@@ -392656,7 +395598,8 @@ window.GD_FEED = [
     },
     "description": "361° DVD2 Oat Milk",
     "sourceUrl": "https://pont.uz/product/7607229",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-651619971",
@@ -393228,12 +396171,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/7360e1cbf97d450f9f6167d967365df7.png",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/db326095a3954b53b0abf35e226cc263.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/5acbb808444b471e9cc1a2c620f566ee.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/d0ec6afb6e7649a2afca9230513caf96.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240804/f09271c3645f4568b747850ada8462fb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061821/27825333f165238f469a8f512eb96a81.png",
-      "https://cdn.poizon.com/pro-img/origin-img/20241122/85db18efd1d54566ade3ee35adfc4e83.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061821/5adf317e5804a16a2a32b44bdadefdcd.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240804/0276589cdebb434ab02d0222ec9aea9c.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/d0ec6afb6e7649a2afca9230513caf96.jpg"
     ],
     "sizes": [
       "40",
@@ -393329,12 +396267,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/a9242c3930764f7d9d8e2c1144f03719.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120811/98c9f0738ba8341c2179e62b2b0ed97d.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120811/077cf4e6b20885de54809ad083cd4a98.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/a9c35e440cb1490f91abbc4135f4ceb6.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230526/e5ce1b629c33424994c05b7919deb0cf.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061123/c9a4dac37088b1f98efbd45bb69b46a1.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061123/f121ec47f3b4e3716121bd0a06841afa.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230526/d7d3f6810bcb4507a1f2d38bf10a0cb9.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20230526/39cf619d4ad54653bc42697bd89bad27.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/a9c35e440cb1490f91abbc4135f4ceb6.jpg"
     ],
     "sizes": [
       "40",
@@ -393702,7 +396635,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240222/7d28cd0e685944d89452552ee16bbb4e.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -393712,7 +396651,8 @@ window.GD_FEED = [
     },
     "description": "361° Youjing 2 White Black",
     "sourceUrl": "https://pont.uz/product/9070470",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-663701974",
@@ -393910,7 +396850,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025040813/ff545475a43c80354d0d6451e19c3930.jpg"
     ],
     "sizes": [
-      "2XL"
+      "2XL",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "3XL",
+      "4XL"
     ],
     "sizePrices": {
       "2XL": {
@@ -393920,7 +396866,8 @@ window.GD_FEED = [
     },
     "description": "361° Windbreaker Grey Khaki",
     "sourceUrl": "https://pont.uz/product/20747435",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-765058389",
@@ -395061,8 +398008,8 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250511/540e279d56ac441993d031ec3a441fa1.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20250511/3e260860d8024d8586b39f6c62563cab.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250511/35958e801b3142038a076eef1a479592.jpg",
-      "https://cdn.poizon.com/stark/stark-web/21853688/45bdabfdfb9b6a0d7887059190f23534.jpg"
+      "https://cdn.poizon.com/stark/stark-web/21853688/45bdabfdfb9b6a0d7887059190f23534.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250511/35958e801b3142038a076eef1a479592.jpg"
     ],
     "description": "361° Crossbody Bag Black",
     "sourceUrl": "https://pont.uz/product/23274499",
@@ -395319,12 +398266,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/b5c7d05e0edf44ea95fcce4d733bfd3f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/778bc81da8b043ffac536ecaa766a834.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251208/2e7927b467284b80944fb01335e76b84.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/de20675f4ca14303a81a9d837eb29ea4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240221/7d3f2dcb327644eda97c1d403cf8d401.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061720/62b02e5636f80900198121eff692c2d3.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061720/2f90b16fc1105e5d242fa2385e63be53.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240221/f001f4642f0a40eeb00fb939a871f1f4.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240221/48463f2c3b4040819d0bb2850f636171.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/de20675f4ca14303a81a9d837eb29ea4.jpg"
     ],
     "sizes": [
       "39",
@@ -396011,7 +398953,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240522/1bd87dd78c0d49ebb3f840d626d79b58.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "44",
+      "48.5"
     ],
     "sizePrices": {
       "41": {
@@ -396021,7 +398967,8 @@ window.GD_FEED = [
     },
     "description": "361° DVD2 SE Obsidian Black",
     "sourceUrl": "https://pont.uz/product/11990745",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-691460998",
@@ -396061,7 +399008,17 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240704/323f4057d01040ddb0dd81270e983f57.jpg"
     ],
     "sizes": [
-      "36"
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "36": {
@@ -396071,7 +399028,8 @@ window.GD_FEED = [
     },
     "description": "361° Feiran 2ET",
     "sourceUrl": "https://pont.uz/product/13446877",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-750646245",
@@ -396608,7 +399566,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250912/789c1f47086240fa90b43e384aa64220.jpeg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "44"
     ],
     "sizePrices": {
       "41": {
@@ -396618,7 +399579,8 @@ window.GD_FEED = [
     },
     "description": "361° Supernova 1.0 PRO Dragon Year Edition",
     "sourceUrl": "https://pont.uz/product/7638150",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-572411104-5",
@@ -396957,7 +399919,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240815/0514062703d4439c862b26c617df0f92.png"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -396967,7 +399935,8 @@ window.GD_FEED = [
     },
     "description": "361° Lingmou PRO Brown",
     "sourceUrl": "https://pont.uz/product/14838918",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-751159211",
@@ -397011,7 +399980,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20241018/6da2afe90dfd41d8843d4f19d065da23.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -397021,7 +399995,8 @@ window.GD_FEED = [
     },
     "description": "361° 型燃4 Brown",
     "sourceUrl": "https://pont.uz/product/16879393",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-770840548",
@@ -397319,7 +400294,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/a74a4c9fe102492cb27721ab7271fe6f.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "41": {
@@ -397329,7 +400308,8 @@ window.GD_FEED = [
     },
     "description": "361° 2PRM",
     "sourceUrl": "https://pont.uz/product/2784477",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-612978237",
@@ -397622,7 +400602,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230805/c5e346041ba14091bd83e299229ae0d6.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "36",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -397632,7 +400618,8 @@ window.GD_FEED = [
     },
     "description": "361° Trajectory 4.0 Walnut",
     "sourceUrl": "https://pont.uz/product/5116500",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-626031996",
@@ -397926,7 +400913,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240323/e6d65b9b9ab84b47bd4b230b64071fe3.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42",
+      "43"
     ],
     "sizePrices": {
       "40": {
@@ -397936,7 +400925,8 @@ window.GD_FEED = [
     },
     "description": "361° GOEY Blue",
     "sourceUrl": "https://pont.uz/product/10317996",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-673854630",
@@ -398192,7 +401182,7 @@ window.GD_FEED = [
     "source": "pont",
     "category": "pants",
     "brand": "Unknown",
-    "name": "361° брюки (арт. 652520751K超级黑), размер S, 超级黑",
+    "name": "361° брюки (арт. 25727216), размер S, 超级黑",
     "article": "903728114",
     "basePrice": 994180.0,
     "currency": "UZS",
@@ -398212,7 +401202,7 @@ window.GD_FEED = [
         "currency": "UZS"
       }
     },
-    "description": "361° брюки (арт. 652520751K超级黑)",
+    "description": "361° брюки (арт. 25727216)",
     "sourceUrl": "https://pont.uz/product/25727216",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
@@ -398285,7 +401275,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230608/064d2a887c2a42948745ae0e205dff42.jpg"
     ],
     "sizes": [
-      "38"
+      "38",
+      "39"
     ],
     "sizePrices": {
       "38": {
@@ -398295,7 +401286,8 @@ window.GD_FEED = [
     },
     "description": "361° QQ",
     "sourceUrl": "https://pont.uz/product/1116514",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601057445",
@@ -398734,7 +401726,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/615f02b820b94fb7aad8e85ee0a169c1.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "41": {
@@ -398744,7 +401741,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 3.0 Pro",
     "sourceUrl": "https://pont.uz/product/3147141",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-572241106-6",
@@ -398836,7 +401834,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/97d55576a39849509e6e428ce5b79fd3.jpg"
     ],
     "sizes": [
-      "43"
+      "43",
+      "45",
+      "46",
+      "47"
     ],
     "sizePrices": {
       "43": {
@@ -398846,7 +401847,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 3.0 Pro",
     "sourceUrl": "https://pont.uz/product/3381472",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615958911",
@@ -399125,7 +402127,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/520eaf198ddf420ea70136be25931be2.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41",
+      "42"
     ],
     "sizePrices": {
       "40": {
@@ -399135,7 +402139,8 @@ window.GD_FEED = [
     },
     "description": "361° BIG3 4.0 PRO",
     "sourceUrl": "https://pont.uz/product/4772176",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-624297048",
@@ -399399,7 +402404,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231214/03f080b4cd634de7988fb06942761394.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "41"
     ],
     "sizePrices": {
       "40": {
@@ -399409,7 +402415,8 @@ window.GD_FEED = [
     },
     "description": "361° ONE MOTION",
     "sourceUrl": "https://pont.uz/product/7763619",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-655938783",
@@ -399643,7 +402650,7 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "361°",
-    "name": "361° кроссовки (арт. 672436628羽毛白/曜石黑)",
+    "name": "361° кроссовки (арт. 14068707)",
     "article": "672436628羽毛白/曜石黑",
     "basePrice": 618500.0,
     "currency": "UZS",
@@ -399653,13 +402660,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/2025120611/a9341b5f57ed5257520d4494539a6bc0.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/689b129508734f57b82cdd9c0f6319d5.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251206/970c99976ea6415d8f8e817cc33e764f.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251206/bbaa453a4af6443e991dcc58ca67488f.png",
-      "https://cdn.poizon.com/pro-img/origin-img/20240723/c809bc9d78d6428098226436fd9e7b24.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241128/0cad54d912334dc7942e04ef261dc236.png",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061917/1e37f063981fcdaf3b349f7f3823fc9a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025090415/566ef1ef6bfb9ca9154e91d7d6639b6e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240723/2a90d9d42b4043a4896d001210edcfd2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025090415/8b7cf5a185411bf949ed68375a78789c.png"
+      "https://cdn.poizon.com/pro-img/origin-img/20251206/bbaa453a4af6443e991dcc58ca67488f.png"
     ],
     "sizes": [
       "39",
@@ -399670,7 +402671,7 @@ window.GD_FEED = [
       "44",
       "45"
     ],
-    "description": "361° кроссовки (арт. 672436628羽毛白/曜石黑)",
+    "description": "361° кроссовки (арт. 14068707)",
     "sourceUrl": "https://pont.uz/product/14068707",
     "sizePrices": {
       "39": {
@@ -399746,7 +402747,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240730/60bbf276ceee4c899cf447bd0f834371.jpg"
     ],
     "sizes": [
-      "35"
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
     ],
     "sizePrices": {
       "35": {
@@ -399756,7 +402762,8 @@ window.GD_FEED = [
     },
     "description": "361° Croissant 2",
     "sourceUrl": "https://pont.uz/product/14307006",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-736623953",
@@ -400076,8 +403083,8 @@ window.GD_FEED = [
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250116/79f61efdbd5449f097ba602f72fcb819.jpeg",
       "https://cdn.poizon.com/pro-img/commodity/2025062416/cc5d34b9e99eec4ee68cceb0e4ad6673.jpg",
-      "https://cdn.poizon.com/pro-img/commodity/2025062416/4775988015b6e5025639667fcc6cb4bd.jpg",
       "https://cdn.poizon.com/trade/gondor/10626705/20250116-2273fa8972a9447c-w800h800.jpg",
+      "https://cdn.poizon.com/pro-img/commodity/2025062416/4775988015b6e5025639667fcc6cb4bd.jpg",
       "https://cdn.poizon.com/trade/gondor/10626705/20250116-bdf91c1819d2652d-w800h800.jpg",
       "https://cdn.poizon.com/trade/gondor/10626705/20250116-2096f63efab02084-w800h800.jpg"
     ],
@@ -400431,7 +403438,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/db7a028cf2e4473084fccb462565158b.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "43"
     ],
     "sizePrices": {
       "42": {
@@ -400441,7 +403449,8 @@ window.GD_FEED = [
     },
     "description": "361° Q",
     "sourceUrl": "https://pont.uz/product/1095847",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-682016606-3",
@@ -401227,7 +404236,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/02bf2a572d634a65b15ca84ef95a41cc.jpg"
     ],
     "sizes": [
-      "44"
+      "44",
+      "45"
     ],
     "sizePrices": {
       "44": {
@@ -401237,7 +404247,8 @@ window.GD_FEED = [
     },
     "description": "361° Q",
     "sourceUrl": "https://pont.uz/product/2961187",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613068858",
@@ -401282,7 +404293,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/77ef76759ce249438dd112cbe98b43c8.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42",
+      "44",
+      "46"
     ],
     "sizePrices": {
       "40": {
@@ -401292,7 +404306,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 3.0 Pro",
     "sourceUrl": "https://pont.uz/product/3090249",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-613573500",
@@ -401818,7 +404833,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231121/8e43e61550b940ff849a2a95a4ee9a03.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "40": {
@@ -401828,7 +404847,8 @@ window.GD_FEED = [
     },
     "description": "361° BIG3 4.0 Quick Pro",
     "sourceUrl": "https://pont.uz/product/7325293",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-642399861",
@@ -401867,7 +404887,7 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "361°",
-    "name": "361° обувь для спорта (арт. 582336766西米色/暗松绿)",
+    "name": "361° обувь для спорта (арт. 7494765)",
     "article": "582336766西米色/暗松绿",
     "basePrice": 992360.0,
     "currency": "UZS",
@@ -401875,11 +404895,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251211/f58a7156161340758a4ffb9bff13e618.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251211/c6e1be8c474843e2af5cca8f3bfe6690.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121116/860ebb23d6d61c64cd618a02ee56f76a.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025121116/1251bb5c4c8f695d7eb672734833adc2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241213/35001b5bd969448faf45f72a3b2beafc.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/8bf266d6f5b7fb5c19e8fac006969e0e.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061712/19e70846d33ad75d43f7e7a7bb1d2405.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20241213/ab28fd007e324f4cac246e2bd849776a.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025121116/1251bb5c4c8f695d7eb672734833adc2.jpg"
     ],
     "sizes": [
       "35",
@@ -401889,7 +404905,7 @@ window.GD_FEED = [
       "39",
       "40"
     ],
-    "description": "361° обувь для спорта (арт. 582336766西米色/暗松绿)",
+    "description": "361° обувь для спорта (арт. 7494765)",
     "sourceUrl": "https://pont.uz/product/7494765",
     "sizePrices": {
       "35": {
@@ -402157,7 +405173,11 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240227/21c66b891c0a42a0aae898d7492a17ae.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "41": {
@@ -402167,7 +405187,8 @@ window.GD_FEED = [
     },
     "description": "361° N40 Blue",
     "sourceUrl": "https://pont.uz/product/9190972",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-672426770F-3",
@@ -402386,12 +405407,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251209/8bd5042fab27411e873cd104d35fe7fc.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/22404076acb246e5bc23d1d0c0753b6e.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251209/20d9d1f7db524028b97e97d7328226fe.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251209/808462115945446fa9843d53f0df98e2.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240412/e77711a0cb3049c7ac61034e4ae8f21b.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061815/bc7fc5902f3b7a86492c8b46b4c386ff.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025061815/70679d7c82af0ba73d591c3a360714ec.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240412/0c82103932674cbbb262e361b50d6e30.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240412/6a5029c36a144223aeba1939f191aa2a.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251209/808462115945446fa9843d53f0df98e2.jpg"
     ],
     "sizes": [
       "39",
@@ -402821,11 +405837,7 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/8f164981f09f41649829831f3472e6a1.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120821/b68c1a553f4f56c1bb9cda83b94a0200.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025120821/811ae434da41373465f9a0dd09b8ab34.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20251208/d8f932321dd748eea040648aa6ea8ddb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20240710/f8471a27d5cf4d8abc9d0431cb240dbb.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025090515/571c5883eac8a0df3e14cdd7a2d6ec50.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/2025090515/243d9b502b1a1a1acee1c1e91dedf1a8.jpg",
-      "https://cdn.poizon.com/pro-img/origin-img/20250109/dbe4f85a8f064340be710914c908351b.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251208/d8f932321dd748eea040648aa6ea8ddb.jpg"
     ],
     "sizes": [
       "39",
@@ -403177,7 +406189,10 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240422/c79f2bc5224942f3bafc2c9369dd086f.jpg"
     ],
     "sizes": [
-      "43"
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "43": {
@@ -403187,7 +406202,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 4.0 QUICK",
     "sourceUrl": "https://pont.uz/product/11187439",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-783593525",
@@ -403432,7 +406448,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240702/debe433b54054ac28460b5238ee71715.jpg"
     ],
     "sizes": [
-      "40.5"
+      "40.5",
+      "41",
+      "44"
     ],
     "sizePrices": {
       "40.5": {
@@ -403442,7 +406460,8 @@ window.GD_FEED = [
     },
     "description": "361° BIG3 5.0 Pro PE",
     "sourceUrl": "https://pont.uz/product/13107698",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-765072045",
@@ -403727,7 +406746,13 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240828/1a033c7e95ac4f8b83b233959a88335c.jpg"
     ],
     "sizes": [
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "39": {
@@ -403737,7 +406762,8 @@ window.GD_FEED = [
     },
     "description": "361° Lingmou PRO Silver White",
     "sourceUrl": "https://pont.uz/product/15267487",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-601488654",
@@ -404022,7 +407048,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20231206/94fcb2aac4ab40cba149c3156ed7367a.jpg"
     ],
     "sizes": [
-      "42"
+      "42",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "42": {
@@ -404032,7 +407060,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 2.0",
     "sourceUrl": "https://pont.uz/product/2417512",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-572216622白红",
@@ -404102,7 +407131,12 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/4001324f2c014cb9a9fb84fca511114c.jpg"
     ],
     "sizes": [
-      "40"
+      "40",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
     ],
     "sizePrices": {
       "40": {
@@ -404112,7 +407146,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 3.0 Obsidian Black",
     "sourceUrl": "https://pont.uz/product/2992685",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-615596242",
@@ -404727,7 +407762,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240220/b09b1e07a279460fb87cc6e0b2cfee49.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "44"
     ],
     "sizePrices": {
       "41": {
@@ -404737,7 +407773,8 @@ window.GD_FEED = [
     },
     "description": "361° Big3 4.0 QUICK",
     "sourceUrl": "https://pont.uz/product/9023416",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-669682908",
@@ -405068,7 +408105,16 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250217/e736fca0041843a880f169005a244008.jpg"
     ],
     "sizes": [
-      "38.5"
+      "38.5",
+      "39",
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "38.5": {
@@ -405078,7 +408124,8 @@ window.GD_FEED = [
     },
     "description": "361° Fei Ran 4 Blue Pink",
     "sourceUrl": "https://pont.uz/product/19773151",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-861405379",
@@ -405715,7 +408762,9 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20240514/868cf99ea6a1453ea4c2351c0591e4ad.jpg"
     ],
     "sizes": [
-      "43"
+      "43",
+      "44",
+      "45"
     ],
     "sizePrices": {
       "43": {
@@ -405725,7 +408774,8 @@ window.GD_FEED = [
     },
     "description": "361° DVD 1.5 MIRO",
     "sourceUrl": "https://pont.uz/product/11752013",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-683472030",
@@ -434888,7 +437938,7 @@ window.GD_FEED = [
     "brand": "A BATHING APE",
     "name": "A BATHING APE BAPE Mix Camo Shark Tee Black, размер L",
     "article": "213828980",
-    "basePrice": 1551960.0,
+    "basePrice": 1566520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030423/9e465ed8e5697cea26304d51fbceab25.jpg"
@@ -434901,7 +437951,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 1551960.0,
+        "price": 1566520.0,
         "currency": "UZS"
       }
     },
@@ -437747,8 +440797,8 @@ window.GD_FEED = [
     "source": "pont",
     "category": "tshirts",
     "brand": "A BATHING APE",
-    "name": "A BATHING APE x DRAGON BALL Z Super Saiyan Gohan Kids Tee",
-    "article": "1G23-310-943",
+    "name": "A BATHING APE x DRAGON BALL Z Super Saiyan Gohan Kids Tee, размер 90, Черный",
+    "article": "611554724",
     "basePrice": 1172540.0,
     "currency": "UZS",
     "images": [
@@ -437758,7 +440808,8 @@ window.GD_FEED = [
       "https://cdn.poizon.com/materialPicPath/fca59d0221974f898ab5611de6ad600f.jpg"
     ],
     "sizes": [
-      "90"
+      "90",
+      "110"
     ],
     "sizePrices": {
       "90": {
@@ -437768,7 +440819,7 @@ window.GD_FEED = [
     },
     "description": "A BATHING APE x DRAGON BALL Z Super Saiyan Gohan Kids Tee",
     "sourceUrl": "https://pont.uz/product/2841844",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -493064,7 +496115,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Arcteryx Beanie Black/Yellow, размер S/M",
     "article": "616835046",
-    "basePrice": 1099740.0,
+    "basePrice": 1063340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241205/9cc1ec17e1bf42eba1fce8dd3561cd27.jpg"
@@ -493074,7 +496125,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S/M": {
-        "price": 1099740.0,
+        "price": 1063340.0,
         "currency": "UZS"
       }
     },
@@ -519117,10 +522168,10 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK GARFIELD GOLD CHROME Ver 1004001000 7cm28cm70cm",
     "article": "加菲猫-镀金",
-    "basePrice": 1750340.0,
+    "basePrice": 2393560.0,
     "currency": "UZS",
-    "originalPrice": 6732700.0,
-    "discountPercent": 74.0,
+    "originalPrice": 5835440.0,
+    "discountPercent": 58.98,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220519/81eb117f222e46b1a08eb43edb3936d2.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20230815/ebeaf4f27b6b42c7a2dde0a385b59255.jpg",
@@ -520576,10 +523627,10 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK Cheer Bear Costume Pink Plush",
     "article": "彩虹爱心熊-1000%",
-    "basePrice": 2866660.0,
+    "basePrice": 2846640.0,
     "currency": "UZS",
     "originalPrice": 3179700.0,
-    "discountPercent": 9.84,
+    "discountPercent": 10.47,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220519/c19a727312fa4348b171241fc9a989dd.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220519/cde7762bc28d48329bf8edd999d55239.jpg",
@@ -535162,7 +538213,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK x SHAREEF EST. in 2007 70cm",
     "article": "SHAREEF-1000％",
-    "basePrice": 11011150.0,
+    "basePrice": 10861780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230105/372b06aa9fc84e9591ca65fb8153f68f.jpg",
@@ -535202,7 +538253,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK x bape(r) 6 400100 7cm28cm",
     "article": "招财猫镀银&达摩镀金&舞狮-100%+400%",
-    "basePrice": 13709380.0,
+    "basePrice": 13894150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250530/a7b5e882f00c4f6f82ac4b56ccbf6fa3.jpg",
@@ -535341,7 +538392,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK x 3125C x CLOT x Medicom Toy 3-Eyed Mickey 1000 70cm",
     "article": "三眼米奇-1000%",
-    "basePrice": 8422980.0,
+    "basePrice": 8532150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230302/4776dd978c23406ca25d874af8813fe8.jpg",
@@ -535550,7 +538601,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK 1000 70cm",
     "article": "BE@RBRICK-2307-0031",
-    "basePrice": 20625380.0,
+    "basePrice": 20924150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241015/bd5bc45dfd264621ba0af259a0db0aba.jpg",
@@ -535685,10 +538736,10 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK UMJ X 2023 1000",
     "article": "2023UMJ1000",
-    "basePrice": 12690180.0,
+    "basePrice": 12858150.0,
     "currency": "UZS",
-    "originalPrice": 23518180.0,
-    "discountPercent": 46.04,
+    "originalPrice": 23848150.0,
+    "discountPercent": 46.08,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240523/e6f138d479324465ae650fee8e086dd3.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20240611/47c631a88da64ab0a05de6288052c941.jpg",
@@ -535728,7 +538779,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK x MIRA MIKATI 1000 2023 70cm",
     "article": "2023MM1000",
-    "basePrice": 13598150.0,
+    "basePrice": 13418180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241017/95b51a7286384fb8838e6a31cdfe747f.jpg",
@@ -535901,7 +538952,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK BAPE(R) Ver. 100400 7cm28cm",
     "article": "BE@RBRICK-2311-0002",
-    "basePrice": 1954180.0,
+    "basePrice": 1978150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231107/ea3f397f4c7b491fa0a701c76cefe5c3.jpg",
@@ -536071,7 +539122,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK 400 ASTRONAUT SNOOPY 28cm",
     "article": "BE@RBRICK-2311-0037",
-    "basePrice": 2431780.0,
+    "basePrice": 2461150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240710/2b43c3174e1f46f7bbd40ad7b89a10c0.jpg",
@@ -536242,7 +539293,7 @@ window.GD_FEED = [
     "brand": "BE@RBRICK",
     "name": "BE@RBRICK x MOOSE KNUCKLES 1000",
     "article": "BE@RBRICK-2403-0050",
-    "basePrice": 6572540.0,
+    "basePrice": 6659450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241018/fa38b5c90a7549a9b92258d9b23c65c2.jpg",
@@ -536890,7 +539941,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga 3XL, размер 35",
     "article": "618320012",
-    "basePrice": 13960540.0,
+    "basePrice": 13736680.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/978b8933a621455f8cfad825f9b0bc87.jpg"
@@ -536902,11 +539953,12 @@ window.GD_FEED = [
       "38",
       "39",
       "40",
-      "41"
+      "41",
+      "42"
     ],
     "sizePrices": {
       "35": {
-        "price": 13960540.0,
+        "price": 13736680.0,
         "currency": "UZS"
       }
     },
@@ -537147,7 +540199,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Cargo Low White Grey, размер 39, Светло-серый",
     "article": "634763504",
-    "basePrice": 11620720.0,
+    "basePrice": 11700800.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240112/e15ecd943ac54b0eaa14664edda8f148.jpg"
@@ -537163,7 +540215,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 11620720.0,
+        "price": 11700800.0,
         "currency": "UZS"
       }
     },
@@ -537925,7 +540977,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Track 1.0, размер 40",
     "article": "604572819",
-    "basePrice": 9726100.0,
+    "basePrice": 9744300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250814/ed5a5c89170547568193e38a73ea31c9.jpg"
@@ -537937,7 +540989,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 9726100.0,
+        "price": 9744300.0,
         "currency": "UZS"
       }
     },
@@ -538194,7 +541246,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga 3XL Grey White, размер 35, Светло-серый",
     "article": "643787596",
-    "basePrice": 15234540.0,
+    "basePrice": 17054540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231228/aff91f2aa7b14dd296ac786586a4cb23.jpg"
@@ -538208,7 +541260,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 15234540.0,
+        "price": 17054540.0,
         "currency": "UZS"
       }
     },
@@ -538454,7 +541506,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga 3XL, размер 40, Черный",
     "article": "634087881",
-    "basePrice": 11795440.0,
+    "basePrice": 13261450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230923/6a8c76f5b0ed466a8d76d0793f080e18.jpg"
@@ -538467,7 +541519,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 11795440.0,
+        "price": 13261450.0,
         "currency": "UZS"
       }
     },
@@ -539206,13 +542258,12 @@ window.GD_FEED = [
     "id": "pont-542023W2FS84000",
     "source": "pont",
     "category": "accessories",
-    "brand": "Unknown",
-    "name": "Balenciaga Track 1.0, размер 40",
-    "article": "608921223",
+    "brand": "Balenciaga",
+    "name": "Balenciaga Track 1.0",
+    "article": "542023W2FS84000",
     "basePrice": 6772740.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20230801/d80e4a1d861e49ceb1dae1d99b921729.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251217/293eef67aa8d4df4a1a45a1bc32f185f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251217/74d166c39cf24f44a31f1810fa3122ea.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2025121719/8682953bf6ac148336ae28d8e87b3dbd.jpg",
@@ -539236,7 +542287,7 @@ window.GD_FEED = [
     },
     "description": "Balenciaga Track 1.0",
     "sourceUrl": "https://pont.uz/product/2401938",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -539788,10 +542839,10 @@ window.GD_FEED = [
     "id": "pont-641655TKVJ15282",
     "source": "pont",
     "category": "tshirts",
-    "brand": "Balenciaga",
-    "name": "Balenciaga FW22 Logo T-Shirt Pink",
-    "article": "641655TKVJ15282",
-    "basePrice": 6572540.0,
+    "brand": "Unknown",
+    "name": "Balenciaga FW22 Logo T-Shirt Pink, размер XS, Светло-фиолетовый",
+    "article": "614030459",
+    "basePrice": 5079450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250412/c4d7d79d73d44508878844e349e06007.jpg",
@@ -539802,17 +542853,22 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20250704/ccd2e327408c46aaad6ef48405ec976d.png"
     ],
     "sizes": [
-      "L"
+      "L",
+      "XS"
     ],
     "sizePrices": {
       "L": {
         "price": 6572540.0,
         "currency": "UZS"
+      },
+      "XS": {
+        "price": 5079450.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga FW22 Logo T-Shirt Pink",
     "sourceUrl": "https://pont.uz/product/3235355",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -540263,7 +543319,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Balenciaga x Adidas FW22 Striped Zip Jacket, размер 44, Черный",
     "article": "616583331",
-    "basePrice": 18694360.0,
+    "basePrice": 17111300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/267f0d1705cc4a72977897d6b1ed1187.jpg"
@@ -540276,7 +543332,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "44": {
-        "price": 18694360.0,
+        "price": 17111300.0,
         "currency": "UZS"
       }
     },
@@ -541299,10 +544355,10 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga Optical Frame Silver",
     "article": "BB0248O001",
-    "basePrice": 3390720.0,
+    "basePrice": 3432600.0,
     "currency": "UZS",
-    "originalPrice": 4038540.0,
-    "discountPercent": 16.04,
+    "originalPrice": 4089450.0,
+    "discountPercent": 16.06,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231213/7b88bcc492c04c248f13cc16911a2f21.png",
       "https://cdn.poizon.com/trade/gondor/10565090/20250611-da79b78a2def0b5d-w1125h1125.png"
@@ -541312,7 +544368,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "57": {
-        "price": 3390720.0,
+        "price": 3432600.0,
         "currency": "UZS"
       }
     },
@@ -542355,13 +545411,17 @@ window.GD_FEED = [
     "id": "pont-613656777",
     "source": "pont",
     "category": "accessories",
-    "brand": "Unknown",
-    "name": "Balenciaga Runner White Green, размер 43",
-    "article": "613656777",
-    "basePrice": 8965340.0,
+    "brand": "Balenciaga",
+    "name": "Balenciaga Runner White Green",
+    "article": "677403W3RBM3590",
+    "basePrice": 14519450.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20240914/e5dbfc1d9f55437fbade26c9af3ad2a4.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/00f54af16a5d4943ae6e9a72c369acc1.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121721/c94289248abeb08a07018797d13ef527.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025121721/baf0e4f77748189d3fe00f7137dcff98.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/e3d624c565424634aba3bc82c4ec7342.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20251217/c4dd44ef8adb4dc1b15f2788284adf03.png"
     ],
     "sizes": [
       "43",
@@ -542371,11 +545431,15 @@ window.GD_FEED = [
       "43": {
         "price": 8965340.0,
         "currency": "UZS"
+      },
+      "44": {
+        "price": 14519450.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga Runner White Green",
     "sourceUrl": "https://pont.uz/product/3175635",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -544031,12 +547095,13 @@ window.GD_FEED = [
     "id": "pont-730194542",
     "source": "pont",
     "category": "accessories",
-    "brand": "Balenciaga",
-    "name": "Balenciaga Track Signature White",
-    "article": "542436WTRHW9010",
-    "basePrice": 13960540.0,
+    "brand": "Unknown",
+    "name": "Balenciaga Track Signature White, размер 35, Белый",
+    "article": "730194542",
+    "basePrice": 13780360.0,
     "currency": "UZS",
     "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20251016/d5e5288d7f48459fbc12fa4f552d7d12.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260329/64cf133ea9b542e7ab48f3d216ee05cb.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20260329/ff28437e8fa34305a877893929202fa9.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/2026032910/8bee902e37af61d23dead358e330cefc.jpg",
@@ -544062,7 +547127,7 @@ window.GD_FEED = [
     },
     "description": "Balenciaga Track Signature White",
     "sourceUrl": "https://pont.uz/product/15264465",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -544576,10 +547641,15 @@ window.GD_FEED = [
       "https://cdn.poizon.com/pro-img/origin-img/20251217/c30baedd4b38423b97ef87d4b3cc7a6b.jpg"
     ],
     "sizes": [
-      "41"
+      "41",
+      "43"
     ],
     "sizePrices": {
       "41": {
+        "price": 21005760.0,
+        "currency": "UZS"
+      },
+      "43": {
         "price": 21005760.0,
         "currency": "UZS"
       }
@@ -546365,7 +549435,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga 6XL, размер 39",
     "article": "766196383",
-    "basePrice": 13705740.0,
+    "basePrice": 12832140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241108/46f6005ed222407c9f88852d39d602ad.jpg"
@@ -546380,7 +549450,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 13705740.0,
+        "price": 12832140.0,
         "currency": "UZS"
       }
     },
@@ -547693,7 +550763,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga Triple S White, размер 36, Белый",
     "article": "663082084",
-    "basePrice": 10894540.0,
+    "basePrice": 13418180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240325/6f71952c0d834698b23381d7e7672b17.jpg"
@@ -547704,7 +550774,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 10894540.0,
+        "price": 13418180.0,
         "currency": "UZS"
       }
     },
@@ -553540,9 +556610,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "tshirts",
     "brand": "Unknown",
-    "name": "Balenciaga футболка (арт. 661715TKVD58174), размер XS, Серый",
-    "article": "611425240",
-    "basePrice": 4856380.0,
+    "name": "Balenciaga футболка (арт. 661715TKVD58174), размер S, Серый",
+    "article": "611425241",
+    "basePrice": 5016540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030606/41ff7a6e508a1335bd500349fd00821f.jpg"
@@ -554059,7 +557129,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Balenciaga x adidas FW22, размер XS, Темно-синий",
     "article": "616591011",
-    "basePrice": 14510180.0,
+    "basePrice": 14708150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040702/fd8cba33f0b36fa2f9d3e7e361892598.jpg"
@@ -554070,7 +557140,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 14510180.0,
+        "price": 14708150.0,
         "currency": "UZS"
       }
     },
@@ -554371,7 +557441,7 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga 3XL Grey",
     "article": "734734W3XLR1281",
-    "basePrice": 17054540.0,
+    "basePrice": 17298150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251217/cc4461e8baea41479afb645f0376e513.jpg",
@@ -554386,7 +557456,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "43": {
-        "price": 17054540.0,
+        "price": 17298150.0,
         "currency": "UZS"
       }
     },
@@ -556427,7 +559497,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga SS22, размер XS, Белый",
     "article": "610386509",
-    "basePrice": 4082220.0,
+    "basePrice": 4929180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250529/672b32f09f0b421aa1366a5bd04ec51d.png"
@@ -556440,7 +559510,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 4082220.0,
+        "price": 4929180.0,
         "currency": "UZS"
       }
     },
@@ -556483,13 +559553,18 @@ window.GD_FEED = [
     "id": "pont-621467527",
     "source": "pont",
     "category": "accessories",
-    "brand": "Unknown",
-    "name": "Balenciaga топы (арт. 697869TOVK29012), размер XS, Белый",
-    "article": "621467527",
-    "basePrice": 4834540.0,
+    "brand": "Balenciaga",
+    "name": "Balenciaga топы (арт. 697869TOVK29012)",
+    "article": "697869TOVK29012",
+    "basePrice": 5286650.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20250414/39610ad6395f4e5db65f3a4efe7cb653.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20250414/39610ad6395f4e5db65f3a4efe7cb653.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240716/e097f30547b34578847cf4ed8bc1dde0.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240920/a0ff8d79091543399f6657e965fd2a4e.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240920/3a1e0ff4671d4f2aa0f00d581a526e2f.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240920/e8a76899dbfc4bcf96f2fe93f77f3da1.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20240920/9dbe1ce745594a08af07aebcac57b18e.jpg"
     ],
     "sizes": [
       "XS",
@@ -556501,11 +559576,15 @@ window.GD_FEED = [
       "XS": {
         "price": 4834540.0,
         "currency": "UZS"
+      },
+      "M": {
+        "price": 5286650.0,
+        "currency": "UZS"
       }
     },
     "description": "Balenciaga топы (арт. 697869TOVK29012)",
     "sourceUrl": "https://pont.uz/product/4472767",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -561110,7 +564189,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Balenciaga x adidas SS23 Striped Logo T-Shirt Pink, размер XS, Розовый",
     "article": "618319747",
-    "basePrice": 4814520.0,
+    "basePrice": 4874100.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250413/35885502154d4028ab6e1c7fda592fee.png"
@@ -561124,7 +564203,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 4814520.0,
+        "price": 4874100.0,
         "currency": "UZS"
       }
     },
@@ -563483,7 +566562,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga FW21 Zip Hoodie White, размер 2, Белый",
     "article": "605666442",
-    "basePrice": 16144540.0,
+    "basePrice": 16148180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250329/e40e44cfbe764fa9b59a5a26e04fb197.jpg"
@@ -563494,7 +566573,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "2": {
-        "price": 16144540.0,
+        "price": 16148180.0,
         "currency": "UZS"
       }
     },
@@ -564276,7 +567355,7 @@ window.GD_FEED = [
     "brand": "Balenciaga",
     "name": "Balenciaga одежда (арт. 625501TIT171000Black)",
     "article": "625501TIT171000Black",
-    "basePrice": 12504540.0,
+    "basePrice": 12669450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/282e8099da3f47d1a98fbaa8e5f953e7.jpg",
@@ -564291,7 +567370,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "44": {
-        "price": 12504540.0,
+        "price": 12669450.0,
         "currency": "UZS"
       }
     },
@@ -566013,9 +569092,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "eyewear",
     "brand": "Birkenstock",
-    "name": "Birkenstock тапочки (арт. 6459133), размер 35, Черный узкий",
-    "article": "634128332",
-    "basePrice": 2586950.0,
+    "name": "Birkenstock тапочки (арт. 6459133), размер 36, Черный узкий",
+    "article": "634128333",
+    "basePrice": 2630160.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230924/507b954920e74f349188c7f041eabe99.jpg"
@@ -567105,7 +570184,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock обувь для спорта (арт. 0199261)",
     "article": "0199261",
-    "basePrice": 5562540.0,
+    "basePrice": 5634450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251213/0ca4a153fe5c4f1f81e19ed8c655cdd4.jpg",
@@ -567119,7 +570198,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 5562540.0,
+        "price": 5634450.0,
         "currency": "UZS"
       }
     },
@@ -570169,7 +573248,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Arizona EVA Grey, размер 41, Серый",
     "article": "836904208",
-    "basePrice": 2801140.0,
+    "basePrice": 2300740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250409/065aa7e19403413cbd4735544f7f643a.jpg"
@@ -570183,7 +573262,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "41": {
-        "price": 2801140.0,
+        "price": 2300740.0,
         "currency": "UZS"
       }
     },
@@ -570446,7 +573525,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "KITH x Birkenstock",
     "article": "1027533",
-    "basePrice": 10894540.0,
+    "basePrice": 11048150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251214/15ec0addaf96425d9cc1046bbc4bdf3f.jpg",
@@ -570463,7 +573542,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42": {
-        "price": 10894540.0,
+        "price": 11048150.0,
         "currency": "UZS"
       }
     },
@@ -573458,7 +576537,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock обувь для спорта (арт. 1026570), размер 35, Чёрный",
     "article": "644264944",
-    "basePrice": 4074650.0,
+    "basePrice": 4023980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231212/32fa93f54ff64a9aa86874c1a77eec90.jpg"
@@ -573472,7 +576551,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 4074650.0,
+        "price": 4023980.0,
         "currency": "UZS"
       }
     },
@@ -576980,7 +580059,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Boston BS, размер 36, Розовый",
     "article": "1021680160",
-    "basePrice": 3785950.0,
+    "basePrice": 3738340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251208/ea59e944d9d743d6b7173588f6062254.jpg"
@@ -576993,7 +580072,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 3785950.0,
+        "price": 3738340.0,
         "currency": "UZS"
       }
     },
@@ -577764,7 +580843,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Highwood Moc, размер 36, серый коричневый",
     "article": "1045659957",
-    "basePrice": 4739900.0,
+    "basePrice": 4798250.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260108/8bd40339239745af908df10204f4343a.jpeg"
@@ -577777,7 +580856,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 4739900.0,
+        "price": 4798250.0,
         "currency": "UZS"
       }
     },
@@ -578029,7 +581108,7 @@ window.GD_FEED = [
     "brand": "Birkenstock",
     "name": "Birkenstock Arizona, размер 35, светлый коричневый",
     "article": "1063699294",
-    "basePrice": 2475950.0,
+    "basePrice": 2446340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260202/ecd206658c8945fa99f4e5c527f1761b.png"
@@ -578043,7 +581122,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 2475950.0,
+        "price": 2446340.0,
         "currency": "UZS"
       }
     },
@@ -578349,10 +581428,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry The Classic Check Cashmere Scarf",
     "article": "80181731",
-    "basePrice": 5986500.0,
+    "basePrice": 5882760.0,
     "currency": "UZS",
-    "originalPrice": 6385080.0,
-    "discountPercent": 6.24,
+    "originalPrice": 6568900.0,
+    "discountPercent": 10.45,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260203/f03a32b16f9b48e6ab4bc5c194da9557.png",
       "https://cdn.poizon.com/pro-img/origin-img/20260203/88999940dd9a4ae0b2df15bf2e3024a7.png",
@@ -578787,10 +581866,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry 4337F",
     "article": "3144717",
-    "basePrice": 1925060.0,
+    "basePrice": 1961460.0,
     "currency": "UZS",
     "originalPrice": 2300740.0,
-    "discountPercent": 16.33,
+    "discountPercent": 14.75,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250506/4d782b6b684146f4aca31a88b833f68d.jpg",
       "https://cdn.poizon.com/trade/gondor/10565091/20250611-e2f360c13147b306-w1125h1125.png",
@@ -578836,7 +581915,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Bucket Hat, размер L",
     "article": "810858989",
-    "basePrice": 3237940.0,
+    "basePrice": 3378950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030313/3e806a2705a4137a85fd35fa076f5b61.png"
@@ -578848,7 +581927,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 3237940.0,
+        "price": 3378950.0,
         "currency": "UZS"
       }
     },
@@ -579091,10 +582170,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Scarf",
     "article": "8078779A7026",
-    "basePrice": 5415120.0,
+    "basePrice": 5393950.0,
     "currency": "UZS",
-    "originalPrice": 5809960.0,
-    "discountPercent": 6.8,
+    "originalPrice": 5808450.0,
+    "discountPercent": 7.14,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231227/8107e707914e4d33b4cd4571186b9470.png",
       "https://cdn.poizon.com/pro-img/origin-img/20241209/8faaae59647c4e6899c1d279548bec9a.jpg",
@@ -579587,9 +582666,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Burberry",
-    "name": "Burberry аксессуары (арт. 80888561), размер 90",
-    "article": "696153315",
-    "basePrice": 3772920.0,
+    "name": "Burberry аксессуары (арт. 80888561)",
+    "article": "80888561",
+    "basePrice": 4869120.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240625/c3ed1b54edfb4ea1ac2b45d2a1a2d873.jpg",
@@ -579602,13 +582681,13 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "90": {
-        "price": 3772920.0,
+        "price": 4869120.0,
         "currency": "UZS"
       }
     },
     "description": "Burberry аксессуары (арт. 80888561)",
     "sourceUrl": "https://pont.uz/product/13076335",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -580821,10 +583900,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry B. STRIPE",
     "article": "0BE1352D131856",
-    "basePrice": 1912320.0,
+    "basePrice": 1914140.0,
     "currency": "UZS",
-    "originalPrice": 2475460.0,
-    "discountPercent": 22.75,
+    "originalPrice": 2646540.0,
+    "discountPercent": 27.67,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250929/d7b9c3a343a44f5dbee2c16131ebdaf9.jpg",
       "https://cdn.poizon.com/trade/gondor/10543629/20250611-96c0f5ea22ab58e3-w1125h1125.png",
@@ -580871,7 +583950,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Shorts",
     "article": "80820001-服",
-    "basePrice": 2282540.0,
+    "basePrice": 2309450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250410/4a916f8ec7f9420abe0c685a850cce87.jpg",
@@ -580889,7 +583968,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XL": {
-        "price": 2282540.0,
+        "price": 2309450.0,
         "currency": "UZS"
       }
     },
@@ -581071,7 +584150,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry футболка (арт. 80695391), размер XS, Белый",
     "article": "620441982",
-    "basePrice": 3965740.0,
+    "basePrice": 4015450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030802/c3d88bdedbf9748b90b27c5d86b2a809.jpg"
@@ -581087,7 +584166,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 3965740.0,
+        "price": 4015450.0,
         "currency": "UZS"
       }
     },
@@ -582219,7 +585298,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry SS23, размер 4, Розовый",
     "article": "622871216",
-    "basePrice": 2646540.0,
+    "basePrice": 2779450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250414/507e674da30f438b82ac5da921969059.jpg"
@@ -582231,7 +585310,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "4": {
-        "price": 2646540.0,
+        "price": 2779450.0,
         "currency": "UZS"
       }
     },
@@ -582405,7 +585484,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Trench Coat Brown, размер 6, Коричневый",
     "article": "601224305",
-    "basePrice": 12670160.0,
+    "basePrice": 10131960.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250419/462bf7c2872d4f3390395e83aee3b701.jpg"
@@ -582418,7 +585497,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "6": {
-        "price": 12670160.0,
+        "price": 10131960.0,
         "currency": "UZS"
       }
     },
@@ -582456,7 +585535,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry очки (арт. OBE4460U-417269)",
     "article": "OBE4460U-417269",
-    "basePrice": 3028640.0,
+    "basePrice": 3025000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250425/a4bb33153540455db41c343c336b0057.jpg",
@@ -582468,7 +585547,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "145": {
-        "price": 3028640.0,
+        "price": 3025000.0,
         "currency": "UZS"
       }
     },
@@ -582700,19 +585779,24 @@ window.GD_FEED = [
     "source": "pont",
     "category": "jackets",
     "brand": "Burberry",
-    "name": "Burberry Quilted Jacket, размер 国际码XXS, Карамельный",
-    "article": "602031791",
-    "basePrice": 10457740.0,
+    "name": "Burberry Quilted Jacket, размер 国际码XS, Карамельный",
+    "article": "602031792",
+    "basePrice": 10894540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250419/c861bf52c8f3486186d82c122f33c9d6.jpg"
     ],
     "sizes": [
-      "国际码XXS"
+      "国际码XXS",
+      "国际码XS"
     ],
     "sizePrices": {
       "国际码XXS": {
         "price": 10457740.0,
+        "currency": "UZS"
+      },
+      "国际码XS": {
+        "price": 10894540.0,
         "currency": "UZS"
       }
     },
@@ -585586,10 +588670,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Equestrian Knight Logo Cashmere Scarf",
     "article": "80737681",
-    "basePrice": 9150050.0,
+    "basePrice": 8892540.0,
     "currency": "UZS",
     "originalPrice": 9436800.0,
-    "discountPercent": 3.04,
+    "discountPercent": 5.77,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230817/8111590f5f8348039d76e478cf2fd5a5.png",
       "https://cdn.poizon.com/pro-img/origin-img/20230817/a446a50a570e451a8f68b3ce0f39ec07.png",
@@ -587347,10 +590431,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Her Blossom EDP 88ml",
     "article": "花与她果漾香水花瓣限量版",
-    "basePrice": 2464540.0,
+    "basePrice": 1776500.0,
     "currency": "UZS",
-    "originalPrice": 2573740.0,
-    "discountPercent": 4.24,
+    "originalPrice": 1955950.0,
+    "discountPercent": 9.17,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240707/986bf813883640c894271810f8e9b538.jpg",
       "https://cdn.poizon.com/materialPicPath/b9d5c5f9596f43c485d7adc063efa2eb.jpg",
@@ -588840,10 +591924,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Sunglasses",
     "article": "BE4402U346487",
-    "basePrice": 2480920.0,
+    "basePrice": 2511100.0,
     "currency": "UZS",
-    "originalPrice": 2781120.0,
-    "discountPercent": 10.79,
+    "originalPrice": 2814600.0,
+    "discountPercent": 10.78,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231024/20e79ee51789441285c5640d57a5b655.jpg",
       "https://cdn.poizon.com/trade/gondor/10747267/20250611-a0a449563cd15950-w1125h1125.png",
@@ -588857,7 +591941,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "56": {
-        "price": 2480920.0,
+        "price": 2511100.0,
         "currency": "UZS"
       }
     },
@@ -589403,7 +592487,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Vintage Beige, размер 35, Имеется оригинальная коробка для обуви",
     "article": "608610435",
-    "basePrice": 4998340.0,
+    "basePrice": 6135740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220212/ce92f30586394fdb9c4d217a8421019c.jpg"
@@ -589415,11 +592499,13 @@ window.GD_FEED = [
       "36.5",
       "37",
       "38",
-      "39"
+      "39",
+      "37.5",
+      "38.5"
     ],
     "sizePrices": {
       "35": {
-        "price": 4998340.0,
+        "price": 6135740.0,
         "currency": "UZS"
       }
     },
@@ -589669,9 +592755,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Burberry",
-    "name": "Burberry FW24 Black, размер M, Черный",
-    "article": "762676730",
-    "basePrice": 11547920.0,
+    "name": "Burberry FW24 Black, размер S, Черный",
+    "article": "762676729",
+    "basePrice": 12892200.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040923/ff5677cd89c94a34f662ab878d939f09.jpg"
@@ -589680,11 +592766,16 @@ window.GD_FEED = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "XXL",
+      "S"
     ],
     "sizePrices": {
       "M": {
         "price": 11547920.0,
+        "currency": "UZS"
+      },
+      "S": {
+        "price": 12892200.0,
         "currency": "UZS"
       }
     },
@@ -590110,7 +593201,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry одежда (арт. 80776931), размер XXS, Цвет выдры",
     "article": "632728386",
-    "basePrice": 4834540.0,
+    "basePrice": 4894450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250420/51102d7ce5ec4c489485fea3e1781e0d.jpg"
@@ -590123,7 +593214,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XXS": {
-        "price": 4834540.0,
+        "price": 4894450.0,
         "currency": "UZS"
       }
     },
@@ -590168,7 +593259,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Logo Print Hoodie Light Grey, размер 国际码S, Светло-серый",
     "article": "601667751",
-    "basePrice": 7964340.0,
+    "basePrice": 8164540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031318/691b8a8bc6fbe7146b0faf8d2e96f4aa.jpg"
@@ -590178,7 +593269,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "国际码S": {
-        "price": 7964340.0,
+        "price": 8164540.0,
         "currency": "UZS"
       }
     },
@@ -590415,7 +593506,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Sweater, размер S, Штормовой серый",
     "article": "617891317",
-    "basePrice": 5216740.0,
+    "basePrice": 5282950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250327/036d9a84feed4614ac8e2180343929c3.jpg"
@@ -590427,7 +593518,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 5216740.0,
+        "price": 5282950.0,
         "currency": "UZS"
       }
     },
@@ -591968,7 +595059,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry рубашка (арт. 80486751), размер XS, Теплый ореховый оттенок",
     "article": "608750864",
-    "basePrice": 5562540.0,
+    "basePrice": 4224180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250320/140e1664bef84d568cb50e36fe3641a1.jpg"
@@ -591982,7 +595073,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 5562540.0,
+        "price": 4224180.0,
         "currency": "UZS"
       }
     },
@@ -592713,7 +595804,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry TB Monogram Sweatshirt Brown",
     "article": "8018453",
-    "basePrice": 5990140.0,
+    "basePrice": 6104450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250413/14d677a7c1a34c33a5863933d5130800.jpg",
@@ -592727,7 +595818,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 5990140.0,
+        "price": 6104450.0,
         "currency": "UZS"
       }
     },
@@ -593749,10 +596840,10 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry B.LOGO WOMAN Logo",
     "article": "0BE4389F",
-    "basePrice": 2968580.0,
+    "basePrice": 3005150.0,
     "currency": "UZS",
-    "originalPrice": 6008340.0,
-    "discountPercent": 50.59,
+    "originalPrice": 6085950.0,
+    "discountPercent": 50.62,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250506/bc7868ef8d6e47b48bab0b0dbb300c31.jpg",
       "https://cdn.poizon.com/trade/gondor/10565091/20250617-c36d316e088e5ca9-w1125h1125.png",
@@ -593772,7 +596863,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "55": {
-        "price": 2968580.0,
+        "price": 3005150.0,
         "currency": "UZS"
       }
     },
@@ -594710,7 +597801,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Chelsea Boots, размер 41, Имеется оригинальная коробка для обуви",
     "article": "632107238",
-    "basePrice": 6026540.0,
+    "basePrice": 6104450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250702/e4a9393d62b54615a49d4f3bdc80dbfe.jpeg"
@@ -594724,7 +597815,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "41": {
-        "price": 6026540.0,
+        "price": 6104450.0,
         "currency": "UZS"
       }
     },
@@ -595757,7 +598848,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Crossbody Waist Bag",
     "article": "80834461",
-    "basePrice": 6008340.0,
+    "basePrice": 6085950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240124/f26f60732a7d473a9d3d8cfe0023483f.jpg",
@@ -597218,7 +600309,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Reversible Bucket Hat, размер M, Коллекционный бежевый / мягкий желтовато-коричневый",
     "article": "610155219",
-    "basePrice": 3538140.0,
+    "basePrice": 3428940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025012115/4d532e282ccd77c5a06a33064ec01ff0.png"
@@ -597229,7 +600320,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 3538140.0,
+        "price": 3428940.0,
         "currency": "UZS"
       }
     },
@@ -597275,7 +600366,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Cap, размер L",
     "article": "612506801",
-    "basePrice": 2946740.0,
+    "basePrice": 2982950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025021418/1df59b8d1d32cc00369c291b4795ee9b.png"
@@ -597286,7 +600377,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 2946740.0,
+        "price": 2982950.0,
         "currency": "UZS"
       }
     },
@@ -599518,7 +602609,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry аксессуары (арт. 8077877)",
     "article": "8077877",
-    "basePrice": 5560720.0,
+    "basePrice": 6531800.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230827/5d1e3960ab5e499b8b048a14c594ce93.jpg",
@@ -600800,7 +603891,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry SS22 Colorblock Check Shirt",
     "article": "80502801",
-    "basePrice": 6594380.0,
+    "basePrice": 6552520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250320/5e5d45b4116540ed9e6ed73a5b384d5b.jpg",
@@ -600816,7 +603907,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 6594380.0,
+        "price": 6552520.0,
         "currency": "UZS"
       }
     },
@@ -601037,7 +604128,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry FW22 Jacket",
     "article": "80586031",
-    "basePrice": 19970180.0,
+    "basePrice": 20258150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/2f24996ab7d64fcf9a6e79a111a61f49.jpg",
@@ -601052,7 +604143,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "50": {
-        "price": 19970180.0,
+        "price": 20258150.0,
         "currency": "UZS"
       }
     },
@@ -603270,7 +606361,7 @@ window.GD_FEED = [
     "brand": "Burberry",
     "name": "Burberry Cap",
     "article": "80487301",
-    "basePrice": 3756540.0,
+    "basePrice": 3804450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20221229/3b19d54104854696a9980f77568d14fd.jpg",
@@ -603284,7 +606375,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 3756540.0,
+        "price": 3804450.0,
         "currency": "UZS"
       }
     },
@@ -604244,7 +607335,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein одежда (арт. U2664G-001), размер S, Три штуки, черный",
     "article": "601464377",
-    "basePrice": 662180.0,
+    "basePrice": 718600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220601/f9c5c24594d047eca01c9637dd183739.jpg"
@@ -604259,7 +607350,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 662180.0,
+        "price": 718600.0,
         "currency": "UZS"
       }
     },
@@ -606310,9 +609401,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein SS26 T, размер M, Зелёный",
-    "article": "1150579703",
-    "basePrice": 3390720.0,
+    "name": "Calvin Klein SS26 T, размер S, Зелёный",
+    "article": "1150579702",
+    "basePrice": 2825700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260519/8c3cad4ad4bd4baebd1a6ab166675379.jpg"
@@ -607564,12 +610655,16 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein CKCalvin Klein Logo 3 2, размер S, чёрный (3条装)",
-    "article": "605856021",
+    "name": "Calvin Klein CKCalvin Klein Logo 3 2",
+    "article": "U2664G-XWB",
     "basePrice": 1207120.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20220601/63a3b1d11852428c919e79c357ad6ddb.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/20220601/63a3b1d11852428c919e79c357ad6ddb.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20221031/231fc7eb329144c988c3ac7bc2176f30.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20230728/45c758414a4f42d199d9c39c2baa8d94.jpg",
+      "https://cdn.poizon.com/node-common/JUU4JUExJUEzJUU3JUE5JUJGMjE2MzEyNjA5NzUzMzc=.jpg",
+      "https://cdn.poizon.com/node-common/JUU4JUExJUEzJUU3JUE5JUJGMTE2MzEyNjA5NzUyNTA=.jpg"
     ],
     "sizes": [
       "S",
@@ -607584,7 +610679,7 @@ window.GD_FEED = [
     },
     "description": "Calvin Klein CKCalvin Klein Logo 3 2",
     "sourceUrl": "https://pont.uz/product/1914943",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -610091,7 +613186,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein брюки (арт. 4MS4S835), размер S, 001-черный космос",
     "article": "645514026",
-    "basePrice": 1354540.0,
+    "basePrice": 1369450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025041006/3c5043dfb1c0a131fdb8027101952ae1.jpg"
@@ -610103,7 +613198,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1354540.0,
+        "price": 1369450.0,
         "currency": "UZS"
       }
     },
@@ -610922,7 +614017,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein аксессуары (арт. K511158)",
     "article": "K511158",
-    "basePrice": 1354540.0,
+    "basePrice": 1373150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240315/9e21f14df65d45569fc9c4b8d6796b57.jpg",
@@ -610935,7 +614030,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "58": {
-        "price": 1354540.0,
+        "price": 1373150.0,
         "currency": "UZS"
       }
     },
@@ -611659,7 +614754,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein CK96",
     "article": "NB3411ACA",
-    "basePrice": 1258080.0,
+    "basePrice": 1271400.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240807/b810c2c4278241b1b06b5184c595e49e.jpg",
@@ -611671,7 +614766,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 1258080.0,
+        "price": 1271400.0,
         "currency": "UZS"
       }
     },
@@ -612437,9 +615532,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein одежда (арт. QF7756AD-UB1), размер XS, Черный",
-    "article": "655609104",
-    "basePrice": 1336340.0,
+    "name": "Calvin Klein одежда (арт. QF7756AD-UB1), размер S, Черный",
+    "article": "655609105",
+    "basePrice": 2348300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240227/8a48c8fed8954ecfa5706c020dfc3204.jpg"
@@ -613180,7 +616275,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein CKCalvin Klein T, размер S, 太空黑-BEH",
     "article": "631502351",
-    "basePrice": 1087000.0,
+    "basePrice": 1097500.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030912/b1f118bf58d37653a8ac97c6e8a5637a.jpg"
@@ -613194,7 +616289,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1087000.0,
+        "price": 1097500.0,
         "currency": "UZS"
       }
     },
@@ -615417,7 +618512,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein Logo Print Tank Top Black",
     "article": "QS6981-UB1",
-    "basePrice": 1172540.0,
+    "basePrice": 1184450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250414/e46a8bc48d03490c93771352fa330c55.jpg",
@@ -615431,7 +618526,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1172540.0,
+        "price": 1184450.0,
         "currency": "UZS"
       }
     },
@@ -616166,7 +619261,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein Hoodie Khaki, размер S, Хаки",
     "article": "623587658",
-    "basePrice": 2209740.0,
+    "basePrice": 2235450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031402/3ea7d921fbe2cd2a3871b5127740bb4f.jpg"
@@ -616177,7 +619272,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 2209740.0,
+        "price": 2235450.0,
         "currency": "UZS"
       }
     },
@@ -616945,9 +620040,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "pants",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein Jeans, размер 28, WEI- джинсовый светлый синий",
-    "article": "1070947513",
-    "basePrice": 2155140.0,
+    "name": "Calvin Klein Jeans, размер 30, WEI- джинсовый светлый синий",
+    "article": "1070947515",
+    "basePrice": 2896000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260225/e626f06ec8b64d4991c34f770ccb5d57.jpg"
@@ -617393,7 +620488,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein одежда (арт. QP2846O)",
     "article": "QP2846O",
-    "basePrice": 1085180.0,
+    "basePrice": 1095650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230818/e1be28c1d813475b86a2ddd946fd8059.jpg",
@@ -617406,7 +620501,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1085180.0,
+        "price": 1095650.0,
         "currency": "UZS"
       }
     },
@@ -618628,9 +621723,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein CKCalvin Klein SS22 Logo 1, размер XS, Чёрный",
-    "article": "610551670",
-    "basePrice": 578460.0,
+    "name": "Calvin Klein CKCalvin Klein SS22 Logo 1, размер S, Чёрный",
+    "article": "610551671",
+    "basePrice": 589380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/8307f28f4c22402faa32286fe4b2bc5f.jpg"
@@ -620659,9 +623754,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Calvin Klein",
-    "name": "Calvin Klein одежда (арт. NB3083-100)",
-    "article": "NB3083-100",
-    "basePrice": 983260.0,
+    "name": "Calvin Klein одежда (арт. NB3083-100), размер M, Белый",
+    "article": "610016882",
+    "basePrice": 1121580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220601/b8b486057051435eb313762fb670484a.jpg",
@@ -620685,7 +623780,7 @@ window.GD_FEED = [
     },
     "description": "Calvin Klein одежда (арт. NB3083-100)",
     "sourceUrl": "https://pont.uz/product/2604241",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -621482,7 +624577,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein Jeans",
     "article": "J222907-1AA",
-    "basePrice": 2266160.0,
+    "basePrice": 2292800.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250702/ee82bc09b65045a09c26b13843fa0cfe.jpg",
@@ -621495,7 +624590,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "25": {
-        "price": 2266160.0,
+        "price": 2292800.0,
         "currency": "UZS"
       }
     },
@@ -623758,7 +626853,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein CK96, размер S, H5x-облачная вода сине-голубая",
     "article": "627422183",
-    "basePrice": 1030580.0,
+    "basePrice": 1040150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240807/5cb4b12eba9b41b5a6e7250f521e1a55.jpg"
@@ -623771,7 +626866,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1030580.0,
+        "price": 1040150.0,
         "currency": "UZS"
       }
     },
@@ -624204,7 +627299,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein футболка (арт. J320931YAF), размер M, Белый",
     "article": "622461109",
-    "basePrice": 762280.0,
+    "basePrice": 769900.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030800/0e061dc4f86c40e29de4f289979f3626.jpg"
@@ -624217,7 +627312,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 762280.0,
+        "price": 769900.0,
         "currency": "UZS"
       }
     },
@@ -625215,7 +628310,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein CKCalvin Klein Polo, размер S, Серый",
     "article": "619288893",
-    "basePrice": 1768540.0,
+    "basePrice": 1789450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/fc0e6cf3a0de45058b4c5fee8a5d9ff8.jpg"
@@ -625227,7 +628322,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1768540.0,
+        "price": 1789450.0,
         "currency": "UZS"
       }
     },
@@ -628255,7 +631350,7 @@ window.GD_FEED = [
     "brand": "Calvin Klein",
     "name": "Calvin Klein худи (арт. J324322), размер M, ACF",
     "article": "629347862",
-    "basePrice": 1952360.0,
+    "basePrice": 1976300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031511/cdcb5329782795f25fc31d2a712f9ae2.jpg"
@@ -628266,7 +631361,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1952360.0,
+        "price": 1976300.0,
         "currency": "UZS"
       }
     },
@@ -629993,7 +633088,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Carhartt 104050-J130/J133 Active Jacket, размер S, Черный",
     "article": "626636900",
-    "basePrice": 2464540.0,
+    "basePrice": 2628340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/0700eb491b754729b0588ea21e4f1f8d.jpg"
@@ -630007,7 +633102,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 2464540.0,
+        "price": 2628340.0,
         "currency": "UZS"
       }
     },
@@ -630491,7 +633586,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Carhartt B136, размер W30/L30, B136/черный",
     "article": "630043558",
-    "basePrice": 1310860.0,
+    "basePrice": 1338160.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250702/19a509376ee9416db83f0b246ce1a7ce.jpg"
@@ -630501,7 +633596,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "W30/L30": {
-        "price": 1310860.0,
+        "price": 1338160.0,
         "currency": "UZS"
       }
     },
@@ -634217,7 +637312,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Carhartt FW25 107013 Loose Fit Heavyweight Flannel Long-Sleeve Plaid, размер 2XL, 碎石",
     "article": "996462924",
-    "basePrice": 1550140.0,
+    "basePrice": 1567450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251031/d66f1fadc40b420a89e81e15e7710bf3.jpg"
@@ -634231,7 +637326,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "2XL": {
-        "price": 1550140.0,
+        "price": 1567450.0,
         "currency": "UZS"
       }
     },
@@ -634642,7 +637737,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Kickflip",
     "article": "I006288-89-00",
-    "basePrice": 1445540.0,
+    "basePrice": 1550140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230215/e08921163db94632adfc12f9f7638353.jpg",
@@ -637242,7 +640337,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Cap Black",
     "article": "A211042",
-    "basePrice": 1097920.0,
+    "basePrice": 1108600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240201/69802744796741b68048015943d64b31.jpg",
@@ -638027,9 +641122,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "jackets",
     "brand": "Carhartt WIP",
-    "name": "Carhartt WIP Detroit Jacket Grey Blue, размер S, Серо-голубой",
-    "article": "722198524",
-    "basePrice": 5198540.0,
+    "name": "Carhartt WIP Detroit Jacket Grey Blue",
+    "article": "I015264-2EP-01",
+    "basePrice": 4382520.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040604/e611adc1c7a1b0c75acab45456bee545.jpg",
@@ -638055,7 +641150,7 @@ window.GD_FEED = [
     },
     "description": "Carhartt WIP Detroit Jacket Grey Blue",
     "sourceUrl": "https://pont.uz/product/14801696",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -638296,12 +641391,18 @@ window.GD_FEED = [
     "source": "pont",
     "category": "pants",
     "brand": "Carhartt WIP",
-    "name": "Carhartt WIP Single Knee Pants, размер 32, Черный",
-    "article": "613678005",
-    "basePrice": 3110540.0,
+    "name": "Carhartt WIP Single Knee Pants",
+    "article": "I026463-89-FH",
+    "basePrice": 3149450.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/2025040508/93c8e170105eb542e0f4196158e96630.jpg"
+      "https://cdn.poizon.com/pro-img/origin-img/2025040508/93c8e170105eb542e0f4196158e96630.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20220812/0cf54a08784a4c52a805513b776b4565.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/2025040508/ede4af29660095f74e92f7abdbe27094.jpg",
+      "https://cdn.poizon.com/node-common/NDE2NjQwNzgxNTU2OTQ=.jpg",
+      "https://cdn.poizon.com/node-common/MTE2NjQwNzgxNTU2OTE=.jpg",
+      "https://cdn.poizon.com/node-common/MjE2NjQwNzgxNTU2OTI=.jpg",
+      "https://cdn.poizon.com/node-common/MzE2NjQwNzgxNTU2OTM=.jpg"
     ],
     "sizes": [
       "32",
@@ -638311,11 +641412,15 @@ window.GD_FEED = [
       "32": {
         "price": 3110540.0,
         "currency": "UZS"
+      },
+      "28": {
+        "price": 3149450.0,
+        "currency": "UZS"
       }
     },
     "description": "Carhartt WIP Single Knee Pants",
     "sourceUrl": "https://pont.uz/product/3167602",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -642741,7 +645846,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP сумка (арт. I027527-08R90)",
     "article": "I027527-08R90",
-    "basePrice": 994180.0,
+    "basePrice": 1003150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240131/a566367f72de4e77a2717520bc48ed1a.jpg",
@@ -642986,7 +646091,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Elroy Shirt Jac",
     "article": "I033020-89-XX",
-    "basePrice": 2750180.0,
+    "basePrice": 2783150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040515/1a3f77c4e67b4ecf0bcfcecb81df655b.jpg",
@@ -643001,7 +646106,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 2750180.0,
+        "price": 2783150.0,
         "currency": "UZS"
       }
     },
@@ -644300,7 +647405,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Classic Logo Pullover Hoodie, размер S, Черный",
     "article": "925602179",
-    "basePrice": 1766720.0,
+    "basePrice": 2282540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250731/b6ca34c624f7451c95718193419cbb87.jpg"
@@ -644313,7 +647418,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1766720.0,
+        "price": 2282540.0,
         "currency": "UZS"
       }
     },
@@ -645044,7 +648149,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP OG Michigan Coat, размер XS, Восковой оттенок",
     "article": "649254992",
-    "basePrice": 2646540.0,
+    "basePrice": 3804450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250416/89ebfcec3e454005ae245eb76e0c3099.jpg"
@@ -645057,7 +648162,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 2646540.0,
+        "price": 3804450.0,
         "currency": "UZS"
       }
     },
@@ -646568,9 +649673,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Carhartt WIP",
-    "name": "Carhartt WIP T",
-    "article": "CHXTEI034393O",
-    "basePrice": 769560.0,
+    "name": "Carhartt WIP T, размер S, Чёрный",
+    "article": "832778969",
+    "basePrice": 1321780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/4e3b56da74604badab1eb45b57eee5cf.jpg",
@@ -646595,7 +649700,7 @@ window.GD_FEED = [
     },
     "description": "Carhartt WIP T",
     "sourceUrl": "https://pont.uz/product/21675482",
-    "sizePriceMode": "shared_public_price",
+    "sizePriceMode": "exact_variant",
     "gender": "unisex"
   },
   {
@@ -647296,7 +650401,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP OG Arcan Jacket, размер L, Белый",
     "article": "632281389",
-    "basePrice": 4347940.0,
+    "basePrice": 4426150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/ef3d3b77f1c84c47bde5bb53309259e0.jpg"
@@ -647308,7 +650413,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 4347940.0,
+        "price": 4426150.0,
         "currency": "UZS"
       }
     },
@@ -648014,7 +651119,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Plaid Shirt Jacket",
     "article": "I032277-1PV-XX",
-    "basePrice": 2631980.0,
+    "basePrice": 2764650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250417/2b888bb7c9dc4046a4b2511ec162ffd2.jpg",
@@ -648029,7 +651134,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 2631980.0,
+        "price": 2764650.0,
         "currency": "UZS"
       }
     },
@@ -648748,7 +651853,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Logo Print Baseball Jacket Blue",
     "article": "CHXJKA222044J-BLX",
-    "basePrice": 2468180.0,
+    "basePrice": 2498150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/8c2aa1f559b1474888f571b1683f5ffc.jpg",
@@ -648762,7 +651867,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 2468180.0,
+        "price": 2498150.0,
         "currency": "UZS"
       }
     },
@@ -648807,7 +651912,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP x Awake NY SS23, размер M, Черный",
     "article": "622224389",
-    "basePrice": 4838180.0,
+    "basePrice": 4898150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040717/7aec43db63478b38b8252146706b9198.jpg"
@@ -648818,7 +651923,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 4838180.0,
+        "price": 4898150.0,
         "currency": "UZS"
       }
     },
@@ -651146,7 +654251,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Military Jacket, размер XS, Черный",
     "article": "620088368",
-    "basePrice": 1590180.0,
+    "basePrice": 1608150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/0e4ce0cad3d745e5bc9635741e9f69bb.jpg"
@@ -651160,7 +654265,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1590180.0,
+        "price": 1608150.0,
         "currency": "UZS"
       }
     },
@@ -653397,7 +656502,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP SS24 Arbor Vest Bay Blue (aged canvas) V, размер L, 海湾蓝",
     "article": "653219507",
-    "basePrice": 2449980.0,
+    "basePrice": 2479650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/b863b5de7bfa43e7abc54edfb3719bdd.jpg"
@@ -653408,7 +656513,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 2449980.0,
+        "price": 2479650.0,
         "currency": "UZS"
       }
     },
@@ -657974,7 +661079,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP FW22 T",
     "article": "I031009-89-XX",
-    "basePrice": 1103380.0,
+    "basePrice": 1114150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220805/78d8a3dc0b514432915c0df7b63cff8a.jpg",
@@ -657990,7 +661095,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1103380.0,
+        "price": 1114150.0,
         "currency": "UZS"
       }
     },
@@ -658035,7 +661140,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP Straight Drawstring Pants Khaki",
     "article": "A221027WALL",
-    "basePrice": 1245340.0,
+    "basePrice": 1258450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250406/dd5d703d97b24a8f9edc25b5788fae8c.jpg",
@@ -658049,7 +661154,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1245340.0,
+        "price": 1258450.0,
         "currency": "UZS"
       }
     },
@@ -658776,7 +661881,7 @@ window.GD_FEED = [
     "brand": "Carhartt WIP",
     "name": "Carhartt WIP SS23, размер 31, Черный",
     "article": "626366033",
-    "basePrice": 1586540.0,
+    "basePrice": 1604450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040919/9bcede2b96b018139007858e487c451b.jpg"
@@ -658787,7 +661892,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "31": {
-        "price": 1586540.0,
+        "price": 1604450.0,
         "currency": "UZS"
       }
     },
@@ -660875,7 +663980,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Cartier LOVE Ring, размер 45, Без карты гарантии",
     "article": "737862245",
-    "basePrice": 16144540.0,
+    "basePrice": 15234540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2024123122/d60b626607aaf0a295982abda369b8cf.png"
@@ -660904,7 +664009,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "45": {
-        "price": 16144540.0,
+        "price": 15234540.0,
         "currency": "UZS"
       }
     },
@@ -663602,13 +666707,17 @@ window.GD_FEED = [
     "id": "pont-739104871",
     "source": "pont",
     "category": "accessories",
-    "brand": "Unknown",
-    "name": "Cartier LOVE Ring, размер 51, Без карты гарантии",
-    "article": "739104871",
+    "brand": "Cartier",
+    "name": "Cartier LOVE Ring",
+    "article": "B4083300",
     "basePrice": 73698180.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/2025022114/8a3a643f27079447fad87e173314a717.png"
+      "https://cdn.poizon.com/pro-img/origin-img/20260113/7ac97f278b5b490bad632bf233306c96.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20250221/4f1ef53cd5004b29b190efc34a9e7c03.png",
+      "https://cdn.poizon.com/materialPicPath/750b9d9346d047ad95c99dbad784c180.png",
+      "https://cdn.poizon.com/pro-img/origin-img/20260113/ca8db7aaa06f40bf83e22066d2b03deb.jpg",
+      "https://cdn.poizon.com/pro-img/origin-img/20260113/62ec424151d54cc2a8505771139d5b92.jpg"
     ],
     "sizes": [
       "51",
@@ -665279,7 +668388,7 @@ window.GD_FEED = [
     "brand": "Cartier",
     "name": "Cartier 28mm WSBB0067",
     "article": "WSBB0067",
-    "basePrice": 67837780.0,
+    "basePrice": 68791150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240818/177519f08a7841069b34e48133394d42.jpg",
@@ -665974,7 +669083,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Cartier LOVE 6.5mm, размер 56, гарантийный талон (2025)",
     "article": "985333354",
-    "basePrice": 40894540.0,
+    "basePrice": 41494450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260123/d5003be30b7a434e9595cae9f0052dfe.jpg"
@@ -666000,7 +669109,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "56": {
-        "price": 40894540.0,
+        "price": 41494450.0,
         "currency": "UZS"
       }
     },
@@ -666878,7 +669987,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-Shock GM-5600SN-1PFS",
     "article": "GM-5600SN-1PFS-person",
-    "basePrice": 2207920.0,
+    "basePrice": 2284360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/6c365a4076bd45e2bc86bc22c6efdb48.jpg",
@@ -667235,7 +670344,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-SHOCK DW-5600SK-1PRS",
     "article": "DW-5600SK-1PRS",
-    "basePrice": 1341800.0,
+    "basePrice": 1264000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/6d78bde9b3aa42cf8a4797d0da71ca84.jpg",
@@ -667671,7 +670780,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-SHOCK GA-2100FR-3AJF",
     "article": "GA-2100FR-3AJF",
-    "basePrice": 1599280.0,
+    "basePrice": 1768540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/f8f739992fe04053a3fead34a0ca1e7c.jpg",
@@ -667860,7 +670969,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio LTP-V004GL-9A",
     "article": "LTP-V004GL-9A",
-    "basePrice": 607580.0,
+    "basePrice": 567540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/ae6dbf13f3a14997976b9f9059675ecb.jpg",
@@ -669069,7 +672178,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-Shock GM-S5600SB-1PR",
     "article": "GM-S5600SB-1PR",
-    "basePrice": 1875920.0,
+    "basePrice": 2209740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/46b4302028304287bbcfd53a59377e01.jpg",
@@ -669694,7 +672803,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-SHOCK GA-2100-4APR",
     "article": "GA-2100-4APR-person",
-    "basePrice": 1418240.0,
+    "basePrice": 1434620.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240614/258498d87bd34ece831953f8c7301a25.jpg",
@@ -674426,7 +677535,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio CASIORegular 100",
     "article": "WS-B1000-8BVDF",
-    "basePrice": 785940.0,
+    "basePrice": 1045140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240814/359d006d2ec14241b47eb653bcdca54f.jpg",
@@ -675442,7 +678551,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio G-Shock GX-56SL-4PR",
     "article": "GX-56SL-4PR",
-    "basePrice": 2246140.0,
+    "basePrice": 2272450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20221025/213de22507e14497bd7c0ee273bc2b00.png",
@@ -676823,7 +679932,7 @@ window.GD_FEED = [
     "brand": "Casio",
     "name": "Casio W-737H-2A",
     "article": "W-737H-2A（Watch5-改装-晶淬蓝焰系列）",
-    "basePrice": 1299940.0,
+    "basePrice": 1303580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250917/26a68bdffb6a423599fc3889eedca737.jpg",
@@ -679215,7 +682324,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Dior Botanical Zip Jacket Khaki, размер M-水洗标剪口, Хаки",
     "article": "682827482",
-    "basePrice": 39644450.0,
+    "basePrice": 39074540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250417/2b35d7998d1b4f84a79587187b6b07c0.jpg"
@@ -679225,7 +682334,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M-水洗标剪口": {
-        "price": 39644450.0,
+        "price": 39074540.0,
         "currency": "UZS"
       }
     },
@@ -680374,9 +683483,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "shoes",
     "brand": "Gucci",
-    "name": "Gucci Rhyton, размер 40, Имеется оригинальная коробка для обуви",
-    "article": "606527356",
-    "basePrice": 12504540.0,
+    "name": "Gucci Rhyton, размер 39.5, Имеется оригинальная коробка для обуви",
+    "article": "606527355",
+    "basePrice": 10767140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230801/64f4c250f64048cdb6587068a7860461.jpg"
@@ -680651,12 +683760,13 @@ window.GD_FEED = [
     "id": "pont-18209707",
     "source": "pont",
     "category": "accessories",
-    "brand": "Hermes",
-    "name": "Hermes Jet",
-    "article": "18209707",
-    "basePrice": 28828940.0,
+    "brand": "Unknown",
+    "name": "Hermes Jet, размер 39, Синий",
+    "article": "777944896",
+    "basePrice": 30175740.0,
     "currency": "UZS",
     "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20241204/dc2c13b938504235818f5db6b3517fe0.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251217/5e3c659764a24c69a25ea4a255f33f3c.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251217/5cb763e743414268a9c9f93d25390125.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251217/ba9e798052b24922a87795c7b4ce8507.jpg",
@@ -680665,7 +683775,22 @@ window.GD_FEED = [
     ],
     "description": "Hermes Jet",
     "sourceUrl": "https://pont.uz/product/18209707",
-    "gender": "unisex"
+    "gender": "unisex",
+    "sizes": [
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "42.5",
+      "44"
+    ],
+    "sizePrices": {
+      "39": {
+        "price": 30175740.0,
+        "currency": "UZS"
+      }
+    },
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-616073353",
@@ -682233,7 +685358,7 @@ window.GD_FEED = [
     "brand": "Levi’S",
     "name": "Levi’S FW22 Jacket",
     "article": "A0955-0001",
-    "basePrice": 1003150.0,
+    "basePrice": 994180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/59135d05ddd249208613596f486f7d9e.jpg",
@@ -682247,7 +685372,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1003150.0,
+        "price": 994180.0,
         "currency": "UZS"
       }
     },
@@ -683625,7 +686750,7 @@ window.GD_FEED = [
     "brand": "Miu Miu",
     "name": "Miu Miu обувь (арт. 5D123E_3F33_F0009_F005)",
     "article": "5D123E_3F33_F0009_F005",
-    "basePrice": 10821740.0,
+    "basePrice": 10970450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251217/4f4be3b93bcd4bf29f1212a642517513.jpg",
@@ -683639,7 +686764,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 10821740.0,
+        "price": 10970450.0,
         "currency": "UZS"
       }
     },
@@ -685253,7 +688378,7 @@ window.GD_FEED = [
     "brand": "Pop Mart",
     "name": "Pop Mart Labubu The Monster \"Fall In Wild\"",
     "article": "PPMT-2404-0016",
-    "basePrice": 623960.0,
+    "basePrice": 627600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240404/3e22e0bcc5f74903a05afa3e36e74d36.jpg",
@@ -685693,7 +688818,7 @@ window.GD_FEED = [
     "brand": "Polo Ralph Lauren",
     "name": "Polo Ralph Lauren Hoodie Black, размер XS, Черный",
     "article": "606825460",
-    "basePrice": 2537340.0,
+    "basePrice": 2553720.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031407/b5e6af1c9e2f475953265a01773dd325.jpg"
@@ -685708,7 +688833,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 2537340.0,
+        "price": 2553720.0,
         "currency": "UZS"
       }
     },
@@ -686109,7 +689234,7 @@ window.GD_FEED = [
     "brand": "Reebok",
     "name": "Reebok Energen TECH PLUS Black, размер 42, Черный",
     "article": "646604905",
-    "basePrice": 1184450.0,
+    "basePrice": 1172540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231226/9b36c98a92ea41a9bbc0a375cce23217.jpg"
@@ -686122,7 +689247,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42": {
-        "price": 1184450.0,
+        "price": 1172540.0,
         "currency": "UZS"
       }
     },
@@ -686461,7 +689586,7 @@ window.GD_FEED = [
     "brand": "Salomon",
     "name": "Salomon XT-Quest White Champagne, размер 36, Белый",
     "article": "613948269",
-    "basePrice": 6537960.0,
+    "basePrice": 6689050.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241104/9daa3051d54d406e9900b66cb2aa1a8f.jpg"
@@ -686476,7 +689601,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 6537960.0,
+        "price": 6689050.0,
         "currency": "UZS"
       }
     },
@@ -686665,13 +689790,12 @@ window.GD_FEED = [
     "id": "pont-615397352",
     "source": "pont",
     "category": "shoes",
-    "brand": "Unknown",
-    "name": "Saucony Shadow 6000, размер 39",
-    "article": "615397352",
+    "brand": "Saucony",
+    "name": "Saucony Shadow 6000",
+    "article": "S70700-1",
     "basePrice": 2313150.0,
     "currency": "UZS",
     "images": [
-      "https://cdn.poizon.com/pro-img/origin-img/20240718/ba755ee7a5e044cd8f8822c350889875.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/ea7be7baee874ec8ae3a8ba9d4054eae.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/ee498a1cc315400bad5e614e24dd9b29.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251210/c535e77323e046cbb13c1c892117a54a.jpg",
@@ -686692,7 +689816,7 @@ window.GD_FEED = [
     "description": "Кроссовки Saucony Shadow 6000 \"New York Cheesecake\" отличаются следующими характеристиками: - Вдохновлены знаменитым десертом Нью-Йорка, чизкейком. - Верх выполнен из кремовой свиной замши и маслянистой бежевой кожи. - Акценты в дизайне в виде красных клубничных элементов на язычке и шнурках. - Прозрачная боковая полоса и окно на пятке добавляют уникальности. - Стелька и ярлычок на язычке украшены клубничным рисунком. - Подошва вдохновлена внешним видом печенья грэм, используемого в чизкейке. - Желтая EVA-подошва и подошва из резины с эффектом жевательной резинки завершают дизайн. - Ограниченный выпуск с особыми условиями покупки. - Поставляются в специальной коробке с дизайном чизкейка. - Первоначально выпущены в 1991 году как кроссовки для бега на длинные дистанции. - Оснащены комфортной системой амортизации и премиальной стелькой. - Предлагаются в унисекс размерах.",
     "sourceUrl": "https://pont.uz/product/3434786",
     "sizePriceMode": "exact_variant",
-    "gender": "women"
+    "gender": "unisex"
   },
   {
     "id": "pont-645762083",
@@ -686818,7 +689942,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Saucony Endorphin Pro 3 White Gold, размер 40.5, Платиновый",
     "article": "624922494",
-    "basePrice": 2913980.0,
+    "basePrice": 2949650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230606/12f9a0234d3d4fdd956fd9808f4c5e6c.jpg"
@@ -686831,7 +689955,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40.5": {
-        "price": 2913980.0,
+        "price": 2949650.0,
         "currency": "UZS"
       }
     },
@@ -687940,7 +691064,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Supreme City Lights Puffy Jacket, размер L",
     "article": "489144980",
-    "basePrice": 5446060.0,
+    "basePrice": 5516050.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250328/93a2fbc282e9403a8b9c883548ceac4e.jpg"
@@ -687952,7 +691076,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 5446060.0,
+        "price": 5516050.0,
         "currency": "UZS"
       }
     },
@@ -688575,7 +691699,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Thrasher Hometown Puffer Jacket, размер S, Черный",
     "article": "637560446",
-    "basePrice": 1723040.0,
+    "basePrice": 1743200.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/64be510da47148ff97ffee812e1b6c6d.jpg"
@@ -688589,7 +691713,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1723040.0,
+        "price": 1743200.0,
         "currency": "UZS"
       }
     },
@@ -689374,7 +692498,7 @@ window.GD_FEED = [
     "brand": "Under Armour",
     "name": "Under Armour обувь для спорта (арт. 3027718-001), размер 36, Черный коричневый",
     "article": "650106904",
-    "basePrice": 1710300.0,
+    "basePrice": 1730250.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240116/6d5f65249d454b44ad9d2971fbd506b3.jpg"
@@ -689396,7 +692520,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1710300.0,
+        "price": 1730250.0,
         "currency": "UZS"
       }
     },
@@ -690188,7 +693312,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Y-3 одежда (арт. GT5283), размер XS, Чёрный",
     "article": "606372838",
-    "basePrice": 1263540.0,
+    "basePrice": 3186980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250419/f87c55392d754336971cd53cc46b29f0.jpg"
@@ -690199,7 +693323,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1263540.0,
+        "price": 3186980.0,
         "currency": "UZS"
       }
     },
@@ -692246,7 +695370,7 @@ window.GD_FEED = [
     "brand": "Jordan",
     "name": "Jordan Shoulder Bag Medium Pink",
     "article": "JD2423013AD-001",
-    "basePrice": 1932340.0,
+    "basePrice": 2464540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240326/079b9e81799c48f881b2a9d54afb81ab.jpg",
@@ -704081,9 +707205,9 @@ window.GD_FEED = [
     "id": "pont-698654293",
     "source": "pont",
     "category": "eyewear",
-    "brand": "Chikoku",
-    "name": "Chikoku тапочки (арт. 1077-ST)",
-    "article": "1077-ST",
+    "brand": "Unknown",
+    "name": "Chikoku тапочки (арт. 1077-ST), размер 36, Бело-чёрный",
+    "article": "698654293",
     "basePrice": 425580.0,
     "currency": "UZS",
     "images": [
@@ -707142,8 +710266,8 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Adidas",
-    "name": "adidas originals Yeezy Boost 350",
-    "article": "HQ6316（team470-心动笔记）",
+    "name": "adidas originals Yeezy Boost 350, размер 36, Розовый",
+    "article": "710634276",
     "basePrice": 5471540.0,
     "currency": "UZS",
     "images": [
@@ -710975,10 +714099,10 @@ window.GD_FEED = [
     "id": "pont-729588789",
     "source": "pont",
     "category": "shoes",
-    "brand": "Unknown",
-    "name": "Camel Outdoor Boots, размер 41, Эльша",
-    "article": "729588789",
-    "basePrice": 1358180.0,
+    "brand": "Camel",
+    "name": "Camel Outdoor Boots",
+    "article": "G14W307612",
+    "basePrice": 992360.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241130/d8b944970610476291004ebb2d501cea.jpg",
@@ -710992,13 +714116,13 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "41": {
-        "price": 1358180.0,
+        "price": 992360.0,
         "currency": "UZS"
       }
     },
     "description": "Camel Outdoor Boots",
     "sourceUrl": "https://pont.uz/product/15223821",
-    "sizePriceMode": "exact_variant",
+    "sizePriceMode": "shared_public_price",
     "gender": "unisex"
   },
   {
@@ -721367,9 +724491,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Zara",
-    "name": "Zara High Heel Black, размер 36, Черный",
-    "article": "773978872",
-    "basePrice": 1670260.0,
+    "name": "Zara High Heel Black, размер 35, Черный",
+    "article": "773978871",
+    "basePrice": 1354540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241129/7e8fe71f99d64e1c959198dc19ea961d.png"
@@ -728310,7 +731434,7 @@ window.GD_FEED = [
     "brand": "Under Armour",
     "name": "Under Armour Vanish Elite, размер M, Эфирно-синий",
     "article": "803289144",
-    "basePrice": 1786740.0,
+    "basePrice": 1097920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250413/695843fb6c8c41fa9d12aecb89a02280.jpg"
@@ -728324,7 +731448,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1786740.0,
+        "price": 1097920.0,
         "currency": "UZS"
       }
     },
@@ -732980,7 +736104,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans SK8 Mid Black, размер 35",
     "article": "607356100",
-    "basePrice": 660360.0,
+    "basePrice": 789580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230721/977336d447724c65a8964567885a4c9a.jpg"
@@ -732992,7 +736116,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 660360.0,
+        "price": 789580.0,
         "currency": "UZS"
       }
     },
@@ -747338,8 +750462,8 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "Asics",
-    "name": "ASICS GEL-Trabuco MT GTX, размер 40, Серо-зеленый/белый",
-    "article": "883516201",
+    "name": "ASICS GEL-Trabuco MT GTX, размер 39, Серо-зеленый/белый",
+    "article": "883516199",
     "basePrice": 2318940.0,
     "currency": "UZS",
     "images": [
@@ -752682,12 +755806,13 @@ window.GD_FEED = [
     "id": "pont-904533635",
     "source": "pont",
     "category": "accessories",
-    "brand": "Crocs",
-    "name": "Crocs Crush Clog EVA",
-    "article": "207521-001黑色(team516-满天星）",
+    "brand": "Unknown",
+    "name": "Crocs Crush Clog EVA, размер 36-37, Чёрный",
+    "article": "904533635",
     "basePrice": 1879560.0,
     "currency": "UZS",
     "images": [
+      "https://cdn.poizon.com/pro-img/origin-img/20250708/b1a57f0b57554bc4a1dbef7b02cfc4be.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251214/0e677cc214f349cf8210a910944a720f.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251214/64d237e66d974a30a3b98a23d0b0b967.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20251214/98d7441180484bfc8db70fcdee1b40d4.jpg",
@@ -770966,7 +774091,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Dareasy cleanfit, размер S, Чёрный",
     "article": "972989550",
-    "basePrice": 520150.0,
+    "basePrice": 516580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250928/06277c51f54341c19fcb920bad0d4baf.jpg"
@@ -770981,7 +774106,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 520150.0,
+        "price": 516580.0,
         "currency": "UZS"
       }
     },
@@ -771545,7 +774670,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Dand vintage, размер S, Коричневый",
     "article": "974474975",
-    "basePrice": 660360.0,
+    "basePrice": 666300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250930/fdb7819384fd4844a1bdfe7110cf1f46.jpg"
@@ -771560,7 +774685,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 660360.0,
+        "price": 666300.0,
         "currency": "UZS"
       }
     },
@@ -772120,7 +775245,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Goblin Sharks 1759 PU, Кофейный",
     "article": "976077405",
-    "basePrice": 461980.0,
+    "basePrice": 464650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251004/80d2ae600fb64766bc931840cf648952.jpg"
@@ -772398,7 +775523,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Glona Klio 320G, размер S, чёрный (стандарт)",
     "article": "977229350",
-    "basePrice": 407380.0,
+    "basePrice": 409150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251007/4eaa1db319d9430c89204d00b31f2721.jpg"
@@ -772414,7 +775539,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 407380.0,
+        "price": 409150.0,
         "currency": "UZS"
       }
     },
@@ -773229,7 +776354,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "City Hipster cleanfitbomber, размер M, Тёмно-синий",
     "article": "979767348",
-    "basePrice": 409150.0,
+    "basePrice": 407380.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251010/8f6891f14b52432ca35fe41c6d75d228.jpg"
@@ -773243,7 +776368,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 409150.0,
+        "price": 407380.0,
         "currency": "UZS"
       }
     },
@@ -774304,7 +777429,7 @@ window.GD_FEED = [
     "brand": "The North Face",
     "name": "The North Face SS22",
     "article": "NF0A7R2F-JK3",
-    "basePrice": 2877580.0,
+    "basePrice": 2912650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250330/b8364fcc0900440c9ac733edf453d9f8.jpg",
@@ -774317,7 +777442,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 2877580.0,
+        "price": 2912650.0,
         "currency": "UZS"
       }
     },
@@ -774602,7 +777727,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma Aston Martin Aramco F1 Polo, размер S, 绿色奢华",
     "article": "996385787",
-    "basePrice": 1803120.0,
+    "basePrice": 1824600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251031/58d7ccd99971466f98f843f4add827ef.jpg"
@@ -774613,7 +777738,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1803120.0,
+        "price": 1824600.0,
         "currency": "UZS"
       }
     },
@@ -775189,7 +778314,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Court Borough GS, размер 35.5",
     "article": "613551994",
-    "basePrice": 1066980.0,
+    "basePrice": 1077150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240914/fc6eca5a0d3f48589d617c794e760a7d.jpg"
@@ -775206,7 +778331,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 1066980.0,
+        "price": 1077150.0,
         "currency": "UZS"
       }
     },
@@ -775329,7 +778454,7 @@ window.GD_FEED = [
     "brand": "Elleme",
     "name": "Elleme Handbag Brown",
     "article": "VAGUEBROWN",
-    "basePrice": 3004980.0,
+    "basePrice": 3042150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220812/f116676a47164d1cb901351d4c155936.jpg",
@@ -775524,7 +778649,7 @@ window.GD_FEED = [
     "brand": "Gucci",
     "name": "Gucci Rhyton, размер 43, Стандартная версия, с оригинальной коробкой",
     "article": "613741783",
-    "basePrice": 12872180.0,
+    "basePrice": 13043150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230819/970abb9e4c1c43c9aedbd7a1d12058c2.jpg"
@@ -775537,7 +778662,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "43": {
-        "price": 12872180.0,
+        "price": 13043150.0,
         "currency": "UZS"
       }
     },
@@ -775686,7 +778811,7 @@ window.GD_FEED = [
     "brand": "Louis Vuitton",
     "name": "Louis Vuitton обувь (арт. 1AA05P)",
     "article": "1AA05P",
-    "basePrice": 13418180.0,
+    "basePrice": 13598150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251218/687b6356419a47418dcae68b2e4dae6a.jpeg",
@@ -775700,7 +778825,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "8": {
-        "price": 13418180.0,
+        "price": 13598150.0,
         "currency": "UZS"
       }
     },
@@ -775874,7 +778999,7 @@ window.GD_FEED = [
     "brand": "New Balance",
     "name": "New Balance бег (арт. W991GGW), размер 36, B宽",
     "article": "613990603",
-    "basePrice": 1948720.0,
+    "basePrice": 1972600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220822/a27d72559a314f15b83468c47ee95c83.jpg"
@@ -775885,7 +779010,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 1948720.0,
+        "price": 1972600.0,
         "currency": "UZS"
       }
     },
@@ -776459,7 +779584,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "adidas originals SL72 RS 811 miu, размер 37⅓, 米咖棕",
     "article": "1025084697",
-    "basePrice": 3165140.0,
+    "basePrice": 3204950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260126/0775bcfe4cb64d44b3723ceb2e3cd76e.jpg"
@@ -776471,7 +779596,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "37⅓": {
-        "price": 3165140.0,
+        "price": 3204950.0,
         "currency": "UZS"
       }
     },
@@ -777291,7 +780416,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "adidas Originals, размер XS, Зеленый",
     "article": "614965911",
-    "basePrice": 1012380.0,
+    "basePrice": 1021650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025011714/ede2ac6aa92ce5ab35a0259d2431a6f8.jpg"
@@ -777307,7 +780432,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1012380.0,
+        "price": 1021650.0,
         "currency": "UZS"
       }
     },
@@ -777585,7 +780710,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Golf рюкзак (арт. B232965), 皮粉色 (款式二)",
     "article": "634884527",
-    "basePrice": 607580.0,
+    "basePrice": 612650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240424/edf7645e595348b5ab8402e407b3af38.jpg"
@@ -777689,7 +780814,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Golf брюки (арт. 13211602), размер M, Красный",
     "article": "615249269",
-    "basePrice": 793950.0,
+    "basePrice": 785940.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040903/6e9286fdb75eac79241bcdb14b04aecd.jpg"
@@ -777701,7 +780826,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 793950.0,
+        "price": 785940.0,
         "currency": "UZS"
       }
     },
@@ -778164,7 +781289,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max Tailwind, размер 27.5",
     "article": "615478164",
-    "basePrice": 1008740.0,
+    "basePrice": 1017950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240914/fada3543dacc4206968828828a960c89.jpg"
@@ -778176,7 +781301,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "27.5": {
-        "price": 1008740.0,
+        "price": 1017950.0,
         "currency": "UZS"
       }
     },
@@ -779011,7 +782136,7 @@ window.GD_FEED = [
     "brand": "Aape",
     "name": "Aape FW22 Logo",
     "article": "AAPSTM8426XXJ",
-    "basePrice": 3114180.0,
+    "basePrice": 3153150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/6c7e3df0068243d9b9fc05bbbcd217c3.jpg",
@@ -779024,7 +782149,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 3114180.0,
+        "price": 3153150.0,
         "currency": "UZS"
       }
     },
@@ -779574,7 +782699,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma MMQ Series, размер XXS, Черный",
     "article": "616188823",
-    "basePrice": 1553780.0,
+    "basePrice": 1571150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/225701f9817b487da248875216a02244.jpg"
@@ -779587,7 +782712,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XXS": {
-        "price": 1553780.0,
+        "price": 1571150.0,
         "currency": "UZS"
       }
     },
@@ -779854,7 +782979,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Balenciaga FW22 Logo, размер 1, Чёрный",
     "article": "616377696",
-    "basePrice": 8368380.0,
+    "basePrice": 8476650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250529/58a8e1492cfd46c08b6959e83d92cc6b.jpg"
@@ -779865,7 +782990,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "1": {
-        "price": 8368380.0,
+        "price": 8476650.0,
         "currency": "UZS"
       }
     },
@@ -779959,7 +783084,7 @@ window.GD_FEED = [
     "brand": "Hanboro",
     "name": "Hanboro HBR996.2-BB",
     "article": "HBR996.2-BB",
-    "basePrice": 1943000.0,
+    "basePrice": 1919600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240114/8c191bfd08f04bc98e1e8598cb13499c.jpg",
@@ -780428,7 +783553,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Airwalk одежда (арт. 1320-yh1260-yh1261-yh1262), размер S, Чёрный",
     "article": "616738911",
-    "basePrice": 1248980.0,
+    "basePrice": 1262150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250402/5b6e813180d24017a610c3784ef9d36e.jpg"
@@ -780444,7 +783569,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1248980.0,
+        "price": 1262150.0,
         "currency": "UZS"
       }
     },
@@ -781023,7 +784148,7 @@ window.GD_FEED = [
     "brand": "Emporio Armani",
     "name": "Emporio Armani EA7 4.3cm, размер 36, чёрный золотистый",
     "article": "1070002932",
-    "basePrice": 5564360.0,
+    "basePrice": 5636300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260218/5e55d5d5a6004f9492ed2c159fb84c57.png"
@@ -781041,7 +784166,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 5564360.0,
+        "price": 5636300.0,
         "currency": "UZS"
       }
     },
@@ -781859,7 +784984,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Cm Gfx Hood, размер XS, Белый",
     "article": "617668871",
-    "basePrice": 1103380.0,
+    "basePrice": 1114150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250316/0fc578661c4a4f3d84fdc5a21ee5b246.jpg"
@@ -781875,7 +785000,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1103380.0,
+        "price": 1114150.0,
         "currency": "UZS"
       }
     },
@@ -781967,9 +785092,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "The North Face",
-    "name": "The North Face ICON 1986, размер S, Красный",
-    "article": "617734734",
-    "basePrice": 2289100.0,
+    "name": "The North Face ICON 1986, размер XS, Красный",
+    "article": "617734733",
+    "basePrice": 2282540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/b5f52236ce0f47409988615eff096c6a.jpg"
@@ -782442,7 +785567,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Humtto обувь для спорта (арт. HT1520-2), размер 39, Хаки",
     "article": "618002424",
-    "basePrice": 1318140.0,
+    "basePrice": 795800.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231221/f5740364fe4d402087c61bb3bf8cf33c.jpg"
@@ -782459,7 +785584,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1318140.0,
+        "price": 795800.0,
         "currency": "UZS"
       }
     },
@@ -783287,7 +786412,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Autry кроссовки (арт. AUMM-WB03), размер 42",
     "article": "618517007",
-    "basePrice": 2986780.0,
+    "basePrice": 3023650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230202/12c611e883bb40f5a00f9703ac36cfa3.jpg"
@@ -783298,7 +786423,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "42": {
-        "price": 2986780.0,
+        "price": 3023650.0,
         "currency": "UZS"
       }
     },
@@ -784030,7 +787155,7 @@ window.GD_FEED = [
     "brand": "The North Face",
     "name": "The North Face одежда (арт. NF0A7QR5-HDC), размер S, Синий",
     "article": "619025751",
-    "basePrice": 1970560.0,
+    "basePrice": 1994800.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/4026394f73fd40d7800f0457f67f45e6.jpg"
@@ -784044,7 +787169,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1970560.0,
+        "price": 1994800.0,
         "currency": "UZS"
       }
     },
@@ -784672,7 +787797,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Karl Lagerfeld футболка (арт. 755061511251990), размер XS, Черный",
     "article": "619485158",
-    "basePrice": 1553780.0,
+    "basePrice": 1571150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030605/631cd0205d36cf000b2d66fcbe6e0c87.jpg"
@@ -784683,7 +787808,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1553780.0,
+        "price": 1571150.0,
         "currency": "UZS"
       }
     },
@@ -786381,7 +789506,7 @@ window.GD_FEED = [
     "brand": "Icekid",
     "name": "Icekid Y2K",
     "article": "ES000404ABCMG7",
-    "basePrice": 545700.0,
+    "basePrice": 549750.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240313/9b2742be7402437ba2757fd3d9478428.jpg",
@@ -786988,7 +790113,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Lee SS23, размер 29, Светло-голубой",
     "article": "621179551",
-    "basePrice": 975980.0,
+    "basePrice": 984650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040815/e6357e9d46270448394b636fa240d54e.jpg"
@@ -787002,7 +790127,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "29": {
-        "price": 975980.0,
+        "price": 984650.0,
         "currency": "UZS"
       }
     },
@@ -787824,7 +790949,7 @@ window.GD_FEED = [
     "brand": "Gucci",
     "name": "Gucci Marmont Small Shoulder Bag White",
     "article": "746319-AABZB-9022",
-    "basePrice": 43806540.0,
+    "basePrice": 44454450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230418/79be7f2b9fb841dfb45ab6d0bd2824bd.jpg",
@@ -788563,7 +791688,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Performance Light Low Socks Logo 3, размер XS, 3双装 (белый)",
     "article": "622576726",
-    "basePrice": 594840.0,
+    "basePrice": 599700.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230428/1e69a73ba2b34de4a3552aee20c8928f.jpg"
@@ -788577,7 +791702,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 594840.0,
+        "price": 599700.0,
         "currency": "UZS"
       }
     },
@@ -788649,7 +791774,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Boy London Logo Print Hoodie Jacket Black, размер XS, Черный",
     "article": "622684012",
-    "basePrice": 1772180.0,
+    "basePrice": 1793150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/165b510934f448b48f64b24b0e513b43.jpg"
@@ -788660,7 +791785,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1772180.0,
+        "price": 1793150.0,
         "currency": "UZS"
       }
     },
@@ -788756,7 +791881,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Enshadower топы (арт. EDR-1152), размер M, Темно-серый",
     "article": "625022360",
-    "basePrice": 427650.0,
+    "basePrice": 425580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250328/002eac8cecb9433cb595b9e5e590004c.jpg"
@@ -788768,7 +791893,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 427650.0,
+        "price": 425580.0,
         "currency": "UZS"
       }
     },
@@ -789203,7 +792328,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans Authentic Vr3 Sf, размер 35",
     "article": "623255131",
-    "basePrice": 662180.0,
+    "basePrice": 668150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230512/3cf61c6ca923427fbb2f9e426d3ba707.jpg"
@@ -789216,7 +792341,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 662180.0,
+        "price": 668150.0,
         "currency": "UZS"
       }
     },
@@ -790056,7 +793181,7 @@ window.GD_FEED = [
     "brand": "Scarpa",
     "name": "Scarpa Rapid",
     "article": "72701鞋",
-    "basePrice": 2286180.0,
+    "basePrice": 2313150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230526/2417540648d1473dabc8b6775a6e3fe5.jpg"
@@ -790066,7 +793191,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 2286180.0,
+        "price": 2313150.0,
         "currency": "UZS"
       }
     },
@@ -790860,7 +793985,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike NBA",
     "article": "DO9437-480",
-    "basePrice": 1030580.0,
+    "basePrice": 1040150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250411/18667bbfb81441d5a55cec7c2682d0f5.png",
@@ -790872,7 +793997,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1030580.0,
+        "price": 1040150.0,
         "currency": "UZS"
       }
     },
@@ -790943,7 +794068,7 @@ window.GD_FEED = [
     "brand": "Vans",
     "name": "Vans футболка (арт. VN00090GLKZ), размер XS, Темно-синий",
     "article": "625242838",
-    "basePrice": 662180.0,
+    "basePrice": 668150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030804/b7244974dd348a285441488428980aef.jpg"
@@ -790958,7 +794083,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 662180.0,
+        "price": 668150.0,
         "currency": "UZS"
       }
     },
@@ -791047,7 +794172,7 @@ window.GD_FEED = [
     "brand": "Puma",
     "name": "Puma футболка (арт. 538175-04), размер XS, Белый",
     "article": "625364354",
-    "basePrice": 1003150.0,
+    "basePrice": 994180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030806/fc6c2c202ee579bb919a870109a8e4b5.jpg"
@@ -791061,7 +794186,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 1003150.0,
+        "price": 994180.0,
         "currency": "UZS"
       }
     },
@@ -793082,7 +796207,7 @@ window.GD_FEED = [
     "brand": "Adidas",
     "name": "Adidas Maxxwavy, размер 36⅔, Черное и белое",
     "article": "627685978",
-    "basePrice": 1073450.0,
+    "basePrice": 1063340.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240414/e0a0993e2ba2419e881aea16910b7fee.jpg"
@@ -793095,7 +796220,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36⅔": {
-        "price": 1073450.0,
+        "price": 1063340.0,
         "currency": "UZS"
       }
     },
@@ -794449,7 +797574,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Boneless SS23, размер M, Черный",
     "article": "629362965",
-    "basePrice": 1150700.0,
+    "basePrice": 1162250.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025040809/ffd4a6910ec679eaf188c1333fc00634.jpg"
@@ -794460,7 +797585,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1150700.0,
+        "price": 1162250.0,
         "currency": "UZS"
       }
     },
@@ -795194,7 +798319,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Kyrie 6, размер 36",
     "article": "354684542",
-    "basePrice": 2272450.0,
+    "basePrice": 2246140.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240914/d7b3a6fce54e487a8b7d9d5318876fda.jpg"
@@ -795206,7 +798331,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36": {
-        "price": 2272450.0,
+        "price": 2246140.0,
         "currency": "UZS"
       }
     },
@@ -795285,7 +798410,7 @@ window.GD_FEED = [
     "brand": "Charlotte Raffaelli",
     "name": "Charlotte Raffaelli CRSP103",
     "article": "CRSP103",
-    "basePrice": 771380.0,
+    "basePrice": 668150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240703/25017eef0e654b619dc6cf29edd91a9e.png",
@@ -796580,7 +799705,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Bagsmart сумки (арт. BM0305072AN), Чёрный",
     "article": "632278177",
-    "basePrice": 789580.0,
+    "basePrice": 797650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230908/3f39e0473db54ea5a244d3a1d26a3292.jpg"
@@ -797604,7 +800729,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "30Braid Logo, размер S, белый синий",
     "article": "634163517",
-    "basePrice": 498380.0,
+    "basePrice": 501650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250317/c0564ae8b97d45d486cf6ed82fcccd9b.jpg"
@@ -797619,7 +800744,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 498380.0,
+        "price": 501650.0,
         "currency": "UZS"
       }
     },
@@ -798864,7 +801989,7 @@ window.GD_FEED = [
     "brand": "Mammut",
     "name": "Mammut Madris",
     "article": "1014-03450",
-    "basePrice": 2304380.0,
+    "basePrice": 2331650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250401/1a6c3539ccf749ab944215b85a08172a.jpg",
@@ -798876,7 +802001,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 2304380.0,
+        "price": 2331650.0,
         "currency": "UZS"
       }
     },
@@ -799429,7 +802554,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Canotwait худи (арт. CWPL33601U), размер S, Зелёный",
     "article": "637307831",
-    "basePrice": 1699380.0,
+    "basePrice": 1719150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250321/7b45822c30d94e4188d29d3698505a47.jpg"
@@ -799442,7 +802567,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1699380.0,
+        "price": 1719150.0,
         "currency": "UZS"
       }
     },
@@ -799733,7 +802858,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike AS M NSW GFX T, размер XS, Белый",
     "article": "1188219775",
-    "basePrice": 782300.0,
+    "basePrice": 790250.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260624/5823b0528a684d8984cffe3d823ea7f0.jpg"
@@ -799749,7 +802874,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "XS": {
-        "price": 782300.0,
+        "price": 790250.0,
         "currency": "UZS"
       }
     },
@@ -801746,7 +804871,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Air Max 90 Valentine's Day, размер 35.5",
     "article": "452202537",
-    "basePrice": 4834540.0,
+    "basePrice": 4894450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/7fed2da61457429dad9bc31c1f3e24eb.jpg"
@@ -801760,7 +804885,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35.5": {
-        "price": 4834540.0,
+        "price": 4894450.0,
         "currency": "UZS"
       }
     },
@@ -802355,7 +805480,7 @@ window.GD_FEED = [
     "brand": "Ebohr",
     "name": "Ebohr часы (арт. 51731026)",
     "article": "51731026",
-    "basePrice": 1883200.0,
+    "basePrice": 1906000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250522/8b908fba9b6e4fbd9e7da81297b391bc.jpg",
@@ -803159,7 +806284,7 @@ window.GD_FEED = [
     "brand": "Nike",
     "name": "Nike Joyride Dual Run 1, размер 39",
     "article": "476802565",
-    "basePrice": 1412780.0,
+    "basePrice": 1428650.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/59562d2a45b94b4d9d75ffc309189ace.jpg"
@@ -803170,7 +806295,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1412780.0,
+        "price": 1428650.0,
         "currency": "UZS"
       }
     },
@@ -803868,7 +806993,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Aokang одежда (арт. AK-CW-BL9342), размер 36-44, 5双装 (белый 2+чёрный 3)",
     "article": "648126109",
-    "basePrice": 374620.0,
+    "basePrice": 375850.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240105/489c96da05584bca9edb9f2f5b97bb04.jpg"
@@ -803878,7 +807003,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "36-44": {
-        "price": 374620.0,
+        "price": 375850.0,
         "currency": "UZS"
       }
     },
@@ -803940,7 +807065,7 @@ window.GD_FEED = [
     "brand": "Emporio Armani",
     "name": "Emporio Armani SS24T, размер M, Чёрный",
     "article": "648330077",
-    "basePrice": 1881380.0,
+    "basePrice": 1904150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025030813/030387ebde0940a32bfa9bb1489971b9.jpg"
@@ -803951,7 +807076,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 1881380.0,
+        "price": 1904150.0,
         "currency": "UZS"
       }
     },
@@ -804488,9 +807613,9 @@ window.GD_FEED = [
     "source": "pont",
     "category": "accessories",
     "brand": "New Balance",
-    "name": "Casablanca x New Balance 327 White Green, размер 43, Темно-синий",
-    "article": "501498618",
-    "basePrice": 5271340.0,
+    "name": "Casablanca x New Balance 327 White Green, размер 42, Темно-синий",
+    "article": "501498612",
+    "basePrice": 4255950.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230707/b287b4158cbf47f8a86317b97d472000.jpg"
@@ -806737,7 +809862,7 @@ window.GD_FEED = [
     "brand": "Beck",
     "name": "Beck обувь (арт. QX-55119)",
     "article": "QX-55119",
-    "basePrice": 1250800.0,
+    "basePrice": 1264000.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240223/a8b9662b9d1749fa8e4dc51a08518ee0.jpg",
@@ -806751,7 +809876,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1250800.0,
+        "price": 1264000.0,
         "currency": "UZS"
       }
     },
@@ -808301,10 +811426,10 @@ window.GD_FEED = [
     "brand": "Coise",
     "name": "Coise аксессуары (арт. SDM013)",
     "article": "SDM013",
-    "basePrice": 2593760.0,
+    "basePrice": 2625800.0,
     "currency": "UZS",
-    "originalPrice": 3212460.0,
-    "discountPercent": 19.26,
+    "originalPrice": 3353050.0,
+    "discountPercent": 21.69,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250702/9f4b5d6db67141e38797e3d7ed2df05d.png",
       "https://cdn.poizon.com/pro-img/origin-img/20250702/1fd0aef649b2406793e645eb7cbccd41.jpg",
@@ -808380,10 +811505,10 @@ window.GD_FEED = [
     "brand": "15 Mins",
     "name": "15 Mins сумка (арт. H1313AX4)",
     "article": "H1313AX4",
-    "basePrice": 678560.0,
+    "basePrice": 684800.0,
     "currency": "UZS",
-    "originalPrice": 711320.0,
-    "discountPercent": 4.61,
+    "originalPrice": 718100.0,
+    "discountPercent": 4.64,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250310/3dcb654b8a33487bbf41ed228dedaccd.jpg",
       "https://cdn.poizon.com/stark/stark-web/2041934497/cfbac0938c1ca7cbdfbbfe15af8c01df.jpg",
@@ -808940,7 +812065,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Dangerouspeople T, размер M, Белый",
     "article": "661389900",
-    "basePrice": 480180.0,
+    "basePrice": 483150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031308/5c0472c137545e5a636c495641f767c8.jpg"
@@ -808953,7 +812078,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "M": {
-        "price": 480180.0,
+        "price": 483150.0,
         "currency": "UZS"
       }
     },
@@ -810345,7 +813470,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Dickies кроссовки (арт. 11511793), размер 35, Светло-розовый",
     "article": "676512049",
-    "basePrice": 1208940.0,
+    "basePrice": 1137960.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240704/156eaeed7d174136a0f8c114e8232d43.jpg"
@@ -810360,7 +813485,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "35": {
-        "price": 1208940.0,
+        "price": 1137960.0,
         "currency": "UZS"
       }
     },
@@ -810996,7 +814121,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "FILA Fluid 4, размер 39",
     "article": "623470732",
-    "basePrice": 1950540.0,
+    "basePrice": 1974450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230516/306692e6937849958dc05f0366c1796d.jpg"
@@ -811008,7 +814133,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "39": {
-        "price": 1950540.0,
+        "price": 1974450.0,
         "currency": "UZS"
       }
     },
@@ -812381,7 +815506,7 @@ window.GD_FEED = [
     "brand": "Unknown",
     "name": "Hoka One One Ora Recover, размер 37⅓, Черный",
     "article": "655684230",
-    "basePrice": 1140050.0,
+    "basePrice": 1232600.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240719/3371b2a4788e4cb6a78192b7ca97eb9f.jpg"
@@ -812392,7 +815517,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "37⅓": {
-        "price": 1140050.0,
+        "price": 1232600.0,
         "currency": "UZS"
       }
     },
@@ -814870,18 +817995,21 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Dr.Martens 1460 Smooth Leather, размер 36",
     "article": "600534143",
-    "basePrice": 2282540.0,
+    "basePrice": 2209740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20241130/3fa9ebf170024605859860022e727faf.jpg"
     ],
     "sizes": [
       "36",
-      "41"
+      "41",
+      "37",
+      "38",
+      "39"
     ],
     "sizePrices": {
       "36": {
-        "price": 2282540.0,
+        "price": 2209740.0,
         "currency": "UZS"
       }
     },
@@ -816774,7 +819902,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Jeep Sandals, размер 40, Черное и белое",
     "article": "833865872",
-    "basePrice": 522040.0,
+    "basePrice": 492920.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250403/8770135b261d48eba7d22e7f40fb7434.jpg"
@@ -816789,7 +819917,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 522040.0,
+        "price": 492920.0,
         "currency": "UZS"
       }
     },
@@ -819659,26 +822787,31 @@ window.GD_FEED = [
     "category": "hoodies",
     "brand": "New Era",
     "gender": "unisex",
-    "name": "New Era MLB Hoodie Black",
-    "article": "13040841",
-    "basePrice": 1641140.0,
+    "name": "New Era MLB Hoodie Black, размер S, Черный",
+    "article": "609863632",
+    "basePrice": 1099740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/2025031503/cc0a90ad1dad16319ef676172c6e8f56.jpg",
       "https://cdn.poizon.com/pro-img/origin-img/20220604/39d120d0e5b1465fb85ead28c986e516.jpg"
     ],
     "sizes": [
-      "XXL"
+      "XXL",
+      "S"
     ],
     "sizePrices": {
       "XXL": {
         "price": 1641140.0,
         "currency": "UZS"
+      },
+      "S": {
+        "price": 1099740.0,
+        "currency": "UZS"
       }
     },
     "description": "New Era MLB Hoodie Black",
     "sourceUrl": "https://pont.uz/product/2578130",
-    "sizePriceMode": "shared_public_price"
+    "sizePriceMode": "exact_variant"
   },
   {
     "id": "pont-730670684",
@@ -820770,10 +823903,10 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Pop Mart MOLLY MEGA SPACE MOLLY Christmas Edition",
     "article": "SPACE-MOLLY-圣诞款-400%",
-    "basePrice": 1839520.0,
+    "basePrice": 2444520.0,
     "currency": "UZS",
-    "originalPrice": 1985120.0,
-    "discountPercent": 7.33,
+    "originalPrice": 2910340.0,
+    "discountPercent": 16.01,
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220519/c3fd586939de475fb80168de4d582339.jpg",
       "https://cdn.poizon.com/node-common/JUU2JTlDJUFBJUU2JUEwJTg3JUU5JUEyJTk4LTIxNjM3MTMxNjk5NTc1.jpg",
@@ -825882,7 +829015,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "G-Shock GMA-S110SR-7A",
     "article": "GMA-S110SR-7A",
-    "basePrice": 1510100.0,
+    "basePrice": 1535580.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/8d81fe787828437fbcec35f63a5b0ed6.jpg",
@@ -906784,7 +909917,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Zara одежда (арт. 5070250-801), размер S (175/92A), Пепельно-серый",
     "article": "973801614",
-    "basePrice": 1978150.0,
+    "basePrice": 1954180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250929/84ea3a650a4e4b2cb99a52c14f42866f.jpg"
@@ -906794,7 +909927,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S (175/92A)": {
-        "price": 1978150.0,
+        "price": 1954180.0,
         "currency": "UZS"
       }
     },
@@ -911758,7 +914891,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Fiedle&Sissi сумки (арт. 7834001), Молочный белый",
     "article": "614183444",
-    "basePrice": 1941150.0,
+    "basePrice": 1917780.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20231123/61278bbe9ff84351b29072c0633c8b92.jpg"
@@ -912910,7 +916043,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "adidas originals Yeezy boost 700 V2 \"Vanta\", размер 19",
     "article": "203016341",
-    "basePrice": 4278150.0,
+    "basePrice": 4224180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20240914/beb0ba18f5874d47a6d5208c1a599cff.jpg"
@@ -912929,7 +916062,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "19": {
-        "price": 4278150.0,
+        "price": 4224180.0,
         "currency": "UZS"
       }
     },
@@ -915194,7 +918327,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Sandro FW22, размер 40, Абрикосовый",
     "article": "616267011",
-    "basePrice": 2875650.0,
+    "basePrice": 2841180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250416/71fa7b3de13c450b8393649aefaad860.jpg"
@@ -915205,7 +918338,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40": {
-        "price": 2875650.0,
+        "price": 2841180.0,
         "currency": "UZS"
       }
     },
@@ -916274,7 +919407,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Bottega Veneta Padded Cassette Green",
     "article": "717506VCQR13724",
-    "basePrice": 11078360.0,
+    "basePrice": 11231300.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20221124/58ae316319754a52ada9c18880ef57fc.jpg",
@@ -917022,7 +920155,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Amiparis FW22 Logo",
     "article": "HJK701276-015",
-    "basePrice": 5020180.0,
+    "basePrice": 5083150.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20250331/68ba4fd09bb54cac9d70b5971e5294c9.jpg",
@@ -917036,7 +920169,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "L": {
-        "price": 5020180.0,
+        "price": 5083150.0,
         "currency": "UZS"
       }
     },
@@ -921943,7 +925076,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Nike SB, размер S, Бежевый",
     "article": "1092065147",
-    "basePrice": 775450.0,
+    "basePrice": 767740.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20260322/3bea8907eeed4206988d8cf13865477d.jpeg"
@@ -921958,7 +925091,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 775450.0,
+        "price": 767740.0,
         "currency": "UZS"
       }
     },
@@ -928717,7 +931850,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Nike Air Edge 270 Military Green, размер 40.5",
     "article": "332904592",
-    "basePrice": 2494450.0,
+    "basePrice": 2464540.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230528/0e01ed958ebe470fa227c3820ae81b1b.jpg"
@@ -928728,7 +931861,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "40.5": {
-        "price": 2494450.0,
+        "price": 2464540.0,
         "currency": "UZS"
       }
     },
@@ -930956,7 +934089,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Good Smile Company GSC 14 Ver. 20cm",
     "article": "4570001512377",
-    "basePrice": 5619650.0,
+    "basePrice": 5547980.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230825/264a221abf6546da8011f6064ef71fdc.jpg",
@@ -933031,7 +936164,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "1017 Alyx 9Sm футболка (арт. AA-U-TS-0322-F-A01-BLK0001)",
     "article": "AA-U-TS-0322-F-A01-BLK0001",
-    "basePrice": 1586540.0,
+    "basePrice": 1604450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20251201/cd244572c77a41f3a8a7ecb6e2fb236f.jpg",
@@ -933045,7 +936178,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "S": {
-        "price": 1586540.0,
+        "price": 1604450.0,
         "currency": "UZS"
       }
     },
@@ -974709,7 +977842,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Adidas Tiny Duffel Navy/Black",
     "article": "GL0879",
-    "basePrice": 478360.0,
+    "basePrice": 480180.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20220521/e395561fc1cf4c6f89103779aac1c9d1.jpg",
@@ -1066472,7 +1069605,7 @@ window.GD_FEED = [
     "gender": "unisex",
     "name": "Miss Curiosity sea of flowers, размер 70A, 人鱼姬套装",
     "article": "629652028",
-    "basePrice": 512940.0,
+    "basePrice": 516450.0,
     "currency": "UZS",
     "images": [
       "https://cdn.poizon.com/pro-img/origin-img/20230815/85ba697003b943ebb3bbe74061233ca1.jpg"
@@ -1066482,7 +1069615,7 @@ window.GD_FEED = [
     ],
     "sizePrices": {
       "70A": {
-        "price": 512940.0,
+        "price": 516450.0,
         "currency": "UZS"
       }
     },
