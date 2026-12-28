@@ -14719,3 +14719,25 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
   #app .ab-category-grid .card-name{font-size:14px!important}
   #app .ab-category-grid .card-original{font-size:14px!important}
 }
+
+
+/* AVENUE GLOBAL approved home-card layout: keep Original below the price, never over the product photo. */
+#app #grid > .card > .card-link > .card-original,
+#app .ab-new-rail > .card > .card-link > .card-original,
+#app .card > .card-link > .card-original {
+  position:static!important; inset:auto!important; z-index:auto!important;
+  display:inline-flex!important; align-items:center!important; gap:6px!important;
+  width:max-content!important; margin:10px 12px 14px!important;
+  padding:5px 9px!important; border-radius:999px!important;
+  background:#fff!important; color:#2563EB!important;
+  font-size:14px!important; font-weight:700!important; line-height:1.2!important;
+  box-shadow:0 1px 5px #00000012!important;
+}
+#app #grid > .card > .card-link > .card-original span,
+#app .ab-new-rail > .card > .card-link > .card-original span,
+#app .card > .card-link > .card-original span {
+  display:inline-grid!important; place-items:center!important;
+  width:18px!important; height:18px!important; border-radius:50%!important;
+  background:#2563EB!important; color:#fff!important;
+  font-size:12px!important; font-weight:800!important;
+}
