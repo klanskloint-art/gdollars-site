@@ -1,5 +1,5 @@
 // Madison & Co storefront service worker.
-const CACHE = "madison-clean-v126";
+const CACHE = "madison-clean-v127";
 const PREFIX = "madison-clean-v";
 const LEGACY_PREFIXES = ["avenue-", "madison-", "gdollars-"];
 
@@ -18,6 +18,9 @@ self.addEventListener("activate", event => {
       const requests = await oldCache.keys();
       for (const request of requests) {
         if (new URL(request.url).origin !== self.location.origin) continue;
+        // Never migrate the giant imported product feed into the new cache.
+        // It is streamed from the network and must not block app activation.
+        if (/(?:^|\/)data\/feed\.js(?:\?|$)/i.test(new URL(request.url).pathname + new URL(request.url).search)) continue;
         const response = await oldCache.match(request);
         if (response && !(await nextCache.match(request))) await nextCache.put(request, response);
       }
@@ -34,6 +37,14 @@ self.addEventListener("fetch", event => {
   if (url.origin !== self.location.origin) return;
   if (request.cache === "only-if-cached" && request.mode !== "same-origin") return;
 
+  // The imported product feed is intentionally never cached: it is a very large
+  // dataset and is consumed as a stream by the page. Avoid cloning/writing it to CacheStorage.
+  const isFeed = /(?:^|\/)data\/feed\.js(?:\?|$)/i.test(url.pathname + url.search);
+  if (isFeed) {
+    event.respondWith(fetch(request, { cache: "no-store" }));
+    return;
+  }
+
   const cacheable = caches.open(CACHE);
   const refresh = fetch(request, { cache: "no-store" }).then(response => {
     if (response && response.ok && response.type !== "opaque") {
@@ -42,22 +53,6 @@ self.addEventListener("fetch", event => {
     }
     return response;
   });
-
-  // The imported catalogue is large. Serve the last complete cached copy
-  // immediately, while quietly refreshing it for the next visit.
-  const isFeed = /(?:^|\/)data\/feed\.js(?:\?|$)/i.test(url.pathname + url.search);
-  if (isFeed) {
-    event.respondWith((async () => {
-      const cache = await cacheable;
-      const cached = await cache.match(request);
-      if (cached) {
-        event.waitUntil(refresh.catch(() => {}));
-        return cached;
-      }
-      return refresh.catch(async () => (await cache.match(request)) || Response.error());
-    })());
-    return;
-  }
 
   // Keep HTML, app code and styles fresh so published fixes are picked up.
   const freshFirst = request.mode === "navigate" ||
