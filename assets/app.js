@@ -1361,12 +1361,7 @@
         if (!Array.isArray(p.images) || !p.images.length || homeCategory(p) !== cat) return false;
         if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
         return true;
-      }).sort((a, b) => {
-        const ai = HOME_REFERENCE_SHOES.indexOf(a.id), bi = HOME_REFERENCE_SHOES.indexOf(b.id);
-        const ar = ai < 0 ? 99 : ai, br = bi < 0 ? 99 : bi;
-        if (cat === "shoes" && ar !== br) return ar - br;
-        return vividFirst(a, b);
-      }).slice(0, cat === "shoes" ? 30 : 20);
+      }).sort(vividFirst).slice(0, cat === "shoes" ? 30 : 20);
       if (!items.length) return "";
       const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
       return `<section class="ab-category ab-category-${cat}">
