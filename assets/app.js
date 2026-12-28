@@ -4948,7 +4948,7 @@
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) { const b = $("#appbar"); if (b) b.hidden = true; }
   // One-time cross-device cleanup: remove legacy app workers and cached storefront builds.
   if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    navigator.serviceWorker.register("sw.js?v=19", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
+    navigator.serviceWorker.register("sw.js?v=20", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
   }
   if ("caches" in window) {
     caches.keys().then(keys => Promise.all(keys.map(key => caches.delete(key)))).catch(() => {});
