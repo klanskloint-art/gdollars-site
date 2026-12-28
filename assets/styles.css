@@ -14606,3 +14606,28 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .psz-row{flex:1 1 100%!important;order:3!important;width:100%!important;min-width:100%!important;flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;justify-content:flex-start!important}
 #app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .pdp-size-more{margin-left:auto!important;order:2!important;transform:rotate(180deg)!important}
 #app .pdp-pont-layout .pont-size-retry{display:inline-flex!important;margin:6px 0 0 8px!important;padding:5px 10px!important;border:1px solid #d8d8d8!important;border-radius:999px!important;background:#fff!important;color:#333!important;font:inherit!important;font-size:12px!important}
+
+
+/* Madison & Co wordmark: crisp, dark and visible on every screen size. */
+.hdr .logo-word {
+  display: inline !important;
+  color: #151515 !important;
+  opacity: 1 !important;
+  filter: none !important;
+  text-shadow: none !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 27px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.035em !important;
+  -webkit-font-smoothing: antialiased;
+}
+@media (max-width: 860px) {
+  .hdr .logo-word {
+    display: inline !important;
+    color: #151515 !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+  }
+  .hdr .logo-mark { display: none !important; }
+  .hdr .logo { margin-inline: auto !important; }
+}
