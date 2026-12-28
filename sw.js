@@ -1,6 +1,6 @@
 // Madison & Co storefront service worker.
-const CACHE = "mco-v112";
-const PREFIX = "mco-v";
+const CACHE = "madison-clean-v112";
+const PREFIX = "madison-clean-v";
 const LEGACY_PREFIXES = ["avenue-", "madison-", "gdollars-"];
 
 self.addEventListener("install", event => {
