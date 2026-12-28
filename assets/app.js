@@ -1892,12 +1892,10 @@
       all = PRODUCTS.filter(p => DEPT(p) === "wear" && gOk(p)); h1 = L("Одежда", "Clothing");
       tiles = CATS.filter(c => WEAR(c) && c !== "shoes").filter((c, i, a) => a.indexOf(c) === i).map(c => [c, catName(c), p => p.category === c]);
     }
-    // Give every individual product category the same compact brand tiles used by Shoes.
-    // A gender tab must never produce an empty category just because product
-    // audience metadata is incomplete or the selected category has no tagged items.
+    // Keep the chosen audience tab stable. If metadata leaves this category
+    // without matching products, show the category assortment without the
+    // audience restriction rather than clearing the choice or showing an empty page.
     if (!all.length && g) {
-      f.gender = "all";
-      storage.set("gd_catalog_gender", "all");
       if (cat === "shoes") all = PRODUCTS.filter(p => DEPT(p) === "shoes");
       else if (cat === "acc") all = PRODUCTS.filter(p => ACC.includes(p.category));
       else if (cat === "wear") all = PRODUCTS.filter(p => DEPT(p) === "wear");
@@ -1916,26 +1914,14 @@
       });
       tiles = brandTiles.slice(0, 24);
     }
-    // Never send a visitor to the legacy empty-state page. If a category has no
-    // products at all, show the full catalogue; if a gender has no matches,
-    // clear that audience filter and persist the safe fallback before rendering.
-    if (!all.length && g) {
-      f.gender = "all";
-      storage.set("gd_catalog_gender", "all");
-      all = cat === "shoes" ? PRODUCTS.filter(p => DEPT(p) === "shoes")
-        : cat === "acc" ? PRODUCTS.filter(p => ACC.includes(p.category))
-        : cat === "wear" ? PRODUCTS.filter(p => DEPT(p) === "wear")
-        : cat === "all" ? PRODUCTS.slice()
-        : PRODUCTS.filter(p => p.category === cat);
-    }
-    if (!all.length && cat !== "all") {
-      cat = "all";
-      f.cat = "all";
-      all = PRODUCTS.slice();
-      h1 = L("Каталог", "Catalog");
-      tiles = [["shoes", L("Обувь", "Shoes"), p => DEPT(p) === "shoes"], ["wear", L("Одежда", "Clothing"), p => DEPT(p) === "wear"], ["acc", L("Аксессуары", "Accessories"), p => DEPT(p) === "acc"]];
-    }
-    if (!all.length) all = PRODUCTS.slice();
+    // Keep the requested category and selected gender after reload.
+    // Only relax the gender match when that category has no tagged matches;
+    // never redirect to the generic catalogue as a side effect.
+    if (!all.length && cat === "shoes") all = PRODUCTS.filter(p => DEPT(p) === "shoes");
+    else if (!all.length && cat === "acc") all = PRODUCTS.filter(p => ACC.includes(p.category));
+    else if (!all.length && cat === "wear") all = PRODUCTS.filter(p => DEPT(p) === "wear");
+    else if (!all.length && cat === "all") all = PRODUCTS.slice();
+    else if (!all.length) all = PRODUCTS.filter(p => p.category === cat);
     return viewListing({
       key: "c:" + cat + ":" + g + ":" + (f.sort || ""), all, sort: f.sort === "new" ? "new" : "rel", title: h1,
       crumbs: `<a href="#home">${t("tab_home")}</a><span>›</span><a href="#catalog">${L("Каталог", "Catalog")}</a><span>›</span><span>${esc(h1)}</span>`,
@@ -2352,7 +2338,7 @@
         return variants.some(v => raw.includes(norm(v)) || raw.split(/[^a-zа-я0-9]+/i).some(word => word.startsWith(norm(v)) || norm(v).startsWith(word) && word.length >= 4));
       });
     };
-    const list = PRODUCTS.filter(p =>
+    let list = PRODUCTS.filter(p =>
       (q || (f.cat === "all" ? WEAR(p.category) : f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
       (!q || f.cat === "all" || (f.cat === "acc" ? ACC.includes(p.category) : p.category === f.cat)) &&
       (f.gender === "all" || catalogAudience(p) === f.gender || catalogAudience(p) === "unisex") &&
@@ -2364,12 +2350,13 @@
       (!(Number(f.maxAmount) > 0) || p.price <= Number(f.maxAmount)) &&
       (f.tier === "all" || (f.tier === "premium") === PREMIUM.has(p.brand)) &&
       (!q || matchesQuery(p)));
-    // If the selected audience has no products in this category, avoid a dead-end empty page.
-    // Fall back to the category's available assortment and remember that fallback across reloads.
+    // Preserve the selected audience across reloads. If its metadata matches
+    // no products, relax only this one constraint for the current result set.
     if (!list.length && f.gender !== "all") {
+      const selectedGender = f.gender;
       f.gender = "all";
-      storage.set("gd_catalog_gender", "all");
-      return filtered();
+      list = filtered();
+      f.gender = selectedGender;
     }
     const lacks = (p, tag) => (p.tags.includes(tag) ? 0 : 1);
     const sorters = {
