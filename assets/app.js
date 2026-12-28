@@ -1271,14 +1271,7 @@
 
   const homeViewCache = new Map();
   function viewHome() {
-    // Avoid showing the fallback catalogue while the full PONT feed is still loading.
-    if (!window.__avenueFeedReady) {
-      return {
-        html: '<section class="ab-home-loading" aria-live="polite"><div class="ab-home-loading-mark"></div><p>Загружаем каталог Madison & Co…</p></section>',
-        title: "",
-        mount() {}
-      };
-    }
+    // Render the built-in storefront immediately. The large imported feed merges in the background.
     const cacheKey = state.lang + "|" + state.homeGender;
     if (homeViewCache.has(cacheKey)) return homeViewCache.get(cacheKey);
     const g = state.homeGender;
