@@ -1,7 +1,7 @@
-// Madison & Co storefront service worker.
+// M&Co storefront service worker.
 // Keep cache versions isolated so stale CSS/JS from an older release cannot win.
-const CACHE = "madison-co-v106";
-const PREFIX = "madison-co-v";
+const CACHE = "mco-v107";
+const PREFIX = "mco-v";
 
 self.addEventListener("install", event => {
   self.skipWaiting();
