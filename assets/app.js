@@ -254,6 +254,10 @@
       added++;
     });
     if (added) {
+      // The first homepage render uses the small built-in catalogue while the 35 MB
+      // PONT feed downloads. Invalidate the cached homepage so the approved PONT
+      // products, brand order and card layout replace that temporary fallback.
+      homeViewCache.clear();
       state.keepScroll = true;
       state.keepFilters = true;
       rerender();
