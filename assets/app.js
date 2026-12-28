@@ -154,7 +154,7 @@
     })
     .map(p => {
       // Seed these four test cards with the latest browser-verified PONT pairs.
-      // The product detail page still refreshes them from the live PONT API.
+      // Verified local size/price pairs are immediately usable; no slow API refresh is needed for these test cards.
       const pontOverride = (window.GD_PONT_VARIANT_OVERRIDES || {})[p.id];
       if (["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"].includes(p.id)) {
         if (pontOverride && Array.isArray(pontOverride.variants)) {
@@ -237,8 +237,8 @@
           p.sizePrices = {};
           p.pontVerifiedCount = 0;
         }
-        p.pontVariantsLoaded = false;
-        p.pontVariantError = false;
+        p.pontVariantsLoaded = !!(pontOverride && Array.isArray(pontOverride.variants) && pontOverride.variants.some(v => v && v.verified === true && Number(v.price) > 0));
+        p.pontVariantError = !p.pontVariantsLoaded;
         delete p.oldPrice;
         delete p.salePct;
       }
@@ -4560,7 +4560,7 @@
         const budget = ["Skechers","Crocs","Vans","Puma","Adidas","Under Armour","Calvin Klein"];
         const pool = m.brands.filter(b => (!m.query || b.toLowerCase().includes(m.query.toLowerCase())) && (m.tab === "all" || (m.tab === "top" ? top.includes(b) : m.tab === "premium" ? premium.includes(b) : budget.includes(b))));
         list.innerHTML = pool.map(b => `<label class="brand-select-row"><input type="checkbox" data-action="brand-modal-toggle" data-brand="${esc(b)}" ${m.selected.includes(b) ? "checked" : ""}><span>${esc(b)}</span></label>`).join("") || '<p class="brand-select-empty">Бренды не найдены</p>';
-        $(".brand-select-tabs button", overlay).forEach(b => b.classList.toggle("is-active", b.dataset.tab === m.tab));
+        overlay.querySelectorAll(".brand-select-tabs button").forEach(b => b.classList.toggle("is-active", b.dataset.tab === m.tab));
       };
       state.drawBrands = drawBrands;
       drawBrands();
@@ -4734,7 +4734,7 @@
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
       if (!pp) return;
       state.sizes[el.dataset.id] = el.dataset.size;
-      $(".size, .sz") && $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      document.querySelectorAll(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       if (pv > 0) {
         const pe = $("#pdpPrice");
         if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
@@ -4742,7 +4742,7 @@
         if (stickyPrice) stickyPrice.innerHTML = priceMarkup(pp, el.dataset.size, pv);
         const ps = $("#pdpSplit"); if (ps) ps.innerHTML = splitLine(pv);
         const pb = $("#buyPrice"); if (pb) pb.textContent = money(pv);
-        $(".pbuy-price").forEach(x => { x.textContent = money(pv); });
+        document.querySelectorAll(".pbuy-price").forEach(x => { x.textContent = money(pv); });
       } else {
         toast(state.lang === "ru" ? "Размер выбран. Цена для него ещё проверяется." : "Size selected. Its price is still being checked.");
       }
