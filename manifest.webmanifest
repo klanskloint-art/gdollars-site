@@ -1,9 +1,9 @@
 {
-  "name": "AVENUE GLOBAL",
-  "short_name": "AVENUE GLOBAL",
-  "description": "AVENUE GLOBAL — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
+  "name": "Madison & Co",
+  "short_name": "Madison & Co",
+  "description": "Madison & Co — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
   "lang": "ru",
-  "start_url": "./?source=app&release=20261229",
+  "start_url": "./?source=app&release=20261230",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
