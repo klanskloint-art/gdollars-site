@@ -267,9 +267,17 @@
         }
         await new Promise(resolve => setTimeout(resolve, 0));
       }
+      // As soon as the first usable products arrive, replace the temporary
+      // white loading surface. Do not wait for the entire large feed to finish.
+      if (PRODUCTS.length && !window.__avenueFeedFirstBatchReady) {
+        window.__avenueFeedFirstBatchReady = true;
+        homeViewCache.clear();
+        state.keepScroll = true;
+        state.keepFilters = true;
+        rerender();
+      }
       if (options.final !== false) {
         window.__avenueFeedReady = true;
-        // Refresh the visible route only after the complete streamed feed is merged.
         homeViewCache.clear();
         state.keepScroll = true;
         state.keepFilters = true;
@@ -1840,6 +1848,12 @@
   // Catalog pages (Обувь / Одежда / Аксессуары / a category) in the same Pont layout, with sub-type tiles.
   function viewCatalogPont(hash) {
     const L = (r, e) => (state.lang === "ru" ? r : e);
+    // On a hard refresh, the imported catalogue has not arrived yet. Keep the
+    // content area plain white instead of flashing a false "nothing found" state.
+    // The first usable streamed batch calls rerender() and restores the page.
+    if (!PRODUCTS.length && !window.__avenueFeedReady) {
+      return { title: L("Каталог", "Catalog"), html: '<section class="wrap page" style="min-height:62vh;background:#fff"></section>' };
+    }
     let cat = hash.startsWith("catalog-") ? hash.slice(8) : "all";
     const f = state.filters, g = f.gender && f.gender !== "all" ? f.gender : "";
     // Infer audience from explicit product metadata and product-specific clues.
