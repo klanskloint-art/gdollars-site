@@ -1,5 +1,5 @@
 // Madison & Co storefront service worker.
-const CACHE = "madison-clean-v115";
+const CACHE = "madison-clean-v116";
 const PREFIX = "madison-clean-v";
 const LEGACY_PREFIXES = ["avenue-", "madison-", "gdollars-"];
 
@@ -11,16 +11,15 @@ self.addEventListener("activate", event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
     const nextCache = await caches.open(CACHE);
-    // Carry the previously cached 36 MB feed into the new release cache before
-    // removing the old cache, so the catalogue can still appear immediately.
-    for (const key of keys.filter(name => name.startsWith(PREFIX) && name !== CACHE)) {
+    // Preserve every previously cached storefront asset, not only the feed.
+    // This prevents blank screens while the new release refreshes in the background.
+    for (const key of keys.filter(name => (name.startsWith(PREFIX) && name !== CACHE) || LEGACY_PREFIXES.some(prefix => name.toLowerCase().startsWith(prefix)))) {
       const oldCache = await caches.open(key);
       const requests = await oldCache.keys();
       for (const request of requests) {
-        if (/(?:^|\\/)data\\/feed\\.js(?:\\?|$)/i.test(new URL(request.url).pathname + new URL(request.url).search)) {
-          const response = await oldCache.match(request);
-          if (response && !(await nextCache.match(request))) await nextCache.put(request, response);
-        }
+        if (new URL(request.url).origin !== self.location.origin) continue;
+        const response = await oldCache.match(request);
+        if (response && !(await nextCache.match(request))) await nextCache.put(request, response);
       }
     }
     await Promise.all(keys.filter(key => (key.startsWith(PREFIX) && key !== CACHE) || LEGACY_PREFIXES.some(prefix => key.toLowerCase().startsWith(prefix))).map(key => caches.delete(key)));
@@ -67,12 +66,19 @@ self.addEventListener("fetch", event => {
     /\.(?:js|css)(?:\?|$)/i.test(url.pathname + url.search);
 
   if (freshFirst) {
-    event.respondWith(refresh.catch(async () => {
+    event.respondWith((async () => {
       const cache = await cacheable;
-      return (await cache.match(request)) ||
-        (request.mode === "navigate" ? (await cache.match(new URL("./", self.location).href)) : null) ||
-        Response.error();
-    }));
+      const cached = await cache.match(request) ||
+        (request.mode === "navigate" ? await cache.match(new URL("./", self.location).href) : null);
+      if (cached) {
+        event.waitUntil(refresh.catch(() => {}));
+        return cached;
+      }
+      return refresh.catch(async () => {
+        const fallback = await cache.match(request);
+        return fallback || Response.error();
+      });
+    })());
     return;
   }
 
