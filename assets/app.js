@@ -200,7 +200,8 @@
   // The app can open immediately with its built-in catalogue, then merge the imported feed.
   window.__avenueAppendFeed = async function (feed, options) {
     options = options || {};
-    if (!Array.isArray(feed) || !feed.length) return;
+    options = options || {};
+    if (!Array.isArray(feed) || (!feed.length && options.final === false)) return;
     if (window.__avenueFeedProcessing) return window.__avenueFeedProcessing;
     window.__avenueFeedProcessing = (async () => {
       const batchSize = 250;
