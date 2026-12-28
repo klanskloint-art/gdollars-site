@@ -1,5 +1,5 @@
 // Madison & Co storefront service worker.
-const CACHE = "mco-v110";
+const CACHE = "mco-v111";
 const PREFIX = "mco-v";
 
 self.addEventListener("install", event => {
