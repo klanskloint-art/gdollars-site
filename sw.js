@@ -1,6 +1,6 @@
 // M&Co storefront service worker.
 // Keep cache versions isolated so stale CSS/JS from an older release cannot win.
-const CACHE = "mco-v107";
+const CACHE = "mco-v108";
 const PREFIX = "mco-v";
 
 self.addEventListener("install", event => {
