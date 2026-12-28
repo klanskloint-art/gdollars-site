@@ -14606,3 +14606,116 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .psz-row{flex:1 1 100%!important;order:3!important;width:100%!important;min-width:100%!important;flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;justify-content:flex-start!important}
 #app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .pdp-size-more{margin-left:auto!important;order:2!important;transform:rotate(180deg)!important}
 #app .pdp-pont-layout .pont-size-retry{display:inline-flex!important;margin:6px 0 0 8px!important;padding:5px 10px!important;border:1px solid #d8d8d8!important;border-radius:999px!important;background:#fff!important;color:#333!important;font:inherit!important;font-size:12px!important}
+
+
+/* AVENUE GLOBAL approved homepage — product cards from the user's first reference photo. */
+#app .ab-category-grid .card{
+  min-width:0!important;
+  overflow:hidden!important;
+  border:1px solid #e7e7e7!important;
+  border-radius:19px!important;
+  background:#fff!important;
+  box-shadow:0 1px 4px rgba(0,0,0,.045)!important;
+}
+#app .ab-category-grid .card-link{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  width:100%!important;
+  min-width:0!important;
+  padding:0 15px 17px!important;
+  box-sizing:border-box!important;
+  background:#fff!important;
+  color:#171717!important;
+}
+#app .ab-category-grid .card-art-wrap{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:calc(100% + 30px)!important;
+  height:242px!important;
+  min-height:242px!important;
+  max-height:242px!important;
+  margin:0 -15px 10px!important;
+  overflow:hidden!important;
+  background:#fff!important;
+}
+#app .ab-category-grid .card-art,
+#app .ab-category-grid .card-art img{
+  width:100%!important;
+  height:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:#fff!important;
+}
+#app .ab-category-grid .card-brand{
+  display:block!important;
+  margin:0 0 5px!important;
+  color:#858585!important;
+  font-size:13px!important;
+  font-weight:700!important;
+  letter-spacing:.055em!important;
+}
+#app .ab-category-grid .card-brand-check{display:none!important}
+#app .ab-category-grid .card-name{
+  margin:0!important;
+  color:#171717!important;
+  font-size:16px!important;
+  font-weight:600!important;
+  line-height:1.28!important;
+}
+#app .ab-category-grid .card-price{
+  margin:10px 0 0!important;
+  color:#171717!important;
+  font-size:21px!important;
+  font-weight:800!important;
+  line-height:1.25!important;
+}
+#app .ab-category-grid .card-original{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:7px!important;
+  width:max-content!important;
+  max-width:100%!important;
+  margin:16px 0 0!important;
+  padding:5px 10px!important;
+  border:0!important;
+  border-radius:999px!important;
+  background:#f5f8ff!important;
+  color:#2465c8!important;
+  font-size:16px!important;
+  font-weight:750!important;
+  line-height:1.2!important;
+  box-shadow:0 2px 8px rgba(36,101,200,.08)!important;
+}
+#app .ab-category-grid .card-original-check{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:24px!important;
+  height:24px!important;
+  min-width:24px!important;
+  border-radius:50%!important;
+  background:#246fe5!important;
+  color:#fff!important;
+  font-size:18px!important;
+  font-weight:900!important;
+  line-height:1!important;
+}
+@media(max-width:700px){
+  #app .ab-category-grid{gap:14px 10px!important}
+  #app .ab-category-grid .card-art-wrap{
+    height:242px!important;
+    min-height:242px!important;
+    max-height:242px!important;
+  }
+  #app .ab-category-grid .card-link{padding:0 14px 16px!important}
+  #app .ab-category-grid .card-art-wrap{width:calc(100% + 28px)!important;margin-left:-14px!important;margin-right:-14px!important}
+  #app .ab-category-grid .card-price{font-size:clamp(17px,3.5vw,21px)!important}
+}
+@media(max-width:390px){
+  #app .ab-category-grid .card-art-wrap{height:205px!important;min-height:205px!important;max-height:205px!important}
+  #app .ab-category-grid .card-name{font-size:14px!important}
+  #app .ab-category-grid .card-original{font-size:14px!important}
+}
