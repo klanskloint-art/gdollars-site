@@ -807,7 +807,7 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
     // Let the built-in storefront render and become interactive first.
     // The imported feed is very large; start it only after the first screen
     // has had time to paint, rather than competing with initial rendering.
-    setTimeout(loadImportedCatalog, 15000);
+    setTimeout(loadImportedCatalog, 1500);
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", scheduleCatalogLoad, { once: true });
