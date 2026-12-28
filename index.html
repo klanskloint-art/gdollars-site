@@ -13,7 +13,7 @@
 <meta property="og:description" content="Каталог одежды, обуви и аксессуаров мировых брендов">
 <meta property="og:image" content="icons/avenue-avatar.svg?v=8">
 <title>Madison &amp; Co</title>
-<link rel="icon" type="image/svg+xml" href="icons/avenue-avatar.svg?v=9">
+<link rel="icon" type="image/svg+xml" href="icons/avenue-avatar.svg?v=12">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/styles.css?v=483">
 <link rel="stylesheet" href="assets/snowfall.css?v=9">
@@ -793,9 +793,8 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
     document.body.appendChild(feed);
   }
   function scheduleCatalogLoad() {
-    requestAnimationFrame(function () {
-      setTimeout(loadImportedCatalog, 250);
-    });
+    // Start the large feed as soon as the DOM and deferred app scripts are ready.
+    loadImportedCatalog();
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", scheduleCatalogLoad, { once: true });
