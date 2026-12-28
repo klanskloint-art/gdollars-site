@@ -14741,3 +14741,12 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
   background:#2563EB!important; color:#fff!important;
   font-size:12px!important; font-weight:800!important;
 }
+
+
+/* Stable homepage startup and approved product-card metadata order. */
+#app .ab-home-loading{min-height:42vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#777;font:500 14px/1.4 Inter,Arial,sans-serif}
+#app .ab-home-loading-mark{width:30px;height:30px;border:3px solid #e8e8e8;border-top-color:#bdff14;border-radius:50%;animation:avenue-home-spin .8s linear infinite}
+@keyframes avenue-home-spin{to{transform:rotate(360deg)}}
+#app .ab-category-grid .card .card-link{display:flex!important;flex-direction:column!important;align-items:flex-start!important}
+#app .ab-category-grid .card .card-original{position:static!important;display:inline-flex!important;order:5!important;align-self:flex-start!important;margin:14px 0 0!important;padding:5px 10px!important;background:#fff!important;color:#2563eb!important;border-radius:999px!important;box-shadow:0 1px 5px #00000012!important}
+#app .ab-category-grid .card .card-original-check{width:24px!important;height:24px!important;min-width:24px!important;border-radius:50%!important;background:#246fe5!important;color:#fff!important}
