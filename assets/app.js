@@ -199,6 +199,7 @@
   // The app can open immediately with its built-in catalogue, then merge the imported feed.
   window.__avenueAppendFeed = function (feed) {
     if (!Array.isArray(feed) || !feed.length) return;
+    window.__avenueFeedReady = true;
     const offset = PRODUCTS.length;
     const extra = feed.map(applyPP).map(p => Object.assign({}, p, {
       brand: inferCatalogBrand(p),
@@ -253,15 +254,12 @@
       byId[p.id] = p;
       added++;
     });
-    if (added) {
-      // The first homepage render uses the small built-in catalogue while the 35 MB
-      // PONT feed downloads. Invalidate the cached homepage so the approved PONT
-      // products, brand order and card layout replace that temporary fallback.
-      homeViewCache.clear();
-      state.keepScroll = true;
-      state.keepFilters = true;
-      rerender();
-    }
+    // Publish one stable homepage only after the complete PONT feed has arrived.
+    // Never leave the temporary built-in products on screen after the feed is ready.
+    homeViewCache.clear();
+    state.keepScroll = true;
+    state.keepFilters = true;
+    rerender();
   };
 
   // Price per size, like on Poizon: common sizes cost the base price, rare ones a bit more.
@@ -1273,6 +1271,14 @@
 
   const homeViewCache = new Map();
   function viewHome() {
+    // Avoid showing the fallback catalogue while the full PONT feed is still loading.
+    if (!window.__avenueFeedReady) {
+      return {
+        html: '<section class="ab-home-loading" aria-live="polite"><div class="ab-home-loading-mark"></div><p>Загружаем каталог AVENUE GLOBAL…</p></section>',
+        title: "",
+        mount() {}
+      };
+    }
     const cacheKey = state.lang + "|" + state.homeGender;
     if (homeViewCache.has(cacheKey)) return homeViewCache.get(cacheKey);
     const g = state.homeGender;
@@ -1362,11 +1368,22 @@
     };
     const categoryOrder = ["shoes", "jackets", "coats", "pants", "tshirts", "hoodies", "shorts", "backpacks", "bags", "socks", "underwear", "watches", "caps", "beanies", "eyewear", "belts", "luggage", "accessories"];
     const categorySections = categoryOrder.map(cat => {
+      const approvedHomeShoes = ["pont-156504542", "pont-628329117", "pont-642919133", "pont-627022554"];
       const items = pool.filter(p => {
-        if (!Array.isArray(p.images) || !p.images.length || homeCategory(p) !== cat) return false;
-        if (cat === "shoes") return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
-        return true;
-      }).sort(vividFirst).slice(0, cat === "shoes" ? 30 : 20);
+        if (!Array.isArray(p.images) || !p.images.length) return false;
+        if (cat === "shoes") {
+          if (approvedHomeShoes.includes(p.id)) return true;
+          if (homeCategory(p) !== "shoes") return false;
+          return !/boot|chukka|chelsea|1460|2976|jadon|6-inch|hiker|ботин|slide|clog|sandal|arizona|boston|milano|gizeh|zurich|slipper|tasman|tazz|calm|mule|adilette|сандал|тапоч|шлепан/i.test(p.name || "");
+        }
+        return homeCategory(p) === cat;
+      }).sort((a, b) => {
+        if (cat === "shoes") {
+          const ai = approvedHomeShoes.indexOf(a.id), bi = approvedHomeShoes.indexOf(b.id);
+          if (ai !== bi) return (ai < 0 ? 999 : ai) - (bi < 0 ? 999 : bi);
+        }
+        return vividFirst(a, b);
+      }).slice(0, cat === "shoes" ? 30 : 20);
       if (!items.length) return "";
       const title = cat === "shoes" ? L("Кроссовки", "Sneakers") : cat === "backpacks" ? L("Рюкзаки", "Backpacks") : catName(cat);
       return `<section class="ab-category ab-category-${cat}">
