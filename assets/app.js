@@ -198,7 +198,8 @@
   const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
   // Load the large imported feed only after the storefront's first screen is painted.
   // The app can open immediately with its built-in catalogue, then merge the imported feed.
-  window.__avenueAppendFeed = async function (feed) {
+  window.__avenueAppendFeed = async function (feed, options) {
+    options = options || {};
     if (!Array.isArray(feed) || !feed.length) return;
     if (window.__avenueFeedProcessing) return window.__avenueFeedProcessing;
     window.__avenueFeedProcessing = (async () => {
@@ -266,12 +267,14 @@
         }
         await new Promise(resolve => setTimeout(resolve, 0));
       }
-      window.__avenueFeedReady = true;
-      // Refresh the visible route once after all batches are merged.
-      homeViewCache.clear();
-      state.keepScroll = true;
-      state.keepFilters = true;
-      rerender();
+      if (options.final !== false) {
+        window.__avenueFeedReady = true;
+        // Refresh the visible route only after the complete streamed feed is merged.
+        homeViewCache.clear();
+        state.keepScroll = true;
+        state.keepFilters = true;
+        rerender();
+      }
       return added;
     })();
     try { return await window.__avenueFeedProcessing; }
