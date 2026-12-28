@@ -786,74 +786,43 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
 <script defer src="assets/i18n.js?v=188"></script>
 <script defer src="assets/art.js?v=187"></script>
 <script defer src="assets/poparce.js?v=188"></script>
-<script defer src="assets/app.js?v=399"></script>
+<script defer src="assets/app.js?v=400"></script>
 <script>
 (function () {
-  var started = false;
-  async function loadImportedCatalog() {
-    if (started) return;
-    started = true;
-    try {
-      var response = await fetch("data/feed.js?v=204", { cache: "force-cache" });
-      if (!response.ok || !response.body) throw new Error("Каталог недоступен: " + response.status);
-      var reader = response.body.getReader();
-      var decoder = new TextDecoder("utf-8");
-      var objectText = "";
-      var depth = 0;
-      var inString = false;
-      var escaped = false;
-      var batch = [];
-      var total = 0;
-      async function consume(text) {
-        for (var i = 0; i < text.length; i++) {
-          var ch = text[i];
-          if (depth === 0) {
-            if (ch === "{") { depth = 1; objectText = "{"; inString = false; escaped = false; }
-            continue;
-          }
-          objectText += ch;
-          if (inString) {
-            if (escaped) escaped = false;
-            else if (ch === "\\") escaped = true;
-            else if (ch === '"') inString = false;
-          } else if (ch === '"') inString = true;
-          else if (ch === "{") depth++;
-          else if (ch === "}") {
-            depth--;
-            if (depth === 0) {
-              batch.push(JSON.parse(objectText));
-              objectText = "";
-              total++;
-              if (batch.length >= 1000) {
-                await window.__avenueAppendFeed(batch, { final: false });
-                batch = [];
-              }
-            }
-          }
-        }
+  var next = 1, total = 46, busy = false, retries = 0;
+  function loadChunk() {
+    if (busy || next > total) return;
+    busy = true;
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = "data/feed-chunks/part-" + String(next).padStart(3, "0") + ".js?v=1";
+    script.onload = async function () {
+      var batch = window.__GD_FEED_CHUNK__;
+      window.__GD_FEED_CHUNK__ = null;
+      try {
+        if (!Array.isArray(batch) || !window.__avenueAppendFeed) throw new Error("Каталог ещё не готов");
+        await window.__avenueAppendFeed(batch, { final: next === total });
+        next++; retries = 0;
+      } catch (error) {
+        console.error("[catalog] chunk processing failed", next, error);
+        if (++retries >= 3) { next++; retries = 0; }
       }
-      while (true) {
-        var part = await reader.read();
-        if (part.done) break;
-        await consume(decoder.decode(part.value, { stream: true }));
+      busy = false;
+      if (next <= total) {
+        if ("requestIdleCallback" in window) requestIdleCallback(loadChunk, { timeout: 1400 });
+        else setTimeout(loadChunk, 120);
       }
-      await consume(decoder.decode());
-      if (depth !== 0 || objectText) throw new Error("Неполный файл каталога");
-      await window.__avenueAppendFeed(batch, { final: true });
-      console.info("[store] streamed products:", total);
-    } catch (error) {
-      console.error("[store] catalog stream failed:", error);
-      window.__avenueFeedLoadError = String(error && error.message || error);
-    }
+    };
+    script.onerror = function () {
+      console.error("[catalog] chunk download failed", next);
+      if (++retries >= 3) { next++; retries = 0; }
+      busy = false; setTimeout(loadChunk, 1000);
+    };
+    document.head.appendChild(script);
   }
-  function scheduleCatalogLoad() {
-    var startLoad = function () { loadImportedCatalog(); };
-    if ("requestIdleCallback" in window) requestIdleCallback(startLoad, { timeout: 1800 });
-    else setTimeout(startLoad, 1000);
-  }
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", scheduleCatalogLoad, { once: true });
-  } else scheduleCatalogLoad();
+  function start() { setTimeout(loadChunk, 700); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
+  else start();
 })();
 </script>
 <script defer src="assets/snowfall.js?v=9"></script>

@@ -1,5 +1,5 @@
 // Madison & Co storefront service worker.
-const CACHE = "madison-clean-v129";
+const CACHE = "madison-clean-v130";
 const PREFIX = "madison-clean-v";
 const LEGACY_PREFIXES = ["avenue-", "madison-", "gdollars-"];
 
