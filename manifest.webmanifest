@@ -1,7 +1,7 @@
 {
-  "name": "Madison & Co",
-  "short_name": "Madison & Co",
-  "description": "Madison & Co — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
+  "name": "AVENUE GLOBAL",
+  "short_name": "AVENUE GLOBAL",
+  "description": "AVENUE GLOBAL — каталог одежды, обуви и аксессуаров с доставкой по Узбекистану.",
   "lang": "ru",
   "start_url": "./?source=app",
   "scope": "./",
@@ -10,7 +10,7 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "icons/mco-pwa-icon.svg?v=3",
+      "src": "icons/avenue-avatar.svg?v=4",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
