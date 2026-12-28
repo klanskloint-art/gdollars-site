@@ -25,7 +25,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82781",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G30-115-013",
     "source": "pont",
@@ -52,7 +52,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1001244",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600105366",
     "source": "pont",
@@ -82,7 +82,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1016636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600324304",
     "source": "pont",
@@ -111,7 +111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1049383",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXSWM114006C",
     "source": "pont",
@@ -139,7 +139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1074473",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1F20-110-096",
     "source": "pont",
@@ -166,7 +166,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1168025",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G80-115-023",
     "source": "pont",
@@ -193,7 +193,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1178955",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601797284",
     "source": "pont",
@@ -224,7 +224,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1270280",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G73-140-914",
     "source": "pont",
@@ -252,7 +252,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1278502",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H23-109-907",
     "source": "pont",
@@ -281,7 +281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1285760",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G73-152-911",
     "source": "pont",
@@ -308,7 +308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1361776",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602350574",
     "source": "pont",
@@ -336,7 +336,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1370288",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602819669",
     "source": "pont",
@@ -366,7 +366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1452404",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H20-131-003",
     "source": "pont",
@@ -395,7 +395,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1480441",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H80-110-035",
     "source": "pont",
@@ -421,7 +421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1707915",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G70-191-034",
     "source": "pont",
@@ -450,7 +450,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2145024",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607551737",
     "source": "pont",
@@ -477,7 +477,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2145379",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608208594",
     "source": "pont",
@@ -504,7 +504,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2268084",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I30-114-005",
     "source": "pont",
@@ -531,7 +531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2768005",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXSWM113013I",
     "source": "pont",
@@ -559,7 +559,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3182081",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613795077",
     "source": "pont",
@@ -586,7 +586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3195133",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614628932",
     "source": "pont",
@@ -616,7 +616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3319066",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-001PPH801011M",
     "source": "pont",
@@ -648,7 +648,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3395000",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I80-152-005",
     "source": "pont",
@@ -675,7 +675,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3490641",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2I80-210-009",
     "source": "pont",
@@ -701,7 +701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3606414",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618114137",
     "source": "pont",
@@ -731,7 +731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3922550",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621325284",
     "source": "pont",
@@ -759,7 +759,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4455390",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621673335",
     "source": "pont",
@@ -787,7 +787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4507212",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622141282",
     "source": "pont",
@@ -816,7 +816,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4577526",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626299687",
     "source": "pont",
@@ -843,7 +843,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5298337",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630199235",
     "source": "pont",
@@ -870,7 +870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5898423",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXTEW209002L",
     "source": "pont",
@@ -897,7 +897,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6108365",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631627774",
     "source": "pont",
@@ -925,7 +925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6116801",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J80-291-050黑色",
     "source": "pont",
@@ -954,7 +954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6523191",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637273966",
     "source": "pont",
@@ -981,7 +981,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6828979",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J70-110-025",
     "source": "pont",
@@ -1011,7 +1011,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7086697",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653020195",
     "source": "pont",
@@ -1039,7 +1039,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8849688",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657869618",
     "source": "pont",
@@ -1068,7 +1068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9445066",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1k30-140-302",
     "source": "pont",
@@ -1095,7 +1095,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9620290",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667270102",
     "source": "pont",
@@ -1122,7 +1122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10777886",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-751114600",
     "source": "pont",
@@ -1149,7 +1149,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16608389",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-879259718",
     "source": "pont",
@@ -1175,7 +1175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24419162",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXTEW011092O",
     "source": "pont",
@@ -1202,7 +1202,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24758738",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-884342361",
     "source": "pont",
@@ -1231,7 +1231,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24788008",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-900700118",
     "source": "pont",
@@ -1258,7 +1258,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25590198",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1F22-110-068蓝",
     "source": "pont",
@@ -1285,7 +1285,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28193",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-171456980",
     "source": "pont",
@@ -1312,7 +1312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28577",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-213864980",
     "source": "pont",
@@ -1340,7 +1340,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35645",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-318390980",
     "source": "pont",
@@ -1367,7 +1367,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/53066",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-497695361",
     "source": "pont",
@@ -1394,7 +1394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82950",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600065774",
     "source": "pont",
@@ -1423,7 +1423,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1010238",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600103477",
     "source": "pont",
@@ -1452,7 +1452,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1016309",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600105915",
     "source": "pont",
@@ -1479,7 +1479,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1016694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G73-110-906",
     "source": "pont",
@@ -1508,7 +1508,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1217845",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G80-110-024",
     "source": "pont",
@@ -1535,7 +1535,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1236212",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602161387",
     "source": "pont",
@@ -1562,7 +1562,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1335631",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H30-114-007",
     "source": "pont",
@@ -1590,7 +1590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1361834",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602421337",
     "source": "pont",
@@ -1619,7 +1619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1382654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602881548",
     "source": "pont",
@@ -1646,7 +1646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1461297",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603009513",
     "source": "pont",
@@ -1676,7 +1676,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1482058",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXJKM131014G",
     "source": "pont",
@@ -1703,7 +1703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1571028",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604508575",
     "source": "pont",
@@ -1731,7 +1731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1716598",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H80-113-007",
     "source": "pont",
@@ -1760,7 +1760,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1755227",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605068048",
     "source": "pont",
@@ -1788,7 +1788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1795769",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606104071",
     "source": "pont",
@@ -1817,7 +1817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1952796",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G70-191-042云白色",
     "source": "pont",
@@ -1847,7 +1847,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2141459",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I20-191-006绿紫金",
     "source": "pont",
@@ -1876,7 +1876,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2318035",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608516661",
     "source": "pont",
@@ -1904,7 +1904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2326918",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H80-291-009黑色",
     "source": "pont",
@@ -1932,7 +1932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2370650",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608772455",
     "source": "pont",
@@ -1959,7 +1959,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2377622",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-M000002",
     "source": "pont",
@@ -1990,7 +1990,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2509551",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610256050",
     "source": "pont",
@@ -2020,7 +2020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2647965",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610289666",
     "source": "pont",
@@ -2047,7 +2047,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2654039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G80-140-015",
     "source": "pont",
@@ -2076,7 +2076,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2820138",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611403262",
     "source": "pont",
@@ -2103,7 +2103,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2820543",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611640981",
     "source": "pont",
@@ -2130,7 +2130,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2857515",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I70-291-001白橙",
     "source": "pont",
@@ -2159,7 +2159,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2971403",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612610181",
     "source": "pont",
@@ -2190,7 +2190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3016459",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXSWM113005G",
     "source": "pont",
@@ -2219,7 +2219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3182668",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G30-141-001",
     "source": "pont",
@@ -2249,7 +2249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3236669",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615270375",
     "source": "pont",
@@ -2278,7 +2278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3398057",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0ZXTEM110020F",
     "source": "pont",
@@ -2308,7 +2308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3398891",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I80-291-010白灰红",
     "source": "pont",
@@ -2337,7 +2337,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3428202",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I70-291-007黄色",
     "source": "pont",
@@ -2367,7 +2367,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3756620",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I73-291-915",
     "source": "pont",
@@ -2398,7 +2398,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3800716",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I70-141-001",
     "source": "pont",
@@ -2426,7 +2426,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3951928",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1I70-191-017白色",
     "source": "pont",
@@ -2455,7 +2455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3986588",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J30-331-002",
     "source": "pont",
@@ -2475,7 +2475,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A BATHING APE BAPE",
     "sourceUrl": "https://pont.uz/product/4233220",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2J30-340-006",
     "source": "pont",
@@ -2503,7 +2503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4317563",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J30-113-004",
     "source": "pont",
@@ -2538,7 +2538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4354190",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621160249",
     "source": "pont",
@@ -2565,7 +2565,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4428251",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621877707",
     "source": "pont",
@@ -2592,7 +2592,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4502691",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621658973",
     "source": "pont",
@@ -2622,7 +2622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4502694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621859429",
     "source": "pont",
@@ -2651,7 +2651,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4531726",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622135855",
     "source": "pont",
@@ -2681,7 +2681,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4580401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J70-111-002",
     "source": "pont",
@@ -2709,7 +2709,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5702725",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J73-114-911",
     "source": "pont",
@@ -2738,7 +2738,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6469558",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1J70-110-010",
     "source": "pont",
@@ -2765,7 +2765,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6781957",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642338172",
     "source": "pont",
@@ -2794,7 +2794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7444604",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2J80-313-007",
     "source": "pont",
@@ -2814,7 +2814,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A BATHING APE Milo UFO Game Crewneck",
     "sourceUrl": "https://pont.uz/product/7582411",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644381514",
     "source": "pont",
@@ -2842,7 +2842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7733207",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644738188",
     "source": "pont",
@@ -2870,7 +2870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7782220",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650604825",
     "source": "pont",
@@ -2896,7 +2896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8453385",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1K30191309",
     "source": "pont",
@@ -2925,7 +2925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13271376",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713523683",
     "source": "pont",
@@ -2952,7 +2952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14326689",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717960169",
     "source": "pont",
@@ -2979,7 +2979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14581049",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BAP-FW24-001",
     "source": "pont",
@@ -3007,7 +3007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15490482",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1K70-110-015",
     "source": "pont",
@@ -3038,7 +3038,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15741400",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1L30340002",
     "source": "pont",
@@ -3058,7 +3058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A BATHING APE топы (арт. 1L30340002)",
     "sourceUrl": "https://pont.uz/product/19668121",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804261929",
     "source": "pont",
@@ -3085,7 +3085,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19877940",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-813061726",
     "source": "pont",
@@ -3112,7 +3112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20675984",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1K72110019",
     "source": "pont",
@@ -3145,7 +3145,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20754771",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-833455364",
     "source": "pont",
@@ -3173,7 +3173,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21722413",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-835938608",
     "source": "pont",
@@ -3201,7 +3201,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21840909",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1l30-109-337",
     "source": "pont",
@@ -3229,7 +3229,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21911952",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-853771602",
     "source": "pont",
@@ -3259,7 +3259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22875208",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-859223516",
     "source": "pont",
@@ -3288,7 +3288,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23195656",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-884328958",
     "source": "pont",
@@ -3318,7 +3318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24788007",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-885373833",
     "source": "pont",
@@ -3347,7 +3347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24807689",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-901441575",
     "source": "pont",
@@ -3374,7 +3374,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25642644",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-935054895",
     "source": "pont",
@@ -3401,7 +3401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27375750",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-171396997",
     "source": "pont",
@@ -3428,7 +3428,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28567",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1F30-110-031白",
     "source": "pont",
@@ -3454,7 +3454,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28580",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-172110980",
     "source": "pont",
@@ -3483,7 +3483,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28686",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-182184997",
     "source": "pont",
@@ -3510,7 +3510,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30365",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-236004980",
     "source": "pont",
@@ -3540,7 +3540,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/39335",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1E70-182-044",
     "source": "pont",
@@ -3557,7 +3557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A BATHING APE Shark Scarf Black",
     "sourceUrl": "https://pont.uz/product/76863",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600001669",
     "source": "pont",
@@ -3586,7 +3586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1000218",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G20-109-022",
     "source": "pont",
@@ -3613,7 +3613,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1014708",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600105444",
     "source": "pont",
@@ -3640,7 +3640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1016646",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-001SPE301017X",
     "source": "pont",
@@ -3671,7 +3671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1029506",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600520734",
     "source": "pont",
@@ -3697,7 +3697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1074855",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G30110031",
     "source": "pont",
@@ -3725,7 +3725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1103883",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600747674",
     "source": "pont",
@@ -3752,7 +3752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1105518",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2G80-110-006",
     "source": "pont",
@@ -3778,7 +3778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1168031",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G70-110-036",
     "source": "pont",
@@ -3805,7 +3805,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1168061",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2G73-114-916",
     "source": "pont",
@@ -3833,7 +3833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198518",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601838374",
     "source": "pont",
@@ -3860,7 +3860,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1278354",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602006206",
     "source": "pont",
@@ -3888,7 +3888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1306534",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602068017",
     "source": "pont",
@@ -3915,7 +3915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1317957",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602203550",
     "source": "pont",
@@ -3943,7 +3943,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1343080",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603219011",
     "source": "pont",
@@ -3970,7 +3970,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1516546",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H30-153-014",
     "source": "pont",
@@ -3999,7 +3999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1544604",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603390471",
     "source": "pont",
@@ -4026,7 +4026,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1544621",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603737150",
     "source": "pont",
@@ -4055,7 +4055,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1597212",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H20-191-031棕红色",
     "source": "pont",
@@ -4083,7 +4083,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1716530",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606424587",
     "source": "pont",
@@ -4109,7 +4109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1997442",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1G30-140-004",
     "source": "pont",
@@ -4137,7 +4137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2075363",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1H80-191-012黑",
     "source": "pont",
@@ -4165,7 +4165,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2148901",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607835154",
     "source": "pont",
@@ -4194,7 +4194,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2197144",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-OZXHTM180916HBKX",
     "source": "pont",
@@ -4211,7 +4211,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A BATHING APE x Hajime Sorayama Knit Cap",
     "sourceUrl": "https://pont.uz/product/2324212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-OZXSWM113905H",
     "source": "pont",
@@ -4241,7 +4241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2329780",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-M91003H白绿",
     "source": "pont",
@@ -4269,7 +4269,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2369380",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608730830",
     "source": "pont",
@@ -4296,7 +4296,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2370634",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608895202",
     "source": "pont",
@@ -4323,7 +4323,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2397011",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609241105",
     "source": "pont",
@@ -4354,7 +4354,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2456544",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609528024",
     "source": "pont",
@@ -4381,7 +4381,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2512184",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615458179",
     "source": "pont",
@@ -4409,7 +4409,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3444218",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636117774",
     "source": "pont",
@@ -4438,7 +4438,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6700217",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645456232",
     "source": "pont",
@@ -4467,7 +4467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7860589",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761607884",
     "source": "pont",
@@ -4494,7 +4494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17264661",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610020989",
     "source": "pont",
@@ -4522,7 +4522,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2605096",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641976702",
     "source": "pont",
@@ -4551,7 +4551,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7434632",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617659168",
     "source": "pont",
@@ -4581,7 +4581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3838508",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617668494",
     "source": "pont",
@@ -4610,7 +4610,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3839986",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610162583",
     "source": "pont",
@@ -4640,7 +4640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2630154",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645001511",
     "source": "pont",
@@ -4669,7 +4669,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7805167",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617177010",
     "source": "pont",
@@ -4696,7 +4696,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3753876",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610399758",
     "source": "pont",
@@ -4723,7 +4723,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2672650",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-744773085",
     "source": "pont",
@@ -4752,7 +4752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16212770",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687229548",
     "source": "pont",
@@ -4781,7 +4781,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12395288",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619199306",
     "source": "pont",
@@ -4811,7 +4811,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4123949",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610043501",
     "source": "pont",
@@ -4841,7 +4841,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2608133",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610451873",
     "source": "pont",
@@ -4869,7 +4869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2681188",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610287682",
     "source": "pont",
@@ -4899,7 +4899,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2653740",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610371927",
     "source": "pont",
@@ -4927,7 +4927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2667531",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-813545435",
     "source": "pont",
@@ -4956,7 +4956,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20716468",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796162586",
     "source": "pont",
@@ -4985,7 +4985,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19357733",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-816949805",
     "source": "pont",
@@ -5014,7 +5014,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20888554",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-822233377",
     "source": "pont",
@@ -5042,7 +5042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21112328",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687044092",
     "source": "pont",
@@ -5068,7 +5068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12380864",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634375544",
     "source": "pont",
@@ -5097,7 +5097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6489039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652166017",
     "source": "pont",
@@ -5124,7 +5124,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8675758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-895967010",
     "source": "pont",
@@ -5152,7 +5152,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25413127",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817776231",
     "source": "pont",
@@ -5181,7 +5181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20899484",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653086851",
     "source": "pont",
@@ -5209,7 +5209,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8859551",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615458178",
     "source": "pont",
@@ -5237,7 +5237,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3444219",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817765016",
     "source": "pont",
@@ -5266,7 +5266,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20887586",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632476551",
     "source": "pont",
@@ -5295,7 +5295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6266401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617078163",
     "source": "pont",
@@ -5324,7 +5324,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3733776",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617210761",
     "source": "pont",
@@ -5352,7 +5352,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3759608",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619710349",
     "source": "pont",
@@ -5379,7 +5379,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4206771",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610484120",
     "source": "pont",
@@ -5408,7 +5408,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2685760",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-716040529",
     "source": "pont",
@@ -5437,7 +5437,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14458369",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610287943",
     "source": "pont",
@@ -5465,7 +5465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2653781",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628434051",
     "source": "pont",
@@ -5492,7 +5492,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5631533",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652622303",
     "source": "pont",
@@ -5519,7 +5519,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8794897",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610306093",
     "source": "pont",
@@ -5549,7 +5549,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2656568",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652629154",
     "source": "pont",
@@ -5577,7 +5577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8795595",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-749696277",
     "source": "pont",
@@ -5606,7 +5606,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16518845",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-764868797",
     "source": "pont",
@@ -5635,7 +5635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17441046",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641219554",
     "source": "pont",
@@ -5662,7 +5662,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7339071",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651918920",
     "source": "pont",
@@ -5690,7 +5690,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8619922",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617833440",
     "source": "pont",
@@ -5718,7 +5718,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3871430",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642598893",
     "source": "pont",
@@ -5747,7 +5747,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7518328",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643590941",
     "source": "pont",
@@ -5776,7 +5776,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7646010",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617632916",
     "source": "pont",
@@ -5803,7 +5803,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3834412",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694740686357",
     "source": "pont",
@@ -5835,7 +5835,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6700695",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643043623",
     "source": "pont",
@@ -5863,7 +5863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7572206",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615650807",
     "source": "pont",
@@ -5891,7 +5891,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3480338",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-745882474627",
     "source": "pont",
@@ -5922,7 +5922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7459418",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796162449",
     "source": "pont",
@@ -5951,7 +5951,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19357711",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656770982518-2",
     "source": "pont",
@@ -5982,7 +5982,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3067993",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-822233403",
     "source": "pont",
@@ -6011,7 +6011,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21100605",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641566419",
     "source": "pont",
@@ -6038,7 +6038,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7382994",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-860432822364",
     "source": "pont",
@@ -6068,7 +6068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19376894",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665245268",
     "source": "pont",
@@ -6097,7 +6097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10631402",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-897509086",
     "source": "pont",
@@ -6126,7 +6126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25456143",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-897490839",
     "source": "pont",
@@ -6155,7 +6155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25433283",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-814320909",
     "source": "pont",
@@ -6184,7 +6184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20781217",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-744750420",
     "source": "pont",
@@ -6212,7 +6212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16209701",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-815842170",
     "source": "pont",
@@ -6241,7 +6241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20829290",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625762142",
     "source": "pont",
@@ -6270,7 +6270,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5202687",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642598849",
     "source": "pont",
@@ -6297,7 +6297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7518324",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-822227550",
     "source": "pont",
@@ -6326,7 +6326,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21129767",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653094657",
     "source": "pont",
@@ -6355,7 +6355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8860640",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-891385689",
     "source": "pont",
@@ -6384,7 +6384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25162292",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619589514",
     "source": "pont",
@@ -6413,7 +6413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4185360",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743673686",
     "source": "pont",
@@ -6442,7 +6442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16136450",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643048405",
     "source": "pont",
@@ -6471,7 +6471,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7573276",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696862541",
     "source": "pont",
@@ -6500,7 +6500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13213777",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652622300",
     "source": "pont",
@@ -6529,7 +6529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8794896",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743696676",
     "source": "pont",
@@ -6558,7 +6558,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16138338",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-900829168",
     "source": "pont",
@@ -6587,7 +6587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25591685",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-886666375",
     "source": "pont",
@@ -6616,7 +6616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24870513",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-895017839",
     "source": "pont",
@@ -6645,7 +6645,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25370613",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-816983475",
     "source": "pont",
@@ -6674,7 +6674,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20888555",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-902374969",
     "source": "pont",
@@ -6703,7 +6703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25696148",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-894963353",
     "source": "pont",
@@ -6732,7 +6732,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25370022",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-660204539",
     "source": "pont",
@@ -6761,7 +6761,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9736348",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614989535",
     "source": "pont",
@@ -6788,7 +6788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3375421",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-886012796",
     "source": "pont",
@@ -6817,7 +6817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24884730",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611507023",
     "source": "pont",
@@ -6846,7 +6846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2835689",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-815842163",
     "source": "pont",
@@ -6875,7 +6875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20805493",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-896022162",
     "source": "pont",
@@ -6904,7 +6904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25390065",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-885602647",
     "source": "pont",
@@ -6933,7 +6933,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24822716",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-886532595",
     "source": "pont",
@@ -6962,7 +6962,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24875553",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-887589803",
     "source": "pont",
@@ -6991,7 +6991,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24924851",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-891379448",
     "source": "pont",
@@ -7020,7 +7020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25179607",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-900793335",
     "source": "pont",
@@ -7049,7 +7049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25615028",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-891404720",
     "source": "pont",
@@ -7078,7 +7078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25173614",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-895216087",
     "source": "pont",
@@ -7107,7 +7107,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25337255",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-896804951",
     "source": "pont",
@@ -7136,7 +7136,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25417617",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685639260",
     "source": "pont",
@@ -7169,7 +7169,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12216724",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-745491385",
     "source": "pont",
@@ -7208,7 +7208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16260626",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614390203",
     "source": "pont",
@@ -7243,7 +7243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3291114",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-818156317",
     "source": "pont",
@@ -7278,7 +7278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20943700",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760099168",
     "source": "pont",
@@ -7313,7 +7313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17175961",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760110824",
     "source": "pont",
@@ -7347,7 +7347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17176672",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-782841768",
     "source": "pont",
@@ -7381,7 +7381,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18529187",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618468262",
     "source": "pont",
@@ -7415,7 +7415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3988502",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621371699",
     "source": "pont",
@@ -7449,7 +7449,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461632",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743377925",
     "source": "pont",
@@ -7485,7 +7485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16117030",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622946939",
     "source": "pont",
@@ -7517,7 +7517,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714353",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621367623",
     "source": "pont",
@@ -7552,7 +7552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461284",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615224198",
     "source": "pont",
@@ -7587,7 +7587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3409191",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616596160",
     "source": "pont",
@@ -7621,7 +7621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3646464",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699180974",
     "source": "pont",
@@ -7655,7 +7655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13359636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682113410",
     "source": "pont",
@@ -7691,7 +7691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11925980",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800905448",
     "source": "pont",
@@ -7725,7 +7725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19680495",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618752336",
     "source": "pont",
@@ -7755,7 +7755,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037227",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-868373566",
     "source": "pont",
@@ -7791,7 +7791,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23798255",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-766200330",
     "source": "pont",
@@ -7823,7 +7823,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17524398",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-711153741",
     "source": "pont",
@@ -7862,7 +7862,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14173649",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760129791",
     "source": "pont",
@@ -7896,7 +7896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17178049",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-859533260",
     "source": "pont",
@@ -7932,7 +7932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23246813",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-782829795",
     "source": "pont",
@@ -7963,7 +7963,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18528269",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630968289",
     "source": "pont",
@@ -7996,7 +7996,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6032411",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611922546",
     "source": "pont",
@@ -8027,7 +8027,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2900087",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-888490468",
     "source": "pont",
@@ -8063,7 +8063,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24973969",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652471771",
     "source": "pont",
@@ -8097,7 +8097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8765510",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637121617",
     "source": "pont",
@@ -8131,7 +8131,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6818692",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627816696",
     "source": "pont",
@@ -8163,7 +8163,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5543864",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622957286",
     "source": "pont",
@@ -8195,7 +8195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4716044",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-790454733",
     "source": "pont",
@@ -8231,7 +8231,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18998267",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611922429",
     "source": "pont",
@@ -8266,7 +8266,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2900078",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-686374234",
     "source": "pont",
@@ -8301,7 +8301,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12317247",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606530018",
     "source": "pont",
@@ -8333,7 +8333,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2011282",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-854389000",
     "source": "pont",
@@ -8368,7 +8368,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22883840",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619833376",
     "source": "pont",
@@ -8401,7 +8401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4226917",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619719547",
     "source": "pont",
@@ -8434,7 +8434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4207616",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615710561",
     "source": "pont",
@@ -8468,7 +8468,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3491348",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-798963263",
     "source": "pont",
@@ -8504,7 +8504,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19549148",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-900644933",
     "source": "pont",
@@ -8540,7 +8540,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25579195",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622948942",
     "source": "pont",
@@ -8573,7 +8573,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714720",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611922600",
     "source": "pont",
@@ -8608,7 +8608,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2900089",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622960648",
     "source": "pont",
@@ -8635,7 +8635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4716270",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-782824982",
     "source": "pont",
@@ -8665,7 +8665,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18513827",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617599870",
     "source": "pont",
@@ -8695,7 +8695,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830509",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-839330048",
     "source": "pont",
@@ -8731,7 +8731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22015126",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621371081",
     "source": "pont",
@@ -8766,7 +8766,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461573",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-732658187",
     "source": "pont",
@@ -8800,7 +8800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15424028",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634122244",
     "source": "pont",
@@ -8828,7 +8828,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6383979",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603524453",
     "source": "pont",
@@ -8859,7 +8859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565246",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-690972669",
     "source": "pont",
@@ -8895,7 +8895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12679569",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608155339",
     "source": "pont",
@@ -8927,7 +8927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2258375",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617585077",
     "source": "pont",
@@ -8955,7 +8955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3829177",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614390428",
     "source": "pont",
@@ -8990,7 +8990,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3291150",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-811094963",
     "source": "pont",
@@ -9026,7 +9026,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20567551",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618762795",
     "source": "pont",
@@ -9059,7 +9059,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4040450",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-649126369",
     "source": "pont",
@@ -9091,7 +9091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8260252",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620834603",
     "source": "pont",
@@ -9121,7 +9121,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4377825",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619832068",
     "source": "pont",
@@ -9155,7 +9155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4226657",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-770691755",
     "source": "pont",
@@ -9191,7 +9191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17793511",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621368335",
     "source": "pont",
@@ -9225,7 +9225,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461327",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618764159",
     "source": "pont",
@@ -9259,7 +9259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4040596",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-756368303",
     "source": "pont",
@@ -9296,7 +9296,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16957873",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-803436915",
     "source": "pont",
@@ -9330,7 +9330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19831095",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760132030",
     "source": "pont",
@@ -9362,7 +9362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17178187",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800913110",
     "source": "pont",
@@ -9395,7 +9395,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19681160",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619720727",
     "source": "pont",
@@ -9424,7 +9424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4207726",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-697116068",
     "source": "pont",
@@ -9462,7 +9462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13232087",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617595641",
     "source": "pont",
@@ -9492,7 +9492,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3829360",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611312330",
     "source": "pont",
@@ -9526,7 +9526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806763",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618756243",
     "source": "pont",
@@ -9557,7 +9557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4038436",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630967097",
     "source": "pont",
@@ -9590,7 +9590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6032272",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618756843",
     "source": "pont",
@@ -9621,7 +9621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4038669",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619833999",
     "source": "pont",
@@ -9654,7 +9654,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4226994",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630837848",
     "source": "pont",
@@ -9683,7 +9683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6005970",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626620059",
     "source": "pont",
@@ -9716,7 +9716,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5363936",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-731267293",
     "source": "pont",
@@ -9752,7 +9752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15342116",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743380022",
     "source": "pont",
@@ -9786,7 +9786,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16117132",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608566088",
     "source": "pont",
@@ -9819,7 +9819,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2338666",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615223236",
     "source": "pont",
@@ -9853,7 +9853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3409096",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-633932353",
     "source": "pont",
@@ -9886,7 +9886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6436496",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653511382",
     "source": "pont",
@@ -9921,7 +9921,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8922167",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-669955017",
     "source": "pont",
@@ -9957,7 +9957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11008731",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603524512",
     "source": "pont",
@@ -9989,7 +9989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565263",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-854169254",
     "source": "pont",
@@ -10024,7 +10024,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22905621",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603743712",
     "source": "pont",
@@ -10055,7 +10055,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1598703",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644704628",
     "source": "pont",
@@ -10086,7 +10086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7776437",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645370118",
     "source": "pont",
@@ -10114,7 +10114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7847318",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600193139",
     "source": "pont",
@@ -10146,7 +10146,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1031212",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-633770996",
     "source": "pont",
@@ -10174,7 +10174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6420158",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-762397088",
     "source": "pont",
@@ -10210,7 +10210,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17308309",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612925790",
     "source": "pont",
@@ -10243,7 +10243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3066550",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618757122",
     "source": "pont",
@@ -10273,7 +10273,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4038716",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622955221",
     "source": "pont",
@@ -10306,7 +10306,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715673",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608251463",
     "source": "pont",
@@ -10339,7 +10339,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2276856",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-699920325",
     "source": "pont",
@@ -10372,7 +10372,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13411629",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743381462",
     "source": "pont",
@@ -10408,7 +10408,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16117226",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602534650",
     "source": "pont",
@@ -10442,7 +10442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1403171",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611614125",
     "source": "pont",
@@ -10474,7 +10474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2852577",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608022264",
     "source": "pont",
@@ -10508,7 +10508,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2232316",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778424140",
     "source": "pont",
@@ -10544,7 +10544,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18237761",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760138004",
     "source": "pont",
@@ -10574,7 +10574,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17178517",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617689088",
     "source": "pont",
@@ -10604,7 +10604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3844743",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-875637279",
     "source": "pont",
@@ -10640,7 +10640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24242561",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617991545",
     "source": "pont",
@@ -10673,7 +10673,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3901310",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600728459",
     "source": "pont",
@@ -10706,7 +10706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1102783",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600433051",
     "source": "pont",
@@ -10735,7 +10735,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1063266",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633170719",
     "source": "pont",
@@ -10767,7 +10767,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6351691",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609420002",
     "source": "pont",
@@ -10801,7 +10801,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2491796",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616595902",
     "source": "pont",
@@ -10835,7 +10835,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3646432",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-615265820",
     "source": "pont",
@@ -10868,7 +10868,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3414754",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617598057",
     "source": "pont",
@@ -10898,7 +10898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830169",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622947900",
     "source": "pont",
@@ -10928,7 +10928,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714476",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630965163",
     "source": "pont",
@@ -10959,7 +10959,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6031769",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634547628",
     "source": "pont",
@@ -10992,7 +10992,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6509016",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-854191053",
     "source": "pont",
@@ -11021,7 +11021,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22905654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743383070",
     "source": "pont",
@@ -11056,7 +11056,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16117344",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778493536",
     "source": "pont",
@@ -11084,7 +11084,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18243590",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-970124851",
     "source": "pont",
@@ -11118,7 +11118,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29297171",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-912238060-2",
     "source": "pont",
@@ -11148,7 +11148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3145385",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603813305",
     "source": "pont",
@@ -11181,7 +11181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1610021",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629495547",
     "source": "pont",
@@ -11212,7 +11212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5788955",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609420325",
     "source": "pont",
@@ -11245,7 +11245,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2491838",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-667452690",
     "source": "pont",
@@ -11279,7 +11279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10810196",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618766659",
     "source": "pont",
@@ -11308,7 +11308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4041014",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622947312",
     "source": "pont",
@@ -11335,7 +11335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714386",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619441900",
     "source": "pont",
@@ -11367,7 +11367,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4154084",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-112321603-5",
     "source": "pont",
@@ -11397,7 +11397,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4040683",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618766255",
     "source": "pont",
@@ -11431,7 +11431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4040915",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646848758",
     "source": "pont",
@@ -11466,7 +11466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8021082",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601685995",
     "source": "pont",
@@ -11495,7 +11495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1252836",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622949674",
     "source": "pont",
@@ -11524,7 +11524,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714875",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622948514",
     "source": "pont",
@@ -11559,7 +11559,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714645",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608464952",
     "source": "pont",
@@ -11591,7 +11591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2318951",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600180352",
     "source": "pont",
@@ -11622,7 +11622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1029084",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-675546194",
     "source": "pont",
@@ -11658,7 +11658,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11452460",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610188007",
     "source": "pont",
@@ -11691,7 +11691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2633975",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606182428",
     "source": "pont",
@@ -11722,7 +11722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1962092",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622955047",
     "source": "pont",
@@ -11754,7 +11754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715667",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617597557",
     "source": "pont",
@@ -11783,7 +11783,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830006",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-912238865-1",
     "source": "pont",
@@ -11812,7 +11812,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3127622",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602612436",
     "source": "pont",
@@ -11846,7 +11846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1416328",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618011245",
     "source": "pont",
@@ -11879,7 +11879,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3905189",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-844816622",
     "source": "pont",
@@ -11915,7 +11915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22349636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679648336",
     "source": "pont",
@@ -11950,7 +11950,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11752847",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-853962998",
     "source": "pont",
@@ -11983,7 +11983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22910485",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608566550",
     "source": "pont",
@@ -12017,7 +12017,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2338749",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-725897988",
     "source": "pont",
@@ -12053,7 +12053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15004759",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622951767",
     "source": "pont",
@@ -12083,7 +12083,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715084",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602003760",
     "source": "pont",
@@ -12114,7 +12114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1307259",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-790454653",
     "source": "pont",
@@ -12150,7 +12150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18998255",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-854415450",
     "source": "pont",
@@ -12185,7 +12185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22883881",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746207629",
     "source": "pont",
@@ -12218,7 +12218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16312198",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651741366",
     "source": "pont",
@@ -12252,7 +12252,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8583513",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1004672388",
     "source": "pont",
@@ -12288,7 +12288,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/31688282",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-376974565",
     "source": "pont",
@@ -12317,7 +12317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/62830",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-735021796",
     "source": "pont",
@@ -12355,7 +12355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15588853",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667451505",
     "source": "pont",
@@ -12389,7 +12389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10810112",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608075043",
     "source": "pont",
@@ -12421,7 +12421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2241467",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760126596",
     "source": "pont",
@@ -12452,7 +12452,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17177801",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-848205950",
     "source": "pont",
@@ -12484,7 +12484,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22577427",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611312515",
     "source": "pont",
@@ -12516,7 +12516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806781",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-951669653",
     "source": "pont",
@@ -12552,7 +12552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28188455",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606351356",
     "source": "pont",
@@ -12582,7 +12582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1987584",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644340260",
     "source": "pont",
@@ -12614,7 +12614,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7712112",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-782772729",
     "source": "pont",
@@ -12650,7 +12650,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18524264",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657787792",
     "source": "pont",
@@ -12682,7 +12682,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9434871",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628798044",
     "source": "pont",
@@ -12712,7 +12712,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5685397",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619720112",
     "source": "pont",
@@ -12745,7 +12745,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4207685",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804128474",
     "source": "pont",
@@ -12781,7 +12781,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19871393",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654254769",
     "source": "pont",
@@ -12810,7 +12810,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9005422",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642625760",
     "source": "pont",
@@ -12840,7 +12840,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7520826",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746209996",
     "source": "pont",
@@ -12873,7 +12873,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16312686",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618751003",
     "source": "pont",
@@ -12907,7 +12907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037002",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-904283244",
     "source": "pont",
@@ -12935,7 +12935,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25790606",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699921685",
     "source": "pont",
@@ -12967,7 +12967,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13411694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617596963",
     "source": "pont",
@@ -12995,7 +12995,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3829820",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601691351",
     "source": "pont",
@@ -13030,7 +13030,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1253756",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-680881931",
     "source": "pont",
@@ -13066,7 +13066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11858156",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-984616085",
     "source": "pont",
@@ -13102,7 +13102,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30308126",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680880850",
     "source": "pont",
@@ -13138,7 +13138,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11858065",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622948443",
     "source": "pont",
@@ -13171,7 +13171,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714641",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612356291",
     "source": "pont",
@@ -13205,7 +13205,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2972920",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603630020",
     "source": "pont",
@@ -13239,7 +13239,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1582067",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-668501672",
     "source": "pont",
@@ -13271,7 +13271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10901523",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641349909",
     "source": "pont",
@@ -13306,7 +13306,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7351563",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606351601",
     "source": "pont",
@@ -13333,7 +13333,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1987611",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618270558",
     "source": "pont",
@@ -13362,7 +13362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3951456",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606439037",
     "source": "pont",
@@ -13394,7 +13394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2000062",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618757519",
     "source": "pont",
@@ -13426,7 +13426,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4038829",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667453637",
     "source": "pont",
@@ -13461,7 +13461,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10810266",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636660601",
     "source": "pont",
@@ -13488,7 +13488,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6767850",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600187666",
     "source": "pont",
@@ -13520,7 +13520,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1030319",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618758289",
     "source": "pont",
@@ -13550,7 +13550,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4039148",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-745525117",
     "source": "pont",
@@ -13581,7 +13581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16262866",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685401006",
     "source": "pont",
@@ -13618,7 +13618,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12203435",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610187020",
     "source": "pont",
@@ -13648,7 +13648,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2633882",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618754991",
     "source": "pont",
@@ -13682,7 +13682,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037503",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-848252843",
     "source": "pont",
@@ -13718,7 +13718,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22571594",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621372116",
     "source": "pont",
@@ -13752,7 +13752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461684",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624441695",
     "source": "pont",
@@ -13787,7 +13787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4956118",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601691249",
     "source": "pont",
@@ -13821,7 +13821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1253747",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613460096",
     "source": "pont",
@@ -13849,7 +13849,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3145380",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700662714",
     "source": "pont",
@@ -13882,7 +13882,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13469168",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625226495",
     "source": "pont",
@@ -13912,7 +13912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5117443",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600280630",
     "source": "pont",
@@ -13939,7 +13939,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1043310",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608074874",
     "source": "pont",
@@ -13970,7 +13970,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2241437",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600096414",
     "source": "pont",
@@ -13997,7 +13997,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015232",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698378527",
     "source": "pont",
@@ -14027,7 +14027,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13308634",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615266511",
     "source": "pont",
@@ -14062,7 +14062,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3414798",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622956219",
     "source": "pont",
@@ -14091,7 +14091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715879",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617598483",
     "source": "pont",
@@ -14122,7 +14122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830276",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600193106",
     "source": "pont",
@@ -14150,7 +14150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1031209",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-744050564",
     "source": "pont",
@@ -14182,7 +14182,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16159656",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612419181",
     "source": "pont",
@@ -14214,7 +14214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2982381",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-920325042",
     "source": "pont",
@@ -14250,7 +14250,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26627711",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-762209117",
     "source": "pont",
@@ -14281,7 +14281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17298258",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608251216",
     "source": "pont",
@@ -14312,7 +14312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2276834",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611312265",
     "source": "pont",
@@ -14347,7 +14347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806760",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663096597",
     "source": "pont",
@@ -14380,7 +14380,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10431682",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-904294355",
     "source": "pont",
@@ -14415,7 +14415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25796796",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615224790",
     "source": "pont",
@@ -14450,7 +14450,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3409257",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600326691",
     "source": "pont",
@@ -14483,7 +14483,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1049700",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618750239",
     "source": "pont",
@@ -14512,7 +14512,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4036936",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-866802337",
     "source": "pont",
@@ -14548,7 +14548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23672860",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1030364817",
     "source": "pont",
@@ -14581,7 +14581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33280676",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607406623",
     "source": "pont",
@@ -14614,7 +14614,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2120956",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609406108",
     "source": "pont",
@@ -14646,7 +14646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2488958",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611647340",
     "source": "pont",
@@ -14681,7 +14681,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2858294",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603880096",
     "source": "pont",
@@ -14712,7 +14712,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1620956",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600996704",
     "source": "pont",
@@ -14743,7 +14743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144104",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608909784",
     "source": "pont",
@@ -14773,7 +14773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2399849",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610158671",
     "source": "pont",
@@ -14805,7 +14805,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2629710",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622956034",
     "source": "pont",
@@ -14832,7 +14832,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715804",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601628937",
     "source": "pont",
@@ -14864,7 +14864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1243027",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618030908",
     "source": "pont",
@@ -14897,7 +14897,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3909056",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-765125994",
     "source": "pont",
@@ -14928,7 +14928,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17457637",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650490308",
     "source": "pont",
@@ -14955,7 +14955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8441281",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637121389",
     "source": "pont",
@@ -14989,7 +14989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6818650",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603512364",
     "source": "pont",
@@ -15023,7 +15023,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1563817",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625227182",
     "source": "pont",
@@ -15051,7 +15051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5117466",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622954597",
     "source": "pont",
@@ -15085,7 +15085,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715651",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617383890",
     "source": "pont",
@@ -15116,7 +15116,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3791708",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612263294",
     "source": "pont",
@@ -15150,7 +15150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2956387",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-657792451",
     "source": "pont",
@@ -15178,7 +15178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9435341",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610387995",
     "source": "pont",
@@ -15207,7 +15207,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2670954",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-640057401",
     "source": "pont",
@@ -15241,7 +15241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7200287",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612395736",
     "source": "pont",
@@ -15276,7 +15276,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2977881",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641349360",
     "source": "pont",
@@ -15309,7 +15309,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7351060",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654849369",
     "source": "pont",
@@ -15337,7 +15337,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9079786",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615872792",
     "source": "pont",
@@ -15370,7 +15370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3517676",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615999110",
     "source": "pont",
@@ -15397,7 +15397,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3539830",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712838909",
     "source": "pont",
@@ -15432,7 +15432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14272664",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-739031015",
     "source": "pont",
@@ -15466,7 +15466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15830408",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632217057",
     "source": "pont",
@@ -15493,7 +15493,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6226307",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606529976",
     "source": "pont",
@@ -15527,7 +15527,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2011279",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606546883",
     "source": "pont",
@@ -15561,7 +15561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2013321",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622946678",
     "source": "pont",
@@ -15591,7 +15591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4714327",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679645698",
     "source": "pont",
@@ -15622,7 +15622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11752637",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630963759",
     "source": "pont",
@@ -15655,7 +15655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6031309",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610147257",
     "source": "pont",
@@ -15688,7 +15688,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2627716",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618140663",
     "source": "pont",
@@ -15721,7 +15721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3927800",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619832792",
     "source": "pont",
@@ -15753,7 +15753,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4226808",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608537369",
     "source": "pont",
@@ -15786,7 +15786,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2333340",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-936060124",
     "source": "pont",
@@ -15822,7 +15822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27418965",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610187207",
     "source": "pont",
@@ -15851,7 +15851,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2633897",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655856410",
     "source": "pont",
@@ -15883,7 +15883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9202734",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600186521",
     "source": "pont",
@@ -15914,7 +15914,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1030138",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606351763",
     "source": "pont",
@@ -15941,7 +15941,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1987626",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-960835833",
     "source": "pont",
@@ -15980,7 +15980,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28724223",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-782738233",
     "source": "pont",
@@ -16015,7 +16015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18522260",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600965636",
     "source": "pont",
@@ -16047,7 +16047,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1139095",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658843915",
     "source": "pont",
@@ -16082,7 +16082,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9571212",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605621745",
     "source": "pont",
@@ -16115,7 +16115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1882076",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627344021",
     "source": "pont",
@@ -16147,7 +16147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5479856",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-780564317",
     "source": "pont",
@@ -16181,7 +16181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18381110",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-975632685",
     "source": "pont",
@@ -16214,7 +16214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29693669",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603527656",
     "source": "pont",
@@ -16247,7 +16247,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565735",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-427776565",
     "source": "pont",
@@ -16278,7 +16278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/71297",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600741732",
     "source": "pont",
@@ -16308,7 +16308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1104631",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614412569",
     "source": "pont",
@@ -16343,7 +16343,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3294364",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738372218",
     "source": "pont",
@@ -16377,7 +16377,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15788592",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-912445502-1",
     "source": "pont",
@@ -16407,7 +16407,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14122135",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653255421",
     "source": "pont",
@@ -16435,7 +16435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8866307",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617595670",
     "source": "pont",
@@ -16465,7 +16465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3829363",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-378438589",
     "source": "pont",
@@ -16497,7 +16497,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/63074",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694527054",
     "source": "pont",
@@ -16535,7 +16535,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13031308",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-803902510",
     "source": "pont",
@@ -16567,7 +16567,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19856740",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-744053188",
     "source": "pont",
@@ -16602,7 +16602,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16159762",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668478022",
     "source": "pont",
@@ -16632,7 +16632,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10899618",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-765123262",
     "source": "pont",
@@ -16665,7 +16665,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17457432",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609062645",
     "source": "pont",
@@ -16693,7 +16693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2427084",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771934188",
     "source": "pont",
@@ -16726,7 +16726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17871475",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685911811",
     "source": "pont",
@@ -16754,7 +16754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12240181",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625226261",
     "source": "pont",
@@ -16790,7 +16790,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5117432",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609842517",
     "source": "pont",
@@ -16823,7 +16823,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2574081",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635472390",
     "source": "pont",
@@ -16855,7 +16855,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6590491",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615999143",
     "source": "pont",
@@ -16888,7 +16888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3539834",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650462593",
     "source": "pont",
@@ -16917,7 +16917,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8438703",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655668118",
     "source": "pont",
@@ -16946,7 +16946,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9181911",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617595338",
     "source": "pont",
@@ -16977,7 +16977,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3829246",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-112148984-2",
     "source": "pont",
@@ -17008,7 +17008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1923340",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607406538",
     "source": "pont",
@@ -17043,7 +17043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2120944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608225337",
     "source": "pont",
@@ -17076,7 +17076,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2271882",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637238685",
     "source": "pont",
@@ -17106,7 +17106,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6727555",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609288715",
     "source": "pont",
@@ -17139,7 +17139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2466579",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-761744602",
     "source": "pont",
@@ -17175,7 +17175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17266233",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710812730",
     "source": "pont",
@@ -17209,7 +17209,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14152856",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-834410195",
     "source": "pont",
@@ -17241,7 +17241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21772638",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603248270",
     "source": "pont",
@@ -17275,7 +17275,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1522087",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615520125",
     "source": "pont",
@@ -17305,7 +17305,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3456604",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1179684286",
     "source": "pont",
@@ -17339,7 +17339,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/66894067",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601687701",
     "source": "pont",
@@ -17366,7 +17366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1253217",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612925513",
     "source": "pont",
@@ -17394,7 +17394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3066534",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641640526",
     "source": "pont",
@@ -17424,7 +17424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7390297",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600947979",
     "source": "pont",
@@ -17451,7 +17451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1136396",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614303288",
     "source": "pont",
@@ -17479,7 +17479,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3281233",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-697164043",
     "source": "pont",
@@ -17510,7 +17510,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13211077",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707308090",
     "source": "pont",
@@ -17542,7 +17542,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13923893",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611312609",
     "source": "pont",
@@ -17572,7 +17572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806820",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617597789",
     "source": "pont",
@@ -17602,7 +17602,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830094",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646846087",
     "source": "pont",
@@ -17637,7 +17637,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8020892",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616830721",
     "source": "pont",
@@ -17670,7 +17670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3688684",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112141609-3",
     "source": "pont",
@@ -17700,7 +17700,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2031663",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738801801",
     "source": "pont",
@@ -17736,7 +17736,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15809489",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667449207",
     "source": "pont",
@@ -17771,7 +17771,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10809962",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-677117487",
     "source": "pont",
@@ -17803,7 +17803,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11557565",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-678695305",
     "source": "pont",
@@ -17839,7 +17839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11672912",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619289716",
     "source": "pont",
@@ -17872,7 +17872,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4137559",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687526351",
     "source": "pont",
@@ -17907,7 +17907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12423311",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-791076961",
     "source": "pont",
@@ -17939,7 +17939,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19034987",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607459011",
     "source": "pont",
@@ -17967,7 +17967,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2130220",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787916462",
     "source": "pont",
@@ -17996,7 +17996,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18845302",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638995698",
     "source": "pont",
@@ -18024,7 +18024,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7073342",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600206158",
     "source": "pont",
@@ -18054,7 +18054,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1033059",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-992611152R-7",
     "source": "pont",
@@ -18081,7 +18081,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta рюкзак (арт. 992611152R-7)",
     "sourceUrl": "https://pont.uz/product/25585852",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1073702217",
     "source": "pont",
@@ -18115,7 +18115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38988380",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602303364",
     "source": "pont",
@@ -18142,7 +18142,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1362090",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650325339",
     "source": "pont",
@@ -18178,7 +18178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8420894",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654315146",
     "source": "pont",
@@ -18208,7 +18208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9013717",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617598427",
     "source": "pont",
@@ -18236,7 +18236,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830271",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622959322",
     "source": "pont",
@@ -18268,7 +18268,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4716163",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-227022607",
     "source": "pont",
@@ -18297,7 +18297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37838",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-438078565",
     "source": "pont",
@@ -18325,7 +18325,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/73014",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603513107",
     "source": "pont",
@@ -18357,7 +18357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1563959",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603870651",
     "source": "pont",
@@ -18388,7 +18388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1619547",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605881871",
     "source": "pont",
@@ -18419,7 +18419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1918876",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601153080",
     "source": "pont",
@@ -18446,7 +18446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1166844",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607768092",
     "source": "pont",
@@ -18477,7 +18477,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2183748",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610328249",
     "source": "pont",
@@ -18509,7 +18509,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2660577",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-112318040-5",
     "source": "pont",
@@ -18540,7 +18540,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3753184",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679633904",
     "source": "pont",
@@ -18574,7 +18574,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11751387",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623026119",
     "source": "pont",
@@ -18608,7 +18608,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4726892",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-476820542",
     "source": "pont",
@@ -18635,7 +18635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/79471",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-631276378",
     "source": "pont",
@@ -18667,7 +18667,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6074720",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637679628",
     "source": "pont",
@@ -18698,7 +18698,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6878158",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-736556691",
     "source": "pont",
@@ -18733,7 +18733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15662397",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601228760",
     "source": "pont",
@@ -18765,7 +18765,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1178914",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-11741105-14",
     "source": "pont",
@@ -18794,7 +18794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1446713",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603527495",
     "source": "pont",
@@ -18826,7 +18826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565641",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-670683387",
     "source": "pont",
@@ -18853,7 +18853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11069160",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641975287",
     "source": "pont",
@@ -18884,7 +18884,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7434432",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611386959",
     "source": "pont",
@@ -18911,7 +18911,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2817776",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-627500199",
     "source": "pont",
@@ -18945,7 +18945,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5504969",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604277928",
     "source": "pont",
@@ -18977,7 +18977,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1681007",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-821791995",
     "source": "pont",
@@ -19013,7 +19013,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21055619",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617335450",
     "source": "pont",
@@ -19046,7 +19046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3782679",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639669283",
     "source": "pont",
@@ -19077,7 +19077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7159202",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618755117",
     "source": "pont",
@@ -19104,7 +19104,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037516",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663099006",
     "source": "pont",
@@ -19137,7 +19137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10432538",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651296795",
     "source": "pont",
@@ -19172,7 +19172,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8533569",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600952484",
     "source": "pont",
@@ -19206,7 +19206,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1137144",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606125559",
     "source": "pont",
@@ -19236,7 +19236,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1954911",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612486399",
     "source": "pont",
@@ -19268,7 +19268,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2994108",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-782777922",
     "source": "pont",
@@ -19304,7 +19304,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18524510",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602389845",
     "source": "pont",
@@ -19333,7 +19333,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377336",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-679652098",
     "source": "pont",
@@ -19363,7 +19363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11753135",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-805858028",
     "source": "pont",
@@ -19398,7 +19398,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19973188",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635791237",
     "source": "pont",
@@ -19432,7 +19432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6656866",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609918208",
     "source": "pont",
@@ -19461,7 +19461,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2588045",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601228485",
     "source": "pont",
@@ -19492,7 +19492,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1178892",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-943441543",
     "source": "pont",
@@ -19525,7 +19525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27818118",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606608758",
     "source": "pont",
@@ -19557,7 +19557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2022232",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-781594480",
     "source": "pont",
@@ -19588,7 +19588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18459907",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652810670",
     "source": "pont",
@@ -19618,7 +19618,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8823799",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-640059031",
     "source": "pont",
@@ -19648,7 +19648,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7200466",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-97842607",
     "source": "pont",
@@ -19676,7 +19676,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16308",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655807844",
     "source": "pont",
@@ -19704,7 +19704,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9195465",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619048025",
     "source": "pont",
@@ -19737,7 +19737,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4096181",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610187065",
     "source": "pont",
@@ -19767,7 +19767,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2633891",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615999029",
     "source": "pont",
@@ -19800,7 +19800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3539824",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-122431102S-16",
     "source": "pont",
@@ -19831,7 +19831,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12685478",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112118820-5",
     "source": "pont",
@@ -19862,7 +19862,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1249384",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781408132",
     "source": "pont",
@@ -19896,7 +19896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18431886",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622966196",
     "source": "pont",
@@ -19924,7 +19924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4717068",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655551296",
     "source": "pont",
@@ -19955,7 +19955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9168357",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741748264",
     "source": "pont",
@@ -19984,7 +19984,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16005405",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616830615",
     "source": "pont",
@@ -20013,7 +20013,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3688658",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-372126607",
     "source": "pont",
@@ -20042,7 +20042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/62022",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-11821166-1",
     "source": "pont",
@@ -20072,7 +20072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/53797",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112148073-1",
     "source": "pont",
@@ -20103,7 +20103,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2130427",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608670084",
     "source": "pont",
@@ -20133,7 +20133,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2359552",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619982396",
     "source": "pont",
@@ -20160,7 +20160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4249106",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622966802",
     "source": "pont",
@@ -20188,7 +20188,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4717153",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654256775",
     "source": "pont",
@@ -20221,7 +20221,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9006255",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622145758",
     "source": "pont",
@@ -20254,7 +20254,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4582043",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-629340550",
     "source": "pont",
@@ -20291,7 +20291,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-656397591",
     "source": "pont",
@@ -20324,7 +20324,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9262328",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682814121",
     "source": "pont",
@@ -20359,7 +20359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12005987",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618192231",
     "source": "pont",
@@ -20388,7 +20388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3937714",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620838083",
     "source": "pont",
@@ -20420,7 +20420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4378174",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665376686",
     "source": "pont",
@@ -20449,7 +20449,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10644224",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-900504210",
     "source": "pont",
@@ -20481,7 +20481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25583790",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688299661",
     "source": "pont",
@@ -20511,7 +20511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12487785",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-683432820",
     "source": "pont",
@@ -20539,7 +20539,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12054559",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654399359",
     "source": "pont",
@@ -20572,7 +20572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9023013",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-657790777",
     "source": "pont",
@@ -20604,7 +20604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9435171",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600987368",
     "source": "pont",
@@ -20635,7 +20635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1142585",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602538238",
     "source": "pont",
@@ -20662,7 +20662,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1403738",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679636150",
     "source": "pont",
@@ -20694,7 +20694,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11751614",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-690846093",
     "source": "pont",
@@ -20728,7 +20728,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12670025",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635215068",
     "source": "pont",
@@ -20760,7 +20760,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6582826",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617167155",
     "source": "pont",
@@ -20794,7 +20794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3751437",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607952931",
     "source": "pont",
@@ -20824,7 +20824,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2219326",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603524269",
     "source": "pont",
@@ -20857,7 +20857,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565184",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618750200",
     "source": "pont",
@@ -20884,7 +20884,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4036932",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654256018",
     "source": "pont",
@@ -20919,7 +20919,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9006122",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-801082426",
     "source": "pont",
@@ -20954,7 +20954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19691760",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648849293",
     "source": "pont",
@@ -20987,7 +20987,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8232235",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611614044",
     "source": "pont",
@@ -21020,7 +21020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2852565",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729800638",
     "source": "pont",
@@ -21051,7 +21051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15238238",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600330810",
     "source": "pont",
@@ -21084,7 +21084,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1050249",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600262259",
     "source": "pont",
@@ -21113,7 +21113,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1040711",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601556508",
     "source": "pont",
@@ -21146,7 +21146,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1230713",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600091542",
     "source": "pont",
@@ -21178,7 +21178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1014553",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601609482",
     "source": "pont",
@@ -21211,7 +21211,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1239818",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-112311107-6",
     "source": "pont",
@@ -21241,7 +21241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3830141",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-181242542",
     "source": "pont",
@@ -21270,7 +21270,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30208",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603870869",
     "source": "pont",
@@ -21301,7 +21301,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1619616",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615001879",
     "source": "pont",
@@ -21331,7 +21331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3377500",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627233629",
     "source": "pont",
@@ -21359,7 +21359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5439356",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603527826",
     "source": "pont",
@@ -21389,7 +21389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565751",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655027595",
     "source": "pont",
@@ -21422,7 +21422,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9111578",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817753364",
     "source": "pont",
@@ -21458,7 +21458,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20899231",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663427040",
     "source": "pont",
@@ -21488,7 +21488,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10476165",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-992611152R-4",
     "source": "pont",
@@ -21510,7 +21510,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta Kyrie Series Backpack White",
     "sourceUrl": "https://pont.uz/product/25238772",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-666153725",
     "source": "pont",
@@ -21546,7 +21546,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10707197",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644778211",
     "source": "pont",
@@ -21573,7 +21573,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7785990",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-678382810",
     "source": "pont",
@@ -21606,7 +21606,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11649500",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-689939673",
     "source": "pont",
@@ -21634,7 +21634,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12590477",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639882903",
     "source": "pont",
@@ -21661,7 +21661,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7156357",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-913137174",
     "source": "pont",
@@ -21697,7 +21697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26173777",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649126774",
     "source": "pont",
@@ -21731,7 +21731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8260286",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601841389",
     "source": "pont",
@@ -21762,7 +21762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1278659",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602386734",
     "source": "pont",
@@ -21790,7 +21790,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377029",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-670660719",
     "source": "pont",
@@ -21819,7 +21819,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11067728",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777028100",
     "source": "pont",
@@ -21849,7 +21849,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18156103",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804964821",
     "source": "pont",
@@ -21882,7 +21882,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19918040",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617172317",
     "source": "pont",
@@ -21912,7 +21912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3752248",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-965130636",
     "source": "pont",
@@ -21944,7 +21944,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28974297",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614412747",
     "source": "pont",
@@ -21979,7 +21979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3294491",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619289182",
     "source": "pont",
@@ -22007,7 +22007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4137481",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682837225",
     "source": "pont",
@@ -22042,7 +22042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12007620",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-866791152",
     "source": "pont",
@@ -22078,7 +22078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23684603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-992611155R-1",
     "source": "pont",
@@ -22097,7 +22097,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta Irving Series Backpack",
     "sourceUrl": "https://pont.uz/product/31278853",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604957520",
     "source": "pont",
@@ -22130,7 +22130,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1782384",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622956942",
     "source": "pont",
@@ -22159,7 +22159,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4715997",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602777176",
     "source": "pont",
@@ -22189,7 +22189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1446227",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654790222",
     "source": "pont",
@@ -22218,7 +22218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9074183",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-851698149",
     "source": "pont",
@@ -22252,7 +22252,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22723955",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611613654",
     "source": "pont",
@@ -22279,7 +22279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2852532",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-617381343",
     "source": "pont",
@@ -22312,7 +22312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3790560",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-146544565",
     "source": "pont",
@@ -22345,7 +22345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24425",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622494308",
     "source": "pont",
@@ -22379,7 +22379,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4640547",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600377514",
     "source": "pont",
@@ -22406,7 +22406,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1056187",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600785105",
     "source": "pont",
@@ -22434,7 +22434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1110990",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112211103-2",
     "source": "pont",
@@ -22464,7 +22464,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2241453",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637555576",
     "source": "pont",
@@ -22495,7 +22495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6850109",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603956437",
     "source": "pont",
@@ -22522,7 +22522,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1632754",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-624440917",
     "source": "pont",
@@ -22550,7 +22550,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4956045",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629337408",
     "source": "pont",
@@ -22581,7 +22581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5765742",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-641973996",
     "source": "pont",
@@ -22614,7 +22614,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7434333",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-823532709",
     "source": "pont",
@@ -22649,7 +22649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21144836",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729470842",
     "source": "pont",
@@ -22685,7 +22685,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15216117",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-835244580",
     "source": "pont",
@@ -22718,7 +22718,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21818913",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600345954",
     "source": "pont",
@@ -22750,7 +22750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1052023",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609151833",
     "source": "pont",
@@ -22777,7 +22777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2442204",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617584225",
     "source": "pont",
@@ -22807,7 +22807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3828983",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-625017601",
     "source": "pont",
@@ -22838,7 +22838,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5075959",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627521113",
     "source": "pont",
@@ -22865,7 +22865,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5507324",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602385271",
     "source": "pont",
@@ -22895,7 +22895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1376811",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611179503",
     "source": "pont",
@@ -22929,7 +22929,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2786929",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615999585",
     "source": "pont",
@@ -22958,7 +22958,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3539987",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617688634",
     "source": "pont",
@@ -22991,7 +22991,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3844710",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-912326962-3",
     "source": "pont",
@@ -23020,7 +23020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4344063",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612770607",
     "source": "pont",
@@ -23049,7 +23049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3040865",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-648862103",
     "source": "pont",
@@ -23082,7 +23082,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8233229",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624757277",
     "source": "pont",
@@ -23117,7 +23117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5026192",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-773734494",
     "source": "pont",
@@ -23153,7 +23153,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17958374",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648862141",
     "source": "pont",
@@ -23182,7 +23182,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8233233",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700526618",
     "source": "pont",
@@ -23214,7 +23214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13456199",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112445589-3",
     "source": "pont",
@@ -23244,7 +23244,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16240094",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-866822381",
     "source": "pont",
@@ -23280,7 +23280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23665442",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-938676376",
     "source": "pont",
@@ -23316,7 +23316,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27550228",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637667302",
     "source": "pont",
@@ -23350,7 +23350,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6876604",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642454520",
     "source": "pont",
@@ -23386,7 +23386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7498753",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694513299",
     "source": "pont",
@@ -23413,7 +23413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13031097",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-726636145",
     "source": "pont",
@@ -23441,7 +23441,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15052358",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-744047218",
     "source": "pont",
@@ -23476,7 +23476,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16159518",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771831091",
     "source": "pont",
@@ -23507,7 +23507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17863833",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-697077453",
     "source": "pont",
@@ -23535,7 +23535,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13193303",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800273076",
     "source": "pont",
@@ -23566,7 +23566,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19632263",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702789277",
     "source": "pont",
@@ -23599,7 +23599,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13625712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-828213763",
     "source": "pont",
@@ -23633,7 +23633,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21420477",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619288911",
     "source": "pont",
@@ -23661,7 +23661,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4137430",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718483614",
     "source": "pont",
@@ -23691,7 +23691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14609684",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648862028",
     "source": "pont",
@@ -23721,7 +23721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8233224",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012859552",
     "source": "pont",
@@ -23757,7 +23757,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32134944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627753701",
     "source": "pont",
@@ -23788,7 +23788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5536485",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-641407759",
     "source": "pont",
@@ -23821,7 +23821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7360063",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673333780",
     "source": "pont",
@@ -23850,7 +23850,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11278828",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798789114",
     "source": "pont",
@@ -23878,7 +23878,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19538009",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-727695172",
     "source": "pont",
@@ -23906,7 +23906,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15122303",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771694575",
     "source": "pont",
@@ -23937,7 +23937,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17856755",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-992611351R-4",
     "source": "pont",
@@ -23965,7 +23965,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27370813",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-240084565",
     "source": "pont",
@@ -23997,7 +23997,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/40015",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602255727",
     "source": "pont",
@@ -24031,7 +24031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1346044",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A824351581",
     "source": "pont",
@@ -24052,7 +24052,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta аксессуары (арт. A824351581)",
     "sourceUrl": "https://pont.uz/product/11699638",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800274651",
     "source": "pont",
@@ -24085,7 +24085,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19632400",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-907326025",
     "source": "pont",
@@ -24114,7 +24114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25920265",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-966909513",
     "source": "pont",
@@ -24147,7 +24147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29121315",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-494148544",
     "source": "pont",
@@ -24178,7 +24178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82359",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609709185",
     "source": "pont",
@@ -24209,7 +24209,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2549472",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626480078",
     "source": "pont",
@@ -24240,7 +24240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5313605",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634580757",
     "source": "pont",
@@ -24274,7 +24274,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6512891",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-172421113-3",
     "source": "pont",
@@ -24301,7 +24301,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9202395",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673258458",
     "source": "pont",
@@ -24332,7 +24332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11273058",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-739564100",
     "source": "pont",
@@ -24362,7 +24362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15865195",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192441533R-1",
     "source": "pont",
@@ -24382,7 +24382,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta Beanie",
     "sourceUrl": "https://pont.uz/product/16592256",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618176841",
     "source": "pont",
@@ -24409,7 +24409,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3933942",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610187685",
     "source": "pont",
@@ -24437,7 +24437,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2633956",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618011473",
     "source": "pont",
@@ -24467,7 +24467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3905220",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622404117",
     "source": "pont",
@@ -24501,7 +24501,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4624164",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634546906",
     "source": "pont",
@@ -24529,7 +24529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6508934",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-678449476",
     "source": "pont",
@@ -24557,7 +24557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11647735",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-733043863",
     "source": "pont",
@@ -24588,7 +24588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15447594",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-784521324",
     "source": "pont",
@@ -24619,7 +24619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18639252",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112041101-1",
     "source": "pont",
@@ -24649,7 +24649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144080",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112338053-4",
     "source": "pont",
@@ -24677,7 +24677,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4728736",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610785667",
     "source": "pont",
@@ -24706,7 +24706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2732270",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-721130181",
     "source": "pont",
@@ -24741,7 +24741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14735767",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600957740",
     "source": "pont",
@@ -24774,7 +24774,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1137856",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601576900",
     "source": "pont",
@@ -24801,7 +24801,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1234349",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602383084",
     "source": "pont",
@@ -24833,7 +24833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1376552",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607031667",
     "source": "pont",
@@ -24863,7 +24863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2074468",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612281021",
     "source": "pont",
@@ -24894,7 +24894,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2959567",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610038809",
     "source": "pont",
@@ -24921,7 +24921,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2607211",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600821226",
     "source": "pont",
@@ -24952,7 +24952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1116259",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618752959",
     "source": "pont",
@@ -24984,7 +24984,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037289",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781281465",
     "source": "pont",
@@ -25020,7 +25020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18434965",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620837209",
     "source": "pont",
@@ -25055,7 +25055,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4378074",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-91926971-7",
     "source": "pont",
@@ -25086,7 +25086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30209",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601057713",
     "source": "pont",
@@ -25119,7 +25119,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1153376",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602988496",
     "source": "pont",
@@ -25153,7 +25153,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1476572",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-781590887",
     "source": "pont",
@@ -25184,7 +25184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18459681",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-391872565",
     "source": "pont",
@@ -25213,7 +25213,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/65313",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600996747",
     "source": "pont",
@@ -25241,7 +25241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144107",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112241103-2",
     "source": "pont",
@@ -25271,7 +25271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3409055",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616867356",
     "source": "pont",
@@ -25301,7 +25301,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3695530",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-646812568",
     "source": "pont",
@@ -25335,7 +25335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8017352",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713780704",
     "source": "pont",
@@ -25366,7 +25366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14344821",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-866828581",
     "source": "pont",
@@ -25402,7 +25402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23684623",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600794277",
     "source": "pont",
@@ -25432,7 +25432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1112270",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112041612-1",
     "source": "pont",
@@ -25462,7 +25462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1171263",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601363296",
     "source": "pont",
@@ -25491,7 +25491,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198666",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112338501-3",
     "source": "pont",
@@ -25521,7 +25521,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4451021",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622403149",
     "source": "pont",
@@ -25555,7 +25555,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4624055",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600379864",
     "source": "pont",
@@ -25584,7 +25584,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1056488",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-602385481",
     "source": "pont",
@@ -25613,7 +25613,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1376846",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602389925",
     "source": "pont",
@@ -25646,7 +25646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377342",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618764547",
     "source": "pont",
@@ -25676,7 +25676,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4040635",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-493866559",
     "source": "pont",
@@ -25706,7 +25706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82312",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605812978",
     "source": "pont",
@@ -25738,7 +25738,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1908800",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629088821",
     "source": "pont",
@@ -25769,7 +25769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5730683",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-774442549",
     "source": "pont",
@@ -25802,7 +25802,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17993422",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610458493",
     "source": "pont",
@@ -25833,7 +25833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2682346",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698358721",
     "source": "pont",
@@ -25868,7 +25868,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13307501",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603951976",
     "source": "pont",
@@ -25900,7 +25900,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1632186",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628647829",
     "source": "pont",
@@ -25934,7 +25934,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5664677",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-893580983",
     "source": "pont",
@@ -25967,7 +25967,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25276645",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608466341",
     "source": "pont",
@@ -26000,7 +26000,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2319086",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617434986",
     "source": "pont",
@@ -26027,7 +26027,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3803379",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609260822",
     "source": "pont",
@@ -26057,7 +26057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2460937",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-873709597",
     "source": "pont",
@@ -26091,7 +26091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24030790",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-645091589",
     "source": "pont",
@@ -26122,7 +26122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7809709",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605978450",
     "source": "pont",
@@ -26151,7 +26151,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1932195",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607409406",
     "source": "pont",
@@ -26184,7 +26184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2122376",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-962348725-4",
     "source": "pont",
@@ -26212,7 +26212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7988574",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650699671",
     "source": "pont",
@@ -26240,7 +26240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8465389",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612925377",
     "source": "pont",
@@ -26272,7 +26272,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3066518",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618240279",
     "source": "pont",
@@ -26299,7 +26299,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3944900",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-644541078",
     "source": "pont",
@@ -26335,7 +26335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7758371",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-92835509-2",
     "source": "pont",
@@ -26366,7 +26366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1026480",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602387170",
     "source": "pont",
@@ -26395,7 +26395,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377082",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-774111558",
     "source": "pont",
@@ -26429,7 +26429,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17986381",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618137965",
     "source": "pont",
@@ -26457,7 +26457,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3927500",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685490233",
     "source": "pont",
@@ -26489,7 +26489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12208306",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-172431311-2",
     "source": "pont",
@@ -26516,7 +26516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14520679",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600882484",
     "source": "pont",
@@ -26543,7 +26543,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1125294",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655676380",
     "source": "pont",
@@ -26577,7 +26577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9182926",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633933179",
     "source": "pont",
@@ -26611,7 +26611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6436553",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657326133",
     "source": "pont",
@@ -26639,7 +26639,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9381404",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685911206",
     "source": "pont",
@@ -26666,7 +26666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12240115",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-686075866",
     "source": "pont",
@@ -26701,7 +26701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12254490",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713060375",
     "source": "pont",
@@ -26734,7 +26734,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14290009",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-936061575",
     "source": "pont",
@@ -26770,7 +26770,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27436490",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-152218501-3",
     "source": "pont",
@@ -26800,7 +26800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2365429",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638872495",
     "source": "pont",
@@ -26827,7 +26827,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7058843",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655855669",
     "source": "pont",
@@ -26857,7 +26857,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9202670",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112435546-7",
     "source": "pont",
@@ -26888,7 +26888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13578488",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-733049280",
     "source": "pont",
@@ -26922,7 +26922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15448198",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612245822",
     "source": "pont",
@@ -26954,7 +26954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2953906",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612486461",
     "source": "pont",
@@ -26986,7 +26986,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2994132",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624439215",
     "source": "pont",
@@ -27018,7 +27018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4955704",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-648852309",
     "source": "pont",
@@ -27049,7 +27049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8232470",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601186964",
     "source": "pont",
@@ -27079,7 +27079,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1172004",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603363761",
     "source": "pont",
@@ -27109,7 +27109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1541024",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611612943",
     "source": "pont",
@@ -27139,7 +27139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2852472",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623863148",
     "source": "pont",
@@ -27167,7 +27167,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4864297",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630932489",
     "source": "pont",
@@ -27196,7 +27196,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6019578",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641432679",
     "source": "pont",
@@ -27223,7 +27223,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7363545",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655858606",
     "source": "pont",
@@ -27252,7 +27252,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9202983",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600873289",
     "source": "pont",
@@ -27284,7 +27284,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1123885",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606608817",
     "source": "pont",
@@ -27311,7 +27311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2022247",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618764649",
     "source": "pont",
@@ -27340,7 +27340,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4040645",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644461458",
     "source": "pont",
@@ -27374,7 +27374,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7746675",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-152418745N-1",
     "source": "pont",
@@ -27402,7 +27402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7785244",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-686314272",
     "source": "pont",
@@ -27434,7 +27434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12324551",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-756438381",
     "source": "pont",
@@ -27465,7 +27465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16961753",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777023552",
     "source": "pont",
@@ -27500,7 +27500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18155818",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-818063019",
     "source": "pont",
@@ -27533,7 +27533,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20931003",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192541167R-2",
     "source": "pont",
@@ -27560,7 +27560,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta KAI TEAM 23L",
     "sourceUrl": "https://pont.uz/product/28319771",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617170896",
     "source": "pont",
@@ -27587,7 +27587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3751996",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630954449",
     "source": "pont",
@@ -27616,7 +27616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6027477",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654255416",
     "source": "pont",
@@ -27648,7 +27648,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9006042",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654848157",
     "source": "pont",
@@ -27680,7 +27680,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9079672",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-670686197",
     "source": "pont",
@@ -27712,7 +27712,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11069308",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-674406716",
     "source": "pont",
@@ -27745,7 +27745,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11362595",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192418252-1",
     "source": "pont",
@@ -27763,7 +27763,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta Logo Cap Black",
     "sourceUrl": "https://pont.uz/product/13150341",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192531166D-1",
     "source": "pont",
@@ -27781,7 +27781,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta Irving Shield Backpack Black Warrior",
     "sourceUrl": "https://pont.uz/product/23396678",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600405087",
     "source": "pont",
@@ -27808,7 +27808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1059762",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-606847403",
     "source": "pont",
@@ -27838,7 +27838,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2057595",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624758991",
     "source": "pont",
@@ -27872,7 +27872,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5026401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659492893",
     "source": "pont",
@@ -27907,7 +27907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9633603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787325420",
     "source": "pont",
@@ -27946,7 +27946,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18814292",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800732661",
     "source": "pont",
@@ -27982,7 +27982,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19667265",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601687760",
     "source": "pont",
@@ -28012,7 +28012,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1253251",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112321601-3",
     "source": "pont",
@@ -28042,7 +28042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037428",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627817080",
     "source": "pont",
@@ -28069,7 +28069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5543920",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655032526",
     "source": "pont",
@@ -28097,7 +28097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9112073",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655856216",
     "source": "pont",
@@ -28129,7 +28129,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9202716",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-690279090",
     "source": "pont",
@@ -28160,7 +28160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12621756",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192447165-1",
     "source": "pont",
@@ -28181,7 +28181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta TT Series Backpack Black",
     "sourceUrl": "https://pont.uz/product/14261777",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192511126R-1",
     "source": "pont",
@@ -28203,7 +28203,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta CHIEF HL PU",
     "sourceUrl": "https://pont.uz/product/16611593",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-780065141",
     "source": "pont",
@@ -28233,7 +28233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18344941",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781276236",
     "source": "pont",
@@ -28262,7 +28262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18434636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797277643",
     "source": "pont",
@@ -28294,7 +28294,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19432365",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608537440",
     "source": "pont",
@@ -28329,7 +28329,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2333344",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-464400607",
     "source": "pont",
@@ -28357,7 +28357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/77401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600296617",
     "source": "pont",
@@ -28387,7 +28387,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1045431",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601045835",
     "source": "pont",
@@ -28419,7 +28419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1151824",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602755016",
     "source": "pont",
@@ -28454,7 +28454,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1443074",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618438825",
     "source": "pont",
@@ -28487,7 +28487,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3982335",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620836490",
     "source": "pont",
@@ -28522,7 +28522,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4378011",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655558413",
     "source": "pont",
@@ -28555,7 +28555,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9169123",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-960873934",
     "source": "pont",
@@ -28591,7 +28591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28701038",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600881411",
     "source": "pont",
@@ -28621,7 +28621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1125132",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616061603",
     "source": "pont",
@@ -28651,7 +28651,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3551935",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618271119",
     "source": "pont",
@@ -28679,7 +28679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3951488",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633796797",
     "source": "pont",
@@ -28710,7 +28710,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6423790",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710545379",
     "source": "pont",
@@ -28738,7 +28738,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14135368",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-753228113",
     "source": "pont",
@@ -28768,7 +28768,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16747621",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798793686",
     "source": "pont",
@@ -28800,7 +28800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19538287",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-192548125-2",
     "source": "pont",
@@ -28820,7 +28820,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anta сумка (арт. 192548125-2)",
     "sourceUrl": "https://pont.uz/product/29084601",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-97854589",
     "source": "pont",
@@ -28850,7 +28850,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16310",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-177000559",
     "source": "pont",
@@ -28878,7 +28878,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29501",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-370200612",
     "source": "pont",
@@ -28905,7 +28905,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/61701",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602386537",
     "source": "pont",
@@ -28932,7 +28932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377009",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625786415",
     "source": "pont",
@@ -28961,7 +28961,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5206604",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642435309",
     "source": "pont",
@@ -28991,7 +28991,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7496537",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648850023",
     "source": "pont",
@@ -29023,7 +29023,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8232301",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-721133236",
     "source": "pont",
@@ -29055,7 +29055,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14735919",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-832487718",
     "source": "pont",
@@ -29089,7 +29089,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21625223",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600298234",
     "source": "pont",
@@ -29119,7 +29119,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1045689",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600598987",
     "source": "pont",
@@ -29147,7 +29147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1085458",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600687395",
     "source": "pont",
@@ -29174,7 +29174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1097246",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600740914",
     "source": "pont",
@@ -29203,7 +29203,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1104519",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608184866",
     "source": "pont",
@@ -29236,7 +29236,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2263468",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610039202",
     "source": "pont",
@@ -29265,7 +29265,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2607321",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611922330",
     "source": "pont",
@@ -29295,7 +29295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2900074",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618263402",
     "source": "pont",
@@ -29328,7 +29328,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3950331",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-912321102S-3（Team71-樱花雨）",
     "source": "pont",
@@ -29359,7 +29359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7311544",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641976684",
     "source": "pont",
@@ -29388,7 +29388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7434628",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680994307",
     "source": "pont",
@@ -29418,7 +29418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11866396",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-785764395",
     "source": "pont",
@@ -29451,7 +29451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18704783",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600028168",
     "source": "pont",
@@ -29480,7 +29480,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1004604",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600082062",
     "source": "pont",
@@ -29508,7 +29508,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1013002",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-122021102-6",
     "source": "pont",
@@ -29538,7 +29538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1014454",
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600313607",
     "source": "pont",
@@ -29571,7 +29571,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1047940",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600471912",
     "source": "pont",
@@ -29598,7 +29598,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1068474",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602728673",
     "source": "pont",
@@ -29632,7 +29632,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1438025",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607031516",
     "source": "pont",
@@ -29666,7 +29666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2074439",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618890426",
     "source": "pont",
@@ -29697,7 +29697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4064004",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623042045",
     "source": "pont",
@@ -29729,7 +29729,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4729058",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-641138406",
     "source": "pont",
@@ -29763,7 +29763,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7328245",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771929121",
     "source": "pont",
@@ -29795,7 +29795,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17871031",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-141894565",
     "source": "pont",
@@ -29825,7 +29825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23650",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-247890565",
     "source": "pont",
@@ -29852,7 +29852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/41316",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-453360618",
     "source": "pont",
@@ -29879,7 +29879,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/75561",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-493884537",
     "source": "pont",
@@ -29906,7 +29906,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82315",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600101291",
     "source": "pont",
@@ -29936,7 +29936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1016004",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-122021102-2",
     "source": "pont",
@@ -29966,7 +29966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035233",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600377091",
     "source": "pont",
@@ -29995,7 +29995,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1056137",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459084",
     "source": "pont",
@@ -30023,7 +30023,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1066636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-112111103-1",
     "source": "pont",
@@ -30053,7 +30053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1252816",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605386130",
     "source": "pont",
@@ -30081,7 +30081,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1847595",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-122148088-3",
     "source": "pont",
@@ -30112,7 +30112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1857807",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607423275",
     "source": "pont",
@@ -30140,7 +30140,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2123795",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611312220",
     "source": "pont",
@@ -30167,7 +30167,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806725",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611750051",
     "source": "pont",
@@ -30195,7 +30195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2873318",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-613168139",
     "source": "pont",
@@ -30225,7 +30225,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3106279",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617854053",
     "source": "pont",
@@ -30254,7 +30254,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3875630",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618012143",
     "source": "pont",
@@ -30281,7 +30281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3905287",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618752620",
     "source": "pont",
@@ -30312,7 +30312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037254",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618756930",
     "source": "pont",
@@ -30344,7 +30344,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4038676",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618889750",
     "source": "pont",
@@ -30374,7 +30374,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4063712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-912428592-1",
     "source": "pont",
@@ -30404,7 +30404,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4427690",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679674803",
     "source": "pont",
@@ -30438,7 +30438,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11754967",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-288936589",
     "source": "pont",
@@ -30468,7 +30468,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/48157",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-392082565",
     "source": "pont",
@@ -30498,7 +30498,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/65348",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-448848589",
     "source": "pont",
@@ -30526,7 +30526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74809",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600328893",
     "source": "pont",
@@ -30559,7 +30559,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1050050",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600342350",
     "source": "pont",
@@ -30592,7 +30592,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1051576",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600773936",
     "source": "pont",
@@ -30620,7 +30620,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1109422",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600859594",
     "source": "pont",
@@ -30649,7 +30649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1121922",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600939861",
     "source": "pont",
@@ -30679,5 +30679,5 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1135045",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },
+  }
 ];

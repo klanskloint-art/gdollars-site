@@ -29,7 +29,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.X.S.K V",
     "sourceUrl": "https://pont.uz/product/25657986",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-901766649",
     "source": "pont",
@@ -60,7 +60,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doenu cleanfit",
     "sourceUrl": "https://pont.uz/product/25663174",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-901821351",
     "source": "pont",
@@ -91,7 +91,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dand vintageT",
     "sourceUrl": "https://pont.uz/product/25669025",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-902468396",
     "source": "pont",
@@ -107,7 +107,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Goblin Sharks 1759 ins",
     "sourceUrl": "https://pont.uz/product/25673467"
-  },,
+  },
   {
     "id": "pont-GUX5079",
     "source": "pont",
@@ -130,7 +130,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guds Gave S999",
     "sourceUrl": "https://pont.uz/product/25678185"
-  },,
+  },
   {
     "id": "pont-902176702",
     "source": "pont",
@@ -161,7 +161,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chuan Qi Bao Luo худи (арт. 25683397)",
     "sourceUrl": "https://pont.uz/product/25683397",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-902157543",
     "source": "pont",
@@ -191,7 +191,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Madona LOGO",
     "sourceUrl": "https://pont.uz/product/25689018",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-902032728",
     "source": "pont",
@@ -222,7 +222,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Disney logoT",
     "sourceUrl": "https://pont.uz/product/25694297",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-902994944",
     "source": "pont",
@@ -253,7 +253,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dnnnnx худи (арт. dnx5AW406077)",
     "sourceUrl": "https://pont.uz/product/25698573",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-RS00080K08",
     "source": "pont",
@@ -283,7 +283,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Giuseppe Zanotti giuseppe zanottiGZ Nicki",
     "sourceUrl": "https://pont.uz/product/2570403",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-902729179",
     "source": "pont",
@@ -315,7 +315,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Colorful Creations logo",
     "sourceUrl": "https://pont.uz/product/25709421",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-902708775",
     "source": "pont",
@@ -344,7 +344,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forest Library одежда (арт. MY-XZ1204-2520)",
     "sourceUrl": "https://pont.uz/product/25715365",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-903763351",
     "source": "pont",
@@ -370,7 +370,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Firs худи (арт. F2224W1D1001)",
     "sourceUrl": "https://pont.uz/product/25722171",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-EH66096057",
     "source": "pont",
@@ -393,7 +393,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ed Hardy classic PVC",
     "sourceUrl": "https://pont.uz/product/25728024"
-  },,
+  },
   {
     "id": "pont-903150398",
     "source": "pont",
@@ -409,7 +409,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Careell ins",
     "sourceUrl": "https://pont.uz/product/25736102"
-  },,
+  },
   {
     "id": "pont-903610281",
     "source": "pont",
@@ -440,7 +440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ayea худи (арт. FY-Y84-LM0282)",
     "sourceUrl": "https://pont.uz/product/25744121",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-0196619WN",
     "source": "pont",
@@ -460,7 +460,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tumi Voyageur",
     "sourceUrl": "https://pont.uz/product/25750746"
-  },,
+  },
   {
     "id": "pont-610890606",
     "source": "pont",
@@ -492,7 +492,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance (арт. PH237PE)",
     "sourceUrl": "https://pont.uz/product/2575771",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-221OKNH-CSM06",
     "source": "pont",
@@ -521,7 +521,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Neighborhood Hoodie",
     "sourceUrl": "https://pont.uz/product/2576287",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-904464759",
     "source": "pont",
@@ -549,7 +549,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nine West одежда (арт. NW51A31031)",
     "sourceUrl": "https://pont.uz/product/25769805",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-C9025-CHK",
     "source": "pont",
@@ -578,7 +578,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach CitySole",
     "sourceUrl": "https://pont.uz/product/2577521",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-687604QSY541090",
     "source": "pont",
@@ -609,7 +609,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alexander McQueen SS22",
     "sourceUrl": "https://pont.uz/product/2578014",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-904494573",
     "source": "pont",
@@ -639,7 +639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Crocosport одежда (арт. CRYCK294)",
     "sourceUrl": "https://pont.uz/product/25787190",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-904694474",
     "source": "pont",
@@ -670,7 +670,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Colorful Creations T",
     "sourceUrl": "https://pont.uz/product/25794385",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-904724896",
     "source": "pont",
@@ -701,7 +701,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Igoi джинсы (арт. INZK520)",
     "sourceUrl": "https://pont.uz/product/25801402",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-904315144",
     "source": "pont",
@@ -732,7 +732,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forider рубашка (арт. YF425-HC25606-62991)",
     "sourceUrl": "https://pont.uz/product/25809135",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-MIGO文具系列可爱盲盒",
     "source": "pont",
@@ -761,7 +761,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Pop Mart MIGO 12",
     "sourceUrl": "https://pont.uz/product/2581514"
-  },,
+  },
   {
     "id": "pont-905057055",
     "source": "pont",
@@ -792,7 +792,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma PUMAPolo CLASSIC",
     "sourceUrl": "https://pont.uz/product/25822109",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HW2435L-2",
     "source": "pont",
@@ -812,7 +812,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Harry Williams DOWNING STREET",
     "sourceUrl": "https://pont.uz/product/25828739"
-  },,
+  },
   {
     "id": "pont-609895188",
     "source": "pont",
@@ -840,7 +840,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma AMIPARIS",
     "sourceUrl": "https://pont.uz/product/2583490",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HZE10501",
     "source": "pont",
@@ -861,7 +861,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hazyou ins",
     "sourceUrl": "https://pont.uz/product/25839900"
-  },,
+  },
   {
     "id": "pont-904929865",
     "source": "pont",
@@ -887,7 +887,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour Infinity 2.0",
     "sourceUrl": "https://pont.uz/product/25844496",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-EGS3262710",
     "source": "pont",
@@ -908,7 +908,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Emporio Armani аксессуары (арт. EGS3262710)",
     "sourceUrl": "https://pont.uz/product/25849554"
-  },,
+  },
   {
     "id": "pont-904947501",
     "source": "pont",
@@ -934,7 +934,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Amnesia Cat одежда (арт. 3CT6003)",
     "sourceUrl": "https://pont.uz/product/25856862",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-Y-732444122566",
     "source": "pont",
@@ -954,7 +954,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dosrfini сумки (арт. Y-732444122566)",
     "sourceUrl": "https://pont.uz/product/25861580"
-  },,
+  },
   {
     "id": "pont-906476405",
     "source": "pont",
@@ -984,7 +984,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Imxs New Horse Run",
     "sourceUrl": "https://pont.uz/product/25867868",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-76359",
     "source": "pont",
@@ -1004,7 +1004,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Autoart 118 AMG G63",
     "sourceUrl": "https://pont.uz/product/25873955"
-  },,
+  },
   {
     "id": "pont-906513064",
     "source": "pont",
@@ -1033,7 +1033,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Antioffice брюки (арт. A9801QB)",
     "sourceUrl": "https://pont.uz/product/25879361",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-906663089",
     "source": "pont",
@@ -1062,7 +1062,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Palladium collab",
     "sourceUrl": "https://pont.uz/product/25885879",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-WK2531C5HA",
     "source": "pont",
@@ -1081,7 +1081,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Comely ins",
     "sourceUrl": "https://pont.uz/product/25892035"
-  },,
+  },
   {
     "id": "pont-905939258",
     "source": "pont",
@@ -1110,7 +1110,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Only V",
     "sourceUrl": "https://pont.uz/product/25899309",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-905806980",
     "source": "pont",
@@ -1140,7 +1140,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Premium Essentials Hoodie null",
     "sourceUrl": "https://pont.uz/product/25904756",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-906676147",
     "source": "pont",
@@ -1171,7 +1171,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doenu одежда (арт. DE-XXK0217-A)",
     "sourceUrl": "https://pont.uz/product/25909791",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CL-728",
     "source": "pont",
@@ -1194,7 +1194,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dickies Quartz Watch",
     "sourceUrl": "https://pont.uz/product/25915178"
-  },,
+  },
   {
     "id": "pont-BLASSSW03YL",
     "source": "pont",
@@ -1215,7 +1215,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ader Error SS22 Yellow Crewneck",
     "sourceUrl": "https://pont.uz/product/2592054"
-  },,
+  },
   {
     "id": "pont-907303474",
     "source": "pont",
@@ -1247,7 +1247,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Lotto бег (арт. 25925827)",
     "sourceUrl": "https://pont.uz/product/25925827",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-907206527",
     "source": "pont",
@@ -1278,7 +1278,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Golf logo",
     "sourceUrl": "https://pont.uz/product/25930783",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-907087021",
     "source": "pont",
@@ -1294,7 +1294,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dalo PU",
     "sourceUrl": "https://pont.uz/product/25936324"
-  },,
+  },
   {
     "id": "pont-907072048",
     "source": "pont",
@@ -1325,7 +1325,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bryan Jimenez рубашка (арт. BXC1-A147-J5025-YH04)",
     "sourceUrl": "https://pont.uz/product/25942059",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-906908569",
     "source": "pont",
@@ -1354,7 +1354,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dangerouspeople T",
     "sourceUrl": "https://pont.uz/product/25946916",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609953639",
     "source": "pont",
@@ -1381,7 +1381,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Balenciaga SS22 bebeLogoT",
     "sourceUrl": "https://pont.uz/product/2595106",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-907465682",
     "source": "pont",
@@ -1410,7 +1410,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dnbh LogoT",
     "sourceUrl": "https://pont.uz/product/25956449",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908647608",
     "source": "pont",
@@ -1441,7 +1441,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Sport Dri-FIT logo",
     "sourceUrl": "https://pont.uz/product/25963234",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908651332",
     "source": "pont",
@@ -1476,7 +1476,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Precision 6",
     "sourceUrl": "https://pont.uz/product/25968326",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908770311",
     "source": "pont",
@@ -1507,7 +1507,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forest Library baggy",
     "sourceUrl": "https://pont.uz/product/25974448",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609976351",
     "source": "pont",
@@ -1534,7 +1534,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Max 1 Treeline",
     "sourceUrl": "https://pont.uz/product/2598159",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908936937",
     "source": "pont",
@@ -1573,7 +1573,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan 1 Low Beige",
     "sourceUrl": "https://pont.uz/product/25987315",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908850230",
     "source": "pont",
@@ -1603,7 +1603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Madona logoT",
     "sourceUrl": "https://pont.uz/product/25992760",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908641008",
     "source": "pont",
@@ -1630,7 +1630,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Clot T",
     "sourceUrl": "https://pont.uz/product/25997678",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-908633202",
     "source": "pont",
@@ -1662,7 +1662,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike брюки (арт. HJ4234-010)",
     "sourceUrl": "https://pont.uz/product/26003505",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-909221440",
     "source": "pont",
@@ -1693,7 +1693,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forever 21 кроссовки (арт. F21WJ5121)",
     "sourceUrl": "https://pont.uz/product/26008929",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-909346760",
     "source": "pont",
@@ -1719,7 +1719,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H&M брюки (арт. 1288874-002)",
     "sourceUrl": "https://pont.uz/product/26014760",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1565374482",
     "source": "pont",
@@ -1739,7 +1739,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tumi сумки (арт. 1565374482)",
     "sourceUrl": "https://pont.uz/product/26020686"
-  },,
+  },
   {
     "id": "pont-909272492",
     "source": "pont",
@@ -1769,7 +1769,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Caramella logo",
     "sourceUrl": "https://pont.uz/product/26025772",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DFN10548",
     "source": "pont",
@@ -1789,7 +1789,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Daphne PU",
     "sourceUrl": "https://pont.uz/product/26032016"
-  },,
+  },
   {
     "id": "pont-610014990",
     "source": "pont",
@@ -1816,7 +1816,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Black White",
     "sourceUrl": "https://pont.uz/product/2603791",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-BLE-BB1941",
     "source": "pont",
@@ -1837,7 +1837,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Blessed Bullet ins",
     "sourceUrl": "https://pont.uz/product/26043850"
-  },,
+  },
   {
     "id": "pont-909078058",
     "source": "pont",
@@ -1868,7 +1868,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fondlook джинсы (арт. FON-24SSNZ-472)",
     "sourceUrl": "https://pont.uz/product/26048852",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10015712",
     "source": "pont",
@@ -1885,7 +1885,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Crocs аксессуары (арт. 10015712)",
     "sourceUrl": "https://pont.uz/product/26054421"
-  },,
+  },
   {
     "id": "pont-909979952",
     "source": "pont",
@@ -1914,7 +1914,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "404Mob Gang рубашка (арт. BB0175CJ)",
     "sourceUrl": "https://pont.uz/product/26060180",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-910923008",
     "source": "pont",
@@ -1949,7 +1949,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton Sneakerina",
     "sourceUrl": "https://pont.uz/product/26065339",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-910869639",
     "source": "pont",
@@ -1980,7 +1980,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "SOUL WORKER джинсы (арт. SCH-J947)",
     "sourceUrl": "https://pont.uz/product/26070789",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610042295",
     "source": "pont",
@@ -2010,7 +2010,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Boy London SS22 Logo Hoodie Black",
     "sourceUrl": "https://pont.uz/product/2607548",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-910588906",
     "source": "pont",
@@ -2040,7 +2040,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Acuod By Chanu куртка (арт. ML-YLJNZ77065-XZ227-7)",
     "sourceUrl": "https://pont.uz/product/26080977",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-695579277",
     "source": "pont",
@@ -2066,7 +2066,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Versace SS22 Logo",
     "sourceUrl": "https://pont.uz/product/2608674",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-910302716",
     "source": "pont",
@@ -2094,7 +2094,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Luciano рубашка (арт. 333090S193058)",
     "sourceUrl": "https://pont.uz/product/26091653",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-910239990",
     "source": "pont",
@@ -2125,7 +2125,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gogiu джинсы (арт. GOG-24SSNZ-067)",
     "sourceUrl": "https://pont.uz/product/26096843",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HB6246",
     "source": "pont",
@@ -2153,7 +2153,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas одежда (арт. HB6246)",
     "sourceUrl": "https://pont.uz/product/26102256",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-911778774",
     "source": "pont",
@@ -2181,7 +2181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara одежда (арт. 0881377-250)",
     "sourceUrl": "https://pont.uz/product/26107462",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-911708919",
     "source": "pont",
@@ -2212,7 +2212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doki джинсы (арт. SM01NZ030)",
     "sourceUrl": "https://pont.uz/product/26112301",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-911588399",
     "source": "pont",
@@ -2228,7 +2228,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cartelo ins",
     "sourceUrl": "https://pont.uz/product/26117345"
-  },,
+  },
   {
     "id": "pont-D403MM209Z20",
     "source": "pont",
@@ -2250,7 +2250,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "3Colour T",
     "sourceUrl": "https://pont.uz/product/26122483"
-  },,
+  },
   {
     "id": "pont-911192187",
     "source": "pont",
@@ -2281,7 +2281,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Koko Base худи (арт. KOMH075-2409-C1545)",
     "sourceUrl": "https://pont.uz/product/26132317",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-911943144",
     "source": "pont",
@@ -2297,7 +2297,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Braboston рюкзак (арт. BBSD-HX-624)",
     "sourceUrl": "https://pont.uz/product/26136903"
-  },,
+  },
   {
     "id": "pont-911852400",
     "source": "pont",
@@ -2327,7 +2327,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx KRAGG AlogoT",
     "sourceUrl": "https://pont.uz/product/26142180",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-911930960",
     "source": "pont",
@@ -2356,7 +2356,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golovejoy одежда (арт. 2JS02)",
     "sourceUrl": "https://pont.uz/product/26148273",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-912498206",
     "source": "pont",
@@ -2395,7 +2395,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton Trainer",
     "sourceUrl": "https://pont.uz/product/26153463",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-6300251",
     "source": "pont",
@@ -2425,7 +2425,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bally Maily",
     "sourceUrl": "https://pont.uz/product/2615952",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-912531653",
     "source": "pont",
@@ -2456,7 +2456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doenu cleanfitootd",
     "sourceUrl": "https://pont.uz/product/26164676",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-912460891",
     "source": "pont",
@@ -2485,7 +2485,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A худи (арт. WHG-HVA003HW3718-G)",
     "sourceUrl": "https://pont.uz/product/26170030",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-912399465",
     "source": "pont",
@@ -2516,7 +2516,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinpeno куртка (арт. PH-JYD-5827(AAA))",
     "sourceUrl": "https://pont.uz/product/26175562",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-912457497",
     "source": "pont",
@@ -2543,7 +2543,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Celine одежда (арт. RP0770F08-09GB)",
     "sourceUrl": "https://pont.uz/product/26182221",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DW-JHA0030",
     "source": "pont",
@@ -2562,7 +2562,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Crayon Shinchan q",
     "sourceUrl": "https://pont.uz/product/26187689"
-  },,
+  },
   {
     "id": "pont-FRJZ71A",
     "source": "pont",
@@ -2590,7 +2590,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fr аксессуары (арт. FRJZ71A)",
     "sourceUrl": "https://pont.uz/product/26193221"
-  },,
+  },
   {
     "id": "pont-913075251",
     "source": "pont",
@@ -2620,7 +2620,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forhug одежда (арт. 25FRK317-G)",
     "sourceUrl": "https://pont.uz/product/26198982",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-913701540",
     "source": "pont",
@@ -2651,7 +2651,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hswld худи (арт. SWW5020M01)",
     "sourceUrl": "https://pont.uz/product/26203860",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-EQJ-2515",
     "source": "pont",
@@ -2670,7 +2670,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eclater аксессуары (арт. EQJ-2515)",
     "sourceUrl": "https://pont.uz/product/26209543"
-  },,
+  },
   {
     "id": "pont-610118875",
     "source": "pont",
@@ -2686,7 +2686,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Viviwell аксессуары (арт. VVW0297)",
     "sourceUrl": "https://pont.uz/product/2621383"
-  },,
+  },
   {
     "id": "pont-913634355",
     "source": "pont",
@@ -2717,7 +2717,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fake Uintage FAKE VINTAGE",
     "sourceUrl": "https://pont.uz/product/26219697",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611214841",
     "source": "pont",
@@ -2733,7 +2733,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Firemonkey очки (арт. SYJ1026)",
     "sourceUrl": "https://pont.uz/product/2622534"
-  },,
+  },
   {
     "id": "pont-LSJXL2041-BB",
     "source": "pont",
@@ -2755,7 +2755,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Barbie аксессуары (арт. LSJXL2041-BB)",
     "sourceUrl": "https://pont.uz/product/26230872"
-  },,
+  },
   {
     "id": "pont-610145739",
     "source": "pont",
@@ -2783,7 +2783,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour топы (арт. 1370478-416)",
     "sourceUrl": "https://pont.uz/product/2623403",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-913708999",
     "source": "pont",
@@ -2810,7 +2810,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cmlziua s925",
     "sourceUrl": "https://pont.uz/product/26238709",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-913647594",
     "source": "pont",
@@ -2853,7 +2853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Force 1",
     "sourceUrl": "https://pont.uz/product/26243447",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610133446",
     "source": "pont",
@@ -2881,7 +2881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas neo Racer TR21",
     "sourceUrl": "https://pont.uz/product/2624831",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-2625437",
     "source": "pont",
@@ -2900,7 +2900,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Good Smile Company GSC pop up parade 17cm",
     "sourceUrl": "https://pont.uz/product/2625437"
-  },,
+  },
   {
     "id": "pont-157554542",
     "source": "pont",
@@ -2934,7 +2934,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "AMBUSH x Nike Air Max 180 High Black",
     "sourceUrl": "https://pont.uz/product/26260",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-914684403",
     "source": "pont",
@@ -2965,7 +2965,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Home Panda топы (арт. HPDWHST1528)",
     "sourceUrl": "https://pont.uz/product/26267716",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-914741413",
     "source": "pont",
@@ -2991,7 +2991,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "I&You ins",
     "sourceUrl": "https://pont.uz/product/26274237",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610149155",
     "source": "pont",
@@ -3032,7 +3032,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Max Dawn White Red Blue",
     "sourceUrl": "https://pont.uz/product/2627974",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-914679735",
     "source": "pont",
@@ -3063,7 +3063,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brumaire куртка (арт. BM298-J25771-B2608)",
     "sourceUrl": "https://pont.uz/product/26285594",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-914741425",
     "source": "pont",
@@ -3089,7 +3089,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "I&You ins",
     "sourceUrl": "https://pont.uz/product/26291786",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610185142",
     "source": "pont",
@@ -3116,7 +3116,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci Double G Narrow Belt",
     "sourceUrl": "https://pont.uz/product/2630528",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610182186",
     "source": "pont",
@@ -3142,7 +3142,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Havaianas Slim Summer",
     "sourceUrl": "https://pont.uz/product/2632928",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-73646",
     "source": "pont",
@@ -3161,7 +3161,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Autoart 118 JAGUAR LIGHTWEIGHT E-TYPE",
     "sourceUrl": "https://pont.uz/product/2635739"
-  },,
+  },
   {
     "id": "pont-915783071",
     "source": "pont",
@@ -3201,7 +3201,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance 574 Mocha",
     "sourceUrl": "https://pont.uz/product/26396950",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-915877329",
     "source": "pont",
@@ -3231,7 +3231,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "88Rising T",
     "sourceUrl": "https://pont.uz/product/26403684",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-916124694",
     "source": "pont",
@@ -3257,7 +3257,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Catelles 3.5cm",
     "sourceUrl": "https://pont.uz/product/26410832",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610235733",
     "source": "pont",
@@ -3284,7 +3284,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emporio Armani SS22",
     "sourceUrl": "https://pont.uz/product/2641646",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-915866241",
     "source": "pont",
@@ -3315,7 +3315,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Glona Klio ins",
     "sourceUrl": "https://pont.uz/product/26421220",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-915811390",
     "source": "pont",
@@ -3346,7 +3346,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dand vibe",
     "sourceUrl": "https://pont.uz/product/26427191",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-915847095",
     "source": "pont",
@@ -3376,7 +3376,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bryan Jimenez худи (арт. BXC1-A742-2386-YH22)",
     "sourceUrl": "https://pont.uz/product/26433562",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610236496",
     "source": "pont",
@@ -3411,7 +3411,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Softride Cruise",
     "sourceUrl": "https://pont.uz/product/2643882",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-916699122",
     "source": "pont",
@@ -3440,7 +3440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Inxx топы (арт. XRF3061313)",
     "sourceUrl": "https://pont.uz/product/26444761",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HZE10329",
     "source": "pont",
@@ -3465,7 +3465,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hazyou ins S925",
     "sourceUrl": "https://pont.uz/product/26451152"
-  },,
+  },
   {
     "id": "pont-916931954",
     "source": "pont",
@@ -3491,7 +3491,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cabbeen logo",
     "sourceUrl": "https://pont.uz/product/26457785",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-916656439",
     "source": "pont",
@@ -3520,7 +3520,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bkcxzice одежда (арт. 26462569)",
     "sourceUrl": "https://pont.uz/product/26462569",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-8BS051-ABVLF-1993",
     "source": "pont",
@@ -3540,7 +3540,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fendi Sunshine Logo Tote",
     "sourceUrl": "https://pont.uz/product/2646875"
-  },,
+  },
   {
     "id": "pont-916524290",
     "source": "pont",
@@ -3567,7 +3567,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Inxx топы (арт. XRF3061312)",
     "sourceUrl": "https://pont.uz/product/26474811",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-916662990",
     "source": "pont",
@@ -3598,7 +3598,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dareasy одежда (арт. DARK8271CCC)",
     "sourceUrl": "https://pont.uz/product/26480741",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-AS1610-03",
     "source": "pont",
@@ -3617,7 +3617,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "A.B.Art очки (арт. AS1610-03)",
     "sourceUrl": "https://pont.uz/product/2648646"
-  },,
+  },
   {
     "id": "pont-918087607",
     "source": "pont",
@@ -3646,7 +3646,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Pinko T",
     "sourceUrl": "https://pont.uz/product/26492022",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10016174",
     "source": "pont",
@@ -3663,7 +3663,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Crocs ABS",
     "sourceUrl": "https://pont.uz/product/26495772"
-  },,
+  },
   {
     "id": "pont-918199573",
     "source": "pont",
@@ -3689,7 +3689,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "3Colour топы (арт. D403NF206M20)",
     "sourceUrl": "https://pont.uz/product/26501010",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-918307974",
     "source": "pont",
@@ -3720,7 +3720,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dafk cleanfitvibe",
     "sourceUrl": "https://pont.uz/product/26507597",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TB0A69WQEPE",
     "source": "pont",
@@ -3748,7 +3748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Polo",
     "sourceUrl": "https://pont.uz/product/26512862",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-A2KCSA58",
     "source": "pont",
@@ -3779,7 +3779,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 6 Inch",
     "sourceUrl": "https://pont.uz/product/2651920",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-918329142",
     "source": "pont",
@@ -3811,7 +3811,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forest Library брюки (арт. MY-XZ718-DK516-1)",
     "sourceUrl": "https://pont.uz/product/26525603",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CHTXL-1419",
     "source": "pont",
@@ -3830,7 +3830,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Chrrota аксессуары (арт. CHTXL-1419)",
     "sourceUrl": "https://pont.uz/product/26532220"
-  },,
+  },
   {
     "id": "pont-918386672",
     "source": "pont",
@@ -3846,7 +3846,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cartelo рюкзак (арт. CARTELO-CXXB1026)",
     "sourceUrl": "https://pont.uz/product/26537911"
-  },,
+  },
   {
     "id": "pont-610292706",
     "source": "pont",
@@ -3873,7 +3873,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Yonex T",
     "sourceUrl": "https://pont.uz/product/2654390",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-919337948",
     "source": "pont",
@@ -3908,7 +3908,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst одежда (арт. FU-JYF-JYF-H06)",
     "sourceUrl": "https://pont.uz/product/26550562",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-919576055",
     "source": "pont",
@@ -3924,7 +3924,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dcloud ABS+PC 14",
     "sourceUrl": "https://pont.uz/product/26555605"
-  },,
+  },
   {
     "id": "pont-ED4699-1",
     "source": "pont",
@@ -3946,7 +3946,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "I Do I DoCo. 925",
     "sourceUrl": "https://pont.uz/product/26561207"
-  },,
+  },
   {
     "id": "pont-绿茶淡香水",
     "source": "pont",
@@ -3965,7 +3965,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "气味图书馆 EDT 15ml50ml",
     "sourceUrl": "https://pont.uz/product/2656706"
-  },,
+  },
   {
     "id": "pont-919350033",
     "source": "pont",
@@ -3992,7 +3992,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Monarch 4",
     "sourceUrl": "https://pont.uz/product/26574384",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-Y-906141912749",
     "source": "pont",
@@ -4012,7 +4012,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dosrfini рюкзак (арт. Y-906141912749)",
     "sourceUrl": "https://pont.uz/product/26580739"
-  },,
+  },
   {
     "id": "pont-919374855",
     "source": "pont",
@@ -4039,7 +4039,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals 1",
     "sourceUrl": "https://pont.uz/product/26586595",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610323110",
     "source": "pont",
@@ -4076,7 +4076,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Kyrie Infinity EP 'Siren Red' обладает следующими особенностями: - Цветовая гамма в основном красного цвета Siren Red, что делает обувь заметной как на корте, так и вне его. - Верх выполнен из натуральной кожи, что обеспечивает долговечность и комфорт. - Две амортизационные подушки Zoom Air в каждой обуви улучшают отзывчивость и комфорт при движениях. - Уникальная тяговая подошва с агрессивным рисунком обеспечивает отличное сцепление с поверхностью. - Легкая и воздухопроницаемая конструкция делает обувь идеальной для активных игр. - Система застежек на шнурках с кожаными ремешками обеспечивает надежную фиксацию стопы. - Подходит для игроков, которым нужна обувь для быстрых и резких движений на баскетбольной площадке.",
     "sourceUrl": "https://pont.uz/product/2659282",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-920287606",
     "source": "pont",
@@ -4104,7 +4104,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golovejoy аксессуары (арт. DB46)",
     "sourceUrl": "https://pont.uz/product/26598047",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-GG1069O-001",
     "source": "pont",
@@ -4131,7 +4131,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci Optical Glasses",
     "sourceUrl": "https://pont.uz/product/2660346",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-920137555",
     "source": "pont",
@@ -4162,7 +4162,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "PEAK PERFORMANCE Vislight Gore-Tex C-Knit Jacket",
     "sourceUrl": "https://pont.uz/product/26608891",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-920033914",
     "source": "pont",
@@ -4192,7 +4192,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dear Betsy V",
     "sourceUrl": "https://pont.uz/product/26614226",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-920024133",
     "source": "pont",
@@ -4208,7 +4208,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Careell ins PU",
     "sourceUrl": "https://pont.uz/product/26619776"
-  },,
+  },
   {
     "id": "pont-919948656",
     "source": "pont",
@@ -4239,7 +4239,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Acuod By Chanu одежда (арт. ML-YLJDSB238- KZ1902)",
     "sourceUrl": "https://pont.uz/product/26625679",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-920009316",
     "source": "pont",
@@ -4255,7 +4255,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hawa сумки (арт. HW-YMXB-HZB-AL1014755742)",
     "sourceUrl": "https://pont.uz/product/26631754"
-  },,
+  },
   {
     "id": "pont-1G174V-Y7Z4-S16",
     "source": "pont",
@@ -4285,7 +4285,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Pinko топы (арт. 1G174V-Y7Z4-S16)",
     "sourceUrl": "https://pont.uz/product/2663783",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-EQX-2516",
     "source": "pont",
@@ -4306,7 +4306,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eclater аксессуары (арт. EQX-2516)",
     "sourceUrl": "https://pont.uz/product/26645410"
-  },,
+  },
   {
     "id": "pont-Funko76855",
     "source": "pont",
@@ -4324,7 +4324,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Funko Q",
     "sourceUrl": "https://pont.uz/product/26651624"
-  },,
+  },
   {
     "id": "pont-To-B-474",
     "source": "pont",
@@ -4342,7 +4342,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "TooGowa apple watch",
     "sourceUrl": "https://pont.uz/product/26658067"
-  },,
+  },
   {
     "id": "pont-921405554",
     "source": "pont",
@@ -4369,7 +4369,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton аксессуары (арт. M1723M)",
     "sourceUrl": "https://pont.uz/product/26664183",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-921282567",
     "source": "pont",
@@ -4398,7 +4398,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gsue топы (арт. GSUE-6500-1)",
     "sourceUrl": "https://pont.uz/product/26669958",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610373275",
     "source": "pont",
@@ -4428,7 +4428,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Кроссовки adidas Originals Ozweego Meta обладают следующими особенностями: - Вдохновлены классическими беговыми моделями 90-х годов с футуристическим дизайном. - Оснащены технологией Adiprene для амортизации в передней части стопы. - Adiprene под пяткой обеспечивает смягчение ударов при контакте с землей. - Верх выполнен из сетки с накладками из замши и TPU. - Используются легкие материалы для комфорта и удобства ношения. - Предназначены для повседневного использования в качестве стильной уличной обуви. - Легендарный дизайн Ozweego 3 отражен в иконической системе шнуровки и прозрачном нейлоновом тубусе. - Предлагают новую интерпретацию из архивов adidas, сочетая ретро элементы с современными линиями дизайна.",
     "sourceUrl": "https://pont.uz/product/2667733",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-921934763",
     "source": "pont",
@@ -4459,7 +4459,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ixxat джинсы (арт. NZ-IXX-2466MGYS-MG)",
     "sourceUrl": "https://pont.uz/product/26683926",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-SRPL77",
     "source": "pont",
@@ -4478,7 +4478,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Seiko 5 100 38mm",
     "sourceUrl": "https://pont.uz/product/26689343"
-  },,
+  },
   {
     "id": "pont-SJLS0020",
     "source": "pont",
@@ -4499,7 +4499,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coise аксессуары (арт. SJLS0020)",
     "sourceUrl": "https://pont.uz/product/26695463"
-  },,
+  },
   {
     "id": "pont-922820089",
     "source": "pont",
@@ -4528,7 +4528,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Salomon OUTERPATH UTILITY",
     "sourceUrl": "https://pont.uz/product/26701031",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-L934496679808",
     "source": "pont",
@@ -4547,7 +4547,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cmlziua аксессуары (арт. L934496679808)",
     "sourceUrl": "https://pont.uz/product/26707045"
-  },,
+  },
   {
     "id": "pont-922737646",
     "source": "pont",
@@ -4577,7 +4577,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "15 Mins 3.4cm",
     "sourceUrl": "https://pont.uz/product/26712561",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-922595004",
     "source": "pont",
@@ -4603,7 +4603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cos одежда (арт. 1294863002)",
     "sourceUrl": "https://pont.uz/product/26717724",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-922527689",
     "source": "pont",
@@ -4633,7 +4633,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emoji logo",
     "sourceUrl": "https://pont.uz/product/26723320",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610401920",
     "source": "pont",
@@ -4660,7 +4660,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eptison Woman одежда (арт. CWZ008)",
     "sourceUrl": "https://pont.uz/product/2672840",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610405284",
     "source": "pont",
@@ -4691,7 +4691,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Givenchy обувь для спорта (арт. BE09146107-001)",
     "sourceUrl": "https://pont.uz/product/2673383",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-923891140",
     "source": "pont",
@@ -4720,7 +4720,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Enpofficial одежда (арт. ENP-CO-10206)",
     "sourceUrl": "https://pont.uz/product/26737864",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-923693267",
     "source": "pont",
@@ -4749,7 +4749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Truffaut Penny Loafer Burgundy",
     "sourceUrl": "https://pont.uz/product/26742237",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-923609158",
     "source": "pont",
@@ -4776,7 +4776,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Massimo Dutti одежда (арт. 05237504717-37)",
     "sourceUrl": "https://pont.uz/product/26747286",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-L41450300",
     "source": "pont",
@@ -4797,7 +4797,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Salomon Sense Ride 4",
     "sourceUrl": "https://pont.uz/product/2675246"
-  },,
+  },
   {
     "id": "pont-923267604",
     "source": "pont",
@@ -4813,7 +4813,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Goblin Sharks 1759 ins",
     "sourceUrl": "https://pont.uz/product/26757732"
-  },,
+  },
   {
     "id": "pont-923116990",
     "source": "pont",
@@ -4842,7 +4842,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Karl Lagerfeld FW25",
     "sourceUrl": "https://pont.uz/product/26762497",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-923955149",
     "source": "pont",
@@ -4873,7 +4873,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ixxat 3DLOGOT",
     "sourceUrl": "https://pont.uz/product/26767975",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-BER30885",
     "source": "pont",
@@ -4896,7 +4896,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Bertha очки (арт. BER30885)",
     "sourceUrl": "https://pont.uz/product/26771994"
-  },,
+  },
   {
     "id": "pont-BL5059-1",
     "source": "pont",
@@ -4925,7 +4925,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Bolon очки (арт. BL5059-1)",
     "sourceUrl": "https://pont.uz/product/2677659"
-  },,
+  },
   {
     "id": "pont-HPAC-11028",
     "source": "pont",
@@ -4949,7 +4949,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Acuc аксессуары (арт. HPAC-11028)",
     "sourceUrl": "https://pont.uz/product/26781811"
-  },,
+  },
   {
     "id": "pont-HPAC-11022",
     "source": "pont",
@@ -4968,7 +4968,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Acuc аксессуары (арт. HPAC-11022)",
     "sourceUrl": "https://pont.uz/product/26787476"
-  },,
+  },
   {
     "id": "pont-923990703",
     "source": "pont",
@@ -4998,7 +4998,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forhug одежда (арт. 25FRJL-2511-G)",
     "sourceUrl": "https://pont.uz/product/26792110",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-924892396",
     "source": "pont",
@@ -5014,7 +5014,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fctossr hobo",
     "sourceUrl": "https://pont.uz/product/26797522"
-  },,
+  },
   {
     "id": "pont-ICE-Z347",
     "source": "pont",
@@ -5042,7 +5042,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Icegang S925",
     "sourceUrl": "https://pont.uz/product/26802781"
-  },,
+  },
   {
     "id": "pont-BHZ01BH15H-001",
     "source": "pont",
@@ -5071,7 +5071,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Givenchy G Clog Black",
     "sourceUrl": "https://pont.uz/product/2680862",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-OMAA027S22JER0051710",
     "source": "pont",
@@ -5101,7 +5101,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Off-White SS22 Logo T-Shirt Beige",
     "sourceUrl": "https://pont.uz/product/2681400",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-702732-U3ZDT-2549",
     "source": "pont",
@@ -5126,7 +5126,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Gucci GGLogoDiana Tote",
     "sourceUrl": "https://pont.uz/product/2681990"
-  },,
+  },
   {
     "id": "pont-924499109",
     "source": "pont",
@@ -5156,7 +5156,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma MODERN BASICS Baby Terry T",
     "sourceUrl": "https://pont.uz/product/26824773",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925135851",
     "source": "pont",
@@ -5187,7 +5187,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "金盾 одежда (арт. JD1-903)",
     "sourceUrl": "https://pont.uz/product/26830138",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925015420",
     "source": "pont",
@@ -5217,7 +5217,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Antioffice одежда (арт. AQB1088)",
     "sourceUrl": "https://pont.uz/product/26835621",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-H032796CA85",
     "source": "pont",
@@ -5235,7 +5235,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hermes GM Mysore 85 Ardoise",
     "sourceUrl": "https://pont.uz/product/26841981"
-  },,
+  },
   {
     "id": "pont-925255929",
     "source": "pont",
@@ -5251,7 +5251,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hcxk PU",
     "sourceUrl": "https://pont.uz/product/26848729"
-  },,
+  },
   {
     "id": "pont-925418844",
     "source": "pont",
@@ -5279,7 +5279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bdgu T",
     "sourceUrl": "https://pont.uz/product/26855361",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610488252",
     "source": "pont",
@@ -5314,7 +5314,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Кроссовки Nike Dunk High \"Australia\" обладают следующими особенностями: - Классическая цветовая блокировка в сочетании с традиционной кожаной конструкцией. - Цветовая палитра напоминает национальные цвета Австралии. - Дизайн вдохновлен баскетбольными кроссовками и предназначен для любителей спорта и уличной моды. - Подходят для широкой аудитории благодаря универсальному стилю и комфорту. - Предлагают прочность и долговечность, что делает их популярным выбором на долгие годы. - Отличаются высоким качеством материалов и вниманием к деталям. - Представляют собой сочетание спортивной функциональности и модного внешнего вида.",
     "sourceUrl": "https://pont.uz/product/2686345",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925199063",
     "source": "pont",
@@ -5345,7 +5345,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bos Bear Logo",
     "sourceUrl": "https://pont.uz/product/26871770",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610510827",
     "source": "pont",
@@ -5371,7 +5371,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas X Speedflow.3 Turf K",
     "sourceUrl": "https://pont.uz/product/2690345",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925766371",
     "source": "pont",
@@ -5387,7 +5387,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Goblin Sharks 1759 Backpack",
     "sourceUrl": "https://pont.uz/product/26925064"
-  },,
+  },
   {
     "id": "pont-BM-多伦保罗-BM-1045",
     "source": "pont",
@@ -5404,7 +5404,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Duoluplo PU",
     "sourceUrl": "https://pont.uz/product/26931066"
-  },,
+  },
   {
     "id": "pont-925642232",
     "source": "pont",
@@ -5430,7 +5430,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hazzys топы (арт. HZSCGD01CC551)",
     "sourceUrl": "https://pont.uz/product/26936326",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925666349",
     "source": "pont",
@@ -5456,7 +5456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Econice одежда (арт. MZSJ-334)",
     "sourceUrl": "https://pont.uz/product/26942734",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925620149",
     "source": "pont",
@@ -5486,7 +5486,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dear Betsy одежда (арт. DEAR K161)",
     "sourceUrl": "https://pont.uz/product/26948331",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925635632",
     "source": "pont",
@@ -5520,7 +5520,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chuan Qi Bao Luo джинсы (арт. 26954220)",
     "sourceUrl": "https://pont.uz/product/26954220",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-925766387",
     "source": "pont",
@@ -5548,7 +5548,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Barbie одежда (арт. BYBNZ3471)",
     "sourceUrl": "https://pont.uz/product/26960653",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-全新细金管口红",
     "source": "pont",
@@ -5568,7 +5568,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tom Ford TF 2.8g",
     "sourceUrl": "https://pont.uz/product/26965588"
-  },,
+  },
   {
     "id": "pont-e00758",
     "source": "pont",
@@ -5590,7 +5590,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eternelle аксессуары (арт. e00758)",
     "sourceUrl": "https://pont.uz/product/26971461"
-  },,
+  },
   {
     "id": "pont-610553730",
     "source": "pont",
@@ -5620,7 +5620,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike футболка (арт. DM6428-010)",
     "sourceUrl": "https://pont.uz/product/2697714",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-927246529",
     "source": "pont",
@@ -5655,7 +5655,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour trailblazer",
     "sourceUrl": "https://pont.uz/product/26981964",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-927374596",
     "source": "pont",
@@ -5671,7 +5671,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Brinch PU",
     "sourceUrl": "https://pont.uz/product/26988292"
-  },,
+  },
   {
     "id": "pont-927194599",
     "source": "pont",
@@ -5700,7 +5700,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cornilot cleanfit",
     "sourceUrl": "https://pont.uz/product/26993307",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-927058156",
     "source": "pont",
@@ -5731,7 +5731,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emoji logo",
     "sourceUrl": "https://pont.uz/product/26998232",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-926982400",
     "source": "pont",
@@ -5762,7 +5762,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Automobili Lamborghini logo",
     "sourceUrl": "https://pont.uz/product/27003975",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-926872586",
     "source": "pont",
@@ -5792,7 +5792,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinism CHlogo",
     "sourceUrl": "https://pont.uz/product/27009332",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-926786887",
     "source": "pont",
@@ -5822,7 +5822,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Beetle Town худи (арт. BT-KS010-EK01)",
     "sourceUrl": "https://pont.uz/product/27014367",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-927752041",
     "source": "pont",
@@ -5850,7 +5850,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ace Vestiti одежда (арт. ACE-2510)",
     "sourceUrl": "https://pont.uz/product/27019199",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-928168793",
     "source": "pont",
@@ -5866,7 +5866,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dalo ins PU",
     "sourceUrl": "https://pont.uz/product/27027539"
-  },,
+  },
   {
     "id": "pont-928488361",
     "source": "pont",
@@ -5893,7 +5893,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Massimo Dutti одежда (арт. 06419969122-37)",
     "sourceUrl": "https://pont.uz/product/27035017",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-928956477",
     "source": "pont",
@@ -5923,7 +5923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinpeno худи (арт. PH-808A-MY6005(AAA))",
     "sourceUrl": "https://pont.uz/product/27043774",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-928313258",
     "source": "pont",
@@ -5954,7 +5954,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Caramella T",
     "sourceUrl": "https://pont.uz/product/27052124",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-928326298",
     "source": "pont",
@@ -5985,7 +5985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A худи (арт. WHG-HVA001W5419-B)",
     "sourceUrl": "https://pont.uz/product/27058232",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-928815941",
     "source": "pont",
@@ -6014,7 +6014,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alplume одежда (арт. 955337133041)",
     "sourceUrl": "https://pont.uz/product/27065806",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-929316078",
     "source": "pont",
@@ -6043,7 +6043,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinpeno куртка (арт. PH-QZQ-885(AAA))",
     "sourceUrl": "https://pont.uz/product/27072498",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-929499230",
     "source": "pont",
@@ -6076,7 +6076,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bear Union тренировки (арт. BU8611S)",
     "sourceUrl": "https://pont.uz/product/27079361",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-supreme胶原眼霜",
     "source": "pont",
@@ -6097,7 +6097,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Estee Lauder 15ml",
     "sourceUrl": "https://pont.uz/product/2708514"
-  },,
+  },
   {
     "id": "pont-929516911",
     "source": "pont",
@@ -6130,7 +6130,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Sinkacme mm",
     "sourceUrl": "https://pont.uz/product/27091500",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610630053",
     "source": "pont",
@@ -6157,7 +6157,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede Mayu Raw",
     "sourceUrl": "https://pont.uz/product/2709782",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-929036669",
     "source": "pont",
@@ -6184,7 +6184,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Acme De La Vie acme de la vieADLV T",
     "sourceUrl": "https://pont.uz/product/27104545",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-细高跟唇膏萝卜丁彩妆套装",
     "source": "pont",
@@ -6213,7 +6213,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Christian Louboutin CL",
     "sourceUrl": "https://pont.uz/product/27109933"
-  },,
+  },
   {
     "id": "pont-Y-752319173728",
     "source": "pont",
@@ -6233,7 +6233,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dosrfini сумки (арт. Y-752319173728)",
     "sourceUrl": "https://pont.uz/product/27116498"
-  },,
+  },
   {
     "id": "pont-930166788",
     "source": "pont",
@@ -6263,7 +6263,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gsue 7AT",
     "sourceUrl": "https://pont.uz/product/27120545",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-930013982",
     "source": "pont",
@@ -6293,7 +6293,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Havr Logo",
     "sourceUrl": "https://pont.uz/product/27125075",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-929895210",
     "source": "pont",
@@ -6323,7 +6323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Csks Logo",
     "sourceUrl": "https://pont.uz/product/27129871",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-929665840",
     "source": "pont",
@@ -6353,7 +6353,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Madona logocleanfit",
     "sourceUrl": "https://pont.uz/product/27134679",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610656815",
     "source": "pont",
@@ -6384,7 +6384,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Low 2 SE",
     "sourceUrl": "https://pont.uz/product/2713940",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-930356464",
     "source": "pont",
@@ -6418,7 +6418,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Antioffice clean fit",
     "sourceUrl": "https://pont.uz/product/27144690",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-930145551",
     "source": "pont",
@@ -6446,7 +6446,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Atry T",
     "sourceUrl": "https://pont.uz/product/27149496",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-930030525",
     "source": "pont",
@@ -6477,7 +6477,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forhug худи (арт. 25FR2388-269Y)",
     "sourceUrl": "https://pont.uz/product/27154629",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-imo-超大喇叭-wj-xlb-1",
     "source": "pont",
@@ -6497,7 +6497,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Imono аксессуары (арт. 27159402)",
     "sourceUrl": "https://pont.uz/product/27159402"
-  },,
+  },
   {
     "id": "pont-930520600",
     "source": "pont",
@@ -6527,7 +6527,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Diemme рубашка (арт. DI220-2001)",
     "sourceUrl": "https://pont.uz/product/27164959",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HZE10414",
     "source": "pont",
@@ -6552,7 +6552,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hazyou ins S925",
     "sourceUrl": "https://pont.uz/product/27170942"
-  },,
+  },
   {
     "id": "pont-CARTELO-CXXB888",
     "source": "pont",
@@ -6571,7 +6571,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cartelo ins",
     "sourceUrl": "https://pont.uz/product/27177389"
-  },,
+  },
   {
     "id": "pont-930784968",
     "source": "pont",
@@ -6603,7 +6603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cavalli Class logo",
     "sourceUrl": "https://pont.uz/product/27183804",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-930756890",
     "source": "pont",
@@ -6632,7 +6632,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Super Lowpro",
     "sourceUrl": "https://pont.uz/product/27189157",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-930569280",
     "source": "pont",
@@ -6658,7 +6658,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cpaura топы (арт. CP009-6035)",
     "sourceUrl": "https://pont.uz/product/27194237",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610695512",
     "source": "pont",
@@ -6686,7 +6686,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton LV SS22 T",
     "sourceUrl": "https://pont.uz/product/2719947",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-931308688",
     "source": "pont",
@@ -6717,7 +6717,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "City Hipster куртка (арт. CTZP-JK5807-1-C000)",
     "sourceUrl": "https://pont.uz/product/27205006",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-931437735",
     "source": "pont",
@@ -6750,7 +6750,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cos одежда (арт. 1266822003)",
     "sourceUrl": "https://pont.uz/product/27211994",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610710810",
     "source": "pont",
@@ -6780,7 +6780,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan x Union \"Future Is Now\" Reversible Jacket",
     "sourceUrl": "https://pont.uz/product/2721602",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-931768275",
     "source": "pont",
@@ -6811,7 +6811,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nrxx одежда (арт. NRXX-K10099)",
     "sourceUrl": "https://pont.uz/product/27220844",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610719073",
     "source": "pont",
@@ -6838,7 +6838,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Tiempo Legend 8 Elite FG White Green",
     "sourceUrl": "https://pont.uz/product/2722557",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-931511331",
     "source": "pont",
@@ -6871,7 +6871,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cos одежда (арт. 1205065014)",
     "sourceUrl": "https://pont.uz/product/27230704",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-931469397",
     "source": "pont",
@@ -6902,7 +6902,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A куртка (арт. WHG-HVB331K371-G)",
     "sourceUrl": "https://pont.uz/product/27236134",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932264504",
     "source": "pont",
@@ -6929,7 +6929,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Balenciaga FW25",
     "sourceUrl": "https://pont.uz/product/27241108",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932176331",
     "source": "pont",
@@ -6960,7 +6960,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Havr худи (арт. 02AW78Y1579)",
     "sourceUrl": "https://pont.uz/product/27247516",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932120357",
     "source": "pont",
@@ -6989,7 +6989,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci 5.8cm",
     "sourceUrl": "https://pont.uz/product/27253075",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-SO29L103",
     "source": "pont",
@@ -7010,7 +7010,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Swatch Essentials 30 41mm",
     "sourceUrl": "https://pont.uz/product/27257522"
-  },,
+  },
   {
     "id": "pont-932619017",
     "source": "pont",
@@ -7040,7 +7040,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dukedexter T",
     "sourceUrl": "https://pont.uz/product/27263140",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932564525",
     "source": "pont",
@@ -7070,7 +7070,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "SRPFTE insT",
     "sourceUrl": "https://pont.uz/product/27268142",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932587329",
     "source": "pont",
@@ -7100,7 +7100,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon рубашка (арт. FDR-YJGFYCS2013-z)",
     "sourceUrl": "https://pont.uz/product/27274537",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932628057",
     "source": "pont",
@@ -7126,7 +7126,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "One More miu 2",
     "sourceUrl": "https://pont.uz/product/27280705",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932755552",
     "source": "pont",
@@ -7155,7 +7155,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Enpofficial T",
     "sourceUrl": "https://pont.uz/product/27286903",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932640464",
     "source": "pont",
@@ -7171,7 +7171,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Under Armour рюкзак (арт. 15139272)",
     "sourceUrl": "https://pont.uz/product/27292341"
-  },,
+  },
   {
     "id": "pont-HPFUO-2-60004",
     "source": "pont",
@@ -7194,7 +7194,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fuo CA",
     "sourceUrl": "https://pont.uz/product/27298895"
-  },,
+  },
   {
     "id": "pont-932833331",
     "source": "pont",
@@ -7223,7 +7223,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Auldey Logo",
     "sourceUrl": "https://pont.uz/product/27305108",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-933869713",
     "source": "pont",
@@ -7254,7 +7254,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hswld худи (арт. SWHW25631M01)",
     "sourceUrl": "https://pont.uz/product/27311725",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-P11956",
     "source": "pont",
@@ -7276,7 +7276,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eblan ins",
     "sourceUrl": "https://pont.uz/product/27318021"
-  },,
+  },
   {
     "id": "pont-934193910",
     "source": "pont",
@@ -7306,7 +7306,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Lacoste x Logo",
     "sourceUrl": "https://pont.uz/product/27324688",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-934213213",
     "source": "pont",
@@ -7337,7 +7337,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ie Logo",
     "sourceUrl": "https://pont.uz/product/27330606",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-934217241",
     "source": "pont",
@@ -7368,7 +7368,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ie Logo",
     "sourceUrl": "https://pont.uz/product/27336339",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-AYS2011A",
     "source": "pont",
@@ -7387,7 +7387,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Aiyishi часы (арт. AYS2011A)",
     "sourceUrl": "https://pont.uz/product/27342112"
-  },,
+  },
   {
     "id": "pont-917115330452",
     "source": "pont",
@@ -7407,7 +7407,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Alplume ns",
     "sourceUrl": "https://pont.uz/product/27348306"
-  },,
+  },
   {
     "id": "pont-934272667",
     "source": "pont",
@@ -7438,7 +7438,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Struggle Vintage95 cleanfitvibe",
     "sourceUrl": "https://pont.uz/product/27354268",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935359921",
     "source": "pont",
@@ -7469,7 +7469,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GELBURST 28 White Red",
     "sourceUrl": "https://pont.uz/product/27360956",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935390222",
     "source": "pont",
@@ -7500,7 +7500,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chuan Qi Bao Luo худи (арт. 27366459)",
     "sourceUrl": "https://pont.uz/product/27366459",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935259960",
     "source": "pont",
@@ -7531,7 +7531,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma куртка (арт. 693713-70)",
     "sourceUrl": "https://pont.uz/product/27371736",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-C格调-9004",
     "source": "pont",
@@ -7557,7 +7557,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cgediao аксессуары (арт. 27378242)",
     "sourceUrl": "https://pont.uz/product/27378242"
-  },,
+  },
   {
     "id": "pont-DUGBAN137317",
     "source": "pont",
@@ -7586,7 +7586,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Degaia джинсы (арт. DUGBAN137317)",
     "sourceUrl": "https://pont.uz/product/27383683",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-ZH-BTJM305S",
     "source": "pont",
@@ -7607,7 +7607,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Brosway TJ Mini",
     "sourceUrl": "https://pont.uz/product/2738901"
-  },,
+  },
   {
     "id": "pont-934912417",
     "source": "pont",
@@ -7637,7 +7637,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bjty vibe",
     "sourceUrl": "https://pont.uz/product/27393691",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610833841",
     "source": "pont",
@@ -7668,7 +7668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Skechers бег (арт. 220351-OFWT)",
     "sourceUrl": "https://pont.uz/product/2739724",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935453539",
     "source": "pont",
@@ -7698,7 +7698,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma x RELAXED SS25 TRACK",
     "sourceUrl": "https://pont.uz/product/27401650",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1566251041",
     "source": "pont",
@@ -7718,7 +7718,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tumi Messina",
     "sourceUrl": "https://pont.uz/product/27407116"
-  },,
+  },
   {
     "id": "pont-935928932",
     "source": "pont",
@@ -7749,7 +7749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eminu T",
     "sourceUrl": "https://pont.uz/product/27412569",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-七夕限定高定白金缮香水",
     "source": "pont",
@@ -7767,7 +7767,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Giorgio Armani EDP 100ml",
     "sourceUrl": "https://pont.uz/product/27417707"
-  },,
+  },
   {
     "id": "pont-CCD94-B4YDX",
     "source": "pont",
@@ -7791,7 +7791,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach Taxi 21",
     "sourceUrl": "https://pont.uz/product/27422760"
-  },,
+  },
   {
     "id": "pont-935732058",
     "source": "pont",
@@ -7821,7 +7821,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H&M V",
     "sourceUrl": "https://pont.uz/product/27428242",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-936646845",
     "source": "pont",
@@ -7850,7 +7850,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Only oversize",
     "sourceUrl": "https://pont.uz/product/27433944",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-B222N1500201",
     "source": "pont",
@@ -7879,7 +7879,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Boy London SS22 Black",
     "sourceUrl": "https://pont.uz/product/2743882",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-936235810",
     "source": "pont",
@@ -7910,7 +7910,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "C'N'C Logo",
     "sourceUrl": "https://pont.uz/product/27443371",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-蜡笔小新盲盒-摆件614",
     "source": "pont",
@@ -7937,7 +7937,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Crayon Shinchan (арт. 27448917)",
     "sourceUrl": "https://pont.uz/product/27448917"
-  },,
+  },
   {
     "id": "pont-H10913-B00036-M1639999",
     "source": "pont",
@@ -7954,7 +7954,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Moncler Ribbed Knit Beanie Black",
     "sourceUrl": "https://pont.uz/product/2745306"
-  },,
+  },
   {
     "id": "pont-937611009",
     "source": "pont",
@@ -7985,7 +7985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emoji худи (арт. 25NB768SS1349)",
     "sourceUrl": "https://pont.uz/product/27457992",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-EYY-2510",
     "source": "pont",
@@ -8004,7 +8004,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eclater аксессуары (арт. EYY-2510)",
     "sourceUrl": "https://pont.uz/product/27463560"
-  },,
+  },
   {
     "id": "pont-JK60016",
     "source": "pont",
@@ -8032,7 +8032,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "J&Kinglay аксессуары (арт. JK60016)",
     "sourceUrl": "https://pont.uz/product/27468708"
-  },,
+  },
   {
     "id": "pont-937295125",
     "source": "pont",
@@ -8060,7 +8060,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "15 Mins 3.7cm",
     "sourceUrl": "https://pont.uz/product/27473518",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937169123",
     "source": "pont",
@@ -8093,7 +8093,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS топы (арт. 333251052052-5015)",
     "sourceUrl": "https://pont.uz/product/27478986",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937201369",
     "source": "pont",
@@ -8124,7 +8124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Huanqiu одежда (арт. B-F-719-JB1)",
     "sourceUrl": "https://pont.uz/product/27484673",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-936859752",
     "source": "pont",
@@ -8168,7 +8168,7 @@ window.__GD_FEED_CHUNK__ = [
       "37.5"
     ],
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937725615",
     "source": "pont",
@@ -8194,7 +8194,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bogner одежда (арт. WW11014815)",
     "sourceUrl": "https://pont.uz/product/27493963",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937607250",
     "source": "pont",
@@ -8223,7 +8223,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals одежда (арт. JP4173)",
     "sourceUrl": "https://pont.uz/product/27498732",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938085693",
     "source": "pont",
@@ -8249,7 +8249,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Devanro 3.5cm",
     "sourceUrl": "https://pont.uz/product/27503635",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937996252",
     "source": "pont",
@@ -8279,7 +8279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H&M T",
     "sourceUrl": "https://pont.uz/product/27508801",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-2751311",
     "source": "pont",
@@ -8298,7 +8298,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Banpresto A 28cm",
     "sourceUrl": "https://pont.uz/product/2751311"
-  },,
+  },
   {
     "id": "pont-937590537",
     "source": "pont",
@@ -8327,7 +8327,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chisportate одежда (арт. AP2-TYCK89)",
     "sourceUrl": "https://pont.uz/product/27518114",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938420746",
     "source": "pont",
@@ -8357,7 +8357,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Le Coq Sportif худи (арт. L253MCNRST02)",
     "sourceUrl": "https://pont.uz/product/27523031",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610928843",
     "source": "pont",
@@ -8387,7 +8387,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Givenchy SS22 Logo",
     "sourceUrl": "https://pont.uz/product/2752800",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937980186",
     "source": "pont",
@@ -8416,7 +8416,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton SS26",
     "sourceUrl": "https://pont.uz/product/27532264",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-937781299",
     "source": "pont",
@@ -8446,7 +8446,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Desso рубашка (арт. VDS-XS-MDBL-8610-38TBX5)",
     "sourceUrl": "https://pont.uz/product/27536576",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938447659",
     "source": "pont",
@@ -8477,7 +8477,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ie топы (арт. IEYY-VE9999-188F025)",
     "sourceUrl": "https://pont.uz/product/27541055",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938327459",
     "source": "pont",
@@ -8506,7 +8506,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coca-Cola одежда (арт. 830311745)",
     "sourceUrl": "https://pont.uz/product/27546197",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938734006",
     "source": "pont",
@@ -8537,7 +8537,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fondlook одежда (арт. FON-BYBY701-775)",
     "sourceUrl": "https://pont.uz/product/27550867",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938704690",
     "source": "pont",
@@ -8563,7 +8563,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara Polo",
     "sourceUrl": "https://pont.uz/product/27556090",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938537866",
     "source": "pont",
@@ -8591,7 +8591,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Guuka Hero одежда (арт. X61212)",
     "sourceUrl": "https://pont.uz/product/27560442",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DD-12C832",
     "source": "pont",
@@ -8613,7 +8613,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dan Dream аксессуары (арт. DD-12C832)",
     "sourceUrl": "https://pont.uz/product/27565108"
-  },,
+  },
   {
     "id": "pont-939082733",
     "source": "pont",
@@ -8643,7 +8643,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fuerza куртка (арт. L10-Z310BMA31095A)",
     "sourceUrl": "https://pont.uz/product/27570163",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-MB220026",
     "source": "pont",
@@ -8660,7 +8660,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Montblanc 3cm",
     "sourceUrl": "https://pont.uz/product/27574649"
-  },,
+  },
   {
     "id": "pont-938766354",
     "source": "pont",
@@ -8691,7 +8691,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cheer Zone T",
     "sourceUrl": "https://pont.uz/product/27580157",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938665737",
     "source": "pont",
@@ -8718,7 +8718,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gukoo одежда (арт. 725022831672999)",
     "sourceUrl": "https://pont.uz/product/27585108",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DR-SS22-139",
     "source": "pont",
@@ -8750,7 +8750,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Drew House Carpenter Jean Painted Lime",
     "sourceUrl": "https://pont.uz/product/2758936",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-(吉他手)36\"圆桶",
     "source": "pont",
@@ -8768,7 +8768,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guitarist (арт. 2759494)",
     "sourceUrl": "https://pont.uz/product/2759494"
-  },,
+  },
   {
     "id": "pont-940034803",
     "source": "pont",
@@ -8799,7 +8799,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Humnat куртка (арт. HUM-QSF880)",
     "sourceUrl": "https://pont.uz/product/27600164",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-940031520",
     "source": "pont",
@@ -8829,7 +8829,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Golf logo",
     "sourceUrl": "https://pont.uz/product/27605651",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-940006539",
     "source": "pont",
@@ -8860,7 +8860,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ayea худи (арт. FY-Y84-LM0440)",
     "sourceUrl": "https://pont.uz/product/27611771",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-939956599",
     "source": "pont",
@@ -8894,7 +8894,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst джинсы (арт. FU-DNS-K606)",
     "sourceUrl": "https://pont.uz/product/27616570",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-939793106",
     "source": "pont",
@@ -8928,7 +8928,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton Kensington",
     "sourceUrl": "https://pont.uz/product/27621993",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-939806111",
     "source": "pont",
@@ -8959,7 +8959,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A polo",
     "sourceUrl": "https://pont.uz/product/27627931",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DL9698",
     "source": "pont",
@@ -8978,7 +8978,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dalo ins",
     "sourceUrl": "https://pont.uz/product/27634318"
-  },,
+  },
   {
     "id": "pont-GRD-NH9213",
     "source": "pont",
@@ -9000,7 +9000,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Geerdun рюкзак (арт. GRD-NH9213)",
     "sourceUrl": "https://pont.uz/product/27640215"
-  },,
+  },
   {
     "id": "pont-940807323",
     "source": "pont",
@@ -9031,7 +9031,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Colorful Creations cleanfit",
     "sourceUrl": "https://pont.uz/product/27646178",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-4550424700667",
     "source": "pont",
@@ -9051,7 +9051,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Disney 37cm",
     "sourceUrl": "https://pont.uz/product/2765368"
-  },,
+  },
   {
     "id": "pont-941169795",
     "source": "pont",
@@ -9079,7 +9079,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Askyurself T",
     "sourceUrl": "https://pont.uz/product/27660501",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941410762",
     "source": "pont",
@@ -9105,7 +9105,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cos T",
     "sourceUrl": "https://pont.uz/product/27667312",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941497275",
     "source": "pont",
@@ -9136,7 +9136,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon logo",
     "sourceUrl": "https://pont.uz/product/27673621",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941545155",
     "source": "pont",
@@ -9166,7 +9166,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon худи (арт. FDR-YJGF-YWY1008)",
     "sourceUrl": "https://pont.uz/product/27679673",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941536644",
     "source": "pont",
@@ -9194,7 +9194,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Desaturate куртка (арт. DESA458)",
     "sourceUrl": "https://pont.uz/product/27685335",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941602080",
     "source": "pont",
@@ -9222,7 +9222,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bdgu T",
     "sourceUrl": "https://pont.uz/product/27691479",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942021560",
     "source": "pont",
@@ -9249,7 +9249,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "D'Zzit одежда (арт. 3J3F6071N)",
     "sourceUrl": "https://pont.uz/product/27696474",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-imoJD-黄金籽星月",
     "source": "pont",
@@ -9269,7 +9269,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Imono аксессуары (арт. 27701234)",
     "sourceUrl": "https://pont.uz/product/27701234"
-  },,
+  },
   {
     "id": "pont-941762677",
     "source": "pont",
@@ -9299,7 +9299,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A02 LOGO",
     "sourceUrl": "https://pont.uz/product/27705745",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941686960",
     "source": "pont",
@@ -9329,7 +9329,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fa2Lo одежда (арт. F2W267-JK78082+327-7740)",
     "sourceUrl": "https://pont.uz/product/27711053",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-941598628",
     "source": "pont",
@@ -9359,7 +9359,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doenu vintagecleanfitBF",
     "sourceUrl": "https://pont.uz/product/27716144",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942356357",
     "source": "pont",
@@ -9390,7 +9390,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ie Logo",
     "sourceUrl": "https://pont.uz/product/27721944",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942357319",
     "source": "pont",
@@ -9421,7 +9421,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frlmk худи (арт. 27727672)",
     "sourceUrl": "https://pont.uz/product/27727672",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942301075",
     "source": "pont",
@@ -9450,7 +9450,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bjhg V T",
     "sourceUrl": "https://pont.uz/product/27732779",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942005827",
     "source": "pont",
@@ -9481,7 +9481,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Havr Logo",
     "sourceUrl": "https://pont.uz/product/27737158",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942605114",
     "source": "pont",
@@ -9512,7 +9512,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon logo",
     "sourceUrl": "https://pont.uz/product/27742223",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611094618",
     "source": "pont",
@@ -9538,7 +9538,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ideagemer аксессуары (арт. SXJJ0053)",
     "sourceUrl": "https://pont.uz/product/2774759",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942360263",
     "source": "pont",
@@ -9568,7 +9568,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chisportate одежда (арт. AP2-EL8258)",
     "sourceUrl": "https://pont.uz/product/27752598",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942945886",
     "source": "pont",
@@ -9597,7 +9597,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Boneless джинсы (арт. BK2BB31463B)",
     "sourceUrl": "https://pont.uz/product/27756940",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942771098",
     "source": "pont",
@@ -9628,7 +9628,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon logopolo",
     "sourceUrl": "https://pont.uz/product/27760999",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942476750",
     "source": "pont",
@@ -9659,7 +9659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frlmk худи (арт. HM-A102-5Q1118)",
     "sourceUrl": "https://pont.uz/product/27764657",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611111624",
     "source": "pont",
@@ -9699,7 +9699,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Kyrie Low 5 EP 'Light Madder Root' обладает следующими особенностями: - Верх выполнен из текстиля, что делает обувь легкой и поддерживающей. - Подошва с аналогичным рисунком, как у Nike Kyrie Infinity, обеспечивает отличное сцепление. - В передней части подошвы установлен блок Zoom Air для лучшей амортизации. - Система Infinity Lockdown помогает надежно фиксировать стопу в обуви. - Асимметричный язычок и стандартные плоские шнурки улучшают общий комфорт и посадку. - Рекомендуется выбирать размер в соответствии с вашим обычным размером обуви. - Подходит для игры в баскетбол на паркетных площадках, особенно для легких и быстрых игроков. - Обладает высокой производительностью благодаря превосходному сцеплению и амортизации.",
     "sourceUrl": "https://pont.uz/product/2776982",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HZE10447",
     "source": "pont",
@@ -9723,7 +9723,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hazyou аксессуары (арт. HZE10447)",
     "sourceUrl": "https://pont.uz/product/27775270"
-  },,
+  },
   {
     "id": "pont-942980000",
     "source": "pont",
@@ -9751,7 +9751,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx KADEM logoT",
     "sourceUrl": "https://pont.uz/product/27780315",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-942880742",
     "source": "pont",
@@ -9777,7 +9777,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Devanro 3.3cm",
     "sourceUrl": "https://pont.uz/product/27785357",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611120987",
     "source": "pont",
@@ -9804,7 +9804,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Paset одежда (арт. ET22X013)",
     "sourceUrl": "https://pont.uz/product/2778992",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-943311532",
     "source": "pont",
@@ -9832,7 +9832,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "404Mob Gang куртка (арт. BB0176CJ)",
     "sourceUrl": "https://pont.uz/product/27794427",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944101343",
     "source": "pont",
@@ -9863,7 +9863,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Perdontoo TPolo",
     "sourceUrl": "https://pont.uz/product/27799844",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944087821",
     "source": "pont",
@@ -9879,7 +9879,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fanji HERMESDellamini",
     "sourceUrl": "https://pont.uz/product/27805715"
-  },,
+  },
   {
     "id": "pont-611135538",
     "source": "pont",
@@ -9907,7 +9907,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "TD adidas neo Hoops Mid",
     "sourceUrl": "https://pont.uz/product/2781061",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-943765443",
     "source": "pont",
@@ -9938,7 +9938,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Struggle Vintage95 vibecleanfit",
     "sourceUrl": "https://pont.uz/product/27815498",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-943653210",
     "source": "pont",
@@ -9970,7 +9970,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland куртка (арт. TB0A44UA001)",
     "sourceUrl": "https://pont.uz/product/27820498",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-943497461",
     "source": "pont",
@@ -9999,7 +9999,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dafk vibecleanfit",
     "sourceUrl": "https://pont.uz/product/27825233",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-943407275",
     "source": "pont",
@@ -10030,7 +10030,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chuan Qi Bao Luo куртка (арт. 27830537)",
     "sourceUrl": "https://pont.uz/product/27830537",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944291714",
     "source": "pont",
@@ -10061,7 +10061,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cheer Zone худи (арт. XY-CZW34)",
     "sourceUrl": "https://pont.uz/product/27835689",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944687071",
     "source": "pont",
@@ -10092,7 +10092,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hswld куртка (арт. SWJA6016)",
     "sourceUrl": "https://pont.uz/product/27839592",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944482850",
     "source": "pont",
@@ -10118,7 +10118,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Econice momo",
     "sourceUrl": "https://pont.uz/product/27844220",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944245270",
     "source": "pont",
@@ -10148,7 +10148,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Comowa cleanfit",
     "sourceUrl": "https://pont.uz/product/27848631",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944843912",
     "source": "pont",
@@ -10178,7 +10178,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.B.X одежда (арт. BF-2508-25-6300-XD-1)",
     "sourceUrl": "https://pont.uz/product/27852897",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944783402",
     "source": "pont",
@@ -10209,7 +10209,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frlmk одежда (арт. MG-OVPPTTMZC0470)",
     "sourceUrl": "https://pont.uz/product/27857802",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944685877",
     "source": "pont",
@@ -10240,7 +10240,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dbd Wh LOGO",
     "sourceUrl": "https://pont.uz/product/27862847",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-944585638",
     "source": "pont",
@@ -10256,7 +10256,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Gox PU",
     "sourceUrl": "https://pont.uz/product/27867847"
-  },,
+  },
   {
     "id": "pont-944324227",
     "source": "pont",
@@ -10272,7 +10272,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cow рюкзак (арт. 27872100)",
     "sourceUrl": "https://pont.uz/product/27872100"
-  },,
+  },
   {
     "id": "pont-944933817",
     "source": "pont",
@@ -10301,7 +10301,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach толстовки и футболки (арт. CCO71-BLU)",
     "sourceUrl": "https://pont.uz/product/27876635",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-ANS10028",
     "source": "pont",
@@ -10325,7 +10325,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Anxious ins",
     "sourceUrl": "https://pont.uz/product/27880886"
-  },,
+  },
   {
     "id": "pont-HW-12mm泡泡小鱼金属装饰扣",
     "source": "pont",
@@ -10345,7 +10345,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Biaodaige аксессуары (арт. 27885186)",
     "sourceUrl": "https://pont.uz/product/27885186"
-  },,
+  },
   {
     "id": "pont-4983164390384",
     "source": "pont",
@@ -10368,7 +10368,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Banpresto (арт. 4983164390384)",
     "sourceUrl": "https://pont.uz/product/27890"
-  },,
+  },
   {
     "id": "pont-VN0A7TPVBLK",
     "source": "pont",
@@ -10400,7 +10400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans TYAKASHA Oversize T",
     "sourceUrl": "https://pont.uz/product/2789402",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-945577491",
     "source": "pont",
@@ -10429,7 +10429,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Beaster Polo",
     "sourceUrl": "https://pont.uz/product/27898881",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-945648167",
     "source": "pont",
@@ -10459,7 +10459,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dme одежда (арт. DMZG-OO-CS-YXL-K8804)",
     "sourceUrl": "https://pont.uz/product/27904651",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-GUJ5307",
     "source": "pont",
@@ -10479,7 +10479,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guds Gave S925",
     "sourceUrl": "https://pont.uz/product/27910144"
-  },,
+  },
   {
     "id": "pont-27915929",
     "source": "pont",
@@ -10507,7 +10507,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hugkis (арт. TJ02-1401 TJ02-2441)",
     "sourceUrl": "https://pont.uz/product/27915929"
-  },,
+  },
   {
     "id": "pont-945468054",
     "source": "pont",
@@ -10535,7 +10535,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bdgu V",
     "sourceUrl": "https://pont.uz/product/27921055",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-超感唇衣口红",
     "source": "pont",
@@ -10562,7 +10562,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tom Ford TF 3.2g",
     "sourceUrl": "https://pont.uz/product/27925433"
-  },,
+  },
   {
     "id": "pont-945862909",
     "source": "pont",
@@ -10592,7 +10592,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "All In топы (арт. ALLIN-XZ-JRMM567)",
     "sourceUrl": "https://pont.uz/product/27930031",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611225299",
     "source": "pont",
@@ -10619,7 +10619,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Sportswear Boxy Tee",
     "sourceUrl": "https://pont.uz/product/2793569",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HPFUO-2-2000300",
     "source": "pont",
@@ -10657,7 +10657,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fuo PU 3.1cm",
     "sourceUrl": "https://pont.uz/product/27939529",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-CK-BT-6787",
     "source": "pont",
@@ -10680,7 +10680,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Begooer сумки (арт. CK-BT-6787)",
     "sourceUrl": "https://pont.uz/product/27945663"
-  },,
+  },
   {
     "id": "pont-946709136",
     "source": "pont",
@@ -10711,7 +10711,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Golf logo",
     "sourceUrl": "https://pont.uz/product/27952993",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-946545308",
     "source": "pont",
@@ -10742,7 +10742,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Desso T",
     "sourceUrl": "https://pont.uz/product/27958558",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-946596018",
     "source": "pont",
@@ -10772,7 +10772,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A одежда (арт. HA-XZ817-B835)",
     "sourceUrl": "https://pont.uz/product/27964760",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-946549065",
     "source": "pont",
@@ -10803,7 +10803,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brg джинсы (арт. BRCH-903355)",
     "sourceUrl": "https://pont.uz/product/27970339",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-GUS5262",
     "source": "pont",
@@ -10823,7 +10823,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guds Gave S999",
     "sourceUrl": "https://pont.uz/product/27976867"
-  },,
+  },
   {
     "id": "pont-947528350",
     "source": "pont",
@@ -10854,7 +10854,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emz куртка (арт. 9D7602409)",
     "sourceUrl": "https://pont.uz/product/27981801",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948101957",
     "source": "pont",
@@ -10886,7 +10886,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dme jk",
     "sourceUrl": "https://pont.uz/product/27985753",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-947738248",
     "source": "pont",
@@ -10916,7 +10916,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forider куртка (арт. FORYS308-C6068-75004)",
     "sourceUrl": "https://pont.uz/product/27989566",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-953172543",
     "source": "pont",
@@ -10942,7 +10942,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anxiety Random Ar STAR TRAIL 925",
     "sourceUrl": "https://pont.uz/product/27994414",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-162607",
     "source": "pont",
@@ -10968,7 +10968,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Ultraboost 3.0 Triple Black 2.0",
     "sourceUrl": "https://pont.uz/product/28",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-947467606",
     "source": "pont",
@@ -10996,7 +10996,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Izzue i.t",
     "sourceUrl": "https://pont.uz/product/28004945",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-947273908",
     "source": "pont",
@@ -11022,7 +11022,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara толстовки и футболки (арт. 3920399-711)",
     "sourceUrl": "https://pont.uz/product/28010051",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948152453",
     "source": "pont",
@@ -11053,7 +11053,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Goso ins",
     "sourceUrl": "https://pont.uz/product/28014943",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-947884628",
     "source": "pont",
@@ -11084,7 +11084,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "D&W CleanFitT",
     "sourceUrl": "https://pont.uz/product/28018883",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-947704196",
     "source": "pont",
@@ -11115,7 +11115,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Li-Ning 1990 куртка (арт. AFDVH27-3)",
     "sourceUrl": "https://pont.uz/product/28023686",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948339898",
     "source": "pont",
@@ -11146,7 +11146,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour Motion T",
     "sourceUrl": "https://pont.uz/product/28027672",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-M15197",
     "source": "pont",
@@ -11167,7 +11167,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton Pochette Epi",
     "sourceUrl": "https://pont.uz/product/28033130"
-  },,
+  },
   {
     "id": "pont-948991699",
     "source": "pont",
@@ -11198,7 +11198,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Colorful Creations cleanfit",
     "sourceUrl": "https://pont.uz/product/28038531",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-949034775",
     "source": "pont",
@@ -11229,7 +11229,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bos Bear LOGO",
     "sourceUrl": "https://pont.uz/product/28044871",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611297090",
     "source": "pont",
@@ -11256,7 +11256,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance 6301 Khaki Green",
     "sourceUrl": "https://pont.uz/product/2805083",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948771662",
     "source": "pont",
@@ -11284,7 +11284,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Barbour Double-Breasted Belted Trench Coat",
     "sourceUrl": "https://pont.uz/product/28054316",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948496539",
     "source": "pont",
@@ -11312,7 +11312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Tonlion одежда (арт. G6293140565107C-2-TJ)",
     "sourceUrl": "https://pont.uz/product/28058781",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948606217",
     "source": "pont",
@@ -11343,7 +11343,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "400 A.X.S.K 3D",
     "sourceUrl": "https://pont.uz/product/28065110",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-949458460",
     "source": "pont",
@@ -11374,7 +11374,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fomoce одежда (арт. FMS-FJ-DXX-A2236)",
     "sourceUrl": "https://pont.uz/product/28069984",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-gf2025082704",
     "source": "pont",
@@ -11394,7 +11394,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tomils часы (арт. gf2025082704)",
     "sourceUrl": "https://pont.uz/product/28075429"
-  },,
+  },
   {
     "id": "pont-168480206",
     "source": "pont",
@@ -11420,7 +11420,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan 13 Retro Atmosphere Grey",
     "sourceUrl": "https://pont.uz/product/28081",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-R9295",
     "source": "pont",
@@ -11450,7 +11450,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "尘熙 CHELNLSEEY CHELNLSEEY",
     "sourceUrl": "https://pont.uz/product/2808587",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-949697412",
     "source": "pont",
@@ -11480,7 +11480,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Revenge Windbreaker Hoodie",
     "sourceUrl": "https://pont.uz/product/28090540",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-949587904",
     "source": "pont",
@@ -11510,7 +11510,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eooven cleanfit",
     "sourceUrl": "https://pont.uz/product/28095064",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950318636",
     "source": "pont",
@@ -11540,7 +11540,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Copicven рубашка (арт. COPQZ-CS30)",
     "sourceUrl": "https://pont.uz/product/28099640",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950008333",
     "source": "pont",
@@ -11570,7 +11570,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "David Naman худи (арт. DN1246230235R-170)",
     "sourceUrl": "https://pont.uz/product/28104010",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-949932241",
     "source": "pont",
@@ -11600,7 +11600,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hypascent одежда (арт. HYA-0055-9978-3587)",
     "sourceUrl": "https://pont.uz/product/28108959",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DQ3142-100",
     "source": "pont",
@@ -11629,7 +11629,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Sportswear LogoT",
     "sourceUrl": "https://pont.uz/product/2811264",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-611346509",
     "source": "pont",
@@ -11658,7 +11658,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Heliport T",
     "sourceUrl": "https://pont.uz/product/2811776",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950017115",
     "source": "pont",
@@ -11684,7 +11684,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "The North Face куртка (арт. NF0A8DMK-L9P)",
     "sourceUrl": "https://pont.uz/product/28121821",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950611185",
     "source": "pont",
@@ -11712,7 +11712,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Abercrombiefitch одежда (арт. 147-395-00109-178)",
     "sourceUrl": "https://pont.uz/product/28126656",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950412560",
     "source": "pont",
@@ -11740,7 +11740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach кроссовки (арт. CCI56-PF6)",
     "sourceUrl": "https://pont.uz/product/28130855",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DC-GD59",
     "source": "pont",
@@ -11760,7 +11760,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dcloud PU",
     "sourceUrl": "https://pont.uz/product/28134561"
-  },,
+  },
   {
     "id": "pont-950826756",
     "source": "pont",
@@ -11791,7 +11791,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A одежда (арт. WHG-HVA115K144-B)",
     "sourceUrl": "https://pont.uz/product/28139548",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950687804",
     "source": "pont",
@@ -11822,7 +11822,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Abercrombiefitch logo",
     "sourceUrl": "https://pont.uz/product/28144161",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950483155",
     "source": "pont",
@@ -11853,7 +11853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Abercrombiefitch рубашка (арт. 125-293-00264-200)",
     "sourceUrl": "https://pont.uz/product/28148321",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-950980419",
     "source": "pont",
@@ -11869,7 +11869,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fanji Granville16 16",
     "sourceUrl": "https://pont.uz/product/28152532"
-  },,
+  },
   {
     "id": "pont-950788663",
     "source": "pont",
@@ -11896,7 +11896,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fearom cleanht",
     "sourceUrl": "https://pont.uz/product/28157113",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-28161631",
     "source": "pont",
@@ -11919,7 +11919,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dmdg NFC",
     "sourceUrl": "https://pont.uz/product/28161631"
-  },,
+  },
   {
     "id": "pont-950574408",
     "source": "pont",
@@ -11945,7 +11945,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Devanro кроссовки (арт. DFL25A0792)",
     "sourceUrl": "https://pont.uz/product/28166546",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-951155257",
     "source": "pont",
@@ -11975,7 +11975,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doenu logo",
     "sourceUrl": "https://pont.uz/product/28171238",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-951566847",
     "source": "pont",
@@ -11991,7 +11991,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ben Sherman Wallet",
     "sourceUrl": "https://pont.uz/product/28176032"
-  },,
+  },
   {
     "id": "pont-951721188",
     "source": "pont",
@@ -12021,7 +12021,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Golf vibe",
     "sourceUrl": "https://pont.uz/product/28183087",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-73867-793",
     "source": "pont",
@@ -12041,7 +12041,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tory Burch Fleming",
     "sourceUrl": "https://pont.uz/product/2818918"
-  },,
+  },
   {
     "id": "pont-951923856",
     "source": "pont",
@@ -12073,7 +12073,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Comgm куртка (арт. SZY-JKCY-JK963514-1)",
     "sourceUrl": "https://pont.uz/product/28195384",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-952035701",
     "source": "pont",
@@ -12103,7 +12103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Home Panda cleanfit",
     "sourceUrl": "https://pont.uz/product/28201674",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611405312",
     "source": "pont",
@@ -12131,7 +12131,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans x 275c T",
     "sourceUrl": "https://pont.uz/product/2820702",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-951606549",
     "source": "pont",
@@ -12160,7 +12160,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "51Xxha одежда (арт. 51XXHA-ZM-557)",
     "sourceUrl": "https://pont.uz/product/28211168",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-PRZJ008-5",
     "source": "pont",
@@ -12181,7 +12181,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "BMAI аксессуары (арт. PRZJ008-5)",
     "sourceUrl": "https://pont.uz/product/28216557"
-  },,
+  },
   {
     "id": "pont-952756341",
     "source": "pont",
@@ -12197,7 +12197,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hawa сумки (арт. HW-XML-DJ-A9185)",
     "sourceUrl": "https://pont.uz/product/28223635"
-  },,
+  },
   {
     "id": "pont-952848675",
     "source": "pont",
@@ -12225,7 +12225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cosyism insPOLO",
     "sourceUrl": "https://pont.uz/product/28230116",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-952972329",
     "source": "pont",
@@ -12256,7 +12256,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Golf Logo",
     "sourceUrl": "https://pont.uz/product/28236263",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-953197983",
     "source": "pont",
@@ -12285,7 +12285,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Csks Logo",
     "sourceUrl": "https://pont.uz/product/28242703",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-953208747",
     "source": "pont",
@@ -12319,7 +12319,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Antioffice одежда (арт. AHS229)",
     "sourceUrl": "https://pont.uz/product/28248583",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-952226207",
     "source": "pont",
@@ -12356,7 +12356,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alplume ботинки (арт. ALP0167)",
     "sourceUrl": "https://pont.uz/product/28256128",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-952261292",
     "source": "pont",
@@ -12372,7 +12372,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dalo PU",
     "sourceUrl": "https://pont.uz/product/28262669"
-  },,
+  },
   {
     "id": "pont-953341743",
     "source": "pont",
@@ -12403,7 +12403,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cartelo 2.5cm",
     "sourceUrl": "https://pont.uz/product/28267390",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-953298613",
     "source": "pont",
@@ -12432,7 +12432,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alplume одежда (арт. 970162978930)",
     "sourceUrl": "https://pont.uz/product/28274474",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-16962544",
     "source": "pont",
@@ -12461,7 +12461,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Pharrell Williams x adidas Human Race NMD Oreo",
     "sourceUrl": "https://pont.uz/product/2828",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-H小米方糖蝴蝶珍珠表带",
     "source": "pont",
@@ -12480,7 +12480,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "HAIAISO 1098NFCwatch458Pro9Pro",
     "sourceUrl": "https://pont.uz/product/28287238"
-  },,
+  },
   {
     "id": "pont-953676531",
     "source": "pont",
@@ -12510,7 +12510,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fax For Fmacm куртка (арт. FOP-9000-13146)",
     "sourceUrl": "https://pont.uz/product/28293160",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-953537378",
     "source": "pont",
@@ -12539,7 +12539,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Benmyshower cleanfit",
     "sourceUrl": "https://pont.uz/product/28298343",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-953583264",
     "source": "pont",
@@ -12555,7 +12555,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Both Play рюкзак (арт. BP-XSJ006-BP010)",
     "sourceUrl": "https://pont.uz/product/28304582"
-  },,
+  },
   {
     "id": "pont-953645612",
     "source": "pont",
@@ -12584,7 +12584,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Salomon UNI FWAW25",
     "sourceUrl": "https://pont.uz/product/28310822",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-9P9A10610",
     "source": "pont",
@@ -12611,7 +12611,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "速写 одежда (арт. 9P9A10610)",
     "sourceUrl": "https://pont.uz/product/28316906",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-169926193",
     "source": "pont",
@@ -12637,7 +12637,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "TD Nike LeBron 16 16 Watch The Throne",
     "sourceUrl": "https://pont.uz/product/28322",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-955003303",
     "source": "pont",
@@ -12667,7 +12667,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Madona топы (арт. MADX-M440)",
     "sourceUrl": "https://pont.uz/product/28326612",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-954724213",
     "source": "pont",
@@ -12698,7 +12698,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cvoooer одежда (арт. DD-HPFJYXBN-8150)",
     "sourceUrl": "https://pont.uz/product/28331170",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-954628536",
     "source": "pont",
@@ -12729,7 +12729,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eminu одежда (арт. EMQY-THF-9968A-L)",
     "sourceUrl": "https://pont.uz/product/28336059",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632757-09",
     "source": "pont",
@@ -12759,7 +12759,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Scuderia Ferrari HP Monza",
     "sourceUrl": "https://pont.uz/product/28341310",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-611498260",
     "source": "pont",
@@ -12785,7 +12785,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "zeroline ins",
     "sourceUrl": "https://pont.uz/product/2834651",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-955117594",
     "source": "pont",
@@ -12815,7 +12815,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dedp logo",
     "sourceUrl": "https://pont.uz/product/28350767",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611508284",
     "source": "pont",
@@ -12846,7 +12846,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike polo",
     "sourceUrl": "https://pont.uz/product/2835592",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-954864539",
     "source": "pont",
@@ -12879,7 +12879,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cole Haan бег (арт. W32961)",
     "sourceUrl": "https://pont.uz/product/28360632",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-【芙拉】SFUA91K",
     "source": "pont",
@@ -12899,7 +12899,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Furla Sunglasses",
     "sourceUrl": "https://pont.uz/product/28366969"
-  },,
+  },
   {
     "id": "pont-955560071",
     "source": "pont",
@@ -12929,7 +12929,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dme одежда (арт. 28371902)",
     "sourceUrl": "https://pont.uz/product/28371902",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-955676940",
     "source": "pont",
@@ -12959,7 +12959,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Endless Abyss T",
     "sourceUrl": "https://pont.uz/product/28378202",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611521209",
     "source": "pont",
@@ -12987,7 +12987,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Downtown Aop Tee T",
     "sourceUrl": "https://pont.uz/product/2838309",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CCD90-R8E",
     "source": "pont",
@@ -13007,7 +13007,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach аксессуары (арт. CCD90-R8E)",
     "sourceUrl": "https://pont.uz/product/28388271"
-  },,
+  },
   {
     "id": "pont-X011-BP01-5PL",
     "source": "pont",
@@ -13027,7 +13027,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ciga Design X FOURTRY X011-BP01-5PL",
     "sourceUrl": "https://pont.uz/product/2839257"
-  },,
+  },
   {
     "id": "pont-956321548",
     "source": "pont",
@@ -13058,7 +13058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "U.S. Polo Assn. ботинки (арт. US615402)",
     "sourceUrl": "https://pont.uz/product/28399363",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-956187923",
     "source": "pont",
@@ -13089,7 +13089,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fondlook Logo",
     "sourceUrl": "https://pont.uz/product/28404884",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-956067470",
     "source": "pont",
@@ -13119,7 +13119,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forhug одежда (арт. 251FRGB26013)",
     "sourceUrl": "https://pont.uz/product/28409242",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TWL571111",
     "source": "pont",
@@ -13139,7 +13139,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Herbel джинсы (арт. TWL571111)",
     "sourceUrl": "https://pont.uz/product/28415391"
-  },,
+  },
   {
     "id": "pont-611558902",
     "source": "pont",
@@ -13166,7 +13166,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas LogoT",
     "sourceUrl": "https://pont.uz/product/2842032",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-956808731",
     "source": "pont",
@@ -13197,7 +13197,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frlmk джинсы (арт. MG-B315-K25432)",
     "sourceUrl": "https://pont.uz/product/28426651",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-IYOU2922",
     "source": "pont",
@@ -13217,7 +13217,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "I&You S925 ins S925",
     "sourceUrl": "https://pont.uz/product/28432465"
-  },,
+  },
   {
     "id": "pont-956773883",
     "source": "pont",
@@ -13248,7 +13248,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eminu одежда (арт. JPN-TZM-A-80301)",
     "sourceUrl": "https://pont.uz/product/28438065",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-956630108",
     "source": "pont",
@@ -13274,7 +13274,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Firs одежда (арт. F1114J7R9001)",
     "sourceUrl": "https://pont.uz/product/28442795",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957300467",
     "source": "pont",
@@ -13300,7 +13300,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Devanro 3.5cm",
     "sourceUrl": "https://pont.uz/product/28447665",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957192427",
     "source": "pont",
@@ -13316,7 +13316,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Fion сумки (арт. FAAFIWB010)",
     "sourceUrl": "https://pont.uz/product/28452983"
-  },,
+  },
   {
     "id": "pont-957153974",
     "source": "pont",
@@ -13351,7 +13351,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan 1 1.0",
     "sourceUrl": "https://pont.uz/product/28458084",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-28462896",
     "source": "pont",
@@ -13368,7 +13368,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hermes H",
     "sourceUrl": "https://pont.uz/product/28462896"
-  },,
+  },
   {
     "id": "pont-957357761",
     "source": "pont",
@@ -13394,7 +13394,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "坦博尔 903D",
     "sourceUrl": "https://pont.uz/product/28467136",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957823741",
     "source": "pont",
@@ -13423,7 +13423,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Goso Vjk2025",
     "sourceUrl": "https://pont.uz/product/28471789",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HFN08420694",
     "source": "pont",
@@ -13444,7 +13444,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hefang аксессуары (арт. HFN08420694)",
     "sourceUrl": "https://pont.uz/product/28476612"
-  },,
+  },
   {
     "id": "pont-611595893",
     "source": "pont",
@@ -13471,7 +13471,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Neo",
     "sourceUrl": "https://pont.uz/product/2848094",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957423272",
     "source": "pont",
@@ -13497,7 +13497,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Devanro 3.5cm",
     "sourceUrl": "https://pont.uz/product/28485257",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957376957",
     "source": "pont",
@@ -13526,7 +13526,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinism CH",
     "sourceUrl": "https://pont.uz/product/28490437",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957829380",
     "source": "pont",
@@ -13558,7 +13558,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ixxat худи (арт. NZ-IXX-YY602-MG02)",
     "sourceUrl": "https://pont.uz/product/28494623",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957751909",
     "source": "pont",
@@ -13589,7 +13589,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Havr одежда (арт. 40A1963K1715)",
     "sourceUrl": "https://pont.uz/product/28499951",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957706343",
     "source": "pont",
@@ -13619,7 +13619,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doraemona VLogo",
     "sourceUrl": "https://pont.uz/product/28505064",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-958101867",
     "source": "pont",
@@ -13650,7 +13650,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bear Union vibe",
     "sourceUrl": "https://pont.uz/product/28509902",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-958070479",
     "source": "pont",
@@ -13681,7 +13681,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.B.X одежда (арт. BF-2509-SH0216-JM)",
     "sourceUrl": "https://pont.uz/product/28515331",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-kf8322",
     "source": "pont",
@@ -13710,7 +13710,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cranta Komeia ins 2.6cm",
     "sourceUrl": "https://pont.uz/product/28521013",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-958187095",
     "source": "pont",
@@ -13741,7 +13741,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Guuka Christmas Apple Embroidered Sweatshirt",
     "sourceUrl": "https://pont.uz/product/28527984",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-958250810",
     "source": "pont",
@@ -13771,7 +13771,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frq одежда (арт. CRA-M8862-61)",
     "sourceUrl": "https://pont.uz/product/28534227",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-EAB-3091",
     "source": "pont",
@@ -13792,7 +13792,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eclater S999",
     "sourceUrl": "https://pont.uz/product/28539705"
-  },,
+  },
   {
     "id": "pont-958143504",
     "source": "pont",
@@ -13821,7 +13821,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.B.X LOGO",
     "sourceUrl": "https://pont.uz/product/28544825",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-IYOU2937",
     "source": "pont",
@@ -13840,7 +13840,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "I&You S999",
     "sourceUrl": "https://pont.uz/product/28551104"
-  },,
+  },
   {
     "id": "pont-958756274",
     "source": "pont",
@@ -13871,7 +13871,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.B.X куртка (арт. ABNCO250154U)",
     "sourceUrl": "https://pont.uz/product/28557045",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DD-13D312",
     "source": "pont",
@@ -13894,7 +13894,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dan Dream S999",
     "sourceUrl": "https://pont.uz/product/28561841"
-  },,
+  },
   {
     "id": "pont-959190038",
     "source": "pont",
@@ -13923,7 +13923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fomoce cleanfit",
     "sourceUrl": "https://pont.uz/product/28566795",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959056623",
     "source": "pont",
@@ -13950,7 +13950,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Acme De La Vie acme de la vieADLV",
     "sourceUrl": "https://pont.uz/product/28571128",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611641450",
     "source": "pont",
@@ -13976,7 +13976,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cmfy \"Bounce\"Kyrie 5 EP",
     "sourceUrl": "https://pont.uz/product/2857630",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960805718",
     "source": "pont",
@@ -14007,7 +14007,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx KRAGG Cotton Sticker Crew Shirt LS Women's",
     "sourceUrl": "https://pont.uz/product/28581420",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-SXJP0110",
     "source": "pont",
@@ -14032,7 +14032,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ideagemer аксессуары (арт. SXJP0110)",
     "sourceUrl": "https://pont.uz/product/2858617"
-  },,
+  },
   {
     "id": "pont-959326557",
     "source": "pont",
@@ -14063,7 +14063,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Haonanhuang куртка (арт. HNH861)",
     "sourceUrl": "https://pont.uz/product/28590695",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959304213",
     "source": "pont",
@@ -14092,7 +14092,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cheer Zone топы (арт. XY-M210308)",
     "sourceUrl": "https://pont.uz/product/28596470",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-IW55799GG",
     "source": "pont",
@@ -14114,7 +14114,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "I&W Carnival Hwguoji 799G",
     "sourceUrl": "https://pont.uz/product/28601080"
-  },,
+  },
   {
     "id": "pont-Funko88567",
     "source": "pont",
@@ -14132,7 +14132,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Funko Q",
     "sourceUrl": "https://pont.uz/product/28604605"
-  },,
+  },
   {
     "id": "pont-Y-630649521302",
     "source": "pont",
@@ -14151,7 +14151,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dosrfini сумки (арт. Y-630649521302)",
     "sourceUrl": "https://pont.uz/product/28609087"
-  },,
+  },
   {
     "id": "pont-959846111",
     "source": "pont",
@@ -14177,7 +14177,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Crocs Crush Clog AnJie",
     "sourceUrl": "https://pont.uz/product/28614213",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611671563",
     "source": "pont",
@@ -14205,7 +14205,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike одежда (арт. DH7387-709)",
     "sourceUrl": "https://pont.uz/product/2861891",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HAAK5680",
     "source": "pont",
@@ -14226,7 +14226,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "HUANXIANGZHE Phantom Zinc Alloy Pant Chain Silver",
     "sourceUrl": "https://pont.uz/product/28623442"
-  },,
+  },
   {
     "id": "pont-959982650",
     "source": "pont",
@@ -14252,7 +14252,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Izzue izzueT2025",
     "sourceUrl": "https://pont.uz/product/28627291",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959899516",
     "source": "pont",
@@ -14279,7 +14279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "13 Demarzo топы (арт. FR25Q2039)",
     "sourceUrl": "https://pont.uz/product/28632391",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959863275",
     "source": "pont",
@@ -14311,7 +14311,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "C'N'C Logo",
     "sourceUrl": "https://pont.uz/product/28637407",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611684929",
     "source": "pont",
@@ -14338,7 +14338,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "The North Face Shorts Black",
     "sourceUrl": "https://pont.uz/product/2864190",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960096506",
     "source": "pont",
@@ -14373,7 +14373,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bake кроссовки (арт. BK-009045)",
     "sourceUrl": "https://pont.uz/product/28645597",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959881005",
     "source": "pont",
@@ -14404,7 +14404,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hypascent logo",
     "sourceUrl": "https://pont.uz/product/28649225",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-171918193",
     "source": "pont",
@@ -14434,7 +14434,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan 1 Low Alt",
     "sourceUrl": "https://pont.uz/product/28654",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-62521716918",
     "source": "pont",
@@ -14464,7 +14464,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bosie джинсы (арт. 62521716918)",
     "sourceUrl": "https://pont.uz/product/28657781",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-YX6170",
     "source": "pont",
@@ -14485,7 +14485,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Gifu S925",
     "sourceUrl": "https://pont.uz/product/2866342"
-  },,
+  },
   {
     "id": "pont-960498952",
     "source": "pont",
@@ -14514,7 +14514,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cheer Zone топы (арт. XY-M9584)",
     "sourceUrl": "https://pont.uz/product/28667803",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960370415",
     "source": "pont",
@@ -14545,7 +14545,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fomoce oversize",
     "sourceUrl": "https://pont.uz/product/28672673",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960218282",
     "source": "pont",
@@ -14575,7 +14575,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "City Hipster ins",
     "sourceUrl": "https://pont.uz/product/28676963",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611716232",
     "source": "pont",
@@ -14610,7 +14610,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Mizuno Geo Silencer Fx",
     "sourceUrl": "https://pont.uz/product/2868152",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960648555",
     "source": "pont",
@@ -14640,7 +14640,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour одежда (арт. 15413233)",
     "sourceUrl": "https://pont.uz/product/28686364",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HZE10582",
     "source": "pont",
@@ -14664,7 +14664,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hazyou S925",
     "sourceUrl": "https://pont.uz/product/28691116"
-  },,
+  },
   {
     "id": "pont-960484401",
     "source": "pont",
@@ -14697,7 +14697,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cenpin logo",
     "sourceUrl": "https://pont.uz/product/28696098",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-口红壳",
     "source": "pont",
@@ -14715,7 +14715,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guerlain (арт. 2869996)",
     "sourceUrl": "https://pont.uz/product/2869996"
-  },,
+  },
   {
     "id": "pont-611735812",
     "source": "pont",
@@ -14745,7 +14745,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour Project Rock",
     "sourceUrl": "https://pont.uz/product/2870412",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960934660",
     "source": "pont",
@@ -14775,7 +14775,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "TR Polo Sweater",
     "sourceUrl": "https://pont.uz/product/28707813",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960815191",
     "source": "pont",
@@ -14802,7 +14802,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fvvo ботинки (арт. FWF0403333(2))",
     "sourceUrl": "https://pont.uz/product/28712212",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A41VC-001",
     "source": "pont",
@@ -14832,7 +14832,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland LogoT",
     "sourceUrl": "https://pont.uz/product/2871714",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-961264038",
     "source": "pont",
@@ -14863,7 +14863,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doganson \"\"vintageT",
     "sourceUrl": "https://pont.uz/product/28722120",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961192442",
     "source": "pont",
@@ -14891,7 +14891,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Only одежда (арт. 125412012)",
     "sourceUrl": "https://pont.uz/product/28727370",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-172386523",
     "source": "pont",
@@ -14924,7 +14924,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 73 DX Anaheim Low Blue",
     "sourceUrl": "https://pont.uz/product/28732",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960985323",
     "source": "pont",
@@ -14954,7 +14954,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fondlook куртка (арт. FON-CL21944)",
     "sourceUrl": "https://pont.uz/product/28737612",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960992492",
     "source": "pont",
@@ -14984,7 +14984,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Mrdong куртка (арт. KBXX-JX-2506)",
     "sourceUrl": "https://pont.uz/product/28742649",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961585596",
     "source": "pont",
@@ -15014,7 +15014,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dareasy топы (арт. DARMT-KW09)",
     "sourceUrl": "https://pont.uz/product/28747780",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962101454",
     "source": "pont",
@@ -15044,7 +15044,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A одежда (арт. WHG-HVA355AZ6645-B)",
     "sourceUrl": "https://pont.uz/product/28753017",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961842107",
     "source": "pont",
@@ -15075,7 +15075,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "City Hipster vtpolo",
     "sourceUrl": "https://pont.uz/product/28757157",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-172566612",
     "source": "pont",
@@ -15107,7 +15107,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan 33 Visible Utility",
     "sourceUrl": "https://pont.uz/product/28762",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962198017",
     "source": "pont",
@@ -15134,7 +15134,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Celine 2.5cm",
     "sourceUrl": "https://pont.uz/product/28768051",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961676165",
     "source": "pont",
@@ -15163,7 +15163,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eminu топы (арт. JPN-XCJNZ-D-606)",
     "sourceUrl": "https://pont.uz/product/28772970",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962264415",
     "source": "pont",
@@ -15193,7 +15193,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Feiyue Logo",
     "sourceUrl": "https://pont.uz/product/28777602",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962119331",
     "source": "pont",
@@ -15224,7 +15224,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emoji T",
     "sourceUrl": "https://pont.uz/product/28782477",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961975982",
     "source": "pont",
@@ -15255,7 +15255,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gwaf джинсы (арт. GAL-ZD9C-J935)",
     "sourceUrl": "https://pont.uz/product/28787442",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962176117",
     "source": "pont",
@@ -15285,7 +15285,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emoji T",
     "sourceUrl": "https://pont.uz/product/28794055",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611795211",
     "source": "pont",
@@ -15312,7 +15312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci Chunky B GG Supreme",
     "sourceUrl": "https://pont.uz/product/2880010",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962537708",
     "source": "pont",
@@ -15342,7 +15342,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Madona куртка (арт. MADX-9109-M0162)",
     "sourceUrl": "https://pont.uz/product/28804649",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962460633",
     "source": "pont",
@@ -15373,7 +15373,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bos Bear худи (арт. WGKPWY014-YL)",
     "sourceUrl": "https://pont.uz/product/28810091",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962487369",
     "source": "pont",
@@ -15403,7 +15403,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frlmk cleanfit",
     "sourceUrl": "https://pont.uz/product/28815758",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962299595",
     "source": "pont",
@@ -15433,7 +15433,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon худи (арт. XS-3526-MDBL)",
     "sourceUrl": "https://pont.uz/product/28820089",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962935721",
     "source": "pont",
@@ -15464,7 +15464,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Guuka одежда (арт. A61221)",
     "sourceUrl": "https://pont.uz/product/28825275",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962937173",
     "source": "pont",
@@ -15492,7 +15492,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst одежда (арт. FL-A099-K22437)",
     "sourceUrl": "https://pont.uz/product/28830909",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962990023",
     "source": "pont",
@@ -15521,7 +15521,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fomoce insvibe",
     "sourceUrl": "https://pont.uz/product/28836881",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962909907",
     "source": "pont",
@@ -15550,7 +15550,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cosyism одежда (арт. COSYW423)",
     "sourceUrl": "https://pont.uz/product/28842195",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963448648",
     "source": "pont",
@@ -15577,7 +15577,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara толстовки и футболки (арт. 5063832-811)",
     "sourceUrl": "https://pont.uz/product/28847140",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963408158",
     "source": "pont",
@@ -15608,7 +15608,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Club AS M NK BB FZ",
     "sourceUrl": "https://pont.uz/product/28852912",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963411800",
     "source": "pont",
@@ -15639,7 +15639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A02 Logo",
     "sourceUrl": "https://pont.uz/product/28858565",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611843825",
     "source": "pont",
@@ -15670,7 +15670,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Shorts Blue",
     "sourceUrl": "https://pont.uz/product/2886476",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963514662",
     "source": "pont",
@@ -15706,7 +15706,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Precision 6",
     "sourceUrl": "https://pont.uz/product/28871201",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963584457",
     "source": "pont",
@@ -15737,7 +15737,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Faliams vibe",
     "sourceUrl": "https://pont.uz/product/28877423",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963666322",
     "source": "pont",
@@ -15768,7 +15768,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frlmk джинсы (арт. MG-X506A-3120)",
     "sourceUrl": "https://pont.uz/product/28883774",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-963857092",
     "source": "pont",
@@ -15800,7 +15800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS топы (арт. 334251072520-9000)",
     "sourceUrl": "https://pont.uz/product/28890373",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611865550",
     "source": "pont",
@@ -15829,7 +15829,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emporio Armani LogoT",
     "sourceUrl": "https://pont.uz/product/2889545",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964320694",
     "source": "pont",
@@ -15856,7 +15856,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ferragamo Janine T 8.5cm",
     "sourceUrl": "https://pont.uz/product/28901869",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964218079",
     "source": "pont",
@@ -15887,7 +15887,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A одежда (арт. WHG-HVB221LK25573-X)",
     "sourceUrl": "https://pont.uz/product/28906799",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611863479",
     "source": "pont",
@@ -15918,7 +15918,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2EPA-269)",
     "sourceUrl": "https://pont.uz/product/2891159",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964058258",
     "source": "pont",
@@ -15949,7 +15949,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Helionic",
     "sourceUrl": "https://pont.uz/product/28917146",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964607841",
     "source": "pont",
@@ -15979,7 +15979,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "D&W худи (арт. JBW-WS111222)",
     "sourceUrl": "https://pont.uz/product/28921647",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964429491",
     "source": "pont",
@@ -16010,7 +16010,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "gxg jeans топы (арт. J25D204018)",
     "sourceUrl": "https://pont.uz/product/28926168",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964284558",
     "source": "pont",
@@ -16040,7 +16040,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gy Goldlion худи (арт. BLL0072-PB013)",
     "sourceUrl": "https://pont.uz/product/28930529",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964176341",
     "source": "pont",
@@ -16069,7 +16069,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst джинсы (арт. FL-XZ218-3-HY333-31)",
     "sourceUrl": "https://pont.uz/product/28935484",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964660083",
     "source": "pont",
@@ -16100,7 +16100,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "AGBG DESIGN2025SS",
     "sourceUrl": "https://pont.uz/product/28940472",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964697399",
     "source": "pont",
@@ -16131,7 +16131,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "2Wards Create ботинки (арт. 2WBSJM2222)",
     "sourceUrl": "https://pont.uz/product/28946742",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-964647680",
     "source": "pont",
@@ -16160,7 +16160,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eooven одежда (арт. WZZ-JK78081+K007)",
     "sourceUrl": "https://pont.uz/product/28952214",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965252968",
     "source": "pont",
@@ -16194,7 +16194,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "FILA KM2 Stack 2",
     "sourceUrl": "https://pont.uz/product/28957463",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965112843",
     "source": "pont",
@@ -16224,7 +16224,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charlie Golf Vintage Suede Coach Jacket",
     "sourceUrl": "https://pont.uz/product/28962428",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965074480",
     "source": "pont",
@@ -16255,7 +16255,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chuan Qi Bao Luo джинсы (арт. 28967710)",
     "sourceUrl": "https://pont.uz/product/28967710",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965298770",
     "source": "pont",
@@ -16283,7 +16283,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dcshoes LEGACY SLIM",
     "sourceUrl": "https://pont.uz/product/28973414",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611921739",
     "source": "pont",
@@ -16310,7 +16310,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Moncler Polo Shirt Black",
     "sourceUrl": "https://pont.uz/product/2897810",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611910140",
     "source": "pont",
@@ -16339,7 +16339,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Columbia одежда (арт. WE1304-039)",
     "sourceUrl": "https://pont.uz/product/2898336",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-JK60025",
     "source": "pont",
@@ -16368,7 +16368,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "J&Kinglay аксессуары (арт. JK60025)",
     "sourceUrl": "https://pont.uz/product/28988124"
-  },,
+  },
   {
     "id": "pont-965931292",
     "source": "pont",
@@ -16399,7 +16399,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Abercrombiefitch одежда (арт. 132-437-00267-445)",
     "sourceUrl": "https://pont.uz/product/28993435",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CARTELO-DPPJ30",
     "source": "pont",
@@ -16422,7 +16422,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cartelo аксессуары (арт. CARTELO-DPPJ30)",
     "sourceUrl": "https://pont.uz/product/28999662"
-  },,
+  },
   {
     "id": "pont-965759377",
     "source": "pont",
@@ -16448,7 +16448,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Goso U",
     "sourceUrl": "https://pont.uz/product/29004113",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965646055",
     "source": "pont",
@@ -16478,7 +16478,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dear Betsy куртка (арт. DEAR WT4011-1)",
     "sourceUrl": "https://pont.uz/product/29009026",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965427562",
     "source": "pont",
@@ -16508,7 +16508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fornines куртка (арт. FN732)",
     "sourceUrl": "https://pont.uz/product/29012691",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-BUBM-LY-25917-926",
     "source": "pont",
@@ -16527,7 +16527,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Bubm PU",
     "sourceUrl": "https://pont.uz/product/29017854"
-  },,
+  },
   {
     "id": "pont-965938887",
     "source": "pont",
@@ -16557,7 +16557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "27的生活 27 oversize",
     "sourceUrl": "https://pont.uz/product/29022940",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965806048",
     "source": "pont",
@@ -16583,7 +16583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Catelles 3.53.8cm",
     "sourceUrl": "https://pont.uz/product/29027829",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965661884",
     "source": "pont",
@@ -16613,7 +16613,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "C'N'C Logo",
     "sourceUrl": "https://pont.uz/product/29032182",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-EH66065080",
     "source": "pont",
@@ -16633,7 +16633,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ed Hardy classic",
     "sourceUrl": "https://pont.uz/product/29036191"
-  },,
+  },
   {
     "id": "pont-966575943",
     "source": "pont",
@@ -16664,7 +16664,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "88Rising худи (арт. 25A881164Y)",
     "sourceUrl": "https://pont.uz/product/29041137",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-29046715",
     "source": "pont",
@@ -16691,7 +16691,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Casio MTP-1384D-1A",
     "sourceUrl": "https://pont.uz/product/29046715"
-  },,
+  },
   {
     "id": "pont-966295818",
     "source": "pont",
@@ -16722,7 +16722,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doganson cleanfit",
     "sourceUrl": "https://pont.uz/product/29051209",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DB-DWS1251",
     "source": "pont",
@@ -16744,7 +16744,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Daisy Beauty аксессуары (арт. DB-DWS1251)",
     "sourceUrl": "https://pont.uz/product/29056513"
-  },,
+  },
   {
     "id": "pont-966182170",
     "source": "pont",
@@ -16774,7 +16774,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "半空山 CleanfitPU",
     "sourceUrl": "https://pont.uz/product/29061281",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966258925",
     "source": "pont",
@@ -16800,7 +16800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Crocs тапочки (арт. 212106-2EY)",
     "sourceUrl": "https://pont.uz/product/29067232",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966132336",
     "source": "pont",
@@ -16830,7 +16830,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hypascent худи (арт. HYA-0264-WY990-3822)",
     "sourceUrl": "https://pont.uz/product/29072566",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966679974",
     "source": "pont",
@@ -16856,7 +16856,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cos топы (арт. 1307583001)",
     "sourceUrl": "https://pont.uz/product/29077701",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966794699",
     "source": "pont",
@@ -16886,7 +16886,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brg vintageoversize",
     "sourceUrl": "https://pont.uz/product/29083717",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-M96825",
     "source": "pont",
@@ -16903,7 +16903,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton Tassel Wool Scarf Blue",
     "sourceUrl": "https://pont.uz/product/29089120"
-  },,
+  },
   {
     "id": "pont-967148364",
     "source": "pont",
@@ -16934,7 +16934,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Grognak одежда (арт. GR-0374)",
     "sourceUrl": "https://pont.uz/product/29094346",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CCC12-B4BK",
     "source": "pont",
@@ -16959,7 +16959,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach Tabby 19",
     "sourceUrl": "https://pont.uz/product/29099833"
-  },,
+  },
   {
     "id": "pont-967038173",
     "source": "pont",
@@ -16988,7 +16988,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Doganson 700vintage",
     "sourceUrl": "https://pont.uz/product/29104984",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967001663",
     "source": "pont",
@@ -17004,7 +17004,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Braboston PU",
     "sourceUrl": "https://pont.uz/product/29110705"
-  },,
+  },
   {
     "id": "pont-967023645",
     "source": "pont",
@@ -17041,7 +17041,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan CMFT Era",
     "sourceUrl": "https://pont.uz/product/29116394",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966960216",
     "source": "pont",
@@ -17071,7 +17071,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Andrew Mackenzie одежда (арт. 551072433121-100)",
     "sourceUrl": "https://pont.uz/product/29122093",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966977457",
     "source": "pont",
@@ -17101,7 +17101,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forhug одежда (арт. 021FRGB0318)",
     "sourceUrl": "https://pont.uz/product/29127632",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967470950",
     "source": "pont",
@@ -17130,7 +17130,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara футболка (арт. 0962306-251)",
     "sourceUrl": "https://pont.uz/product/29133677",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967449822",
     "source": "pont",
@@ -17163,7 +17163,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dave&Bella топы (арт. DB4254325)",
     "sourceUrl": "https://pont.uz/product/29139204",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967616412",
     "source": "pont",
@@ -17194,7 +17194,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Darkcircle худи (арт. DARK-DJS1081)",
     "sourceUrl": "https://pont.uz/product/29146356",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967647602",
     "source": "pont",
@@ -17225,7 +17225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "City Hipster одежда (арт. CTZP-K8644-2-C000)",
     "sourceUrl": "https://pont.uz/product/29152734",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967697456",
     "source": "pont",
@@ -17255,7 +17255,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Enpofficial рубашка (арт. 29159223)",
     "sourceUrl": "https://pont.uz/product/29159223",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967902615",
     "source": "pont",
@@ -17286,7 +17286,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eminu топы (арт. JPA-YPY-A-9915)",
     "sourceUrl": "https://pont.uz/product/29167129",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-968035923",
     "source": "pont",
@@ -17317,7 +17317,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Auldey logo90cleanfit",
     "sourceUrl": "https://pont.uz/product/29173853",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-967966220",
     "source": "pont",
@@ -17347,7 +17347,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Enpofficial рубашка (арт. 29180016)",
     "sourceUrl": "https://pont.uz/product/29180016",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-968726537",
     "source": "pont",
@@ -17377,7 +17377,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forest Library топы (арт. MY-D310B-25736)",
     "sourceUrl": "https://pont.uz/product/29184582",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-968600724",
     "source": "pont",
@@ -17406,7 +17406,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach футболка (арт. CCA67-YEC)",
     "sourceUrl": "https://pont.uz/product/29189686",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-968334479",
     "source": "pont",
@@ -17436,7 +17436,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Degaia FW25",
     "sourceUrl": "https://pont.uz/product/29194380",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-968172796",
     "source": "pont",
@@ -17466,7 +17466,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hswld куртка (арт. SWJK003)",
     "sourceUrl": "https://pont.uz/product/29199516",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-BB23004",
     "source": "pont",
@@ -17487,7 +17487,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Caponi TR",
     "sourceUrl": "https://pont.uz/product/29204365"
-  },,
+  },
   {
     "id": "pont-968677653",
     "source": "pont",
@@ -17517,7 +17517,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst одежда (арт. FULXK21077)",
     "sourceUrl": "https://pont.uz/product/29208252",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-囡茜野餐",
     "source": "pont",
@@ -17536,7 +17536,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Rolife 16.6cm",
     "sourceUrl": "https://pont.uz/product/2921227"
-  },,
+  },
   {
     "id": "pont-968164946",
     "source": "pont",
@@ -17552,7 +17552,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Bubm рюкзак (арт. BUBM-YM-708-927-929)",
     "sourceUrl": "https://pont.uz/product/29216606"
-  },,
+  },
   {
     "id": "pont-612056333",
     "source": "pont",
@@ -17579,7 +17579,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "S. T.DUPONT обувь (арт. L31231123007)",
     "sourceUrl": "https://pont.uz/product/2922140",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-968781117",
     "source": "pont",
@@ -17608,7 +17608,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A одежда (арт. WHG-HVXZ1014F602-L)",
     "sourceUrl": "https://pont.uz/product/29225796",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-ST-8203-S7",
     "source": "pont",
@@ -17627,7 +17627,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Casima ST-8203-S7",
     "sourceUrl": "https://pont.uz/product/2923055"
-  },,
+  },
   {
     "id": "pont-DD-14B487",
     "source": "pont",
@@ -17650,7 +17650,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dan Dream S925",
     "sourceUrl": "https://pont.uz/product/29235901"
-  },,
+  },
   {
     "id": "pont-612082669",
     "source": "pont",
@@ -17679,7 +17679,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alexander Wang SS22 Logo Pullover",
     "sourceUrl": "https://pont.uz/product/2924171",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-969730982",
     "source": "pont",
@@ -17709,7 +17709,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Glona Klio топы (арт. CH-MZ009-1)",
     "sourceUrl": "https://pont.uz/product/29245964",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-969538972",
     "source": "pont",
@@ -17740,7 +17740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Auldey одежда (арт. AU019-0380)",
     "sourceUrl": "https://pont.uz/product/29250416",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-969418956",
     "source": "pont",
@@ -17771,7 +17771,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bear Union джинсы (арт. AWD-302109)",
     "sourceUrl": "https://pont.uz/product/29255181",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-969249295",
     "source": "pont",
@@ -17800,7 +17800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Anywearstu одежда (арт. AWKZ62)",
     "sourceUrl": "https://pont.uz/product/29259544",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-969706802",
     "source": "pont",
@@ -17830,7 +17830,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ash 2025MOVIE",
     "sourceUrl": "https://pont.uz/product/29263575",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-MMS831",
     "source": "pont",
@@ -17849,7 +17849,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hot Toys (арт. MMS831)",
     "sourceUrl": "https://pont.uz/product/29267213"
-  },,
+  },
   {
     "id": "pont-969443011",
     "source": "pont",
@@ -17880,7 +17880,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cvoooer t",
     "sourceUrl": "https://pont.uz/product/29272594",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-24YSM026C",
     "source": "pont",
@@ -17897,7 +17897,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Firemonkey аксессуары (арт. 24YSM026C)",
     "sourceUrl": "https://pont.uz/product/29278146"
-  },,
+  },
   {
     "id": "pont-969897744",
     "source": "pont",
@@ -17913,7 +17913,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Careell ins pu",
     "sourceUrl": "https://pont.uz/product/29283476"
-  },,
+  },
   {
     "id": "pont-EYX-3094",
     "source": "pont",
@@ -17933,7 +17933,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Eclater S925",
     "sourceUrl": "https://pont.uz/product/29289800"
-  },,
+  },
   {
     "id": "pont-612104999",
     "source": "pont",
@@ -17960,7 +17960,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Represent одежда (арт. M08159-01)",
     "sourceUrl": "https://pont.uz/product/2929454",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612101747",
     "source": "pont",
@@ -17987,7 +17987,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour Charged Escape 3 BL",
     "sourceUrl": "https://pont.uz/product/2929979",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-970298892",
     "source": "pont",
@@ -18018,7 +18018,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Auldey logofitcheck",
     "sourceUrl": "https://pont.uz/product/29305160",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-970229068",
     "source": "pont",
@@ -18047,7 +18047,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ang2 Stu cleanfit",
     "sourceUrl": "https://pont.uz/product/29310290",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-970185017",
     "source": "pont",
@@ -18076,7 +18076,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bjhg Reckless Pullover Sweater",
     "sourceUrl": "https://pont.uz/product/29315529",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-WQ-7998G磨砂棕",
     "source": "pont",
@@ -18097,7 +18097,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Bettina Vivian PU",
     "sourceUrl": "https://pont.uz/product/29320317"
-  },,
+  },
   {
     "id": "pont-1212727",
     "source": "pont",
@@ -18117,7 +18117,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Gladee сумки (арт. 1212727)",
     "sourceUrl": "https://pont.uz/product/29326194"
-  },,
+  },
   {
     "id": "pont-970397710",
     "source": "pont",
@@ -18148,7 +18148,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cheer Zone куртка (арт. XY-A001-1-J5232)",
     "sourceUrl": "https://pont.uz/product/29330792",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612123451",
     "source": "pont",
@@ -18183,7 +18183,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Skechers D'LITES",
     "sourceUrl": "https://pont.uz/product/2933532",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-970669428",
     "source": "pont",
@@ -18212,7 +18212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ixxat куртка (арт. NZ-IXX-TH-Z40GG)",
     "sourceUrl": "https://pont.uz/product/29339475",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DZP-RXST01",
     "source": "pont",
@@ -18232,7 +18232,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dzp аксессуары (арт. DZP-RXST01)",
     "sourceUrl": "https://pont.uz/product/29344835"
-  },,
+  },
   {
     "id": "pont-970463282",
     "source": "pont",
@@ -18262,7 +18262,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A02 ins",
     "sourceUrl": "https://pont.uz/product/29348990",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-H11W25324",
     "source": "pont",
@@ -18291,7 +18291,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hotwind обувь для спорта (арт. H11W25324)",
     "sourceUrl": "https://pont.uz/product/29353745",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-2025年圣诞系列臻彩宝石唇膏彩妆套装(待定)",
     "source": "pont",
@@ -18309,7 +18309,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guerlain (арт. 29358146)",
     "sourceUrl": "https://pont.uz/product/29358146"
-  },,
+  },
   {
     "id": "pont-970738055",
     "source": "pont",
@@ -18340,7 +18340,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.X.S.K куртка (арт. AX-A082-5616-AX1217)",
     "sourceUrl": "https://pont.uz/product/29363342",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-970648443",
     "source": "pont",
@@ -18371,7 +18371,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Airwalk худи (арт. W888-YH723-YH724)",
     "sourceUrl": "https://pont.uz/product/29368202",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-ANS1160",
     "source": "pont",
@@ -18394,7 +18394,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Anxious аксессуары (арт. ANS1160)",
     "sourceUrl": "https://pont.uz/product/29373436"
-  },,
+  },
   {
     "id": "pont-971006885",
     "source": "pont",
@@ -18410,7 +18410,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Careell PU",
     "sourceUrl": "https://pont.uz/product/29378338"
-  },,
+  },
   {
     "id": "pont-971577697",
     "source": "pont",
@@ -18441,7 +18441,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Comgm cleanfit",
     "sourceUrl": "https://pont.uz/product/29383550",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971455661",
     "source": "pont",
@@ -18472,7 +18472,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "IN’S 90boxy",
     "sourceUrl": "https://pont.uz/product/29388811",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971348246",
     "source": "pont",
@@ -18503,7 +18503,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "U.S. Polo Assn. кроссовки (арт. UJ615454)",
     "sourceUrl": "https://pont.uz/product/29393330",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971191474",
     "source": "pont",
@@ -18534,7 +18534,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dedp vibe",
     "sourceUrl": "https://pont.uz/product/29397861",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971656200",
     "source": "pont",
@@ -18566,7 +18566,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Demavie vibecleanfit",
     "sourceUrl": "https://pont.uz/product/29401871",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971565030",
     "source": "pont",
@@ -18597,7 +18597,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "51Xxha джинсы (арт. 51XXHA-LLF-N7024)",
     "sourceUrl": "https://pont.uz/product/29406736",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-NO.1289-涅墨西斯",
     "source": "pont",
@@ -18620,7 +18620,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Good Smile Company GSC NO.1289 Q 10cm",
     "sourceUrl": "https://pont.uz/product/2941162"
-  },,
+  },
   {
     "id": "pont-DZP-RXM09",
     "source": "pont",
@@ -18646,7 +18646,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dzp аксессуары (арт. DZP-RXM09)",
     "sourceUrl": "https://pont.uz/product/29416627"
-  },,
+  },
   {
     "id": "pont-971628532",
     "source": "pont",
@@ -18677,7 +18677,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Antioffice LOGO",
     "sourceUrl": "https://pont.uz/product/29420487",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-972174248",
     "source": "pont",
@@ -18705,7 +18705,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hotwind PU",
     "sourceUrl": "https://pont.uz/product/29425025",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-972122252",
     "source": "pont",
@@ -18735,7 +18735,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Home Panda cleanfit",
     "sourceUrl": "https://pont.uz/product/29430039",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971988344",
     "source": "pont",
@@ -18765,7 +18765,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst GTLA",
     "sourceUrl": "https://pont.uz/product/29435171",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971766834",
     "source": "pont",
@@ -18795,7 +18795,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dedp logo",
     "sourceUrl": "https://pont.uz/product/29439497",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-971777094",
     "source": "pont",
@@ -18811,7 +18811,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Carit&Koty PU",
     "sourceUrl": "https://pont.uz/product/29445115"
-  },,
+  },
   {
     "id": "pont-971683500",
     "source": "pont",
@@ -18841,7 +18841,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Clarks Lemolite Warm",
     "sourceUrl": "https://pont.uz/product/29450333",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612206164",
     "source": "pont",
@@ -18868,7 +18868,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alexander McQueen обувь для спорта (арт. 558944W4T634543)",
     "sourceUrl": "https://pont.uz/product/2945488",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-972180017",
     "source": "pont",
@@ -18899,7 +18899,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forider худи (арт. FORML725-ZT2516-63368)",
     "sourceUrl": "https://pont.uz/product/29460298",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-972151834",
     "source": "pont",
@@ -18928,7 +18928,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara Athleticz",
     "sourceUrl": "https://pont.uz/product/29465729",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-972674642",
     "source": "pont",
@@ -18958,7 +18958,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A02 LOGO",
     "sourceUrl": "https://pont.uz/product/29471339",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DD-11D105",
     "source": "pont",
@@ -18979,7 +18979,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Dan Dream s925",
     "sourceUrl": "https://pont.uz/product/29476707"
-  },,
+  },
   {
     "id": "pont-972508990",
     "source": "pont",
@@ -19010,7 +19010,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A топы (арт. WHG-HVD310B25630-G)",
     "sourceUrl": "https://pont.uz/product/29481687",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-2151610700",
     "source": "pont",
@@ -19040,7 +19040,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara ботильоны (арт. 2151610700)",
     "sourceUrl": "https://pont.uz/product/29486840",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-972966713",
     "source": "pont",
@@ -19069,7 +19069,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Enpofficial одежда (арт. ENP-YZX-JA0274)",
     "sourceUrl": "https://pont.uz/product/29491258",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973034829",
     "source": "pont",
@@ -19099,7 +19099,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Kelme одежда (арт. 9543TL1082)",
     "sourceUrl": "https://pont.uz/product/29497375",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973017322",
     "source": "pont",
@@ -19130,7 +19130,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Grognak LOGOvibe",
     "sourceUrl": "https://pont.uz/product/29503193",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-C格调-9107",
     "source": "pont",
@@ -19150,7 +19150,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cgediao аксессуары (арт. 29508315)",
     "sourceUrl": "https://pont.uz/product/29508315"
-  },,
+  },
   {
     "id": "pont-972960038",
     "source": "pont",
@@ -19179,7 +19179,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Enpofficial одежда (арт. ENP-YZX-9930)",
     "sourceUrl": "https://pont.uz/product/29514402",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973549825",
     "source": "pont",
@@ -19209,7 +19209,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Auldey одежда (арт. FD25TZ309)",
     "sourceUrl": "https://pont.uz/product/29520716",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973489921",
     "source": "pont",
@@ -19239,7 +19239,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A худи (арт. WHG-HVA486W99-L)",
     "sourceUrl": "https://pont.uz/product/29525826",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973458350",
     "source": "pont",
@@ -19267,7 +19267,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance LOGO T",
     "sourceUrl": "https://pont.uz/product/29531046",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973281735",
     "source": "pont",
@@ -19298,7 +19298,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brumaire одежда (арт. BM286-A2510-B2944)",
     "sourceUrl": "https://pont.uz/product/29535707",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-铆钉纯白礼盒款口红",
     "source": "pont",
@@ -19316,7 +19316,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Valentino 2.3g",
     "sourceUrl": "https://pont.uz/product/29541378"
-  },,
+  },
   {
     "id": "pont-973143946",
     "source": "pont",
@@ -19343,7 +19343,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hechter топы (арт. TN42419)",
     "sourceUrl": "https://pont.uz/product/29546238",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973718140",
     "source": "pont",
@@ -19369,7 +19369,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Icegang S925",
     "sourceUrl": "https://pont.uz/product/29550746",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973417966",
     "source": "pont",
@@ -19400,7 +19400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Earl Joel одежда (арт. G551647)",
     "sourceUrl": "https://pont.uz/product/29554536",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973341046",
     "source": "pont",
@@ -19429,7 +19429,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinpeno куртка (арт. PH-RXH-2521(AAA))",
     "sourceUrl": "https://pont.uz/product/29559505",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973836078",
     "source": "pont",
@@ -19457,7 +19457,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara Polo",
     "sourceUrl": "https://pont.uz/product/29565090",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973825247",
     "source": "pont",
@@ -19487,7 +19487,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ie топы (арт. IEJF-BJ-009F025)",
     "sourceUrl": "https://pont.uz/product/29570888",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973823594",
     "source": "pont",
@@ -19518,7 +19518,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dand cleanfit",
     "sourceUrl": "https://pont.uz/product/29576433",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973908763",
     "source": "pont",
@@ -19547,7 +19547,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "WEEKEND MaxMara Single-Breasted Coat",
     "sourceUrl": "https://pont.uz/product/29582208",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974380341",
     "source": "pont",
@@ -19578,7 +19578,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alorgeek куртка (арт. AK-MB2651)",
     "sourceUrl": "https://pont.uz/product/29587446",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-385349-01",
     "source": "pont",
@@ -19609,7 +19609,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Fluff Flip",
     "sourceUrl": "https://pont.uz/product/2959237",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-974062406",
     "source": "pont",
@@ -19639,7 +19639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forider Flogo",
     "sourceUrl": "https://pont.uz/product/29596159",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974054142",
     "source": "pont",
@@ -19670,7 +19670,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A.X.S.K куртка (арт. AX-A082-5613-AX1187)",
     "sourceUrl": "https://pont.uz/product/29601803",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973994466",
     "source": "pont",
@@ -19699,7 +19699,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bdgu одежда (арт. AF041381)",
     "sourceUrl": "https://pont.uz/product/29607193",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-20250930166表",
     "source": "pont",
@@ -19726,7 +19726,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Antey applewatch ultra23iwatchultra",
     "sourceUrl": "https://pont.uz/product/29613328"
-  },,
+  },
   {
     "id": "pont-612298723",
     "source": "pont",
@@ -19755,7 +19755,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance T",
     "sourceUrl": "https://pont.uz/product/2961699",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974837888",
     "source": "pont",
@@ -19784,7 +19784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cosyism топы (арт. COSYY8179)",
     "sourceUrl": "https://pont.uz/product/29622158",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974770423",
     "source": "pont",
@@ -19815,7 +19815,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bos Bear logo",
     "sourceUrl": "https://pont.uz/product/29626692",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974609591",
     "source": "pont",
@@ -19844,7 +19844,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ed Hardy FW25",
     "sourceUrl": "https://pont.uz/product/29631399",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974553405",
     "source": "pont",
@@ -19872,7 +19872,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ed Hardy FW25",
     "sourceUrl": "https://pont.uz/product/29636759",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-IYOU3186",
     "source": "pont",
@@ -19893,7 +19893,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "I&You ins",
     "sourceUrl": "https://pont.uz/product/29641272"
-  },,
+  },
   {
     "id": "pont-974918385",
     "source": "pont",
@@ -19925,7 +19925,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eooven logo",
     "sourceUrl": "https://pont.uz/product/29645827",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974849239",
     "source": "pont",
@@ -19952,7 +19952,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Wilson RUSH PRO 4.5 RTHS",
     "sourceUrl": "https://pont.uz/product/29651064",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974859629",
     "source": "pont",
@@ -19983,7 +19983,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dbd Wh одежда (арт. DBDLZK89-99CK)",
     "sourceUrl": "https://pont.uz/product/29656995",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612321665",
     "source": "pont",
@@ -19999,7 +19999,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Astar Hades аксессуары (арт. AH0481)",
     "sourceUrl": "https://pont.uz/product/2966251"
-  },,
+  },
   {
     "id": "pont-975246112",
     "source": "pont",
@@ -20028,7 +20028,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gy.Vg tcleanfitT",
     "sourceUrl": "https://pont.uz/product/29668107",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DD6496-EH-A",
     "source": "pont",
@@ -20047,7 +20047,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "S999 Daisy dream 999",
     "sourceUrl": "https://pont.uz/product/29673509"
-  },,
+  },
   {
     "id": "pont-975106461",
     "source": "pont",
@@ -20078,7 +20078,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Demavie inscleanfitT",
     "sourceUrl": "https://pont.uz/product/29678002",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-975206694",
     "source": "pont",
@@ -20108,7 +20108,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Mrdong boxycleanfitbomber",
     "sourceUrl": "https://pont.uz/product/29684781",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-975115613",
     "source": "pont",
@@ -20124,7 +20124,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Careell ins PU",
     "sourceUrl": "https://pont.uz/product/29690121"
-  },,
+  },
   {
     "id": "pont-612355165",
     "source": "pont",
@@ -20151,7 +20151,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance Logo T-Shirt Black",
     "sourceUrl": "https://pont.uz/product/2969491",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-975525071",
     "source": "pont",
@@ -20181,7 +20181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hypascent одежда (арт. HYA-0102-23888-3927)",
     "sourceUrl": "https://pont.uz/product/29698695",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-975245374",
     "source": "pont",
@@ -20211,7 +20211,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gy.Vg одежда (арт. GG-A161-9983)",
     "sourceUrl": "https://pont.uz/product/29702886",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-975931773",
     "source": "pont",
@@ -20241,7 +20241,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Izzue i.t 2025",
     "sourceUrl": "https://pont.uz/product/29707734",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-975887936",
     "source": "pont",
@@ -20273,7 +20273,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cornilot vibe",
     "sourceUrl": "https://pont.uz/product/29714308",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-976094802",
     "source": "pont",
@@ -20304,7 +20304,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dcshoes CRAG",
     "sourceUrl": "https://pont.uz/product/29721355",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977338250",
     "source": "pont",
@@ -20331,7 +20331,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brooks Adrenaline GTS 24",
     "sourceUrl": "https://pont.uz/product/29727172",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-976099358",
     "source": "pont",
@@ -20357,7 +20357,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara Casual Loose Stand Collar Zip Cotton Jacket Men",
     "sourceUrl": "https://pont.uz/product/29733492",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-976129634",
     "source": "pont",
@@ -20388,7 +20388,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst одежда (арт. FUGLLD529)",
     "sourceUrl": "https://pont.uz/product/29739749",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612375200",
     "source": "pont",
@@ -20415,7 +20415,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Represent одежда (арт. M08110-112)",
     "sourceUrl": "https://pont.uz/product/2974580",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-976188207",
     "source": "pont",
@@ -20446,7 +20446,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forest Library джинсы (арт. MY-XZ218-3-HY333-56)",
     "sourceUrl": "https://pont.uz/product/29751971",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977080431",
     "source": "pont",
@@ -20472,7 +20472,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara куртка (арт. 6661181-811)",
     "sourceUrl": "https://pont.uz/product/29760112",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977038738",
     "source": "pont",
@@ -20502,7 +20502,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Copicven худи (арт. COPA136-W852)",
     "sourceUrl": "https://pont.uz/product/29765528",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977119065",
     "source": "pont",
@@ -20534,7 +20534,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jeanswest Flame Print Crewneck Sweatshirt",
     "sourceUrl": "https://pont.uz/product/29772092",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977185170",
     "source": "pont",
@@ -20564,7 +20564,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "City Hipster cleanfitvtPolo",
     "sourceUrl": "https://pont.uz/product/29778738",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977206910",
     "source": "pont",
@@ -20596,7 +20596,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Glona Klio 320G",
     "sourceUrl": "https://pont.uz/product/29784488",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977143800",
     "source": "pont",
@@ -20627,7 +20627,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Izzue i.t logo400g",
     "sourceUrl": "https://pont.uz/product/29789958",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977145348",
     "source": "pont",
@@ -20656,7 +20656,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gwit одежда (арт. GWIT-12268)",
     "sourceUrl": "https://pont.uz/product/29795336",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977118251",
     "source": "pont",
@@ -20687,7 +20687,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brg одежда (арт. BRCH-M291801)",
     "sourceUrl": "https://pont.uz/product/29801597",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977601305",
     "source": "pont",
@@ -20717,7 +20717,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Madona logo",
     "sourceUrl": "https://pont.uz/product/29807102",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977672087",
     "source": "pont",
@@ -20748,7 +20748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "27的生活 топы (арт. 29813411)",
     "sourceUrl": "https://pont.uz/product/29813411",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977791412",
     "source": "pont",
@@ -20784,7 +20784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Reax 8 TR",
     "sourceUrl": "https://pont.uz/product/29820497",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612420302",
     "source": "pont",
@@ -20818,7 +20818,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ferragamo обувь (арт. 020983 758351)",
     "sourceUrl": "https://pont.uz/product/2982735",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977889501",
     "source": "pont",
@@ -20848,7 +20848,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fdragon худи (арт. FDR-MDBL3542-XS)",
     "sourceUrl": "https://pont.uz/product/29833023",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977967867",
     "source": "pont",
@@ -20877,7 +20877,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gy.Vg cleanfitVibe",
     "sourceUrl": "https://pont.uz/product/29839408",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-L976872924496",
     "source": "pont",
@@ -20898,7 +20898,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Cmlziua s925",
     "sourceUrl": "https://pont.uz/product/29846484"
-  },,
+  },
   {
     "id": "pont-977934297",
     "source": "pont",
@@ -20927,7 +20927,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chinpeno худи (арт. PH-DJS-5Q1084(AAA))",
     "sourceUrl": "https://pont.uz/product/29852314",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CK-JC-5583",
     "source": "pont",
@@ -20948,7 +20948,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Begooer рюкзак (арт. CK-JC-5583)",
     "sourceUrl": "https://pont.uz/product/29857611"
-  },,
+  },
   {
     "id": "pont-978506515",
     "source": "pont",
@@ -20979,7 +20979,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Frq одежда (арт. XZ-510805)",
     "sourceUrl": "https://pont.uz/product/29862443",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-978409044",
     "source": "pont",
@@ -21008,7 +21008,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "3Colour одежда (арт. D404QM205N40-1)",
     "sourceUrl": "https://pont.uz/product/29867293",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-978308252",
     "source": "pont",
@@ -21038,7 +21038,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eooven cleanfi",
     "sourceUrl": "https://pont.uz/product/29872227",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-978303297",
     "source": "pont",
@@ -21068,7 +21068,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Eooven POLO",
     "sourceUrl": "https://pont.uz/product/29877969",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612450615",
     "source": "pont",
@@ -21094,7 +21094,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Baijuan аксессуары (арт. B2206YFM081)",
     "sourceUrl": "https://pont.uz/product/2988310",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-978184313",
     "source": "pont",
@@ -21124,7 +21124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dear Betsy топы (арт. DEAR MY2666)",
     "sourceUrl": "https://pont.uz/product/29888838",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-978094665",
     "source": "pont",
@@ -21140,7 +21140,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Bosssunwen сумки (арт. B600005)",
     "sourceUrl": "https://pont.uz/product/29894154"
-  },,
+  },
   {
     "id": "pont-978697139",
     "source": "pont",
@@ -21170,7 +21170,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Forider куртка (арт. FORML8919-75074)",
     "sourceUrl": "https://pont.uz/product/29899007",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979192610",
     "source": "pont",
@@ -21200,7 +21200,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "J Caesar Studio одежда (арт. JC25FW053)",
     "sourceUrl": "https://pont.uz/product/29904960",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DNE909102",
     "source": "pont",
@@ -21219,7 +21219,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Devilnut аксессуары (арт. DNE909102)",
     "sourceUrl": "https://pont.uz/product/29910128"
-  },,
+  },
   {
     "id": "pont-979244035",
     "source": "pont",
@@ -21249,7 +21249,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fomoce топы (арт. ME-C307-12860)",
     "sourceUrl": "https://pont.uz/product/29916655",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-22022-服",
     "source": "pont",
@@ -21275,7 +21275,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Patagonia Micro D FW25 logo",
     "sourceUrl": "https://pont.uz/product/29923024",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-612479557",
     "source": "pont",
@@ -21303,7 +21303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "David Naman одежда (арт. 03134216881127-406)",
     "sourceUrl": "https://pont.uz/product/2992800",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979209416",
     "source": "pont",
@@ -21334,7 +21334,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Dear Betsy vibe",
     "sourceUrl": "https://pont.uz/product/29933951",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979335242",
     "source": "pont",
@@ -21363,7 +21363,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gy.Vg KT",
     "sourceUrl": "https://pont.uz/product/29940483",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979167247",
     "source": "pont",
@@ -21394,7 +21394,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Abercrombiefitch T",
     "sourceUrl": "https://pont.uz/product/29945320",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979730622",
     "source": "pont",
@@ -21420,7 +21420,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "I&You аксессуары (арт. IYOU3316)",
     "sourceUrl": "https://pont.uz/product/29950919",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979741151",
     "source": "pont",
@@ -21449,7 +21449,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Yichen bombercleanfit",
     "sourceUrl": "https://pont.uz/product/29957298",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979777553",
     "source": "pont",
@@ -21478,7 +21478,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Erqd одежда (арт. EQ-MF01-011)",
     "sourceUrl": "https://pont.uz/product/29962993",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-29970661",
     "source": "pont",
@@ -21508,7 +21508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Funst куртка (арт. FL-A079- XZ126)",
     "sourceUrl": "https://pont.uz/product/29970661",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-980059217",
     "source": "pont",
@@ -21537,7 +21537,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ie Logo",
     "sourceUrl": "https://pont.uz/product/29977176",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-980077567",
     "source": "pont",
@@ -21565,7 +21565,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gymshark ELEMENT T",
     "sourceUrl": "https://pont.uz/product/29983440",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DIORAMATIC-宇智波鼬-动画色",
     "source": "pont",
@@ -21584,7 +21584,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Banpresto dioramatic B 17cm",
     "sourceUrl": "https://pont.uz/product/2998861"
-  },,
+  },
   {
     "id": "pont-29993845",
     "source": "pont",
@@ -21605,7 +21605,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coise аксессуары (арт. 29993845)",
     "sourceUrl": "https://pont.uz/product/29993845"
-  },,
+  },
   {
     "id": "pont-980643572",
     "source": "pont",
@@ -21636,7 +21636,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "H.V.G.A POLO",
     "sourceUrl": "https://pont.uz/product/29999966",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-神经酰胺乳液",
     "source": "pont",
@@ -21653,7 +21653,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "完子心选 100ml",
     "sourceUrl": "https://pont.uz/product/3002164"
-  },,
+  },
   {
     "id": "pont-612544106",
     "source": "pont",
@@ -21687,7 +21687,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike React Escape RN 2 White Blue",
     "sourceUrl": "https://pont.uz/product/3004323",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612556754",
     "source": "pont",
@@ -21716,7 +21716,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Skechers Footsteps Back to Basics",
     "sourceUrl": "https://pont.uz/product/3006469",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612586674",
     "source": "pont",
@@ -21743,7 +21743,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike одежда (арт. CJ5076-068)",
     "sourceUrl": "https://pont.uz/product/3008519",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612577069",
     "source": "pont",
@@ -21772,7 +21772,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Mardi Mercredi T",
     "sourceUrl": "https://pont.uz/product/3010729",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-RA-LSS-NM-GD50",
     "source": "pont",
@@ -21789,7 +21789,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "A.B.Art RA-LSS-NM-GD50",
     "sourceUrl": "https://pont.uz/product/3013175"
-  },,
+  },
   {
     "id": "pont-982960920",
     "source": "pont",
@@ -21818,7 +21818,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Lululemon Define Luon",
     "sourceUrl": "https://pont.uz/product/30155555",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1160963070",
     "source": "pont",
@@ -21847,7 +21847,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Balenciaga 3XL",
     "sourceUrl": "https://pont.uz/product/30183454",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-984000634",
     "source": "pont",
@@ -21877,7 +21877,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Helly Hansen FW25",
     "sourceUrl": "https://pont.uz/product/30205222",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-984007750",
     "source": "pont",
@@ -21905,7 +21905,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Neighborhood T",
     "sourceUrl": "https://pont.uz/product/30229605",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612668772",
     "source": "pont",
@@ -21933,7 +21933,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ferragamo обувь (арт. 020814 753788)",
     "sourceUrl": "https://pont.uz/product/3025943",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1913",
     "source": "pont",
@@ -21956,7 +21956,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Tourbillon Haofa 1913",
     "sourceUrl": "https://pont.uz/product/3028657"
-  },,
+  },
   {
     "id": "pont-618152842",
     "source": "pont",
@@ -21984,7 +21984,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Balenciaga FW22",
     "sourceUrl": "https://pont.uz/product/3031757",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-476432-UGMBN-7263",
     "source": "pont",
@@ -22011,7 +22011,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Gucci Dionysus Mini Bag Yellow",
     "sourceUrl": "https://pont.uz/product/3033601"
-  },,
+  },
   {
     "id": "pont-612742016",
     "source": "pont",
@@ -22038,7 +22038,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Supernova 2 Running",
     "sourceUrl": "https://pont.uz/product/3036338",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-SD-RD117SN",
     "source": "pont",
@@ -22060,7 +22060,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "SOFTDORA/索缇朵 SD s925Sagapo",
     "sourceUrl": "https://pont.uz/product/3038796"
-  },,
+  },
   {
     "id": "pont-72GAIP02-CF06P-OT5",
     "source": "pont",
@@ -22090,7 +22090,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Versace Jeans Couture SS22 Logo",
     "sourceUrl": "https://pont.uz/product/3041537",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-986240716",
     "source": "pont",
@@ -22119,7 +22119,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Goose Eye 600",
     "sourceUrl": "https://pont.uz/product/30446972",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612812028",
     "source": "pont",
@@ -22135,7 +22135,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Aajf UV",
     "sourceUrl": "https://pont.uz/product/3047582"
-  },,
+  },
   {
     "id": "pont-612859827",
     "source": "pont",
@@ -22162,7 +22162,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Valentino Hoodie",
     "sourceUrl": "https://pont.uz/product/3050696",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612908854",
     "source": "pont",
@@ -22188,7 +22188,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Charles&Keith сумки (арт. CK2-20270918)",
     "sourceUrl": "https://pont.uz/product/3053051",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CK0961-020包",
     "source": "pont",
@@ -22206,7 +22206,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Nike 24L",
     "sourceUrl": "https://pont.uz/product/30553441"
-  },,
+  },
   {
     "id": "pont-S56WG0168P5787HA003",
     "source": "pont",
@@ -22226,7 +22226,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Maison Margiela сумки (арт. S56WG0168P5787HA003)",
     "sourceUrl": "https://pont.uz/product/30578913"
-  },,
+  },
   {
     "id": "pont-212915-759127",
     "source": "pont",
@@ -22246,7 +22246,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ferragamo Trapezio FL Black",
     "sourceUrl": "https://pont.uz/product/3060476"
-  },,
+  },
   {
     "id": "pont-988744813",
     "source": "pont",
@@ -22275,7 +22275,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach пуховик (арт. CDO89-BLU)",
     "sourceUrl": "https://pont.uz/product/30630111",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-708897V28Q06088",
     "source": "pont",
@@ -22305,7 +22305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bottega Veneta обувь (арт. 708897V28Q06088)",
     "sourceUrl": "https://pont.uz/product/3065369",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-184050589",
     "source": "pont",
@@ -22338,7 +22338,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Lebron 16",
     "sourceUrl": "https://pont.uz/product/30676",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-P846A",
     "source": "pont",
@@ -22355,7 +22355,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Peco P 846 P",
     "sourceUrl": "https://pont.uz/product/3069869"
-  },,
+  },
   {
     "id": "pont-990598229",
     "source": "pont",
@@ -22385,7 +22385,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx MACAI",
     "sourceUrl": "https://pont.uz/product/30722481",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-B221N6000009",
     "source": "pont",
@@ -22417,7 +22417,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Boy London SS22 T",
     "sourceUrl": "https://pont.uz/product/3074197",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-612983861",
     "source": "pont",
@@ -22446,7 +22446,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "怡吾色 одежда (арт. HW2021010017)",
     "sourceUrl": "https://pont.uz/product/3076385",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-991525478",
     "source": "pont",
@@ -22472,7 +22472,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zara худи (арт. 0761370-052)",
     "sourceUrl": "https://pont.uz/product/30786345",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613011954",
     "source": "pont",
@@ -22500,7 +22500,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals LogoT",
     "sourceUrl": "https://pont.uz/product/3081175",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613018660",
     "source": "pont",
@@ -22527,7 +22527,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Skechers Foamies Summer Chill",
     "sourceUrl": "https://pont.uz/product/3083869",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-AH0595",
     "source": "pont",
@@ -22555,7 +22555,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Astar Hades аксессуары (арт. AH0595)",
     "sourceUrl": "https://pont.uz/product/3086321"
-  },,
+  },
   {
     "id": "pont-613085084",
     "source": "pont",
@@ -22584,7 +22584,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "The North Face Logo",
     "sourceUrl": "https://pont.uz/product/3089368",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TB0A2GCJ-X65",
     "source": "pont",
@@ -22613,7 +22613,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Oyster River",
     "sourceUrl": "https://pont.uz/product/30915699",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-675542586940047",
     "source": "pont",
@@ -22639,7 +22639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ferragamo logo 100 -",
     "sourceUrl": "https://pont.uz/product/30931872",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1AJ267",
     "source": "pont",
@@ -22670,7 +22670,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton SKI Trainer Maxi",
     "sourceUrl": "https://pont.uz/product/30953885",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-M03405",
     "source": "pont",
@@ -22691,7 +22691,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton OWL Monogram",
     "sourceUrl": "https://pont.uz/product/30979511"
-  },,
+  },
   {
     "id": "pont-LU9CWTS-033454",
     "source": "pont",
@@ -22711,7 +22711,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Lululemon сумки (арт. LU9CWTS-033454)",
     "sourceUrl": "https://pont.uz/product/31005049"
-  },,
+  },
   {
     "id": "pont-613147541",
     "source": "pont",
@@ -22727,7 +22727,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Viviwell аксессуары (арт. VVW0746)",
     "sourceUrl": "https://pont.uz/product/3102865"
-  },,
+  },
   {
     "id": "pont-DA8692",
     "source": "pont",
@@ -22748,7 +22748,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "adidas originals Nite Jogger",
     "sourceUrl": "https://pont.uz/product/31052"
-  },,
+  },
   {
     "id": "pont-613172797",
     "source": "pont",
@@ -22781,7 +22781,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Кроссовки Jordan Air Jordan 1 Zoom CMFT \"25 Years in China\" отличаются следующими характеристиками: - Верхняя часть обуви выполнена в светло-голубом цвете, который со временем стирается, открывая темно-синий оттенок. - На язычке одного из кроссовок изображен логотип 25-летия присутствия бренда в Китае. - Внутренняя стелька содержит вырез, демонстрирующий встроенный амортизирующий элемент Zoom Air. - Подошва выполнена в нескольких оттенках розового, фиолетового и синего цветов. - Кроссовки предназначены для комфортной носки благодаря амортизации Zoom Air и поддержке лодыжки. - Дизайн обуви включает элементы, вдохновленные китайской культурой и достопримечательностями. - Подходят для тех, кто ценит уникальные детали и комфорт в спортивной обуви.",
     "sourceUrl": "https://pont.uz/product/3107278",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613186136",
     "source": "pont",
@@ -22810,7 +22810,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "RARE R LOGO",
     "sourceUrl": "https://pont.uz/product/3109719",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-996410832",
     "source": "pont",
@@ -22836,7 +22836,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx SENTINEL GORE-TEX",
     "sourceUrl": "https://pont.uz/product/31119926",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613211642",
     "source": "pont",
@@ -22852,7 +22852,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Ace Paul 3.5cm",
     "sourceUrl": "https://pont.uz/product/3114505"
-  },,
+  },
   {
     "id": "pont-613237922",
     "source": "pont",
@@ -22889,7 +22889,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Dunk Low ESS \"Pink Black\"",
     "sourceUrl": "https://pont.uz/product/3117623",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-FC65PU3373CC-57",
     "source": "pont",
@@ -22919,7 +22919,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Kenzo FW22",
     "sourceUrl": "https://pont.uz/product/3119844",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-GI0700",
     "source": "pont",
@@ -22938,7 +22938,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton VIVIENNE XL 93cm",
     "sourceUrl": "https://pont.uz/product/3122083"
-  },,
+  },
   {
     "id": "pont-997913681",
     "source": "pont",
@@ -22968,7 +22968,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "UGG CLASSIC MINI",
     "sourceUrl": "https://pont.uz/product/31240915",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-998845388",
     "source": "pont",
@@ -22998,7 +22998,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Balenciaga 3XL",
     "sourceUrl": "https://pont.uz/product/31261588",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613366146",
     "source": "pont",
@@ -23025,7 +23025,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Farfromwhat FW22",
     "sourceUrl": "https://pont.uz/product/3128475",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-3130491",
     "source": "pont",
@@ -23050,7 +23050,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "WAZZUPfamily Space 206 14cm",
     "sourceUrl": "https://pont.uz/product/3130491"
-  },,
+  },
   {
     "id": "pont-OGX017A",
     "source": "pont",
@@ -23073,7 +23073,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "OGDAID аксессуары (арт. OGX017A)",
     "sourceUrl": "https://pont.uz/product/3133068"
-  },,
+  },
   {
     "id": "pont-CCE93-SVPY1",
     "source": "pont",
@@ -23097,7 +23097,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach City 33",
     "sourceUrl": "https://pont.uz/product/31347086"
-  },,
+  },
   {
     "id": "pont-613407878",
     "source": "pont",
@@ -23125,7 +23125,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Team Wang Design одежда (арт. TW-SK22B002)",
     "sourceUrl": "https://pont.uz/product/3136434",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CCZ02-IMYF5",
     "source": "pont",
@@ -23149,7 +23149,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach Teri 24",
     "sourceUrl": "https://pont.uz/product/31384281"
-  },,
+  },
   {
     "id": "pont-613430173",
     "source": "pont",
@@ -23177,7 +23177,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BP adidas neo Advantage",
     "sourceUrl": "https://pont.uz/product/3140274",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CF0462S",
     "source": "pont",
@@ -23206,7 +23206,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Clarkia Flower аксессуары (арт. CF0462S)",
     "sourceUrl": "https://pont.uz/product/3142933"
-  },,
+  },
   {
     "id": "pont-613460357",
     "source": "pont",
@@ -23233,7 +23233,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas одежда (арт. H18489)",
     "sourceUrl": "https://pont.uz/product/3145241",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DIMOO默剧小丑PLUS",
     "source": "pont",
@@ -23253,7 +23253,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Pop Mart DIMOO PLUS 22cm",
     "sourceUrl": "https://pont.uz/product/3147647"
-  },,
+  },
   {
     "id": "pont-613499583",
     "source": "pont",
@@ -23280,7 +23280,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci GG Pink Slide",
     "sourceUrl": "https://pont.uz/product/3150174",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-IDee326200E",
     "source": "pont",
@@ -23301,7 +23301,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Idee Creative Idea For You IDee925",
     "sourceUrl": "https://pont.uz/product/3152722"
-  },,
+  },
   {
     "id": "pont-1002767741",
     "source": "pont",
@@ -23332,7 +23332,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "德尔惠 DEERWAY LOGO",
     "sourceUrl": "https://pont.uz/product/31546598",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613570667",
     "source": "pont",
@@ -23359,7 +23359,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alexander McQueen Wander",
     "sourceUrl": "https://pont.uz/product/3156759",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-189546537",
     "source": "pont",
@@ -23390,7 +23390,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Bari White",
     "sourceUrl": "https://pont.uz/product/31592",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1003820957",
     "source": "pont",
@@ -23420,7 +23420,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Salomon XA PRO 3D",
     "sourceUrl": "https://pont.uz/product/31609031",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DQ4612-493",
     "source": "pont",
@@ -23450,7 +23450,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Logo",
     "sourceUrl": "https://pont.uz/product/3163374",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1004149208",
     "source": "pont",
@@ -23479,7 +23479,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Salomon FW25 VENOM COACH",
     "sourceUrl": "https://pont.uz/product/31659422",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613612615",
     "source": "pont",
@@ -23508,7 +23508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Zoom Vapor Pro Purple Blue",
     "sourceUrl": "https://pont.uz/product/3168413",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-MB0447OA-006",
     "source": "pont",
@@ -23538,7 +23538,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Montblanc очки (арт. MB0447OA-006)",
     "sourceUrl": "https://pont.uz/product/31709950",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-FAQ0481-H879",
     "source": "pont",
@@ -23566,7 +23566,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Loro Piana куртка (арт. FAQ0481-H879)",
     "sourceUrl": "https://pont.uz/product/31736553",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-613692801",
     "source": "pont",
@@ -23593,7 +23593,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hugo Boss футболка (арт. 50481918-001)",
     "sourceUrl": "https://pont.uz/product/3176168",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-NPF48021-BK",
     "source": "pont",
@@ -23623,7 +23623,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance Grey FW25",
     "sourceUrl": "https://pont.uz/product/31789371",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-613704843",
     "source": "pont",
@@ -23653,7 +23653,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Zegna топы (арт. E8J00-110-K09)",
     "sourceUrl": "https://pont.uz/product/3181649",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-NF0A7UO5-KW6",
     "source": "pont",
@@ -23682,7 +23682,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "The North Face Graphic Injection Logo",
     "sourceUrl": "https://pont.uz/product/3185377",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-HXM5630FR30V5R黄灰色",
     "source": "pont",
@@ -23713,7 +23713,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hogan H Patch 4.5cm",
     "sourceUrl": "https://pont.uz/product/31877782",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-613741969",
     "source": "pont",
@@ -23740,7 +23740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Kailas GTX",
     "sourceUrl": "https://pont.uz/product/3189888",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-3192273",
     "source": "pont",
@@ -23772,7 +23772,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci очки (арт. GG1159OA-003 56)",
     "sourceUrl": "https://pont.uz/product/3192273",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-613786027",
     "source": "pont",
@@ -23798,7 +23798,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Salomon XA PRO 3D W",
     "sourceUrl": "https://pont.uz/product/3195063",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613792345",
     "source": "pont",
@@ -23824,7 +23824,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ideagemer аксессуары (арт. SXJP7049-1)",
     "sourceUrl": "https://pont.uz/product/3197154",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-19188565",
     "source": "pont",
@@ -23851,7 +23851,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Pharrell x adidas originals StanSmith Tactile Rose",
     "sourceUrl": "https://pont.uz/product/3199",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1010895561",
     "source": "pont",
@@ -23882,7 +23882,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "UGG Tazz AnJie",
     "sourceUrl": "https://pont.uz/product/32043255",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-Vocaster系列",
     "source": "pont",
@@ -23903,7 +23903,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "FOCUSRITE Vocaster USB",
     "sourceUrl": "https://pont.uz/product/3209325"
-  },,
+  },
   {
     "id": "pont-1012617524",
     "source": "pont",
@@ -23934,7 +23934,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alexander McQueen Oversized Sneaker",
     "sourceUrl": "https://pont.uz/product/32121331",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1012831058",
     "source": "pont",
@@ -23965,7 +23965,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jeep Logo",
     "sourceUrl": "https://pont.uz/product/32152077",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-3219079",
     "source": "pont",
@@ -23982,7 +23982,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Guerlain (арт. 3219079)",
     "sourceUrl": "https://pont.uz/product/3219079"
-  },,
+  },
   {
     "id": "pont-1014440579",
     "source": "pont",
@@ -24012,7 +24012,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma T7 Bomber",
     "sourceUrl": "https://pont.uz/product/32213266",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CDK63-BLK",
     "source": "pont",
@@ -24042,7 +24042,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach одежда (арт. CDK63-BLK)",
     "sourceUrl": "https://pont.uz/product/32242613",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-613952822",
     "source": "pont",
@@ -24072,7 +24072,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "404Mob Gang Logo",
     "sourceUrl": "https://pont.uz/product/3226747",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-2-39-47-04-02-04",
     "source": "pont",
@@ -24092,7 +24092,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Glashutte Original Vintage 42mm Green Dial",
     "sourceUrl": "https://pont.uz/product/3230178"
-  },,
+  },
   {
     "id": "pont-1015494677",
     "source": "pont",
@@ -24120,7 +24120,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alpha Industries MASTERMIND MA-1 BOMBER JACKET",
     "sourceUrl": "https://pont.uz/product/32325493",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-L14847",
     "source": "pont",
@@ -24138,7 +24138,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "透真LUCENBASE 120ml +100ml",
     "sourceUrl": "https://pont.uz/product/3235444"
-  },,
+  },
   {
     "id": "pont-614042043",
     "source": "pont",
@@ -24170,7 +24170,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Onitsuka Tiger DD Trainer",
     "sourceUrl": "https://pont.uz/product/3238653",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614099906",
     "source": "pont",
@@ -24200,7 +24200,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Cerium Lt Logo",
     "sourceUrl": "https://pont.uz/product/3241785",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-Y20FW-08-036",
     "source": "pont",
@@ -24231,7 +24231,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "SOLO SETA одежда (арт. Y20FW-08-036)",
     "sourceUrl": "https://pont.uz/product/3245339",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-614222176",
     "source": "pont",
@@ -24260,7 +24260,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Hoodie Black",
     "sourceUrl": "https://pont.uz/product/3249472",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-LMT0036653RX00FA01730",
     "source": "pont",
@@ -24292,7 +24292,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Lee футболка (арт. LMT0036653RX00FA01730)",
     "sourceUrl": "https://pont.uz/product/3252784",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-614143328",
     "source": "pont",
@@ -24324,7 +24324,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance (арт. PV5740RT)",
     "sourceUrl": "https://pont.uz/product/3255640",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614157539",
     "source": "pont",
@@ -24350,7 +24350,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Spiritain 2000",
     "sourceUrl": "https://pont.uz/product/3257984",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1019999096",
     "source": "pont",
@@ -24380,7 +24380,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Lululemon Fast and Free 24\"",
     "sourceUrl": "https://pont.uz/product/32601810",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614437203",
     "source": "pont",
@@ -24410,7 +24410,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Canada Goose FW22 Expedition",
     "sourceUrl": "https://pont.uz/product/3262457",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1020519055",
     "source": "pont",
@@ -24437,7 +24437,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton SS26",
     "sourceUrl": "https://pont.uz/product/32654547",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1021399649",
     "source": "pont",
@@ -24464,7 +24464,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Hermes SS26",
     "sourceUrl": "https://pont.uz/product/32691549",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614206500",
     "source": "pont",
@@ -24493,7 +24493,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "WACKO MARIA x Vans Authentic OG Authentic LX",
     "sourceUrl": "https://pont.uz/product/3271612",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614224768",
     "source": "pont",
@@ -24522,7 +24522,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Evisu рубашка (арт. 2EAGNM2SL239RXCT)",
     "sourceUrl": "https://pont.uz/product/3275257",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1023220961",
     "source": "pont",
@@ -24552,7 +24552,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Jeans",
     "sourceUrl": "https://pont.uz/product/32797942",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-YX8232",
     "source": "pont",
@@ -24568,7 +24568,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Gifu S925",
     "sourceUrl": "https://pont.uz/product/3282175"
-  },,
+  },
   {
     "id": "pont-614346211",
     "source": "pont",
@@ -24599,7 +24599,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Diesel джинсы (арт. A0169509A1201)",
     "sourceUrl": "https://pont.uz/product/3284561",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-AAB708-B23058-U6324",
     "source": "pont",
@@ -24616,7 +24616,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Chanel 26CLogo",
     "sourceUrl": "https://pont.uz/product/32873880"
-  },,
+  },
   {
     "id": "pont-1024327462",
     "source": "pont",
@@ -24649,7 +24649,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton Tilted",
     "sourceUrl": "https://pont.uz/product/32902859",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-2022夏日米奇泳池派对系列-奇奇蒂蒂",
     "source": "pont",
@@ -24668,7 +24668,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Disney 2022 18cm",
     "sourceUrl": "https://pont.uz/product/3292976"
-  },,
+  },
   {
     "id": "pont-614439000",
     "source": "pont",
@@ -24700,7 +24700,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas neo",
     "sourceUrl": "https://pont.uz/product/3295637",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614436142",
     "source": "pont",
@@ -24730,7 +24730,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Кроссовки Nike Air VaporMax 2021 \"M. Frank Rudy\" DQ8963-100 обладают следующими особенностями: - В честь инженера Мариона Франклина Руди, создателя технологии Nike Air. - Внутренние стельки украшены чертежами, демонстрирующими технологию, с подписью Руди. - Особенности дизайна включают в себя бирки в виде автомобильных номеров Калифорнии. - Верхние части выполнены из белого вязаного материала с желтыми акцентами. - Подошва VaporMax дополнена резиной Grind для улучшенной устойчивости и долговечности. - На боковой стороне воздушной подушки напечатана дата \"EST. 2021\", указывающая на год модели. - Имена Руди напечатаны на кончиках шнурков, добавляя уникальный акцент. - Дизайн подошвы включает элементы из переработанного контента, подчеркивающие экологическую ответственность бренда.",
     "sourceUrl": "https://pont.uz/product/3297856",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614479580",
     "source": "pont",
@@ -24759,7 +24759,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "We11Done FW22 Logo",
     "sourceUrl": "https://pont.uz/product/3301011",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614486676",
     "source": "pont",
@@ -24786,7 +24786,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Q\"NIANMA | 千年马 Q\"NIANMA",
     "sourceUrl": "https://pont.uz/product/3303607",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614501807",
     "source": "pont",
@@ -24813,7 +24813,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance топы (арт. AWT23321-INC)",
     "sourceUrl": "https://pont.uz/product/3305874",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-HJ4646-300",
     "source": "pont",
@@ -24844,7 +24844,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Zoom Vomero 5 Roam",
     "sourceUrl": "https://pont.uz/product/33076674",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-614535943",
     "source": "pont",
@@ -24875,7 +24875,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Camel одежда (арт. AD12263545)",
     "sourceUrl": "https://pont.uz/product/3309520",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-S7138",
     "source": "pont",
@@ -24907,7 +24907,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Guuka logo",
     "sourceUrl": "https://pont.uz/product/3312407",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-5CC39752-DV",
     "source": "pont",
@@ -24939,7 +24939,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance Logo",
     "sourceUrl": "https://pont.uz/product/3314932",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1028462387",
     "source": "pont",
@@ -24969,7 +24969,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Clot одежда (арт. CTJK25F41051)",
     "sourceUrl": "https://pont.uz/product/33176572",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614650212",
     "source": "pont",
@@ -25000,7 +25000,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Thom Browne FW22 T",
     "sourceUrl": "https://pont.uz/product/3321041",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-X000005800(Group179-马上有钱)",
     "source": "pont",
@@ -25032,7 +25032,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Emblem CNYLogo",
     "sourceUrl": "https://pont.uz/product/33243411",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1030256435",
     "source": "pont",
@@ -25063,7 +25063,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Le Coq Sportif куртка (арт. L261MCNTJK02)",
     "sourceUrl": "https://pont.uz/product/33268546",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1030622197",
     "source": "pont",
@@ -25095,7 +25095,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "UGG ботинки (арт. 33294307)",
     "sourceUrl": "https://pont.uz/product/33294307",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1031187834",
     "source": "pont",
@@ -25128,7 +25128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals CNY T",
     "sourceUrl": "https://pont.uz/product/33317762",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614712063",
     "source": "pont",
@@ -25144,7 +25144,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Rossini часы (арт. 619903)",
     "sourceUrl": "https://pont.uz/product/3334329"
-  },,
+  },
   {
     "id": "pont-1031399319",
     "source": "pont",
@@ -25171,7 +25171,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coach толстовки и футболки (арт. CDF54-UAQ)",
     "sourceUrl": "https://pont.uz/product/33362334",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-CW637-B4LD",
     "source": "pont",
@@ -25197,7 +25197,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach Brooklyn 28",
     "sourceUrl": "https://pont.uz/product/33387896"
-  },,
+  },
   {
     "id": "pont-614815358",
     "source": "pont",
@@ -25225,7 +25225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan одежда (арт. DQ8054-010)",
     "sourceUrl": "https://pont.uz/product/3341332",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614782395",
     "source": "pont",
@@ -25259,7 +25259,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Zoom G.T. Cut 2 EP \"Dare To Fly\"",
     "sourceUrl": "https://pont.uz/product/3344106",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-C8448-IMMZI",
     "source": "pont",
@@ -25283,7 +25283,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Coach Dempsey 30 Tote Bag Red Brown",
     "sourceUrl": "https://pont.uz/product/3345636"
-  },,
+  },
   {
     "id": "pont-1033600896",
     "source": "pont",
@@ -25319,7 +25319,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan TRUNNER FLOW",
     "sourceUrl": "https://pont.uz/product/33480082",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614838867",
     "source": "pont",
@@ -25346,7 +25346,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Badge Of Sport Logo",
     "sourceUrl": "https://pont.uz/product/3350248",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-106176-A0F6-C50Q",
     "source": "pont",
@@ -25366,7 +25366,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Pinko сумка (арт. 106176-A0F6-C50Q)",
     "sourceUrl": "https://pont.uz/product/33532668"
-  },,
+  },
   {
     "id": "pont-1035028217",
     "source": "pont",
@@ -25396,7 +25396,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike FW25 ACG 'Smith Summit'",
     "sourceUrl": "https://pont.uz/product/33557019",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1034904319",
     "source": "pont",
@@ -25424,7 +25424,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein одежда (арт. LV00NB4286-2VG)",
     "sourceUrl": "https://pont.uz/product/33584936",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A0515709D4902",
     "source": "pont",
@@ -25444,7 +25444,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Diesel джинсы (арт. A0515709D4902)",
     "sourceUrl": "https://pont.uz/product/3360758"
-  },,
+  },
   {
     "id": "pont-1035870057",
     "source": "pont",
@@ -25474,7 +25474,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Jeans T",
     "sourceUrl": "https://pont.uz/product/33629033",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-SD1301IP3",
     "source": "pont",
@@ -25504,7 +25504,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance обувь для спорта (арт. SD1301IP3)",
     "sourceUrl": "https://pont.uz/product/33655579",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-M28349",
     "source": "pont",
@@ -25528,7 +25528,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton NEVERFULL BANDOULIERE INSIDE OUT BB Tote",
     "sourceUrl": "https://pont.uz/product/33677101"
-  },,
+  },
   {
     "id": "pont-GN2036",
     "source": "pont",
@@ -25548,7 +25548,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Adidas Logo",
     "sourceUrl": "https://pont.uz/product/3370609"
-  },,
+  },
   {
     "id": "pont-Z620",
     "source": "pont",
@@ -25576,7 +25576,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "米兰茜/M&Q MQ24691224 Z620",
     "sourceUrl": "https://pont.uz/product/3373895"
-  },,
+  },
   {
     "id": "pont-614993669",
     "source": "pont",
@@ -25603,7 +25603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Boy London FW22 Black Down Vest",
     "sourceUrl": "https://pont.uz/product/3376810",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615011791",
     "source": "pont",
@@ -25619,7 +25619,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Astar Hades аксессуары (арт. AH0750)",
     "sourceUrl": "https://pont.uz/product/3379074"
-  },,
+  },
   {
     "id": "pont-1038959385",
     "source": "pont",
@@ -25659,7 +25659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Super Lowpro",
     "sourceUrl": "https://pont.uz/product/33821804",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615041481",
     "source": "pont",
@@ -25685,7 +25685,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Lee FW22 422",
     "sourceUrl": "https://pont.uz/product/3384447",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615074615",
     "source": "pont",
@@ -25712,7 +25712,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans куртка (арт. VN0A5H7F3KS)",
     "sourceUrl": "https://pont.uz/product/3387005",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615110610",
     "source": "pont",
@@ -25740,7 +25740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emporio Armani FW22",
     "sourceUrl": "https://pont.uz/product/3390072",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-DV5266-073",
     "source": "pont",
@@ -25771,7 +25771,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Кроссовки Rui Hachimura x Air Jordan 36 обладают следующими особенностями: - Вдохновлены японским наследием Руи Хачимуры. - Верх украшен изображениями японских журавлей и цветов, символизирующих счастье и удачу. - Используется ткань сакура, что добавляет уникальности дизайну. - Логотип Руи Хачимуры размещен на язычке обуви, а также японские символы на заднике и вкладках. - Подошва выполнена из полупрозрачного материала мятного цвета. - Включает золотые акценты, которые придают изысканность. - Предназначены для баскетбола, обеспечивая высокую производительность и комфорт. - Поставляются в специальной упаковке, подчеркивающей эксклюзивность модели.",
     "sourceUrl": "https://pont.uz/product/3392892",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-PM4508-464",
     "source": "pont",
@@ -25800,7 +25800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Columbia куртка (арт. PM4508-464)",
     "sourceUrl": "https://pont.uz/product/3396367",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-615149447",
     "source": "pont",
@@ -25816,7 +25816,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Golf рюкзак (арт. B932924)",
     "sourceUrl": "https://pont.uz/product/3400635"
-  },,
+  },
   {
     "id": "pont-1042806249",
     "source": "pont",
@@ -25847,7 +25847,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Sport Hoop Fleece",
     "sourceUrl": "https://pont.uz/product/34038963",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-204426542",
     "source": "pont",
@@ -25875,7 +25875,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s GORE-TEX High Top Red",
     "sourceUrl": "https://pont.uz/product/34072",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-KI0785",
     "source": "pont",
@@ -25895,7 +25895,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Adidas GAMECOURT 2",
     "sourceUrl": "https://pont.uz/product/34097429"
-  },,
+  },
   {
     "id": "pont-615249275",
     "source": "pont",
@@ -25923,7 +25923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golf SS22 logoT",
     "sourceUrl": "https://pont.uz/product/3411769",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615264095",
     "source": "pont",
@@ -25950,7 +25950,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Veja Nova",
     "sourceUrl": "https://pont.uz/product/3414584",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1044288953",
     "source": "pont",
@@ -25977,7 +25977,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike PRO DRI-FIT logoT",
     "sourceUrl": "https://pont.uz/product/34164086",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-BB23-AG452-16",
     "source": "pont",
@@ -25999,7 +25999,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Issey Miyake Carton",
     "sourceUrl": "https://pont.uz/product/3418402"
-  },,
+  },
   {
     "id": "pont-CRAS005",
     "source": "pont",
@@ -26025,7 +26025,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Charlotte Raffaelli CRAS005",
     "sourceUrl": "https://pont.uz/product/3420919"
-  },,
+  },
   {
     "id": "pont-4F3425G-UB1",
     "source": "pont",
@@ -26046,7 +26046,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Calvin Klein сумка подмышку (арт. 4F3425G-UB1)",
     "sourceUrl": "https://pont.uz/product/34231452"
-  },,
+  },
   {
     "id": "pont-615342634",
     "source": "pont",
@@ -26073,7 +26073,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals ZX 22 Boost Sand",
     "sourceUrl": "https://pont.uz/product/3425554",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1103914101",
     "source": "pont",
@@ -26101,7 +26101,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein одежда (арт. NB4389-906)",
     "sourceUrl": "https://pont.uz/product/34274315",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615361723",
     "source": "pont",
@@ -26128,7 +26128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Logo",
     "sourceUrl": "https://pont.uz/product/3429116",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1046713027",
     "source": "pont",
@@ -26159,7 +26159,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas DREAMPACE EASE",
     "sourceUrl": "https://pont.uz/product/34309012",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1046708198",
     "source": "pont",
@@ -26190,7 +26190,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "UGG CLASSIC MINI",
     "sourceUrl": "https://pont.uz/product/34328234",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615433380",
     "source": "pont",
@@ -26220,7 +26220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance худи (арт. AMT23565-GIE)",
     "sourceUrl": "https://pont.uz/product/3434909",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615409756",
     "source": "pont",
@@ -26236,7 +26236,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Hugkis x",
     "sourceUrl": "https://pont.uz/product/3436941"
-  },,
+  },
   {
     "id": "pont-615437428",
     "source": "pont",
@@ -26263,7 +26263,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ecco обувь (арт. 85523401001)",
     "sourceUrl": "https://pont.uz/product/3438998",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615440737",
     "source": "pont",
@@ -26297,7 +26297,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Umbro Classic Retro Low-Top Sneakers",
     "sourceUrl": "https://pont.uz/product/3441383",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615452634",
     "source": "pont",
@@ -26329,7 +26329,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour Reflective Logo Jacket",
     "sourceUrl": "https://pont.uz/product/3443528",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-34461351",
     "source": "pont",
@@ -26349,7 +26349,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Jordan сумки (арт. FB1757-011(Team378-YH x1))",
     "sourceUrl": "https://pont.uz/product/34461351"
-  },,
+  },
   {
     "id": "pont-537871-01",
     "source": "pont",
@@ -26380,7 +26380,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Colorblock Logo Tee Black",
     "sourceUrl": "https://pont.uz/product/3448380",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-DQ5804-012",
     "source": "pont",
@@ -26401,7 +26401,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Nike Tote Bag Grey",
     "sourceUrl": "https://pont.uz/product/3450150"
-  },,
+  },
   {
     "id": "pont-L49148100",
     "source": "pont",
@@ -26419,7 +26419,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Salomon XT-4 OG Gore-Tex",
     "sourceUrl": "https://pont.uz/product/34523534"
-  },,
+  },
   {
     "id": "pont-615505149",
     "source": "pont",
@@ -26447,7 +26447,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Chanel обувь (арт. G37430 X56161 0Q350)",
     "sourceUrl": "https://pont.uz/product/3453856",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615511958",
     "source": "pont",
@@ -26477,7 +26477,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan 11 CMFT Low",
     "sourceUrl": "https://pont.uz/product/3455323",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1051992188",
     "source": "pont",
@@ -26503,7 +26503,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Crocs Gallery Shoe Tech",
     "sourceUrl": "https://pont.uz/product/34571034",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615530397",
     "source": "pont",
@@ -26529,7 +26529,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ace Paul аксессуары (арт. A-P255364)",
     "sourceUrl": "https://pont.uz/product/3458837",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615538293",
     "source": "pont",
@@ -26560,7 +26560,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Wj Logo Crew",
     "sourceUrl": "https://pont.uz/product/3460327",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-M28116",
     "source": "pont",
@@ -26583,7 +26583,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton NEEDLE Monogram",
     "sourceUrl": "https://pont.uz/product/34618011"
-  },,
+  },
   {
     "id": "pont-1052492195",
     "source": "pont",
@@ -26614,7 +26614,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans BOLIN T",
     "sourceUrl": "https://pont.uz/product/34633527",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615567270",
     "source": "pont",
@@ -26641,7 +26641,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Afgk FW22 T",
     "sourceUrl": "https://pont.uz/product/3465029",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-AAPSWM3912XXJ",
     "source": "pont",
@@ -26668,7 +26668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Aape FW22 Hoodie",
     "sourceUrl": "https://pont.uz/product/3467735",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-72HA7H01ZG073982",
     "source": "pont",
@@ -26685,7 +26685,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Versace Jeans Couture аксессуары (арт. 72HA7H01ZG073982)",
     "sourceUrl": "https://pont.uz/product/3470592"
-  },,
+  },
   {
     "id": "pont-AAB785-B23595-U8064",
     "source": "pont",
@@ -26704,7 +26704,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Chanel 26p",
     "sourceUrl": "https://pont.uz/product/34730173"
-  },,
+  },
   {
     "id": "pont-615614435",
     "source": "pont",
@@ -26720,7 +26720,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Astar Hades S925",
     "sourceUrl": "https://pont.uz/product/3475202"
-  },,
+  },
   {
     "id": "pont-615634684",
     "source": "pont",
@@ -26749,7 +26749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals x Pharrell Williams LogoT",
     "sourceUrl": "https://pont.uz/product/3477195",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-208716537",
     "source": "pont",
@@ -26780,7 +26780,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Leadcat Platform Slides Beige Pink",
     "sourceUrl": "https://pont.uz/product/34787",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1054902027",
     "source": "pont",
@@ -26809,7 +26809,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland POLO",
     "sourceUrl": "https://pont.uz/product/34805303",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615662574",
     "source": "pont",
@@ -26835,7 +26835,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ace Paul 3.5cm",
     "sourceUrl": "https://pont.uz/product/3482060",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-209010341",
     "source": "pont",
@@ -26867,7 +26867,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas originals Yeezy Boost 350 V2 Synth",
     "sourceUrl": "https://pont.uz/product/34836",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-回忆录女人香水",
     "source": "pont",
@@ -26886,7 +26886,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Amouage MEMOIR WOMAN 100ml",
     "sourceUrl": "https://pont.uz/product/3485894"
-  },,
+  },
   {
     "id": "pont-DR0498-424",
     "source": "pont",
@@ -26905,7 +26905,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Nike Tote",
     "sourceUrl": "https://pont.uz/product/3488403"
-  },,
+  },
   {
     "id": "pont-615705745",
     "source": "pont",
@@ -26935,7 +26935,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "LIU·JO UOMO v",
     "sourceUrl": "https://pont.uz/product/3490284",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615719136",
     "source": "pont",
@@ -26963,7 +26963,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Copa Sense.1",
     "sourceUrl": "https://pont.uz/product/3492093",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615727981",
     "source": "pont",
@@ -26992,7 +26992,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Skechers GO WALK Stability Black",
     "sourceUrl": "https://pont.uz/product/3494007",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-6K2N72-2NIBZ1-0999",
     "source": "pont",
@@ -27022,7 +27022,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Emporio Armani FW22",
     "sourceUrl": "https://pont.uz/product/3496061",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1375592-001",
     "source": "pont",
@@ -27051,7 +27051,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Under Armour одежда (арт. 1375592-001)",
     "sourceUrl": "https://pont.uz/product/3498252",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-615784036",
     "source": "pont",
@@ -27078,7 +27078,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "New Balance куртка (арт. AMJ61606-BNH)",
     "sourceUrl": "https://pont.uz/product/3501180",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615799477",
     "source": "pont",
@@ -27110,7 +27110,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Hoodie Black",
     "sourceUrl": "https://pont.uz/product/3503672",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-P23JK023",
     "source": "pont",
@@ -27136,7 +27136,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Palace Satin Varsity Jacket Black",
     "sourceUrl": "https://pont.uz/product/3506309",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1059832524",
     "source": "pont",
@@ -27165,7 +27165,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "UGG SS26 Lailah Pant",
     "sourceUrl": "https://pont.uz/product/35093637",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615830068",
     "source": "pont",
@@ -27197,7 +27197,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Excelsior EXCELSIORBOLT HYBRID",
     "sourceUrl": "https://pont.uz/product/3511613",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1060579485",
     "source": "pont",
@@ -27225,7 +27225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Pinko SS26 A",
     "sourceUrl": "https://pont.uz/product/35149228",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615871083",
     "source": "pont",
@@ -27253,7 +27253,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein CKCalvin Klein FW22 logo",
     "sourceUrl": "https://pont.uz/product/3517576",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615939597",
     "source": "pont",
@@ -27280,7 +27280,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Louis Vuitton FW22 Striped Logo Hoodie Jacket Grey",
     "sourceUrl": "https://pont.uz/product/3520121",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-100044-A2JX-Z14Q",
     "source": "pont",
@@ -27300,7 +27300,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Pinko Love Bag Puff",
     "sourceUrl": "https://pont.uz/product/35229607"
-  },,
+  },
   {
     "id": "pont-GG1223S002",
     "source": "pont",
@@ -27331,7 +27331,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gucci Aviator Gold Sunglasses",
     "sourceUrl": "https://pont.uz/product/3526466",
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-1061569482",
     "source": "pont",
@@ -27360,7 +27360,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Salomon XT-6",
     "sourceUrl": "https://pont.uz/product/35292573",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615958608",
     "source": "pont",
@@ -27389,7 +27389,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "The North Face TNF x KAWS FW22 1995 Denali Logo",
     "sourceUrl": "https://pont.uz/product/3531654",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615972860",
     "source": "pont",
@@ -27421,7 +27421,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma REBOUND Joy Camo",
     "sourceUrl": "https://pont.uz/product/3535041",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615990005",
     "source": "pont",
@@ -27448,7 +27448,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Dallen Fleece",
     "sourceUrl": "https://pont.uz/product/3537759",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616000001",
     "source": "pont",
@@ -27479,7 +27479,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike As M Nsw Hbr-C Bb Crew Logo",
     "sourceUrl": "https://pont.uz/product/3540047",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-M28159",
     "source": "pont",
@@ -27500,7 +27500,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "description": "Louis Vuitton Brazza Monogram Archive",
     "sourceUrl": "https://pont.uz/product/35432946"
-  },,
+  },
   {
     "id": "pont-616031838",
     "source": "pont",
@@ -27528,5 +27528,5 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Zoom Infinity TR 2 Shld W Black",
     "sourceUrl": "https://pont.uz/product/3545690",
     "sizePriceMode": "exact_variant"
-  },
+  }
 ];

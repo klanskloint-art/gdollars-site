@@ -28,7 +28,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9334389",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657161327",
     "source": "pont",
@@ -55,7 +55,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9361671",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657807735",
     "source": "pont",
@@ -83,7 +83,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9436717",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657820211",
     "source": "pont",
@@ -112,7 +112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9438268",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-14610",
     "source": "pont",
@@ -141,7 +141,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10541407",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000008973-白色",
     "source": "pont",
@@ -161,7 +161,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Mantis 2 White",
     "sourceUrl": "https://pont.uz/product/11046021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672440794",
     "source": "pont",
@@ -190,7 +190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11196342",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006827-BLACK/CINDER",
     "source": "pont",
@@ -210,7 +210,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Aerios",
     "sourceUrl": "https://pont.uz/product/11245178",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696504977",
     "source": "pont",
@@ -239,7 +239,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13180807",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713975108",
     "source": "pont",
@@ -269,7 +269,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14357096",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X00000923404",
     "source": "pont",
@@ -289,7 +289,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Mantis 1.5L Logo",
     "sourceUrl": "https://pont.uz/product/14398563",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000008048",
     "source": "pont",
@@ -312,7 +312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Logo",
     "sourceUrl": "https://pont.uz/product/14852325",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734664946",
     "source": "pont",
@@ -342,7 +342,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15565882",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-737389473",
     "source": "pont",
@@ -371,7 +371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15716581",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743075199",
     "source": "pont",
@@ -400,7 +400,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16085906",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-753582557",
     "source": "pont",
@@ -429,7 +429,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16723801",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761703031",
     "source": "pont",
@@ -456,7 +456,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17269407",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-790972658",
     "source": "pont",
@@ -486,7 +486,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19019000",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000009829-PINK-GLOW",
     "source": "pont",
@@ -506,7 +506,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Heliad 15L Pink",
     "sourceUrl": "https://pont.uz/product/19299027",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797761921",
     "source": "pont",
@@ -537,7 +537,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19473570",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-803226640",
     "source": "pont",
@@ -567,7 +567,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19818367",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-873870093",
     "source": "pont",
@@ -595,7 +595,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24060062",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-265001844029",
     "source": "pont",
@@ -613,7 +613,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Logo Cap Deep Brown",
     "sourceUrl": "https://pont.uz/product/24275693",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-931679582",
     "source": "pont",
@@ -644,7 +644,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27214592",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-936699893",
     "source": "pont",
@@ -671,7 +671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27439879",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-937785143",
     "source": "pont",
@@ -701,7 +701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27530791",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000009196,X000007741-辉耀黄",
     "source": "pont",
@@ -728,7 +728,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27620695",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-L07883300（Team385-银色科技）",
     "source": "pont",
@@ -759,7 +759,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29109559",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-973703606",
     "source": "pont",
@@ -790,7 +790,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29521983",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600160537",
     "source": "pont",
@@ -820,7 +820,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1025996",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600448589",
     "source": "pont",
@@ -850,7 +850,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1065295",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603470189",
     "source": "pont",
@@ -881,7 +881,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1065613",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602023659",
     "source": "pont",
@@ -911,7 +911,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1308851",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602135000",
     "source": "pont",
@@ -942,7 +942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1330506",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602510301",
     "source": "pont",
@@ -973,7 +973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1398233",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602543258",
     "source": "pont",
@@ -1003,7 +1003,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1404040",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602787149",
     "source": "pont",
@@ -1034,7 +1034,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1447141",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604387046",
     "source": "pont",
@@ -1064,7 +1064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1697511",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604404142",
     "source": "pont",
@@ -1092,7 +1092,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1697523",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604685431",
     "source": "pont",
@@ -1123,7 +1123,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1742742",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605236814",
     "source": "pont",
@@ -1152,7 +1152,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1822435",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606215231",
     "source": "pont",
@@ -1180,7 +1180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1964259",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-12717",
     "source": "pont",
@@ -1211,7 +1211,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2193835",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609389748",
     "source": "pont",
@@ -1241,7 +1241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2464400",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609515700",
     "source": "pont",
@@ -1269,7 +1269,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2508719",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609515819",
     "source": "pont",
@@ -1296,7 +1296,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2508722",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-609515508",
     "source": "pont",
@@ -1325,7 +1325,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2508724",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611103327",
     "source": "pont",
@@ -1356,7 +1356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2775507",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611183034",
     "source": "pont",
@@ -1384,7 +1384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2786871",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611991502",
     "source": "pont",
@@ -1414,7 +1414,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2910122",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612470720",
     "source": "pont",
@@ -1444,7 +1444,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2990585",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613162984",
     "source": "pont",
@@ -1474,7 +1474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3105170",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613485720",
     "source": "pont",
@@ -1505,7 +1505,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3148293",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613612188",
     "source": "pont",
@@ -1534,7 +1534,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3165587",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614539079",
     "source": "pont",
@@ -1562,7 +1562,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3310215",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-615296080",
     "source": "pont",
@@ -1591,7 +1591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3415636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625678666",
     "source": "pont",
@@ -1617,7 +1617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3434379",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615524925",
     "source": "pont",
@@ -1643,7 +1643,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3456809",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-26976",
     "source": "pont",
@@ -1673,7 +1673,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3467243",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616093818",
     "source": "pont",
@@ -1703,7 +1703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3554590",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616179692",
     "source": "pont",
@@ -1731,7 +1731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3570654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006067-BLACK",
     "source": "pont",
@@ -1753,7 +1753,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Heliad 12L Black",
     "sourceUrl": "https://pont.uz/product/3624248",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617116553",
     "source": "pont",
@@ -1781,7 +1781,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3740471",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632190172",
     "source": "pont",
@@ -1807,7 +1807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3754492",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617292409",
     "source": "pont",
@@ -1833,7 +1833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3773958",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617330392",
     "source": "pont",
@@ -1864,7 +1864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3777819",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618076218",
     "source": "pont",
@@ -1893,7 +1893,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3913329",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618973448",
     "source": "pont",
@@ -1922,7 +1922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4083315",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619318370",
     "source": "pont",
@@ -1949,7 +1949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4142706",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619357490",
     "source": "pont",
@@ -1979,7 +1979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4149514",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619582071",
     "source": "pont",
@@ -2005,7 +2005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4162350",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619760346",
     "source": "pont",
@@ -2035,7 +2035,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4213970",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619779950",
     "source": "pont",
@@ -2065,7 +2065,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4217486",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619784715",
     "source": "pont",
@@ -2097,7 +2097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4218257",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006321",
     "source": "pont",
@@ -2134,7 +2134,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4232754",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619973708",
     "source": "pont",
@@ -2164,7 +2164,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4248217",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619977592",
     "source": "pont",
@@ -2191,7 +2191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4248615",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-620024089",
     "source": "pont",
@@ -2220,7 +2220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4254891",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620039898",
     "source": "pont",
@@ -2248,7 +2248,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4257761",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620302517",
     "source": "pont",
@@ -2276,7 +2276,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4294603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25815-sunlust",
     "source": "pont",
@@ -2296,7 +2296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Mantis 26",
     "sourceUrl": "https://pont.uz/product/4348770",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621333676",
     "source": "pont",
@@ -2323,7 +2323,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4411598",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621500141",
     "source": "pont",
@@ -2355,7 +2355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4473155",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621535019",
     "source": "pont",
@@ -2382,7 +2382,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4476057",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621721916",
     "source": "pont",
@@ -2414,7 +2414,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4510736",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-L06961700",
     "source": "pont",
@@ -2432,7 +2432,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Mistral 8",
     "sourceUrl": "https://pont.uz/product/4515466",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621723856",
     "source": "pont",
@@ -2462,7 +2462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4516765",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-L07883800",
     "source": "pont",
@@ -2481,7 +2481,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Aerios Fl 2",
     "sourceUrl": "https://pont.uz/product/4603343",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625582198",
     "source": "pont",
@@ -2511,7 +2511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4849661",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-L07739400",
     "source": "pont",
@@ -2530,7 +2530,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx ReBird Chalk Bag",
     "sourceUrl": "https://pont.uz/product/4908729",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624842578",
     "source": "pont",
@@ -2561,7 +2561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5035243",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626102968",
     "source": "pont",
@@ -2590,7 +2590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5255628",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627036453",
     "source": "pont",
@@ -2619,7 +2619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5432456",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006057-BORDEAUX",
     "source": "pont",
@@ -2639,7 +2639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx HELIAD 15L",
     "sourceUrl": "https://pont.uz/product/5583528",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006157-NEUTRAL-ZONE",
     "source": "pont",
@@ -2659,7 +2659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Logo",
     "sourceUrl": "https://pont.uz/product/5684739",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629570292",
     "source": "pont",
@@ -2688,7 +2688,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5794764",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632309733",
     "source": "pont",
@@ -2715,7 +2715,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6183268",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633329958",
     "source": "pont",
@@ -2746,7 +2746,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6368208",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633600917",
     "source": "pont",
@@ -2777,7 +2777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6395192",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633633621",
     "source": "pont",
@@ -2806,7 +2806,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6401911",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634950932",
     "source": "pont",
@@ -2833,7 +2833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6543534",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634903006",
     "source": "pont",
@@ -2859,7 +2859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6546110",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639198584",
     "source": "pont",
@@ -2888,7 +2888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7098774",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639546646",
     "source": "pont",
@@ -2918,7 +2918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7144039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639841665",
     "source": "pont",
@@ -2949,7 +2949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7174391",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643432052",
     "source": "pont",
@@ -2979,7 +2979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7604010",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643381296",
     "source": "pont",
@@ -3009,7 +3009,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7617125",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-646027956",
     "source": "pont",
@@ -3037,7 +3037,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7919103",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649081955",
     "source": "pont",
@@ -3064,7 +3064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8255636",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649254372",
     "source": "pont",
@@ -3095,7 +3095,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8261667",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649476130",
     "source": "pont",
@@ -3126,7 +3126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8290578",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649729785",
     "source": "pont",
@@ -3152,7 +3152,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8331539",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000007074",
     "source": "pont",
@@ -3175,7 +3175,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Embroidered Logo Cap Purple",
     "sourceUrl": "https://pont.uz/product/8479229",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653943130",
     "source": "pont",
@@ -3201,7 +3201,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8609936",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652733250",
     "source": "pont",
@@ -3227,7 +3227,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8811074",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655485027",
     "source": "pont",
@@ -3257,7 +3257,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9155638",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655688473",
     "source": "pont",
@@ -3286,7 +3286,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9168092",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657020939",
     "source": "pont",
@@ -3317,7 +3317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9328031",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657277506",
     "source": "pont",
@@ -3345,7 +3345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9376224",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006826-BLACK/SILK",
     "source": "pont",
@@ -3374,7 +3374,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9416002",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657855944",
     "source": "pont",
@@ -3402,7 +3402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9443639",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657862097",
     "source": "pont",
@@ -3431,7 +3431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9444259",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006967",
     "source": "pont",
@@ -3451,7 +3451,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx 45L",
     "sourceUrl": "https://pont.uz/product/10390771",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-664203432",
     "source": "pont",
@@ -3477,7 +3477,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10543675",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-666171965",
     "source": "pont",
@@ -3507,7 +3507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10708179",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X00000782604",
     "source": "pont",
@@ -3525,7 +3525,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Granville 10L",
     "sourceUrl": "https://pont.uz/product/10871003",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006933-Blue",
     "source": "pont",
@@ -3548,7 +3548,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Mantis 20L Blue",
     "sourceUrl": "https://pont.uz/product/11160499",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000007851",
     "source": "pont",
@@ -3568,7 +3568,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx System A Black",
     "sourceUrl": "https://pont.uz/product/11173152",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672116153",
     "source": "pont",
@@ -3597,7 +3597,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11179831",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680166186",
     "source": "pont",
@@ -3624,7 +3624,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11643839",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-11707077",
     "source": "pont",
@@ -3644,7 +3644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Cap",
     "sourceUrl": "https://pont.uz/product/11707077",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-691158361",
     "source": "pont",
@@ -3673,7 +3673,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12692772",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-12831429",
     "source": "pont",
@@ -3691,7 +3691,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx аксессуары (арт. X000006117 Labyrinth)",
     "sourceUrl": "https://pont.uz/product/12831429",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696273057",
     "source": "pont",
@@ -3719,7 +3719,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13162239",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710460390",
     "source": "pont",
@@ -3747,7 +3747,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14128505",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712117614",
     "source": "pont",
@@ -3778,7 +3778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14229883",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-715689260",
     "source": "pont",
@@ -3807,7 +3807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14444016",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717099441",
     "source": "pont",
@@ -3834,7 +3834,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14518299",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718872087",
     "source": "pont",
@@ -3861,7 +3861,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14621366",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000007973010",
     "source": "pont",
@@ -3881,7 +3881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Heliad 6L",
     "sourceUrl": "https://pont.uz/product/15211230",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-730311017",
     "source": "pont",
@@ -3911,7 +3911,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15272773",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734453184",
     "source": "pont",
@@ -3942,7 +3942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15547299",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X00000719402",
     "source": "pont",
@@ -3960,7 +3960,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Wool Baseball Cap Warm Stone",
     "sourceUrl": "https://pont.uz/product/15759837",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-749858660",
     "source": "pont",
@@ -3988,7 +3988,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16525141",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-763814022",
     "source": "pont",
@@ -4016,7 +4016,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17376559",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-770679881",
     "source": "pont",
@@ -4042,7 +4042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17788776",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-790635888",
     "source": "pont",
@@ -4074,7 +4074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19007251",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-795530996",
     "source": "pont",
@@ -4102,7 +4102,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19324739",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796422809",
     "source": "pont",
@@ -4131,7 +4131,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19374096",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000009623-BLK",
     "source": "pont",
@@ -4151,7 +4151,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Granville 25 Black",
     "sourceUrl": "https://pont.uz/product/19741935",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-811763567",
     "source": "pont",
@@ -4181,7 +4181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20625659",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-813921586",
     "source": "pont",
@@ -4210,7 +4210,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20731269",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-830476224",
     "source": "pont",
@@ -4239,7 +4239,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21545246",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-834231151",
     "source": "pont",
@@ -4267,7 +4267,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21763933",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-834241419",
     "source": "pont",
@@ -4294,7 +4294,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21806601",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-847747038",
     "source": "pont",
@@ -4325,7 +4325,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22525448",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-858949888",
     "source": "pont",
@@ -4354,7 +4354,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23186885",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Arcteryx-2025001",
     "source": "pont",
@@ -4372,7 +4372,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx x Carrier 75L",
     "sourceUrl": "https://pont.uz/product/23368302",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X0000007074(Team96-城市山系）",
     "source": "pont",
@@ -4391,7 +4391,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Cap",
     "sourceUrl": "https://pont.uz/product/25620010",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-904180777",
     "source": "pont",
@@ -4420,7 +4420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25753876",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000009828瀚空蓝",
     "source": "pont",
@@ -4440,7 +4440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Heliad 6L",
     "sourceUrl": "https://pont.uz/product/25876736",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-911178295",
     "source": "pont",
@@ -4467,7 +4467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26077976",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-AEPFU10065/SOF",
     "source": "pont",
@@ -4486,7 +4486,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx аксессуары (арт. AEPFU10065/SOF)",
     "sourceUrl": "https://pont.uz/product/26741289",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-926718372",
     "source": "pont",
@@ -4514,7 +4514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26996043",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25262-Black(Team80-疾风闪电)",
     "source": "pont",
@@ -4535,7 +4535,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx сумки (арт. 27004756)",
     "sourceUrl": "https://pont.uz/product/27004756",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006756-Moonstone/Electra",
     "source": "pont",
@@ -4552,7 +4552,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Embroidered Beanie Light Purple",
     "sourceUrl": "https://pont.uz/product/27221615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-937499515",
     "source": "pont",
@@ -4581,7 +4581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27474668",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-937615052",
     "source": "pont",
@@ -4611,7 +4611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27475801",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-937777106",
     "source": "pont",
@@ -4640,7 +4640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27530734",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000006242-BLACK",
     "source": "pont",
@@ -4659,7 +4659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Adjustable Nylon Shoulder Bag Black",
     "sourceUrl": "https://pont.uz/product/27771436",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-948969059",
     "source": "pont",
@@ -4687,7 +4687,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28066890",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-28479164",
     "source": "pont",
@@ -4706,7 +4706,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Mantis 22.5L",
     "sourceUrl": "https://pont.uz/product/28479164",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-959373713",
     "source": "pont",
@@ -4733,7 +4733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28610194",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-970468800",
     "source": "pont",
@@ -4764,7 +4764,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29325579",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-972294227",
     "source": "pont",
@@ -4795,7 +4795,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29449279",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X000009832-DYNASTY",
     "source": "pont",
@@ -4814,7 +4814,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Konseal 15L",
     "sourceUrl": "https://pont.uz/product/29675971",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-140613（Team1016-A8）",
     "source": "pont",
@@ -4833,7 +4833,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Embroidered Cap",
     "sourceUrl": "https://pont.uz/product/29708350",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-979240553",
     "source": "pont",
@@ -4864,7 +4864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29922505",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-979262450",
     "source": "pont",
@@ -4894,7 +4894,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29944497",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600158553",
     "source": "pont",
@@ -4924,7 +4924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1026020",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602826587",
     "source": "pont",
@@ -4952,7 +4952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1058290",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610934691",
     "source": "pont",
@@ -4982,7 +4982,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1061575",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601786654",
     "source": "pont",
@@ -5008,7 +5008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1063632",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600441683",
     "source": "pont",
@@ -5038,7 +5038,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1064349",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600449505",
     "source": "pont",
@@ -5066,7 +5066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1065404",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604108562",
     "source": "pont",
@@ -5096,7 +5096,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1105707",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601202198",
     "source": "pont",
@@ -5126,7 +5126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1174045",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-13632",
     "source": "pont",
@@ -5155,7 +5155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1217069",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601484783",
     "source": "pont",
@@ -5185,7 +5185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1217076",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601682141",
     "source": "pont",
@@ -5212,7 +5212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1252273",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BLADE-28-BLACKPACK-BLACK",
     "source": "pont",
@@ -5233,7 +5233,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Blade 28 Backpack",
     "sourceUrl": "https://pont.uz/product/1265345",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602016314",
     "source": "pont",
@@ -5262,7 +5262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1308853",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602100282",
     "source": "pont",
@@ -5293,7 +5293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1324005",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602487086",
     "source": "pont",
@@ -5320,7 +5320,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1394550",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602507351",
     "source": "pont",
@@ -5346,7 +5346,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1398226",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602507154",
     "source": "pont",
@@ -5376,7 +5376,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1398247",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602542769",
     "source": "pont",
@@ -5405,7 +5405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1404039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604386793",
     "source": "pont",
@@ -5437,7 +5437,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1697514",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604500555",
     "source": "pont",
@@ -5467,7 +5467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1714180",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604665074",
     "source": "pont",
@@ -5494,7 +5494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1738431",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604646449",
     "source": "pont",
@@ -5523,7 +5523,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1738440",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604870525",
     "source": "pont",
@@ -5551,7 +5551,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1766491",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605069221",
     "source": "pont",
@@ -5580,7 +5580,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1799319",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605069695",
     "source": "pont",
@@ -5607,7 +5607,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1799329",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605231573",
     "source": "pont",
@@ -5637,7 +5637,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1822442",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605613680",
     "source": "pont",
@@ -5668,7 +5668,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1880464",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605997771",
     "source": "pont",
@@ -5697,7 +5697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1934669",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-18156",
     "source": "pont",
@@ -5723,7 +5723,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1934670",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-26439",
     "source": "pont",
@@ -5750,7 +5750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1934673",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606008972",
     "source": "pont",
@@ -5779,7 +5779,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1936686",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606203341",
     "source": "pont",
@@ -5810,7 +5810,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1964266",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606276099",
     "source": "pont",
@@ -5838,7 +5838,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1975851",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606451729",
     "source": "pont",
@@ -5868,7 +5868,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2002553",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606571964",
     "source": "pont",
@@ -5895,7 +5895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2015703",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607457336",
     "source": "pont",
@@ -5925,7 +5925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2129326",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607741616",
     "source": "pont",
@@ -5955,7 +5955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2177753",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607739799",
     "source": "pont",
@@ -5985,7 +5985,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2177763",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607850098",
     "source": "pont",
@@ -6015,7 +6015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2193743",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607832678",
     "source": "pont",
@@ -6041,7 +6041,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2193838",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608014374",
     "source": "pont",
@@ -6071,7 +6071,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2230381",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608404579",
     "source": "pont",
@@ -6101,7 +6101,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2306811",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608837053",
     "source": "pont",
@@ -6130,7 +6130,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2385309",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609030261",
     "source": "pont",
@@ -6160,7 +6160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2420147",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609050277",
     "source": "pont",
@@ -6186,7 +6186,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2424589",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2424648",
     "source": "pont",
@@ -6204,7 +6204,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx System_A Metric Neck",
     "sourceUrl": "https://pont.uz/product/2424648",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609161330",
     "source": "pont",
@@ -6236,7 +6236,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2444154",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609359730",
     "source": "pont",
@@ -6263,7 +6263,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2479680",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609884446",
     "source": "pont",
@@ -6292,7 +6292,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2581322",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-L07309200",
     "source": "pont",
@@ -6313,7 +6313,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Norvan LD 2",
     "sourceUrl": "https://pont.uz/product/2598113",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609975742",
     "source": "pont",
@@ -6342,7 +6342,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2598126",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609986478",
     "source": "pont",
@@ -6370,7 +6370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2599428",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25272",
     "source": "pont",
@@ -6400,7 +6400,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2635176",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-28010-Black-Sapphire",
     "source": "pont",
@@ -6419,7 +6419,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Cap Blue",
     "sourceUrl": "https://pont.uz/product/2712347",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-27698-绿色",
     "source": "pont",
@@ -6435,7 +6435,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Arcteryx Retro Cap Green",
     "sourceUrl": "https://pont.uz/product/2736525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956594521",
     "source": "pont",
@@ -6458,7 +6458,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Michel Basquiat Series 8",
     "sourceUrl": "https://pont.uz/product/1367630",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-气球女孩-2",
     "source": "pont",
@@ -6479,7 +6479,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BANKSY Flying Balloons Girl",
     "sourceUrl": "https://pont.uz/product/1429412",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-BB-0224",
     "source": "pont",
@@ -6498,7 +6498,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol Basquiat Set",
     "sourceUrl": "https://pont.uz/product/1845825",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956588506",
     "source": "pont",
@@ -6517,7 +6517,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Michel Basquiat Series",
     "sourceUrl": "https://pont.uz/product/1025838",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0039",
     "source": "pont",
@@ -6538,7 +6538,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Rosetta Stone",
     "sourceUrl": "https://pont.uz/product/1845817",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蝙蝠侠-100%+400%",
     "source": "pont",
@@ -6560,7 +6560,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Batman Hush Ver. 100%+400%",
     "sourceUrl": "https://pont.uz/product/2095832",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-杰瑞植绒",
     "source": "pont",
@@ -6582,7 +6582,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK JERRY Flocked Edition",
     "sourceUrl": "https://pont.uz/product/1367557",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-加菲猫-镀金",
     "source": "pont",
@@ -6604,7 +6604,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK GARFIELD GOLD CHROME Ver 1004001000 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1644141",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600808807",
     "source": "pont",
@@ -6620,7 +6620,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Van Gogh Museum 2.0",
     "sourceUrl": "https://pont.uz/product/1114463",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0215",
     "source": "pont",
@@ -6641,7 +6641,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Jean-Michel Basquiat x Andy Warhol Art Series #2",
     "sourceUrl": "https://pont.uz/product/1429421",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-睡衣熊-棕色-400%",
     "source": "pont",
@@ -6662,7 +6662,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x GELATO PIQUE 400% Brown",
     "sourceUrl": "https://pont.uz/product/1977164",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-汤姆植绒",
     "source": "pont",
@@ -6683,7 +6683,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tom Flocked Edition",
     "sourceUrl": "https://pont.uz/product/1367558",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-达芬奇蒙娜丽莎",
     "source": "pont",
@@ -6704,7 +6704,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mona Lisa",
     "sourceUrl": "https://pont.uz/product/1352187",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-安迪猫王",
     "source": "pont",
@@ -6725,7 +6725,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Andy Warhol Elvis Presley",
     "sourceUrl": "https://pont.uz/product/1234509",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600263036",
     "source": "pont",
@@ -6741,7 +6741,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pushead 5 Marble Series",
     "sourceUrl": "https://pont.uz/product/1040807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-睡衣熊-棕色-1000%",
     "source": "pont",
@@ -6762,7 +6762,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Gelato Pique Brown Bear",
     "sourceUrl": "https://pont.uz/product/1977235",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-巴斯奎特七代",
     "source": "pont",
@@ -6784,7 +6784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Michel Basquiat Series 7",
     "sourceUrl": "https://pont.uz/product/1234505",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601820750",
     "source": "pont",
@@ -6800,7 +6800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK The Beatles Anthology",
     "sourceUrl": "https://pont.uz/product/1274801",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0223",
     "source": "pont",
@@ -6825,7 +6825,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol BASQUIAT",
     "sourceUrl": "https://pont.uz/product/1568955",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-小黄人",
     "source": "pont",
@@ -6846,7 +6846,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DAVE CHROME Ver",
     "sourceUrl": "https://pont.uz/product/1429423",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602077968",
     "source": "pont",
@@ -6862,7 +6862,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Van Gogh Museum 3.0",
     "sourceUrl": "https://pont.uz/product/1319607",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DEATH-STRANDING",
     "source": "pont",
@@ -6881,7 +6881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DEATH STRANDING",
     "sourceUrl": "https://pont.uz/product/1643287",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0050",
     "source": "pont",
@@ -6902,7 +6902,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BB-0050)",
     "sourceUrl": "https://pont.uz/product/1731095",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BBMF20201400",
     "source": "pont",
@@ -6923,7 +6923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST B@BY Innersect 2020 Limited Edition",
     "sourceUrl": "https://pont.uz/product/1243051",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601046502",
     "source": "pont",
@@ -6939,7 +6939,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jackson Pollock SPLASH",
     "sourceUrl": "https://pont.uz/product/1151911",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑心",
     "source": "pont",
@@ -6955,7 +6955,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Black Heart",
     "sourceUrl": "https://pont.uz/product/1081832",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0037",
     "source": "pont",
@@ -6975,7 +6975,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Benjamin Grant Overview Tokyo",
     "sourceUrl": "https://pont.uz/product/1730860",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PUBG补给物资-400%/1000%",
     "source": "pont",
@@ -6993,7 +6993,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x PUBG Air Drop Figures",
     "sourceUrl": "https://pont.uz/product/4572130",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459342",
     "source": "pont",
@@ -7009,7 +7009,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x PHILIPP PLEIN MACAU 2020 Limited Edition",
     "sourceUrl": "https://pont.uz/product/1066672",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0226",
     "source": "pont",
@@ -7030,7 +7030,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Riot Cop",
     "sourceUrl": "https://pont.uz/product/1845837",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601820730",
     "source": "pont",
@@ -7046,7 +7046,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol x Jean Michel Basquiat",
     "sourceUrl": "https://pont.uz/product/1274802",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3258",
     "source": "pont",
@@ -7067,7 +7067,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tom and Jerry 400%100%",
     "sourceUrl": "https://pont.uz/product/65962",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-艾摩2.0-400%",
     "source": "pont",
@@ -7086,7 +7086,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Elmo 2.0",
     "sourceUrl": "https://pont.uz/product/2097722",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-矩阵重启-100%+400%",
     "source": "pont",
@@ -7105,7 +7105,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK The Matrix Resurrections 100%400%",
     "sourceUrl": "https://pont.uz/product/2330843",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝白条纹-400%",
     "source": "pont",
@@ -7126,7 +7126,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x GELATO PIQUE 28cm",
     "sourceUrl": "https://pont.uz/product/1977098",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-玛丽莲梦露2",
     "source": "pont",
@@ -7147,7 +7147,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol Marilyn Monroe",
     "sourceUrl": "https://pont.uz/product/1498810",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Paisley",
     "source": "pont",
@@ -7166,7 +7166,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Psychedelic Paisley",
     "sourceUrl": "https://pont.uz/product/1568907",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MARVEL100%/400%",
     "source": "pont",
@@ -7194,7 +7194,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marvel Series Happy Lottery 2021 Blind Box 100%/400%",
     "sourceUrl": "https://pont.uz/product/1735226",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-空山基BABY-MILO100％+400％",
     "source": "pont",
@@ -7214,7 +7214,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE x SORAYAMA Baby Milo Gold Figure",
     "sourceUrl": "https://pont.uz/product/2433742",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FLOR@-400%",
     "source": "pont",
@@ -7233,7 +7233,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK FLOR@ 28cm",
     "sourceUrl": "https://pont.uz/product/2433685",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459021",
     "source": "pont",
@@ -7249,7 +7249,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MOSCHINO Macau 2020 Limited Edition",
     "sourceUrl": "https://pont.uz/product/1066627",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝色爱心熊-100%+400%",
     "source": "pont",
@@ -7267,7 +7267,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Valmuer Blue Heart Bear 100%400%",
     "sourceUrl": "https://pont.uz/product/2479646",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459233",
     "source": "pont",
@@ -7283,7 +7283,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Maison Margiela",
     "sourceUrl": "https://pont.uz/product/1066654",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-凯斯哈林8代",
     "source": "pont",
@@ -7302,7 +7302,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK keith haring 8 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1367631",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-青花瓷-100%+400%",
     "source": "pont",
@@ -7320,7 +7320,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK INNERSECT 2021 Limited Edition",
     "sourceUrl": "https://pont.uz/product/2107074",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-粉红豹",
     "source": "pont",
@@ -7339,7 +7339,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pink Panther",
     "sourceUrl": "https://pont.uz/product/1498809",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑武士暴风兵",
     "source": "pont",
@@ -7358,7 +7358,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Star Wars Darth Vader & Stormtrooper Set",
     "sourceUrl": "https://pont.uz/product/1138293",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-GOLD-CHROMEVer",
     "source": "pont",
@@ -7377,7 +7377,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Gold Chrome",
     "sourceUrl": "https://pont.uz/product/1643328",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0030-1",
     "source": "pont",
@@ -7396,7 +7396,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK EXIT Green Transparent",
     "sourceUrl": "https://pont.uz/product/1731391",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956590974",
     "source": "pont",
@@ -7412,7 +7412,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK H.R. Giger Alien White Chrome",
     "sourceUrl": "https://pont.uz/product/1220656",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-凯斯哈林6代",
     "source": "pont",
@@ -7434,7 +7434,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Keith Haring Series 6",
     "sourceUrl": "https://pont.uz/product/1131818",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956595511",
     "source": "pont",
@@ -7453,7 +7453,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Batman Hush Pencil Art Ver.",
     "sourceUrl": "https://pont.uz/product/1644510",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-44系列",
     "source": "pont",
@@ -7471,7 +7471,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 44",
     "sourceUrl": "https://pont.uz/product/2972339",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0103-1",
     "source": "pont",
@@ -7492,7 +7492,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tweety",
     "sourceUrl": "https://pont.uz/product/1845799",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TYPE-5100％+400％",
     "source": "pont",
@@ -7511,7 +7511,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola x atmos TYPE-5 White",
     "sourceUrl": "https://pont.uz/product/1970444",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956587486",
     "source": "pont",
@@ -7530,7 +7530,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Nike SB 2020 Black",
     "sourceUrl": "https://pont.uz/product/1077122",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-铁臂阿童木漫画",
     "source": "pont",
@@ -7549,7 +7549,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Astro Boy 100%400%",
     "sourceUrl": "https://pont.uz/product/1346518",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-金克丝涂鸦",
     "source": "pont",
@@ -7568,7 +7568,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x League of Legends Jinx Graffiti Figure 100%400%",
     "sourceUrl": "https://pont.uz/product/2082143",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ANEVER",
     "source": "pont",
@@ -7589,7 +7589,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK anever",
     "sourceUrl": "https://pont.uz/product/1730500",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-兰蔻-400%",
     "source": "pont",
@@ -7608,7 +7608,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Lancome 400% White",
     "sourceUrl": "https://pont.uz/product/3291647",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-45309566585505",
     "source": "pont",
@@ -7627,7 +7627,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT x Nike",
     "sourceUrl": "https://pont.uz/product/1028316",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2409532",
     "source": "pont",
@@ -7656,7 +7656,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 43",
     "sourceUrl": "https://pont.uz/product/2409532",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-水星计划宇航员1000%",
     "source": "pont",
@@ -7677,7 +7677,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mercury Astronaut 70cm",
     "sourceUrl": "https://pont.uz/product/1975398",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-匹诺曹",
     "source": "pont",
@@ -7698,7 +7698,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pinocchio",
     "sourceUrl": "https://pont.uz/product/1186311",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0086",
     "source": "pont",
@@ -7718,7 +7718,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Godzilla Transparent Flame Edition",
     "sourceUrl": "https://pont.uz/product/1845855",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-白色电镀药丸-100%+400%",
     "source": "pont",
@@ -7737,7 +7737,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PiL CHROME Ver. White Electroplated 100%+400%",
     "sourceUrl": "https://pont.uz/product/2095715",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2G-GOLD",
     "source": "pont",
@@ -7758,7 +7758,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Hajime Sorayama 2G GOLD Ver.",
     "sourceUrl": "https://pont.uz/product/1645122",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-R@BBRICK-WATER-CREST-100%+400%",
     "source": "pont",
@@ -7777,7 +7777,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK R@BBRICK MY FIRST B@BY WATER CREST Ver.",
     "sourceUrl": "https://pont.uz/product/2860049",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-草莓熊-400％",
     "source": "pont",
@@ -7795,7 +7795,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Lots-O COSTUME Ver.",
     "sourceUrl": "https://pont.uz/product/3090610",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NUMBER(N)XXX",
     "source": "pont",
@@ -7817,7 +7817,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NUMBER(N)XXX 1000%",
     "sourceUrl": "https://pont.uz/product/2629387",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-梵高星夜",
     "source": "pont",
@@ -7836,7 +7836,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Starry Night Vincent Van Gogh",
     "sourceUrl": "https://pont.uz/product/1731662",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2350268",
     "source": "pont",
@@ -7855,7 +7855,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x KITH Christmas Limited Edition",
     "sourceUrl": "https://pont.uz/product/2350268",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-海绵宝宝",
     "source": "pont",
@@ -7873,7 +7873,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SpongeBob Gold",
     "sourceUrl": "https://pont.uz/product/1029431",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-芝麻街甜饼怪",
     "source": "pont",
@@ -7894,7 +7894,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Cookie Monster",
     "sourceUrl": "https://pont.uz/product/1186314",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2308-0001",
     "source": "pont",
@@ -7921,7 +7921,7 @@ window.__GD_FEED_CHUNK__ = [
     "gender": "unisex",
     "originalPrice": 2464540.0,
     "discountPercent": 79.78
-  },,
+  },
   {
     "id": "pont-李宁韦德联名款",
     "source": "pont",
@@ -7943,7 +7943,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Li-Ning Way of Wade Macau 2021",
     "sourceUrl": "https://pont.uz/product/1742223",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1059445",
     "source": "pont",
@@ -7965,7 +7965,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jackson Pollock 2nd Edition",
     "sourceUrl": "https://pont.uz/product/1059445",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-钢铁侠马克七-1000％",
     "source": "pont",
@@ -7983,7 +7983,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marvel Iron Man MK7 Battle Damage 1000%",
     "sourceUrl": "https://pont.uz/product/2329186",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-蓝白条纹-1000%",
     "source": "pont",
@@ -8004,7 +8004,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x GELATO PIQUE",
     "sourceUrl": "https://pont.uz/product/1977195",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600810228",
     "source": "pont",
@@ -8020,7 +8020,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol Muhammad Ali",
     "sourceUrl": "https://pont.uz/product/1114660",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0035",
     "source": "pont",
@@ -8041,7 +8041,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Benjamin Grant OVERVIEW FUJI",
     "sourceUrl": "https://pont.uz/product/1730646",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-彩虹爱心熊-1000%",
     "source": "pont",
@@ -8062,7 +8062,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Cheer Bear Costume Pink Plush",
     "sourceUrl": "https://pont.uz/product/1976349",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B@PANDA-100%+400%",
     "source": "pont",
@@ -8083,7 +8083,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK B@PANDA",
     "sourceUrl": "https://pont.uz/product/3738903",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0113",
     "source": "pont",
@@ -8102,7 +8102,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DINO Pink Dinosaur",
     "sourceUrl": "https://pont.uz/product/2330874",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956574202",
     "source": "pont",
@@ -8121,7 +8121,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Spongebob",
     "sourceUrl": "https://pont.uz/product/1024537",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956593852",
     "source": "pont",
@@ -8140,7 +8140,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK GRAFFLEX 100％+400％",
     "sourceUrl": "https://pont.uz/product/1367632",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0020-1",
     "source": "pont",
@@ -8160,7 +8160,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tweety",
     "sourceUrl": "https://pont.uz/product/1498808",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick002",
     "source": "pont",
@@ -8179,7 +8179,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Bartman The Simpsons",
     "sourceUrl": "https://pont.uz/product/1024020",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956587479",
     "source": "pont",
@@ -8199,7 +8199,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x NIKE SB 2020",
     "sourceUrl": "https://pont.uz/product/1274931",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蝙蝠侠-1000%",
     "source": "pont",
@@ -8217,7 +8217,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Batman Hush 1000%",
     "sourceUrl": "https://pont.uz/product/2095848",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JOECOOL",
     "source": "pont",
@@ -8238,7 +8238,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK JOE COOL",
     "sourceUrl": "https://pont.uz/product/1498807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Thunderbolts-疯雷-100%+400%",
     "source": "pont",
@@ -8256,7 +8256,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Neil Barrett x BERBRICK Thunderbolts MACAU 2022 100+400",
     "sourceUrl": "https://pont.uz/product/3062626",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601174147",
     "source": "pont",
@@ -8272,7 +8272,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x UGG",
     "sourceUrl": "https://pont.uz/product/1170095",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1066635",
     "source": "pont",
@@ -8290,7 +8290,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Palm Angels Macau 2020 Limited Edition",
     "sourceUrl": "https://pont.uz/product/1066635",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-凯斯哈林米奇",
     "source": "pont",
@@ -8311,7 +8311,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Keith Haring Mickey Mouse",
     "sourceUrl": "https://pont.uz/product/1186374",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ANTI-SOCIAL-CLUB",
     "source": "pont",
@@ -8332,7 +8332,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Anti Social Club Transparent Pink",
     "sourceUrl": "https://pont.uz/product/1232339",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0031",
     "source": "pont",
@@ -8351,7 +8351,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK WALL·E",
     "sourceUrl": "https://pont.uz/product/1429415",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0029",
     "source": "pont",
@@ -8370,7 +8370,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tony the Tiger Vintage Ver.",
     "sourceUrl": "https://pont.uz/product/1644389",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0038",
     "source": "pont",
@@ -8388,7 +8388,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SOOTY THE BEAR 28cm",
     "sourceUrl": "https://pont.uz/product/1644461",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0109",
     "source": "pont",
@@ -8407,7 +8407,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MINNIE MOUSE",
     "sourceUrl": "https://pont.uz/product/2097487",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-肖恩",
     "source": "pont",
@@ -8425,7 +8425,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Shaun",
     "sourceUrl": "https://pont.uz/product/1429419",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-WATER-CREST-Ver-100％+400％",
     "source": "pont",
@@ -8444,7 +8444,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NY@BRICK MY FIRST B@BY WATER CREST Ver.",
     "sourceUrl": "https://pont.uz/product/2860064",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Brillo",
     "source": "pont",
@@ -8466,7 +8466,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Andy Warhol 1000400100 brillo 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1103554",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0005",
     "source": "pont",
@@ -8484,7 +8484,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jack Skellington",
     "sourceUrl": "https://pont.uz/product/1367635",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-死侍",
     "source": "pont",
@@ -8502,7 +8502,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DEADPOOL",
     "sourceUrl": "https://pont.uz/product/1498797",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PaulGauguin-100%+400%",
     "source": "pont",
@@ -8521,7 +8521,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Paul Gauguin",
     "sourceUrl": "https://pont.uz/product/1970490",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956587547",
     "source": "pont",
@@ -8540,7 +8540,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola x atmos 400%100% Transparent Red",
     "sourceUrl": "https://pont.uz/product/1077090",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2226041",
     "source": "pont",
@@ -8559,7 +8559,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK atmos x Sean Wotherspoon",
     "sourceUrl": "https://pont.uz/product/2226041",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MIRROR100%+400％",
     "source": "pont",
@@ -8578,7 +8578,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ROBE JAPONICA x BE@RBRICK MIRROR 100%+400%",
     "sourceUrl": "https://pont.uz/product/2433931",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602055557",
     "source": "pont",
@@ -8594,7 +8594,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE x Levi's",
     "sourceUrl": "https://pont.uz/product/1314193",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Psychedelic-Paisley",
     "source": "pont",
@@ -8612,7 +8612,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Psychedelic Paisley",
     "sourceUrl": "https://pont.uz/product/2058939",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BAPECAMO#4",
     "source": "pont",
@@ -8634,7 +8634,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x A BATHING APE 28th Anniversary BAPE CAMO Series Blind Box",
     "sourceUrl": "https://pont.uz/product/1970288",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3.Paradis",
     "source": "pont",
@@ -8654,7 +8654,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x 3.Paradis Roarguns Transparent 100%400%",
     "sourceUrl": "https://pont.uz/product/1047393",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-钢铁侠马克七-400%",
     "source": "pont",
@@ -8672,7 +8672,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MARVEL Iron Man MK7 Battle Damaged",
     "sourceUrl": "https://pont.uz/product/2329135",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-BB-辛普森爸爸",
     "source": "pont",
@@ -8693,7 +8693,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Homer Simpsons",
     "sourceUrl": "https://pont.uz/product/1026751",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-迈克尔乔丹1985年新秀球衣1000%",
     "source": "pont",
@@ -8712,7 +8712,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Michael Jordan Rookie Jersey Gold 70cm",
     "sourceUrl": "https://pont.uz/product/2330721",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-神奈川冲浪里",
     "source": "pont",
@@ -8728,7 +8728,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK The Great Wave 100%+400%/1000%",
     "sourceUrl": "https://pont.uz/product/1643268",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956592930",
     "source": "pont",
@@ -8749,7 +8749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK marble 28cm",
     "sourceUrl": "https://pont.uz/product/1234512",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2309-0002",
     "source": "pont",
@@ -8768,7 +8768,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 100400 7cm28cm",
     "sourceUrl": "https://pont.uz/product/6227371",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-XXX-BLACK-CLEAR-1000%",
     "source": "pont",
@@ -8790,7 +8790,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK GOD SELECTION XXX BLACK CLEAR",
     "sourceUrl": "https://pont.uz/product/2860053",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Nathalie",
     "source": "pont",
@@ -8809,7 +8809,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Nathalie Lete Minette Pink 100%400%",
     "sourceUrl": "https://pont.uz/product/1151820",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-红砖石库门-100％+400％",
     "source": "pont",
@@ -8828,7 +8828,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ART021 x PainfulBakery",
     "sourceUrl": "https://pont.uz/product/3669263",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2311-0034",
     "source": "pont",
@@ -8853,7 +8853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 47",
     "sourceUrl": "https://pont.uz/product/7387217",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-草莓熊-1000%",
     "source": "pont",
@@ -8875,7 +8875,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 1000% Lots-O Costume Ver.",
     "sourceUrl": "https://pont.uz/product/3090611",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-兰蔻-100%",
     "source": "pont",
@@ -8894,7 +8894,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Lancome White 7cm",
     "sourceUrl": "https://pont.uz/product/3291649",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0228",
     "source": "pont",
@@ -8912,7 +8912,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Johannes Vermeer Girl with a Pearl Earring",
     "sourceUrl": "https://pont.uz/product/2097814",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600269802",
     "source": "pont",
@@ -8928,7 +8928,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Snoopy Belle",
     "sourceUrl": "https://pont.uz/product/1041764",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-粉色爱心熊",
     "source": "pont",
@@ -8944,7 +8944,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Love a Lot Bear 100%/400%",
     "sourceUrl": "https://pont.uz/product/1081670",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BASQUIAT9-1000％",
     "source": "pont",
@@ -8964,7 +8964,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Michel Basquiat #9",
     "sourceUrl": "https://pont.uz/product/3573083",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3513",
     "source": "pont",
@@ -8985,7 +8985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Flowers",
     "sourceUrl": "https://pont.uz/product/73537",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956593029",
     "source": "pont",
@@ -9004,7 +9004,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK atmos Bandana",
     "sourceUrl": "https://pont.uz/product/1319613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0237",
     "source": "pont",
@@ -9024,7 +9024,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK WOODY",
     "sourceUrl": "https://pont.uz/product/1845844",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0090",
     "source": "pont",
@@ -9045,7 +9045,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Benjamin Grant OVERVIEW FUJI",
     "sourceUrl": "https://pont.uz/product/1730909",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2405-0033",
     "source": "pont",
@@ -9064,7 +9064,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x UMJ 100400",
     "sourceUrl": "https://pont.uz/product/11585575",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JEAN-MICHEL-BASQUIAT-100%+400%",
     "source": "pont",
@@ -9083,7 +9083,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Michel Basquiat",
     "sourceUrl": "https://pont.uz/product/3977187",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-巴斯光年",
     "source": "pont",
@@ -9104,7 +9104,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Toy Story Buzz Lightyear 400%1000%",
     "sourceUrl": "https://pont.uz/product/1053432",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2406-0001",
     "source": "pont",
@@ -9124,7 +9124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jerry Tom Flocked Version",
     "sourceUrl": "https://pont.uz/product/13103355",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459387",
     "source": "pont",
@@ -9140,7 +9140,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MACAU 2020",
     "sourceUrl": "https://pont.uz/product/1066678",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Bilibili-100%+400%",
     "source": "pont",
@@ -9158,7 +9158,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK bilibili x MEDICOM TOY 100+400",
     "sourceUrl": "https://pont.uz/product/3016177",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600307870",
     "source": "pont",
@@ -9174,7 +9174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Flower Bomber",
     "sourceUrl": "https://pont.uz/product/1047208",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X-MEN-万磁王&金刚狼400%",
     "source": "pont",
@@ -9197,7 +9197,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Happy X-MEN Magneto & Wolverine Set",
     "sourceUrl": "https://pont.uz/product/2673663",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-bearbrick006",
     "source": "pont",
@@ -9216,7 +9216,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Spongebob",
     "sourceUrl": "https://pont.uz/product/1024533",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BAPE米老鼠-迷彩灰",
     "source": "pont",
@@ -9232,7 +9232,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE BAPE MICKEY MOUSE Camo Grey",
     "sourceUrl": "https://pont.uz/product/1053046",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1893404",
     "source": "pont",
@@ -9250,7 +9250,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 42",
     "sourceUrl": "https://pont.uz/product/1893404",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-贝茨大厦-1000％",
     "source": "pont",
@@ -9270,7 +9270,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Bates Mansion 1000%",
     "sourceUrl": "https://pont.uz/product/2225681",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-青花瓷-1000%",
     "source": "pont",
@@ -9289,7 +9289,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x INNERSECT 2021 70cm",
     "sourceUrl": "https://pont.uz/product/2107123",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-最后的晚餐-100％+400％",
     "source": "pont",
@@ -9308,7 +9308,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ANDY WARHOL Last Supper",
     "sourceUrl": "https://pont.uz/product/3254533",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-EVE",
     "source": "pont",
@@ -9324,7 +9324,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK EVE WALL・E",
     "sourceUrl": "https://pont.uz/product/1429414",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2401-0021",
     "source": "pont",
@@ -9343,7 +9343,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Spider-Man Black Gold Set",
     "sourceUrl": "https://pont.uz/product/8591635",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-BATMAN1000",
     "source": "pont",
@@ -9363,7 +9363,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Batman Animated",
     "sourceUrl": "https://pont.uz/product/67590",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2411-0032",
     "source": "pont",
@@ -9382,7 +9382,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Series 49",
     "sourceUrl": "https://pont.uz/product/18054111",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1889358",
     "source": "pont",
@@ -9400,7 +9400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Series 41",
     "sourceUrl": "https://pont.uz/product/1889358",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-迈克尔乔丹1985年新秀球衣100%+400%",
     "source": "pont",
@@ -9419,7 +9419,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Michael Jordan Rookie Jersey Gold",
     "sourceUrl": "https://pont.uz/product/2330724",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2350310",
     "source": "pont",
@@ -9438,7 +9438,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x KITH Christmas Edition White",
     "sourceUrl": "https://pont.uz/product/2350310",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-65680",
     "source": "pont",
@@ -9458,7 +9458,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY INNERSECT 2019",
     "sourceUrl": "https://pont.uz/product/65680",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-镀银-100％+400％",
     "source": "pont",
@@ -9477,7 +9477,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x HajimeSorayama x BAPE BABY MILO 7cm28cm",
     "sourceUrl": "https://pont.uz/product/2438235",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956590219",
     "source": "pont",
@@ -9496,7 +9496,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Venom",
     "sourceUrl": "https://pont.uz/product/1220639",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3592",
     "source": "pont",
@@ -9515,7 +9515,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Keith Haring Series 5",
     "sourceUrl": "https://pont.uz/product/80122",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4987110011224",
     "source": "pont",
@@ -9533,7 +9533,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLEVERIN Star Wars Blind Box",
     "sourceUrl": "https://pont.uz/product/1778966",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1889222",
     "source": "pont",
@@ -9562,7 +9562,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marvel Happy Lottery 2021",
     "sourceUrl": "https://pont.uz/product/1889222",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-战争机器-1000%",
     "source": "pont",
@@ -9581,7 +9581,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marvel War Machine",
     "sourceUrl": "https://pont.uz/product/2329211",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SORAYAMA-IRONMAN-REVERSE",
     "source": "pont",
@@ -9600,7 +9600,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Sorayama Ironman Reverse Gold",
     "sourceUrl": "https://pont.uz/product/2433694",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DONATELLO-1000％",
     "source": "pont",
@@ -9619,7 +9619,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DONATELLO 70cm",
     "sourceUrl": "https://pont.uz/product/2860072",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2307-0048",
     "source": "pont",
@@ -9638,7 +9638,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Friendly Neighborhood Spider-Man",
     "sourceUrl": "https://pont.uz/product/5570095",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3440-粉",
     "source": "pont",
@@ -9657,7 +9657,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPR MICKEY MOUSE 100400",
     "sourceUrl": "https://pont.uz/product/73741",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-水波纹1000%",
     "source": "pont",
@@ -9676,7 +9676,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY WATER CREST 1000",
     "sourceUrl": "https://pont.uz/product/1035336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Jean-Michel-3",
     "source": "pont",
@@ -9693,7 +9693,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Michel Basquiat",
     "sourceUrl": "https://pont.uz/product/1055360",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-Pushead",
     "source": "pont",
@@ -9714,7 +9714,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pushead 3 3 100400",
     "sourceUrl": "https://pont.uz/product/1057777",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600392096",
     "source": "pont",
@@ -9730,7 +9730,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Daft Punk 400+4001000+1000",
     "sourceUrl": "https://pont.uz/product/1058101",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-电镀泼墨-100%+400%",
     "source": "pont",
@@ -9748,7 +9748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jackson Pollock 100400",
     "sourceUrl": "https://pont.uz/product/2225909",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-45309566593449",
     "source": "pont",
@@ -9770,7 +9770,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE CAMO",
     "sourceUrl": "https://pont.uz/product/1568915",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Coca-Cola-Creations",
     "source": "pont",
@@ -9789,7 +9789,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola Creations 100400",
     "sourceUrl": "https://pont.uz/product/2958942",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600568704",
     "source": "pont",
@@ -9805,7 +9805,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x SERGIO ROSSI 2019",
     "sourceUrl": "https://pont.uz/product/1081566",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459309",
     "source": "pont",
@@ -9821,7 +9821,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MACAU 2020 WF Fashion MY FIRST BBY 100+4001000",
     "sourceUrl": "https://pont.uz/product/1066666",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SSUR",
     "source": "pont",
@@ -9840,7 +9840,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SSUR Pattern Black 100%+400%",
     "sourceUrl": "https://pont.uz/product/1054102",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956592558",
     "source": "pont",
@@ -9861,7 +9861,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x qq",
     "sourceUrl": "https://pont.uz/product/1538946",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-五角星白色",
     "source": "pont",
@@ -9881,7 +9881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x atmos Star Electroplated White",
     "sourceUrl": "https://pont.uz/product/1234516",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Baccarat黑",
     "source": "pont",
@@ -9900,7 +9900,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Baccarat Black",
     "sourceUrl": "https://pont.uz/product/1248779",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3522",
     "source": "pont",
@@ -9919,7 +9919,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SITH TROOPER",
     "sourceUrl": "https://pont.uz/product/72239",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-马丁+布朗博士",
     "source": "pont",
@@ -9937,7 +9937,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Back to The Future 100%+400%",
     "sourceUrl": "https://pont.uz/product/1254671",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-EARTH",
     "source": "pont",
@@ -9958,7 +9958,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK EARTH",
     "sourceUrl": "https://pont.uz/product/1643226",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-东京奥运会",
     "source": "pont",
@@ -9981,7 +9981,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2020 Tokyo Olympic Games",
     "sourceUrl": "https://pont.uz/product/1643240",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-巧克力马卡龙",
     "source": "pont",
@@ -10002,7 +10002,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x La Maison du Chocolat MACAU 2021",
     "sourceUrl": "https://pont.uz/product/1741586",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Shareef-3-100%+400%",
     "source": "pont",
@@ -10021,7 +10021,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Shareef 3",
     "sourceUrl": "https://pont.uz/product/2531704",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3579",
     "source": "pont",
@@ -10039,7 +10039,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MMJ Mastermind JAPAN BLACK CHROME",
     "sourceUrl": "https://pont.uz/product/80510",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Venom",
     "source": "pont",
@@ -10058,7 +10058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Venom 400%",
     "sourceUrl": "https://pont.uz/product/1059643",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1017094",
     "source": "pont",
@@ -10076,7 +10076,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK C-3PO 100+4001000",
     "sourceUrl": "https://pont.uz/product/1017094",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-小魔怪2021",
     "source": "pont",
@@ -10100,7 +10100,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK GIZMO 2021",
     "sourceUrl": "https://pont.uz/product/1234507",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-吃豆人",
     "source": "pont",
@@ -10119,7 +10119,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PAC-MAN",
     "sourceUrl": "https://pont.uz/product/1498805",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-蓝染千秋-1000%",
     "source": "pont",
@@ -10139,7 +10139,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK My First Baby Blue",
     "sourceUrl": "https://pont.uz/product/2107047",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-烟花-1",
     "source": "pont",
@@ -10157,7 +10157,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 73683)",
     "sourceUrl": "https://pont.uz/product/73683",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick2782",
     "source": "pont",
@@ -10175,7 +10175,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mika Ninagawa Anemone",
     "sourceUrl": "https://pont.uz/product/1000643",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Space-Suit-Yellow",
     "source": "pont",
@@ -10191,7 +10191,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Space Suit Yellow Ver.",
     "sourceUrl": "https://pont.uz/product/1031070",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-安迪沃霍尔丝网",
     "source": "pont",
@@ -10209,7 +10209,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol 1004001000",
     "sourceUrl": "https://pont.uz/product/1056600",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600459168",
     "source": "pont",
@@ -10225,7 +10225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MACAU \"\" 2020 Neil Barrett 100+4001000",
     "sourceUrl": "https://pont.uz/product/1066645",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PhilFrost涂鸦",
     "source": "pont",
@@ -10244,7 +10244,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Phil Frost 100+400",
     "sourceUrl": "https://pont.uz/product/1100570",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BETC-14",
     "source": "pont",
@@ -10263,7 +10263,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK TC-14 (TM)",
     "sourceUrl": "https://pont.uz/product/1498801",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SSUR-FIRE",
     "source": "pont",
@@ -10283,7 +10283,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SSUR FIRE",
     "sourceUrl": "https://pont.uz/product/1568912",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-草莓100%+400%/1000%",
     "source": "pont",
@@ -10303,7 +10303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT",
     "sourceUrl": "https://pont.uz/product/1777134",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-LANGO400％",
     "source": "pont",
@@ -10322,7 +10322,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "LANGOBE x BERBRICK 400",
     "sourceUrl": "https://pont.uz/product/2847856",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Costume-Ver.-400％",
     "source": "pont",
@@ -10341,7 +10341,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x SESAME STREET 400 OSCAR THE GROUCH Costume Ver. 28cm",
     "sourceUrl": "https://pont.uz/product/4162012",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SPLASH-400％",
     "source": "pont",
@@ -10360,7 +10360,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 400 MY FIRST BBY COLOR SPLASH Ver. 28cm",
     "sourceUrl": "https://pont.uz/product/4162017",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2405-0016",
     "source": "pont",
@@ -10378,7 +10378,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x PHANTACI JAY CHOU BWWT3 100400",
     "sourceUrl": "https://pont.uz/product/11579361",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SHARK初代粉",
     "source": "pont",
@@ -10397,7 +10397,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE Camo Shark",
     "sourceUrl": "https://pont.uz/product/1342871",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2016情人节兔子",
     "source": "pont",
@@ -10416,7 +10416,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK R@BBRICK LOVE Happy 2016 Valentine's Rabbit 100%",
     "sourceUrl": "https://pont.uz/product/1268384",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3464",
     "source": "pont",
@@ -10435,7 +10435,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tasmanian Devil 400%",
     "sourceUrl": "https://pont.uz/product/74393",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-苦力怕",
     "source": "pont",
@@ -10454,7 +10454,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK CREEPER",
     "sourceUrl": "https://pont.uz/product/1054070",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600961599",
     "source": "pont",
@@ -10470,7 +10470,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x tokidoki Adios 100%/400%",
     "sourceUrl": "https://pont.uz/product/1138568",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-KH-XB100400PM",
     "source": "pont",
@@ -10489,7 +10489,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x KITH Set Multi",
     "sourceUrl": "https://pont.uz/product/65762",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3568",
     "source": "pont",
@@ -10508,7 +10508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Paris Saint-Germain 100%400%",
     "sourceUrl": "https://pont.uz/product/71487",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-KYNE",
     "source": "pont",
@@ -10528,7 +10528,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK KYNE",
     "sourceUrl": "https://pont.uz/product/1025823",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Checkerboard",
     "source": "pont",
@@ -10547,7 +10547,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola x atmos Checkerboard",
     "sourceUrl": "https://pont.uz/product/1047263",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Peko&Poko-100％+400％",
     "source": "pont",
@@ -10568,7 +10568,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE Peko & Poko Set",
     "sourceUrl": "https://pont.uz/product/2096734",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3524",
     "source": "pont",
@@ -10587,7 +10587,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3524)",
     "sourceUrl": "https://pont.uz/product/72243",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3466",
     "source": "pont",
@@ -10606,7 +10606,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BAYMAX 100+400",
     "sourceUrl": "https://pont.uz/product/74396",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-阿伦艾弗森",
     "source": "pont",
@@ -10625,7 +10625,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Allen Iverson Philadelphia 76ers",
     "sourceUrl": "https://pont.uz/product/1234511",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SHARK初代蓝",
     "source": "pont",
@@ -10642,7 +10642,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BAPE Camo Shark Blue",
     "sourceUrl": "https://pont.uz/product/1342869",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-空山基兔子金",
     "source": "pont",
@@ -10661,7 +10661,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK RBBRICK Sexy Robot Gold 100400",
     "sourceUrl": "https://pont.uz/product/1025833",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1987机械战警",
     "source": "pont",
@@ -10678,7 +10678,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Robocop 1987 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1058330",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-三眼仔ALIEN",
     "source": "pont",
@@ -10699,7 +10699,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1061284",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-夜间战斗",
     "source": "pont",
@@ -10719,7 +10719,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1081688)",
     "sourceUrl": "https://pont.uz/product/1081688",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2G黑色发光",
     "source": "pont",
@@ -10739,7 +10739,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2G BLACK CHROM",
     "sourceUrl": "https://pont.uz/product/1367615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-擎天柱BAPE200%",
     "source": "pont",
@@ -10758,7 +10758,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE Optimus Prime Black 14.5cm",
     "sourceUrl": "https://pont.uz/product/2096233",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蜘蛛侠快乐签-100%",
     "source": "pont",
@@ -10779,7 +10779,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marvel Spider-Man 100%/400%",
     "sourceUrl": "https://pont.uz/product/3775862",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-B02QTZT0606",
     "source": "pont",
@@ -10798,7 +10798,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 100400 7cm28cm",
     "sourceUrl": "https://pont.uz/product/5407117",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530656541501",
     "source": "pont",
@@ -10819,7 +10819,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fragment Design x BE@RBRICK The Park Ing Ginza Limited Edition",
     "sourceUrl": "https://pont.uz/product/67583",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-kith3代",
     "source": "pont",
@@ -10841,7 +10841,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x KITH Monday Program 3",
     "sourceUrl": "https://pont.uz/product/1062772",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600568458",
     "source": "pont",
@@ -10857,7 +10857,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Neil Barrett 2019 Macau Limited Black White Lightning",
     "sourceUrl": "https://pont.uz/product/1081525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600168170",
     "source": "pont",
@@ -10873,7 +10873,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BOOWY NO NEW YORK Black",
     "sourceUrl": "https://pont.uz/product/1027344",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PINEL澳门",
     "source": "pont",
@@ -10892,7 +10892,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "PINEL ET PINEL x BE@RBRICK MACAU 2019",
     "sourceUrl": "https://pont.uz/product/1081554",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-卡塔尔世界杯-100%+400%",
     "source": "pont",
@@ -10911,7 +10911,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Qatar World Cup 2022 Gold 100%400%",
     "sourceUrl": "https://pont.uz/product/3291692",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600309155",
     "source": "pont",
@@ -10927,7 +10927,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Multi Color Glow Edition Sky Tree Limited",
     "sourceUrl": "https://pont.uz/product/1047379",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SJ50",
     "source": "pont",
@@ -10947,7 +10947,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SJ50 50 7cm28cm",
     "sourceUrl": "https://pont.uz/product/1059496",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-T-800-1",
     "source": "pont",
@@ -10966,7 +10966,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK T-800 400",
     "sourceUrl": "https://pont.uz/product/1081677",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2G白",
     "source": "pont",
@@ -10984,7 +10984,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2G White Chrome",
     "sourceUrl": "https://pont.uz/product/1319632",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X-MEN-快银&冰人-100%",
     "source": "pont",
@@ -11003,7 +11003,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Happy X-MEN X 2 100 7cm",
     "sourceUrl": "https://pont.uz/product/2673702",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3483",
     "source": "pont",
@@ -11021,7 +11021,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK READYMADE x F.C.Real Bristol",
     "sourceUrl": "https://pont.uz/product/65935",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-莫蒂+瑞克",
     "source": "pont",
@@ -11041,7 +11041,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Bait Rick and Morty 400%",
     "sourceUrl": "https://pont.uz/product/1135132",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2307-0063",
     "source": "pont",
@@ -11058,7 +11058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Friendly Neighborhood Spider-Man 1000%",
     "sourceUrl": "https://pont.uz/product/5573832",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600147159",
     "source": "pont",
@@ -11074,7 +11074,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Krusty The Clown",
     "sourceUrl": "https://pont.uz/product/1024529",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-米奇米妮套装",
     "source": "pont",
@@ -11090,7 +11090,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mickey Mouse Minnie Mouse",
     "sourceUrl": "https://pont.uz/product/1036374",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600450694",
     "source": "pont",
@@ -11106,7 +11106,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Rabbrick Chrome 400%",
     "sourceUrl": "https://pont.uz/product/1065579",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2311-0052",
     "source": "pont",
@@ -11125,7 +11125,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE 1000% Alpha Camo Shark 2023 Collectible",
     "sourceUrl": "https://pont.uz/product/7389248",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PiL400％",
     "source": "pont",
@@ -11144,7 +11144,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PiL 400%",
     "sourceUrl": "https://pont.uz/product/1035284",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Zerry",
     "source": "pont",
@@ -11163,7 +11163,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Amplifier x BE@RBRICK Zerry 400%",
     "sourceUrl": "https://pont.uz/product/1047493",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-藤原浩狼羊",
     "source": "pont",
@@ -11181,7 +11181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x fragmentdesign",
     "sourceUrl": "https://pont.uz/product/1053518",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1058380",
     "source": "pont",
@@ -11200,7 +11200,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Horn Head Purple 100%400%",
     "sourceUrl": "https://pont.uz/product/1058380",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956547404",
     "source": "pont",
@@ -11218,7 +11218,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Teenage Mutant Ninja Turtles Leonardo Da Vinci",
     "sourceUrl": "https://pont.uz/product/1059471",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Ted泰迪",
     "source": "pont",
@@ -11237,7 +11237,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Ted 400",
     "sourceUrl": "https://pont.uz/product/1059564",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-TOM",
     "source": "pont",
@@ -11256,7 +11256,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tom 400%/1000%",
     "sourceUrl": "https://pont.uz/product/1081021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-大眼仔与毛怪",
     "source": "pont",
@@ -11275,7 +11275,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Monsters University Mike & Sulley",
     "sourceUrl": "https://pont.uz/product/1624965",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-艾摩2.0-1000%",
     "source": "pont",
@@ -11293,7 +11293,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Elmo 2.0",
     "sourceUrl": "https://pont.uz/product/2097732",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-系列43-100%",
     "source": "pont",
@@ -11314,7 +11314,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 43 43 24",
     "sourceUrl": "https://pont.uz/product/2225101",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-EUBR03",
     "source": "pont",
@@ -11334,7 +11334,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK EU Innersect 100400",
     "sourceUrl": "https://pont.uz/product/65682",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3544",
     "source": "pont",
@@ -11352,7 +11352,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Ghostbusters Raymond Stantz/Egon Spengler Set",
     "sourceUrl": "https://pont.uz/product/71745",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956582924",
     "source": "pont",
@@ -11371,7 +11371,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jerry",
     "sourceUrl": "https://pont.uz/product/72176",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-b熊-胡迪",
     "source": "pont",
@@ -11390,7 +11390,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Woody Toy Story",
     "sourceUrl": "https://pont.uz/product/1053425",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1058370",
     "source": "pont",
@@ -11406,7 +11406,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK KEVIN",
     "sourceUrl": "https://pont.uz/product/1058370",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956584324",
     "source": "pont",
@@ -11425,7 +11425,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Agent M 400%",
     "sourceUrl": "https://pont.uz/product/1058378",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-GID-1",
     "source": "pont",
@@ -11441,7 +11441,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK G.I.D. 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1059455",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-王牌特工",
     "source": "pont",
@@ -11460,7 +11460,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Galahad Harry Hart 400",
     "sourceUrl": "https://pont.uz/product/1083001",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE电影版擎天柱",
     "source": "pont",
@@ -11478,7 +11478,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Transformers Optimus Prime 30th Anniversary",
     "sourceUrl": "https://pont.uz/product/1103064",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-美乐蒂粉色",
     "source": "pont",
@@ -11497,7 +11497,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK R@BBRICK My Melody Pink",
     "sourceUrl": "https://pont.uz/product/1111342",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-赛文金古桥",
     "source": "pont",
@@ -11516,7 +11516,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1111427)",
     "sourceUrl": "https://pont.uz/product/1111427",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Aromadiffuser",
     "source": "pont",
@@ -11535,7 +11535,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MMJ Mastermind JAPAN Aroma Diffuser Black 28cm",
     "sourceUrl": "https://pont.uz/product/1114754",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MC十周年",
     "source": "pont",
@@ -11554,7 +11554,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Milk Chocolate Anniversary 10 100+400",
     "sourceUrl": "https://pont.uz/product/1194006",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-暴风兵军官+暴风兵",
     "source": "pont",
@@ -11572,7 +11572,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Star Wars First Order Stormtrooper Officer + Stormtrooper Set",
     "sourceUrl": "https://pont.uz/product/1268379",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601820283",
     "source": "pont",
@@ -11588,7 +11588,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x A-COLD-WALL",
     "sourceUrl": "https://pont.uz/product/1274932",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BANDANA黑色",
     "source": "pont",
@@ -11607,7 +11607,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "atmos x BERBRICK BANDANA 100+400",
     "sourceUrl": "https://pont.uz/product/1319625",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602219339",
     "source": "pont",
@@ -11623,7 +11623,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE Shark Black",
     "sourceUrl": "https://pont.uz/product/1347151",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956594057",
     "source": "pont",
@@ -11644,7 +11644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK project 16",
     "sourceUrl": "https://pont.uz/product/1568908",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PiL",
     "source": "pont",
@@ -11665,7 +11665,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PiL 100+1000",
     "sourceUrl": "https://pont.uz/product/1568957",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2010HALLOWEEN100%",
     "source": "pont",
@@ -11683,7 +11683,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2010 Halloween 100%",
     "sourceUrl": "https://pont.uz/product/1800267",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-STEIFF黑色-400%",
     "source": "pont",
@@ -11702,7 +11702,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x STEIFF 400",
     "sourceUrl": "https://pont.uz/product/2040063",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑色千秋100%+400%",
     "source": "pont",
@@ -11721,7 +11721,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MY FIRST B@BY Black Glow",
     "sourceUrl": "https://pont.uz/product/2096913",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956578835",
     "source": "pont",
@@ -11740,7 +11740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x gxg x cls",
     "sourceUrl": "https://pont.uz/product/65950",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956571775",
     "source": "pont",
@@ -11759,7 +11759,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DAVE",
     "sourceUrl": "https://pont.uz/product/67581",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3530",
     "source": "pont",
@@ -11777,7 +11777,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3530)",
     "sourceUrl": "https://pont.uz/product/73613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3462",
     "source": "pont",
@@ -11799,7 +11799,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3462)",
     "sourceUrl": "https://pont.uz/product/73631",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3441-粉",
     "source": "pont",
@@ -11818,7 +11818,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BAPE Mickey Mouse Camo Pink",
     "sourceUrl": "https://pont.uz/product/73746",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick010",
     "source": "pont",
@@ -11838,7 +11838,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Batman",
     "sourceUrl": "https://pont.uz/product/1024540",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-489705620311",
     "source": "pont",
@@ -11857,7 +11857,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Shazam 100+400",
     "sourceUrl": "https://pont.uz/product/1036314",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-艾斯奥特曼",
     "source": "pont",
@@ -11874,7 +11874,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1036450)",
     "sourceUrl": "https://pont.uz/product/1036450",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600263107",
     "source": "pont",
@@ -11890,7 +11890,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1040817)",
     "sourceUrl": "https://pont.uz/product/1040817",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-装甲蝙蝠侠",
     "source": "pont",
@@ -11909,7 +11909,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Armored Batman 400",
     "sourceUrl": "https://pont.uz/product/1054431",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1055346",
     "source": "pont",
@@ -11927,7 +11927,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1055346)",
     "sourceUrl": "https://pont.uz/product/1055346",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-假面骑士高达",
     "source": "pont",
@@ -11946,7 +11946,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1055349)",
     "sourceUrl": "https://pont.uz/product/1055349",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-红色太空服",
     "source": "pont",
@@ -11965,7 +11965,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Space Suit 100+400",
     "sourceUrl": "https://pont.uz/product/1059503",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600415851",
     "source": "pont",
@@ -11981,7 +11981,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1061063)",
     "sourceUrl": "https://pont.uz/product/1061063",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600570233",
     "source": "pont",
@@ -11997,7 +11997,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1081825)",
     "sourceUrl": "https://pont.uz/product/1081825",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4904810809524",
     "source": "pont",
@@ -12016,7 +12016,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 4904810809524)",
     "sourceUrl": "https://pont.uz/product/1102974",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-藤原浩黑兔子",
     "source": "pont",
@@ -12038,7 +12038,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x THE CONVENI x fragmentdesign RBBRICK",
     "sourceUrl": "https://pont.uz/product/1111323",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-金开运超合金",
     "source": "pont",
@@ -12058,7 +12058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1138711)",
     "sourceUrl": "https://pont.uz/product/1138711",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-法斯玛队长+FN-2187",
     "source": "pont",
@@ -12077,7 +12077,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK +FN-2187 100+100",
     "sourceUrl": "https://pont.uz/product/1145817",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-小黄人-BOB",
     "source": "pont",
@@ -12095,7 +12095,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BOB 400",
     "sourceUrl": "https://pont.uz/product/1177648",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601988669",
     "source": "pont",
@@ -12111,7 +12111,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ACU x JAHAN LOH god of wealth silver 1000400100",
     "sourceUrl": "https://pont.uz/product/1304404",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Magritte-100%+400%",
     "source": "pont",
@@ -12128,7 +12128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Rene Magritte 1965",
     "sourceUrl": "https://pont.uz/product/1970232",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-STAPLE100％+400％",
     "source": "pont",
@@ -12148,7 +12148,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x tmos x STAPLE",
     "sourceUrl": "https://pont.uz/product/2096645",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-深铬-400％",
     "source": "pont",
@@ -12167,7 +12167,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 400 20 DEEP CHROME ver. 27cm",
     "sourceUrl": "https://pont.uz/product/2225662",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2225726",
     "source": "pont",
@@ -12186,7 +12186,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK XXX",
     "sourceUrl": "https://pont.uz/product/2225726",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-达磨招财猫福镀银",
     "source": "pont",
@@ -12204,7 +12204,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE(R) 70cm",
     "sourceUrl": "https://pont.uz/product/2330146",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ANEVER-BLACK-100%+400%",
     "source": "pont",
@@ -12223,7 +12223,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ANEVER x BERBRICK BLACK 100+400",
     "sourceUrl": "https://pont.uz/product/2751101",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FDMTL-BORO-400％",
     "source": "pont",
@@ -12242,7 +12242,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x FDMTL BORO",
     "sourceUrl": "https://pont.uz/product/3572965",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PANDA-100%+400%",
     "source": "pont",
@@ -12261,7 +12261,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT Panda",
     "sourceUrl": "https://pont.uz/product/3689194",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3-Eyed-Mickey-100%+400%",
     "source": "pont",
@@ -12280,7 +12280,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT x Medicom Toy x 3125C 3-Eyed Mickey",
     "sourceUrl": "https://pont.uz/product/4184336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2311-0076",
     "source": "pont",
@@ -12299,7 +12299,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Medicom Toy 400%100% JJ20 World Tour x DCON",
     "sourceUrl": "https://pont.uz/product/7632617",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BAPE-READYMADE",
     "source": "pont",
@@ -12318,7 +12318,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BAPE x READYMADE x BE@RBRICK",
     "sourceUrl": "https://pont.uz/product/1970388",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-G-SHOCK",
     "source": "pont",
@@ -12335,7 +12335,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DW-5600MT",
     "sourceUrl": "https://pont.uz/product/1058539",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-澳门马卡龙",
     "source": "pont",
@@ -12351,7 +12351,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x LAMAISON DU CHOCOLAT Macaron 2019 Macau Exclusive",
     "sourceUrl": "https://pont.uz/product/1081517",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黄迷彩1000",
     "source": "pont",
@@ -12370,7 +12370,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE MASTERMIND VS BAPE Yellow Camo",
     "sourceUrl": "https://pont.uz/product/1689536",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-OTTO&YOUNG-GRU",
     "source": "pont",
@@ -12389,7 +12389,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OTTO&YOUNG GRU",
     "sourceUrl": "https://pont.uz/product/2972826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-黑丝绸",
     "source": "pont",
@@ -12409,7 +12409,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Nike x CLOT x Medicom Toy",
     "sourceUrl": "https://pont.uz/product/1063411",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602077970",
     "source": "pont",
@@ -12425,7 +12425,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 1000% 1st Model White Chrome 20th Anniversary",
     "sourceUrl": "https://pont.uz/product/1319605",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK-2403-0013",
     "source": "pont",
@@ -12444,7 +12444,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK A BATHING APE × READYMADE",
     "sourceUrl": "https://pont.uz/product/9689233",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Jinx",
     "source": "pont",
@@ -12463,7 +12463,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x League of Legends Jinx 1000%",
     "sourceUrl": "https://pont.uz/product/17409760",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3580",
     "source": "pont",
@@ -12483,7 +12483,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mastermind JAPAN Black Chrome",
     "sourceUrl": "https://pont.uz/product/80514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1036337",
     "source": "pont",
@@ -12501,7 +12501,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK keida-kun Goccodo 400%",
     "sourceUrl": "https://pont.uz/product/1036337",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Saturdays",
     "source": "pont",
@@ -12521,7 +12521,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Saturdays NYC Wetsuit 100%400%",
     "sourceUrl": "https://pont.uz/product/1079964",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-mastermind-JAPAN",
     "source": "pont",
@@ -12542,7 +12542,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x mastermind JAPAN GOLD",
     "sourceUrl": "https://pont.uz/product/1643279",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-RUBBER-蓝色",
     "source": "pont",
@@ -12561,7 +12561,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Rubber Coating Blue",
     "sourceUrl": "https://pont.uz/product/2013842",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick3398",
     "source": "pont",
@@ -12581,7 +12581,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Van Gogh Museum Sunflowers",
     "sourceUrl": "https://pont.uz/product/1000637",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600232247",
     "source": "pont",
@@ -12597,7 +12597,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Sacai 2018 Series",
     "sourceUrl": "https://pont.uz/product/1036440",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603003568",
     "source": "pont",
@@ -12613,7 +12613,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "MEDICOM TOY BE@RBRICK 400% 100%",
     "sourceUrl": "https://pont.uz/product/1054392",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-AgingBeef",
     "source": "pont",
@@ -12634,7 +12634,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK AgingBeef 10",
     "sourceUrl": "https://pont.uz/product/1077074",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600712793",
     "source": "pont",
@@ -12650,7 +12650,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NYRBRICK Without Love 100400",
     "sourceUrl": "https://pont.uz/product/1100535",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Greenie&Elfie",
     "source": "pont",
@@ -12669,7 +12669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x greenie&elfie",
     "sourceUrl": "https://pont.uz/product/1190078",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2018情人节",
     "source": "pont",
@@ -12688,7 +12688,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2018 Valentine 2 100",
     "sourceUrl": "https://pont.uz/product/1234504",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HELLOKITTY100",
     "source": "pont",
@@ -12709,7 +12709,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NY@BRICK Hello Kitty",
     "sourceUrl": "https://pont.uz/product/67571",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3509",
     "source": "pont",
@@ -12728,7 +12728,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Minions TIM 400%",
     "sourceUrl": "https://pont.uz/product/73516",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3454",
     "source": "pont",
@@ -12747,7 +12747,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x HajimeSorayama MICKEY",
     "sourceUrl": "https://pont.uz/product/73623",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600358981",
     "source": "pont",
@@ -12763,7 +12763,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 60th Anniversary Tokyo Tower",
     "sourceUrl": "https://pont.uz/product/1053605",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600390855",
     "source": "pont",
@@ -12779,7 +12779,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK ALEX Clockwork Orange",
     "sourceUrl": "https://pont.uz/product/1057946",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601753095",
     "source": "pont",
@@ -12795,7 +12795,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Hebru Brantley x Social Status",
     "sourceUrl": "https://pont.uz/product/1058215",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-尤达大师克隆兵",
     "source": "pont",
@@ -12816,7 +12816,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Star Wars Yoda + Clone Trooper 100%",
     "sourceUrl": "https://pont.uz/product/1138226",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-系列42",
     "source": "pont",
@@ -12839,7 +12839,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 42 Release campaign Special Edition 100",
     "sourceUrl": "https://pont.uz/product/1645084",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-瑠璃花丸纹-400%",
     "source": "pont",
@@ -12858,7 +12858,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 400% Deep Blue",
     "sourceUrl": "https://pont.uz/product/2223712",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0077",
     "source": "pont",
@@ -12877,7 +12877,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK GRATEFUL DEAD STEAL YOUR FACE 728cm",
     "sourceUrl": "https://pont.uz/product/2225593",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PREL-100%",
     "source": "pont",
@@ -12896,7 +12896,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pink Ribbon 100%",
     "sourceUrl": "https://pont.uz/product/2248527",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B@SQEEZE-白色黑色-200%",
     "source": "pont",
@@ -12917,7 +12917,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Hiroshi Fujiwara \"b@sqeeze\" White/Black",
     "sourceUrl": "https://pont.uz/product/3738905",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-23070001",
     "source": "pont",
@@ -12937,7 +12937,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT Medicom Toy Monkey",
     "sourceUrl": "https://pont.uz/product/12285",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SERIES-39",
     "source": "pont",
@@ -12966,7 +12966,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Series 39",
     "sourceUrl": "https://pont.uz/product/1011270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-田名网敬一红黑套装",
     "source": "pont",
@@ -12985,7 +12985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Kenichi Tana Red Black Set 100%+400%",
     "sourceUrl": "https://pont.uz/product/1017405",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600168173",
     "source": "pont",
@@ -13001,7 +13001,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 13th Unit 100%/400%",
     "sourceUrl": "https://pont.uz/product/1027347",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956580616",
     "source": "pont",
@@ -13021,7 +13021,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x tokidoki Violent Bear Ocean 100%400%",
     "sourceUrl": "https://pont.uz/product/1032193",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FDMTL1000％",
     "source": "pont",
@@ -13041,7 +13041,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK FDMTL Navy Blue",
     "sourceUrl": "https://pont.uz/product/1035261",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Atmos",
     "source": "pont",
@@ -13060,7 +13060,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x LACOSTE x atmos",
     "sourceUrl": "https://pont.uz/product/1035269",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600232200",
     "source": "pont",
@@ -13076,7 +13076,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1036434)",
     "sourceUrl": "https://pont.uz/product/1036434",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-恶魔拜伦",
     "source": "pont",
@@ -13095,7 +13095,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Devil Byron 100%+400%",
     "sourceUrl": "https://pont.uz/product/1036445",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B・BLUE",
     "source": "pont",
@@ -13115,7 +13115,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BOOWY B·BLUE White Chrome",
     "sourceUrl": "https://pont.uz/product/1053352",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MJ僵尸",
     "source": "pont",
@@ -13133,7 +13133,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Michael Jackson Zombie",
     "sourceUrl": "https://pont.uz/product/1055357",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PHANTOM",
     "source": "pont",
@@ -13152,7 +13152,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Phantom 400%",
     "sourceUrl": "https://pont.uz/product/1083039",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE@RBRICK哈密瓜",
     "source": "pont",
@@ -13173,7 +13173,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT x Levis",
     "sourceUrl": "https://pont.uz/product/1103668",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600808924",
     "source": "pont",
@@ -13189,7 +13189,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OASIS",
     "sourceUrl": "https://pont.uz/product/1114484",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-camo2020红",
     "source": "pont",
@@ -13208,7 +13208,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE Clear ABC Camo Shark 2020 Red",
     "sourceUrl": "https://pont.uz/product/1114714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Stussy白兵",
     "source": "pont",
@@ -13228,7 +13228,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Stussy",
     "sourceUrl": "https://pont.uz/product/1145831",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-MISHKA",
     "source": "pont",
@@ -13247,7 +13247,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "MISHKA x BERBRICK 2020 100+400",
     "sourceUrl": "https://pont.uz/product/1186335",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PandaGirl",
     "source": "pont",
@@ -13267,7 +13267,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Milk Panda Girl 1000%",
     "sourceUrl": "https://pont.uz/product/1239151",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-4530956549484",
     "source": "pont",
@@ -13287,7 +13287,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK colette 2 100",
     "sourceUrl": "https://pont.uz/product/1242727",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602076453",
     "source": "pont",
@@ -13303,7 +13303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ADER ERROR",
     "sourceUrl": "https://pont.uz/product/1319626",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0213",
     "source": "pont",
@@ -13324,7 +13324,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Space Shuttle",
     "sourceUrl": "https://pont.uz/product/1498811",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JIM100%",
     "source": "pont",
@@ -13345,7 +13345,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK No.000JIM JIMMY TTF 100",
     "sourceUrl": "https://pont.uz/product/1811782",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-G.H.100%",
     "source": "pont",
@@ -13364,7 +13364,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x 7STARS GLORY HILL DESIGN 100",
     "sourceUrl": "https://pont.uz/product/1900504",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VOLCOM-100%+400%",
     "source": "pont",
@@ -13384,7 +13384,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x VOLCOM True To This 30th Anniversary Edition",
     "sourceUrl": "https://pont.uz/product/1965545",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0055-1",
     "source": "pont",
@@ -13404,7 +13404,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Highwayman Napoleon Black White 70cm",
     "sourceUrl": "https://pont.uz/product/2098171",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MCM-100%+400%",
     "source": "pont",
@@ -13424,7 +13424,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "MCM x BERBRICK logo 100+400",
     "sourceUrl": "https://pont.uz/product/2143156",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ONEPIECE-白胡子",
     "source": "pont",
@@ -13443,7 +13443,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK One Piece Whitebeard Second Edition 100%",
     "sourceUrl": "https://pont.uz/product/2193508",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ONEPIECE-萨博",
     "source": "pont",
@@ -13462,7 +13462,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK One Piece Sabo Second Edition 100%",
     "sourceUrl": "https://pont.uz/product/2193521",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0161",
     "source": "pont",
@@ -13481,7 +13481,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BATGIRL THE NEW BATMAN ADVENTURES 100+400",
     "sourceUrl": "https://pont.uz/product/2751082",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Passion-热情果-1000%",
     "source": "pont",
@@ -13500,7 +13500,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x La Maison du Chocolat Passion Macau 2022",
     "sourceUrl": "https://pont.uz/product/3062627",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-金千万两&银开运-100％+400％",
     "source": "pont",
@@ -13519,7 +13519,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 3254965)",
     "sourceUrl": "https://pont.uz/product/3254965",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PANDA大熊猫-1000%",
     "source": "pont",
@@ -13538,7 +13538,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT Giant Panda 1000%",
     "sourceUrl": "https://pont.uz/product/3552373",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ANA蓝天-1000%",
     "source": "pont",
@@ -13557,7 +13557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ANA Blue 1000%",
     "sourceUrl": "https://pont.uz/product/4175285",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-65683",
     "source": "pont",
@@ -13578,7 +13578,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x OSBBAT Rough Draft",
     "sourceUrl": "https://pont.uz/product/65683",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bape25周年",
     "source": "pont",
@@ -13599,7 +13599,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE 25",
     "sourceUrl": "https://pont.uz/product/65733",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SKYTREE100",
     "source": "pont",
@@ -13620,7 +13620,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Sky Tree Town Night 100400",
     "sourceUrl": "https://pont.uz/product/67588",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956582153",
     "source": "pont",
@@ -13643,7 +13643,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MISHKA",
     "sourceUrl": "https://pont.uz/product/67677",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3549",
     "source": "pont",
@@ -13661,7 +13661,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol Marilyn Monroe",
     "sourceUrl": "https://pont.uz/product/72100",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3511",
     "source": "pont",
@@ -13679,7 +13679,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BlackEyePatch x BERBRICK 4001000",
     "sourceUrl": "https://pont.uz/product/73530",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3456",
     "source": "pont",
@@ -13700,7 +13700,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x SORAYAMA x Daniel Arsham 2G",
     "sourceUrl": "https://pont.uz/product/73626",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3329",
     "source": "pont",
@@ -13719,7 +13719,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Fantasista Utamaro 100%+400%",
     "sourceUrl": "https://pont.uz/product/73688",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3465",
     "source": "pont",
@@ -13738,7 +13738,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Toy Story Green Army 100%+400%",
     "sourceUrl": "https://pont.uz/product/74395",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3469",
     "source": "pont",
@@ -13757,7 +13757,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Snoopy Linus 1000%",
     "sourceUrl": "https://pont.uz/product/74400",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956585253",
     "source": "pont",
@@ -13782,7 +13782,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ACU Year of the Rat",
     "sourceUrl": "https://pont.uz/product/81653",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J.S.B.款",
     "source": "pont",
@@ -13803,7 +13803,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK J.S.B.",
     "sourceUrl": "https://pont.uz/product/1017451",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick011",
     "source": "pont",
@@ -13824,7 +13824,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x POP MART x Milk Cargo MOLLY SPACE MOLLY",
     "sourceUrl": "https://pont.uz/product/1024545",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-杰里米维尔100%&400%",
     "source": "pont",
@@ -13844,7 +13844,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK JETHRO 100400",
     "sourceUrl": "https://pont.uz/product/1025761",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝色哆啦A梦",
     "source": "pont",
@@ -13868,7 +13868,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Doraemon 2012 2020",
     "sourceUrl": "https://pont.uz/product/1025816",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-巴斯奎特",
     "source": "pont",
@@ -13885,7 +13885,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean Michel Basquiat Series 2",
     "sourceUrl": "https://pont.uz/product/1029004",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-猫饲好",
     "source": "pont",
@@ -13904,7 +13904,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1034951)",
     "sourceUrl": "https://pont.uz/product/1034951",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-未羊",
     "source": "pont",
@@ -13923,7 +13923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Zodiac Sheep Limited Edition 100%400%",
     "sourceUrl": "https://pont.uz/product/1036272",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600231999",
     "source": "pont",
@@ -13939,7 +13939,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Maneki Neko Flocky White",
     "sourceUrl": "https://pont.uz/product/1036398",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-腾讯QQ联名款",
     "source": "pont",
@@ -13957,7 +13957,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x QQ 100400",
     "sourceUrl": "https://pont.uz/product/1039192",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-COCA-COLA",
     "source": "pont",
@@ -13976,7 +13976,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola x F.C.Real Bristol",
     "sourceUrl": "https://pont.uz/product/1047103",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600356698",
     "source": "pont",
@@ -13992,7 +13992,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Lucky Cat Peach Gold",
     "sourceUrl": "https://pont.uz/product/1053336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-8",
     "source": "pont",
@@ -14011,7 +14011,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BB-8 400",
     "sourceUrl": "https://pont.uz/product/1054202",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-艾摩",
     "source": "pont",
@@ -14031,7 +14031,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK ELMO 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1054205",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-万圣节套装",
     "source": "pont",
@@ -14047,7 +14047,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1054396)",
     "sourceUrl": "https://pont.uz/product/1054396",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1055187",
     "source": "pont",
@@ -14066,7 +14066,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Blvck Scvle x CLS x BERBRICK 100+400",
     "sourceUrl": "https://pont.uz/product/1055187",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-水獭Chiitan",
     "source": "pont",
@@ -14085,7 +14085,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Chiitan 400%",
     "sourceUrl": "https://pont.uz/product/1056778",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600383969",
     "source": "pont",
@@ -14101,7 +14101,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Peanuts Peppermint Patty",
     "sourceUrl": "https://pont.uz/product/1057085",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-老虎托尼",
     "source": "pont",
@@ -14119,7 +14119,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tony The Tiger 100％+400％",
     "sourceUrl": "https://pont.uz/product/1057096",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-厄尼",
     "source": "pont",
@@ -14138,7 +14138,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK ERNIE 100+400",
     "sourceUrl": "https://pont.uz/product/1057115",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-部落Waru",
     "source": "pont",
@@ -14155,7 +14155,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tokyo Tribe Waru 400",
     "sourceUrl": "https://pont.uz/product/1057726",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-安蕾拉吉",
     "source": "pont",
@@ -14174,7 +14174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Anrealage 100+4001000",
     "sourceUrl": "https://pont.uz/product/1057978",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956584317",
     "source": "pont",
@@ -14192,7 +14192,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Agent H 400%",
     "sourceUrl": "https://pont.uz/product/1058375",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Skytree红色夜光",
     "source": "pont",
@@ -14211,7 +14211,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Tokyo Skytree 100",
     "sourceUrl": "https://pont.uz/product/1058558",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-珍珠粉千秋",
     "source": "pont",
@@ -14231,7 +14231,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST 1st Pearl Coating 1000%",
     "sourceUrl": "https://pont.uz/product/1061043",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600416788",
     "source": "pont",
@@ -14247,7 +14247,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1061183",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600452438",
     "source": "pont",
@@ -14263,7 +14263,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK My First Baby",
     "sourceUrl": "https://pont.uz/product/1065813",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600537292",
     "source": "pont",
@@ -14279,7 +14279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Lucky Cat",
     "sourceUrl": "https://pont.uz/product/1077016",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600559262",
     "source": "pont",
@@ -14295,7 +14295,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pushead",
     "sourceUrl": "https://pont.uz/product/1080068",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600562810",
     "source": "pont",
@@ -14311,7 +14311,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1080577)",
     "sourceUrl": "https://pont.uz/product/1080577",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MARNI澳门",
     "source": "pont",
@@ -14330,7 +14330,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MARNI x WF Fashion 2019 Macau Limited",
     "sourceUrl": "https://pont.uz/product/1081521",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600568672",
     "source": "pont",
@@ -14346,7 +14346,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1081559)",
     "sourceUrl": "https://pont.uz/product/1081559",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600570060",
     "source": "pont",
@@ -14362,7 +14362,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Lucky Cat Glow Trendy Figure 100%400%",
     "sourceUrl": "https://pont.uz/product/1081795",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-18米奇",
     "source": "pont",
@@ -14386,7 +14386,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mickey Mouse 2018",
     "sourceUrl": "https://pont.uz/product/1083515",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-小奇子套装",
     "source": "pont",
@@ -14405,7 +14405,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Chiko-Chan & Kyoe-Chan 100%+100%",
     "sourceUrl": "https://pont.uz/product/1100322",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-37代盲盒",
     "source": "pont",
@@ -14432,7 +14432,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Series 37 100 37 100 24",
     "sourceUrl": "https://pont.uz/product/1100552",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600714519",
     "source": "pont",
@@ -14448,7 +14448,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Series 35",
     "sourceUrl": "https://pont.uz/product/1100814",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2020彩色米奇",
     "source": "pont",
@@ -14469,7 +14469,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK mickey mouse rw 2020 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1103277",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1138847",
     "source": "pont",
@@ -14488,7 +14488,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Baby Milo",
     "sourceUrl": "https://pont.uz/product/1138847",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956543185",
     "source": "pont",
@@ -14507,7 +14507,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Valentine Mousse Chocolate 2017",
     "sourceUrl": "https://pont.uz/product/1142963",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Devilman",
     "source": "pont",
@@ -14526,7 +14526,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Devilman 400%",
     "sourceUrl": "https://pont.uz/product/1145842",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601046608",
     "source": "pont",
@@ -14542,7 +14542,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 41",
     "sourceUrl": "https://pont.uz/product/1151927",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑炫之色+霓虹未来",
     "source": "pont",
@@ -14565,7 +14565,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Suncity Group x BERBRICK Noir Gold +Neon Futurity 100+400",
     "sourceUrl": "https://pont.uz/product/1178431",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-伯爵+葛罗弗",
     "source": "pont",
@@ -14584,7 +14584,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1188040)",
     "sourceUrl": "https://pont.uz/product/1188040",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-GY1R7502E",
     "source": "pont",
@@ -14603,7 +14603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x GXG 12th Anniversary",
     "sourceUrl": "https://pont.uz/product/1196381",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE+NY",
     "source": "pont",
@@ -14623,7 +14623,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NY@BRICK Hello Kitty Set 100%+100%",
     "sourceUrl": "https://pont.uz/product/1216329",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-结婚第三弹",
     "source": "pont",
@@ -14644,7 +14644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PLUS 2 100400",
     "sourceUrl": "https://pont.uz/product/1216348",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Yaokin叮当猫",
     "source": "pont",
@@ -14663,7 +14663,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Yaokin 100",
     "sourceUrl": "https://pont.uz/product/1234520",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-天空树粋风",
     "source": "pont",
@@ -14682,7 +14682,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Sky Tree Light Up Version",
     "sourceUrl": "https://pont.uz/product/1242719",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-天空树雅风",
     "source": "pont",
@@ -14701,7 +14701,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Sky Tree Light Up Version 100",
     "sourceUrl": "https://pont.uz/product/1242720",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-布朗博士+马丁",
     "source": "pont",
@@ -14718,7 +14718,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Back to The Future 100%+400%",
     "sourceUrl": "https://pont.uz/product/1254673",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601820077",
     "source": "pont",
@@ -14734,7 +14734,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1274936)",
     "sourceUrl": "https://pont.uz/product/1274936",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1314555",
     "source": "pont",
@@ -14754,7 +14754,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK karimoku 1000",
     "sourceUrl": "https://pont.uz/product/1314555",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MarriedToTheMob",
     "source": "pont",
@@ -14772,7 +14772,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Married to the Mob 100",
     "sourceUrl": "https://pont.uz/product/1346620",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602219421",
     "source": "pont",
@@ -14788,7 +14788,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE BLACK Shark Blue",
     "sourceUrl": "https://pont.uz/product/1347160",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-航天飞机40周年纪念版本",
     "source": "pont",
@@ -14806,7 +14806,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SPACE SHUTTLE LAUNCH Ver. 40 100+400",
     "sourceUrl": "https://pont.uz/product/1429418",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-猫咪粉金色",
     "source": "pont",
@@ -14825,7 +14825,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST NYBRICK PINK GOLD Ver. 100+400",
     "sourceUrl": "https://pont.uz/product/1498781",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-兔子粉金色",
     "source": "pont",
@@ -14845,7 +14845,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST PINK GOLD Ver.",
     "sourceUrl": "https://pont.uz/product/1498782",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-梅组蓝",
     "source": "pont",
@@ -14865,7 +14865,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 100% Glow Keychain",
     "sourceUrl": "https://pont.uz/product/1498784",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Matthew",
     "source": "pont",
@@ -14885,7 +14885,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Matthew Bridge Ship House",
     "sourceUrl": "https://pont.uz/product/1498806",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-森林绿",
     "source": "pont",
@@ -14906,7 +14906,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK FOREST GREEN Ver.",
     "sourceUrl": "https://pont.uz/product/1568911",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SERIES-42",
     "source": "pont",
@@ -14935,7 +14935,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SERIES 42 42 100 24",
     "sourceUrl": "https://pont.uz/product/1643208",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-水晶米老鼠",
     "source": "pont",
@@ -14952,7 +14952,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK CRYSTAL DECORATE MICKEY MOUSE RW Ver. 400",
     "sourceUrl": "https://pont.uz/product/1643289",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Coca-Cola东京",
     "source": "pont",
@@ -14971,7 +14971,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola x atmos 1000",
     "sourceUrl": "https://pont.uz/product/1644932",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10只套装100%",
     "source": "pont",
@@ -14991,7 +14991,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK ISETAN MEN'S 10 10 100",
     "sourceUrl": "https://pont.uz/product/1761011",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-2015Valentine100%",
     "source": "pont",
@@ -15009,7 +15009,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2015 Valentine'Day 100",
     "sourceUrl": "https://pont.uz/product/1794654",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DFGR100%",
     "source": "pont",
@@ -15028,7 +15028,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x GEOFF ROWLEY DAVID FLORES 100",
     "sourceUrl": "https://pont.uz/product/1822354",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-足球100%",
     "source": "pont",
@@ -15046,7 +15046,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK No.B000 SPORTS 01-04 100",
     "sourceUrl": "https://pont.uz/product/1827158",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-漫威",
     "source": "pont",
@@ -15073,7 +15073,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x cleverin 200 15cm",
     "sourceUrl": "https://pont.uz/product/1845872",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-忌野清志郎1000%",
     "source": "pont",
@@ -15093,7 +15093,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 50 70cm",
     "sourceUrl": "https://pont.uz/product/1845993",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-狮子舞100%",
     "source": "pont",
@@ -15112,7 +15112,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1967862)",
     "sourceUrl": "https://pont.uz/product/1967862",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-泼墨千秋",
     "source": "pont",
@@ -15128,7 +15128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jackson Pollock",
     "sourceUrl": "https://pont.uz/product/1970248",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-泼墨千秋-1000%",
     "source": "pont",
@@ -15149,7 +15149,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jackson Pollock 1000",
     "sourceUrl": "https://pont.uz/product/1977076",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财进宝财神爷-红色",
     "source": "pont",
@@ -15169,7 +15169,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ACU x JAHAN LOH 2021 100400",
     "sourceUrl": "https://pont.uz/product/2021288",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-STEIFF白色-400%",
     "source": "pont",
@@ -15188,7 +15188,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x STEIFF 400",
     "sourceUrl": "https://pont.uz/product/2040071",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FLUORESCENT-红色",
     "source": "pont",
@@ -15206,7 +15206,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NY@BRICK Fluorescent Red 6.5cm",
     "sourceUrl": "https://pont.uz/product/2046609",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-THEWEEKND-1000%",
     "source": "pont",
@@ -15228,7 +15228,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SORAYAMA THE WEEKND 1000",
     "sourceUrl": "https://pont.uz/product/2223711",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-20周年纪念模型-100%+400%",
     "source": "pont",
@@ -15247,7 +15247,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 20th Anniversary Model 20",
     "sourceUrl": "https://pont.uz/product/2225688",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0083",
     "source": "pont",
@@ -15266,7 +15266,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OASIS KNEBWORTH 1996 Noel Gallagher",
     "sourceUrl": "https://pont.uz/product/2225761",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25th-Anniversary-1000%",
     "source": "pont",
@@ -15285,7 +15285,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 25th Anniversary Model 25",
     "sourceUrl": "https://pont.uz/product/2226020",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-尼龙日本-100％+400％",
     "source": "pont",
@@ -15303,7 +15303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x atmos",
     "sourceUrl": "https://pont.uz/product/2329137",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-钢铁爱国者-1000%",
     "source": "pont",
@@ -15322,7 +15322,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marvel Iron Patriot",
     "sourceUrl": "https://pont.uz/product/2329204",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-星空猫千秋-100％+400％",
     "source": "pont",
@@ -15341,7 +15341,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NY@BRICK MY FIRST B@BY SPACE Ver.",
     "sourceUrl": "https://pont.uz/product/2433559",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FLOR@-1000%",
     "source": "pont",
@@ -15360,7 +15360,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. FLOR@-1000%)",
     "sourceUrl": "https://pont.uz/product/2433689",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-青铜锡器-400%",
     "source": "pont",
@@ -15379,7 +15379,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Steven Harrington Royal Selangor 400%",
     "sourceUrl": "https://pont.uz/product/2548640",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SPACE-SUIT-ORANGE-1000%",
     "source": "pont",
@@ -15397,7 +15397,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SPACE SUIT ORANGE Ver.",
     "sourceUrl": "https://pont.uz/product/3030702",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NewROTE'KA小丑-1000%",
     "source": "pont",
@@ -15418,7 +15418,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK New ROTE'KA 70cm",
     "sourceUrl": "https://pont.uz/product/3042692",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MSGM-1000%",
     "source": "pont",
@@ -15437,7 +15437,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MSGM La Madonnina MACAU 2022",
     "sourceUrl": "https://pont.uz/product/3062613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-绿萤千秋-100%+400%",
     "source": "pont",
@@ -15455,7 +15455,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST B@BY Green Fairy MACAU 2022",
     "sourceUrl": "https://pont.uz/product/3062615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-暂停/播放-1000%",
     "source": "pont",
@@ -15475,7 +15475,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK TAKAHIROMIYASHITA The Soloist 2022",
     "sourceUrl": "https://pont.uz/product/3153295",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Gold-Heart-100%+400%",
     "source": "pont",
@@ -15496,7 +15496,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Gold Heart",
     "sourceUrl": "https://pont.uz/product/3433230",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2022年卡塔尔世界杯-100%+400%",
     "source": "pont",
@@ -15515,7 +15515,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 3497254)",
     "sourceUrl": "https://pont.uz/product/3497254",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TOKYO23-100％+400％",
     "source": "pont",
@@ -15533,7 +15533,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK F.C.R.B. SOPH. TOKYO 23 Black 100%+400%",
     "sourceUrl": "https://pont.uz/product/3572999",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TYPE-5灰色-1000%",
     "source": "pont",
@@ -15551,7 +15551,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x atmos x staple TYPE-5 70cm",
     "sourceUrl": "https://pont.uz/product/3905298",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-兔年限定-100%",
     "source": "pont",
@@ -15571,7 +15571,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 3969019)",
     "sourceUrl": "https://pont.uz/product/3969019",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Fuku-镀金-100%+400%",
     "source": "pont",
@@ -15589,7 +15589,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Peko-chan Fuku 100400",
     "sourceUrl": "https://pont.uz/product/3977598",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-皮卡丘女版-400%",
     "source": "pont",
@@ -15608,7 +15608,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x POKEMON Pikachu 400%",
     "sourceUrl": "https://pont.uz/product/4482915",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫-开运·千万两-银电镀-100%+400%",
     "source": "pont",
@@ -15627,7 +15627,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 100400 7cm28cm",
     "sourceUrl": "https://pont.uz/product/4487174",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-LEOPARD-100％+400％",
     "source": "pont",
@@ -15648,7 +15648,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST B@BY LEOPARD Ver.",
     "sourceUrl": "https://pont.uz/product/4617211",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-65676",
     "source": "pont",
@@ -15669,7 +15669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Innersect",
     "sourceUrl": "https://pont.uz/product/65676",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-65677",
     "source": "pont",
@@ -15689,7 +15689,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Innersect 100400",
     "sourceUrl": "https://pont.uz/product/65677",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick3482白",
     "source": "pont",
@@ -15710,7 +15710,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK XLARGE x D*Face",
     "sourceUrl": "https://pont.uz/product/65685",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-20H4MTI",
     "source": "pont",
@@ -15729,7 +15729,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2017 Halloween Multi",
     "sourceUrl": "https://pont.uz/product/65765",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BRONCHOKOO1",
     "source": "pont",
@@ -15749,7 +15749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BRONCHOKOO1)",
     "sourceUrl": "https://pont.uz/product/65945",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3311",
     "source": "pont",
@@ -15769,7 +15769,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Micheal Basquiat 4",
     "sourceUrl": "https://pont.uz/product/65954",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-574622",
     "source": "pont",
@@ -15788,7 +15788,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "atmos x solebo x BERBRICK 100+400",
     "sourceUrl": "https://pont.uz/product/65964",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE091009",
     "source": "pont",
@@ -15809,7 +15809,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MEDICOM TOY x CLOT 1000",
     "sourceUrl": "https://pont.uz/product/66052",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-WONDERWOMAN400",
     "source": "pont",
@@ -15828,7 +15828,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. WONDERWOMAN400)",
     "sourceUrl": "https://pont.uz/product/67578",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3555",
     "source": "pont",
@@ -15851,7 +15851,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x fragment desgin MILKY THE CONVENI PEKO PEKO",
     "sourceUrl": "https://pont.uz/product/72151",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3556",
     "source": "pont",
@@ -15870,7 +15870,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MILKY THE CONVENI 100400",
     "sourceUrl": "https://pont.uz/product/72155",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3561",
     "source": "pont",
@@ -15889,7 +15889,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3561)",
     "sourceUrl": "https://pont.uz/product/72167",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3516",
     "source": "pont",
@@ -15910,7 +15910,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PHIL FROST 2019",
     "sourceUrl": "https://pont.uz/product/72230",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3533",
     "source": "pont",
@@ -15929,7 +15929,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3533)",
     "sourceUrl": "https://pont.uz/product/73615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3467",
     "source": "pont",
@@ -15948,7 +15948,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK LINUS 100",
     "sourceUrl": "https://pont.uz/product/74397",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3468",
     "source": "pont",
@@ -15967,7 +15967,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK LINUS 400",
     "sourceUrl": "https://pont.uz/product/74398",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3593",
     "source": "pont",
@@ -15988,7 +15988,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Keith Haring 5",
     "sourceUrl": "https://pont.uz/product/79923",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3595",
     "source": "pont",
@@ -16008,7 +16008,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BrigsbyBear 400",
     "sourceUrl": "https://pont.uz/product/79925",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3598",
     "source": "pont",
@@ -16026,7 +16026,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3598)",
     "sourceUrl": "https://pont.uz/product/79931",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3589",
     "source": "pont",
@@ -16045,7 +16045,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Grumpy Bear 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/80109",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3590",
     "source": "pont",
@@ -16064,7 +16064,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Micheal Basquiat 100400",
     "sourceUrl": "https://pont.uz/product/80113",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956548029",
     "source": "pont",
@@ -16083,7 +16083,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x FREEMASONRY x FRAGMENT DESIGN 100400",
     "sourceUrl": "https://pont.uz/product/80185",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BEARBRICK3583",
     "source": "pont",
@@ -16104,7 +16104,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. BEARBRICK3583)",
     "sourceUrl": "https://pont.uz/product/80515",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956572024",
     "source": "pont",
@@ -16124,7 +16124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Loopwheeler 100400",
     "sourceUrl": "https://pont.uz/product/81044",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-75085351",
     "source": "pont",
@@ -16144,7 +16144,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 12cm",
     "sourceUrl": "https://pont.uz/product/1000144",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-安迪沃霍尔",
     "source": "pont",
@@ -16165,7 +16165,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol The Last Supper",
     "sourceUrl": "https://pont.uz/product/1017107",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1017113",
     "source": "pont",
@@ -16185,7 +16185,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Loopwheeler",
     "sourceUrl": "https://pont.uz/product/1017113",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-空山基京都套装",
     "source": "pont",
@@ -16205,7 +16205,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x HajimeSorayama x TYGA 100400",
     "sourceUrl": "https://pont.uz/product/1017294",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick007",
     "source": "pont",
@@ -16225,7 +16225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SORAARA 100400",
     "sourceUrl": "https://pont.uz/product/1024536",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bearbrick013",
     "source": "pont",
@@ -16244,7 +16244,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK ANDY WARHOL",
     "sourceUrl": "https://pont.uz/product/1024550",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-大番薯",
     "source": "pont",
@@ -16263,7 +16263,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1024563",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1025767",
     "source": "pont",
@@ -16284,7 +16284,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mika Ninagawa",
     "sourceUrl": "https://pont.uz/product/1025767",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-限定白千秋",
     "source": "pont",
@@ -16304,7 +16304,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY Innersect",
     "sourceUrl": "https://pont.uz/product/1025807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-红色爱心",
     "source": "pont",
@@ -16325,7 +16325,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Emotionally Unavailable CLEAR RED HEART EU",
     "sourceUrl": "https://pont.uz/product/1025822",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B@BY蓝色",
     "source": "pont",
@@ -16344,7 +16344,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY 400",
     "sourceUrl": "https://pont.uz/product/1025831",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-X-girl-2020",
     "source": "pont",
@@ -16363,7 +16363,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x X-girl 2020 1004001000 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1027343",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600168174",
     "source": "pont",
@@ -16379,7 +16379,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Series 40 24",
     "sourceUrl": "https://pont.uz/product/1027348",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-灰白米奇套装",
     "source": "pont",
@@ -16400,7 +16400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MICKEY MOUSE BW 2020 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1028972",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-芝麻街-OSCAR",
     "source": "pont",
@@ -16421,7 +16421,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OSCAR THE GROUCH",
     "sourceUrl": "https://pont.uz/product/1029422",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-拜伦",
     "source": "pont",
@@ -16440,7 +16440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK loft 100400",
     "sourceUrl": "https://pont.uz/product/1034976",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600222238",
     "source": "pont",
@@ -16456,7 +16456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1035254)",
     "sourceUrl": "https://pont.uz/product/1035254",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600231262",
     "source": "pont",
@@ -16472,7 +16472,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1036292)",
     "sourceUrl": "https://pont.uz/product/1036292",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-圣斗士星矢",
     "source": "pont",
@@ -16490,7 +16490,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1036322)",
     "sourceUrl": "https://pont.uz/product/1036322",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Rabbit-Chimtan",
     "source": "pont",
@@ -16509,7 +16509,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Rabbit Chimtan 100400",
     "sourceUrl": "https://pont.uz/product/1036331",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-青鬼忍",
     "source": "pont",
@@ -16528,7 +16528,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1036368)",
     "sourceUrl": "https://pont.uz/product/1036368",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-颠倒的富士",
     "source": "pont",
@@ -16548,7 +16548,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1036443)",
     "sourceUrl": "https://pont.uz/product/1036443",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956586434",
     "source": "pont",
@@ -16567,7 +16567,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY Secret Ver.",
     "sourceUrl": "https://pont.uz/product/1036448",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600259868",
     "source": "pont",
@@ -16583,7 +16583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NBA 70th Anniversary Edition 400",
     "sourceUrl": "https://pont.uz/product/1040350",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601045623",
     "source": "pont",
@@ -16599,7 +16599,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Krink",
     "sourceUrl": "https://pont.uz/product/1046017",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956584348",
     "source": "pont",
@@ -16618,7 +16618,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Oculus Orbus MADBALLS 100400",
     "sourceUrl": "https://pont.uz/product/1047269",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-玛丽莲梦露",
     "source": "pont",
@@ -16637,7 +16637,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Marilyn Monroe 100400",
     "sourceUrl": "https://pont.uz/product/1047382",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600309974",
     "source": "pont",
@@ -16653,7 +16653,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1047481)",
     "sourceUrl": "https://pont.uz/product/1047481",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1047488",
     "source": "pont",
@@ -16671,7 +16671,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Kidill Bear 100+400",
     "sourceUrl": "https://pont.uz/product/1047488",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-假面骑士龙骑",
     "source": "pont",
@@ -16690,7 +16690,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1052984)",
     "sourceUrl": "https://pont.uz/product/1052984",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-召唤猫镀银发射",
     "source": "pont",
@@ -16709,7 +16709,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1052993)",
     "sourceUrl": "https://pont.uz/product/1052993",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-田名网敬-1",
     "source": "pont",
@@ -16728,7 +16728,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1053157)",
     "sourceUrl": "https://pont.uz/product/1053157",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-田名网敬-2",
     "source": "pont",
@@ -16748,7 +16748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 70cm",
     "sourceUrl": "https://pont.uz/product/1053167",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600355777",
     "source": "pont",
@@ -16764,7 +16764,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean-Micheal Basquiat",
     "sourceUrl": "https://pont.uz/product/1053237",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-假面骑士新1号",
     "source": "pont",
@@ -16784,7 +16784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1053679)",
     "sourceUrl": "https://pont.uz/product/1053679",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-假面超人",
     "source": "pont",
@@ -16804,7 +16804,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1053698)",
     "sourceUrl": "https://pont.uz/product/1053698",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-赤鬼忍",
     "source": "pont",
@@ -16824,7 +16824,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1053703",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫装玩偶",
     "source": "pont",
@@ -16846,7 +16846,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1054020)",
     "sourceUrl": "https://pont.uz/product/1054020",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-福助镀金",
     "source": "pont",
@@ -16865,7 +16865,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1054066)",
     "sourceUrl": "https://pont.uz/product/1054066",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600362395",
     "source": "pont",
@@ -16881,7 +16881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Chocolat Framboise 2017 100400",
     "sourceUrl": "https://pont.uz/product/1054099",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-彩色玻璃树",
     "source": "pont",
@@ -16897,7 +16897,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2016 Xmas Stained-glass tree",
     "sourceUrl": "https://pont.uz/product/1054121",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600364394",
     "source": "pont",
@@ -16913,7 +16913,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Cookie Monster",
     "sourceUrl": "https://pont.uz/product/1054361",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-超人",
     "source": "pont",
@@ -16932,7 +16932,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Superman",
     "sourceUrl": "https://pont.uz/product/1054599",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600366338",
     "source": "pont",
@@ -16948,7 +16948,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1054605)",
     "sourceUrl": "https://pont.uz/product/1054605",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Monchhichi蒙奇奇",
     "source": "pont",
@@ -16966,7 +16966,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Monchhichi 400",
     "sourceUrl": "https://pont.uz/product/1054615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-钻石富士山",
     "source": "pont",
@@ -16985,7 +16985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1054620)",
     "sourceUrl": "https://pont.uz/product/1054620",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-凯撒",
     "source": "pont",
@@ -17003,7 +17003,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1055131)",
     "sourceUrl": "https://pont.uz/product/1055131",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-cornelius",
     "source": "pont",
@@ -17022,7 +17022,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Cornelius 400",
     "sourceUrl": "https://pont.uz/product/1055171",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600371391",
     "source": "pont",
@@ -17038,7 +17038,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1055224)",
     "sourceUrl": "https://pont.uz/product/1055224",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600372179",
     "source": "pont",
@@ -17054,7 +17054,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mika ninagawa Leather Rose",
     "sourceUrl": "https://pont.uz/product/1055382",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-达斯维达-全息版",
     "source": "pont",
@@ -17070,7 +17070,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1056542",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-First-波巴费特",
     "source": "pont",
@@ -17090,7 +17090,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK First Appearance 4001000 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1056621",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600381953",
     "source": "pont",
@@ -17106,7 +17106,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1056756",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1056766",
     "source": "pont",
@@ -17125,7 +17125,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Soldier Ape 400",
     "sourceUrl": "https://pont.uz/product/1056766",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-Katie",
     "source": "pont",
@@ -17144,7 +17144,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Katie 100400",
     "sourceUrl": "https://pont.uz/product/1057002",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-圣诞杰克",
     "source": "pont",
@@ -17165,7 +17165,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Disney Snata Jack 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1057081",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-R2D2",
     "source": "pont",
@@ -17186,7 +17186,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Star Wars R2-D2 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1057547",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-凯斯·哈林",
     "source": "pont",
@@ -17204,7 +17204,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Keith Haring 2 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1057807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-FDMTL",
     "source": "pont",
@@ -17223,7 +17223,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "FDMTL x BERBRICK 100+400",
     "sourceUrl": "https://pont.uz/product/1058125",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-碇真嗣初号机组合装",
     "source": "pont",
@@ -17244,7 +17244,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1058363)",
     "sourceUrl": "https://pont.uz/product/1058363",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600394333",
     "source": "pont",
@@ -17260,7 +17260,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Space Suit Green Helmet-Orange Suit",
     "sourceUrl": "https://pont.uz/product/1058425",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-猫王",
     "source": "pont",
@@ -17279,7 +17279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Elvis Presley 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1058429",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600394418",
     "source": "pont",
@@ -17295,7 +17295,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Sacai 2019",
     "sourceUrl": "https://pont.uz/product/1058443",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600395046",
     "source": "pont",
@@ -17311,7 +17311,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK General Ursus",
     "sourceUrl": "https://pont.uz/product/1058545",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-赤富士",
     "source": "pont",
@@ -17329,7 +17329,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1059540)",
     "sourceUrl": "https://pont.uz/product/1059540",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Ted泰迪-1",
     "source": "pont",
@@ -17345,7 +17345,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK TED 70cm",
     "sourceUrl": "https://pont.uz/product/1059574",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600416000",
     "source": "pont",
@@ -17361,7 +17361,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Peko Milky 65",
     "sourceUrl": "https://pont.uz/product/1061083",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Basquiat-1",
     "source": "pont",
@@ -17382,7 +17382,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jean Michel Basquiat 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1061197",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600417165",
     "source": "pont",
@@ -17398,7 +17398,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1061225)",
     "sourceUrl": "https://pont.uz/product/1061225",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Camo",
     "source": "pont",
@@ -17419,7 +17419,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol Camo 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1061248",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600418131",
     "source": "pont",
@@ -17435,7 +17435,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK betty boop 1004001000",
     "sourceUrl": "https://pont.uz/product/1061347",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956580624",
     "source": "pont",
@@ -17454,7 +17454,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Atmos x UBIQ x BERBRICK 100+400",
     "sourceUrl": "https://pont.uz/product/1065522",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600450291",
     "source": "pont",
@@ -17470,7 +17470,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Fragment Clear",
     "sourceUrl": "https://pont.uz/product/1065526",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600537126",
     "source": "pont",
@@ -17486,7 +17486,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1076983)",
     "sourceUrl": "https://pont.uz/product/1076983",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-CUNE",
     "source": "pont",
@@ -17505,7 +17505,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK CUNE T 100+400",
     "sourceUrl": "https://pont.uz/product/1076996",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-藤原浩米奇",
     "source": "pont",
@@ -17525,7 +17525,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mickey Mouse Reverse Fragment Design",
     "sourceUrl": "https://pont.uz/product/1077141",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600538142",
     "source": "pont",
@@ -17541,7 +17541,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Peanuts Charlie Brown",
     "sourceUrl": "https://pont.uz/product/1077148",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600563044",
     "source": "pont",
@@ -17557,7 +17557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "PUNK x BERBRICK DRUNKERS 4001000",
     "sourceUrl": "https://pont.uz/product/1080618",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600567218",
     "source": "pont",
@@ -17573,7 +17573,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NYBRICK 100400",
     "sourceUrl": "https://pont.uz/product/1081310",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600568372",
     "source": "pont",
@@ -17589,7 +17589,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK WF FASHION 2019",
     "sourceUrl": "https://pont.uz/product/1081509",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-灰色复古",
     "source": "pont",
@@ -17613,7 +17613,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mickey Mouse 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1083208",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DSPTCH",
     "source": "pont",
@@ -17636,7 +17636,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DSPTCH 100400",
     "sourceUrl": "https://pont.uz/product/1083232",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-金色兔子",
     "source": "pont",
@@ -17653,7 +17653,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK RBRICK",
     "sourceUrl": "https://pont.uz/product/1083270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600581912",
     "source": "pont",
@@ -17669,7 +17669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1083341)",
     "sourceUrl": "https://pont.uz/product/1083341",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1083401",
     "source": "pont",
@@ -17688,7 +17688,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x atmos Reverse Elephant",
     "sourceUrl": "https://pont.uz/product/1083401",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-b熊-豆腐人",
     "source": "pont",
@@ -17708,7 +17708,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2 28cm70cm",
     "sourceUrl": "https://pont.uz/product/1083414",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-18米妮",
     "source": "pont",
@@ -17726,7 +17726,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Minnie Mouse 2018 4001000",
     "sourceUrl": "https://pont.uz/product/1083525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-贺茂港",
     "source": "pont",
@@ -17746,7 +17746,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Hyuuga Kojiro 100+400",
     "sourceUrl": "https://pont.uz/product/1100343",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1100353",
     "source": "pont",
@@ -17765,7 +17765,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pop Team Epic 100+100",
     "sourceUrl": "https://pont.uz/product/1100353",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FLYBOY",
     "source": "pont",
@@ -17784,7 +17784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Hebru Brantley Flyboy 2 400",
     "sourceUrl": "https://pont.uz/product/1100553",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PhilFrost-4",
     "source": "pont",
@@ -17805,7 +17805,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Phil Frost 1000",
     "sourceUrl": "https://pont.uz/product/1100558",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-mika玫瑰",
     "source": "pont",
@@ -17825,7 +17825,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Mika Ninagawa Rose 100400",
     "sourceUrl": "https://pont.uz/product/1100826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2017圣诞限定",
     "source": "pont",
@@ -17845,7 +17845,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Xmas Stained Glass 2017 100400",
     "sourceUrl": "https://pont.uz/product/1100846",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Pogola-DAN",
     "source": "pont",
@@ -17868,7 +17868,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pogola DAN 400 28cm",
     "sourceUrl": "https://pont.uz/product/1100854",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE红蜘蛛",
     "source": "pont",
@@ -17887,7 +17887,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1102996)",
     "sourceUrl": "https://pont.uz/product/1102996",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-电镀威震天",
     "source": "pont",
@@ -17908,7 +17908,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1103304)",
     "sourceUrl": "https://pont.uz/product/1103304",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-小奇子",
     "source": "pont",
@@ -17928,7 +17928,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1103488)",
     "sourceUrl": "https://pont.uz/product/1103488",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1103589",
     "source": "pont",
@@ -17947,7 +17947,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MAD BALLS Skull Face 100+400",
     "sourceUrl": "https://pont.uz/product/1103589",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-美乐蒂酷洛米",
     "source": "pont",
@@ -17967,7 +17967,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK RBBRICK MY MELODY Kuromi 2 100",
     "sourceUrl": "https://pont.uz/product/1111283",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-空山基兔子银",
     "source": "pont",
@@ -17988,7 +17988,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x HajimeSorayama RBBRICK Sexy Robot Gold",
     "sourceUrl": "https://pont.uz/product/1111337",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600787986",
     "source": "pont",
@@ -18004,7 +18004,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NYBRICK 100400",
     "sourceUrl": "https://pont.uz/product/1111400",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600809830",
     "source": "pont",
@@ -18020,7 +18020,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OASIS White",
     "sourceUrl": "https://pont.uz/product/1114605",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-东京cola",
     "source": "pont",
@@ -18040,7 +18040,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Coca-Cola x atmos 100400",
     "sourceUrl": "https://pont.uz/product/1114727",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-不二家荧光绿",
     "source": "pont",
@@ -18059,7 +18059,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x",
     "sourceUrl": "https://pont.uz/product/1114741",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600810988",
     "source": "pont",
@@ -18075,7 +18075,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 4530956588698)",
     "sourceUrl": "https://pont.uz/product/1114785",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-木制CHESS猫",
     "source": "pont",
@@ -18093,7 +18093,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NY@BRICK CHESS Cat",
     "sourceUrl": "https://pont.uz/product/1114800",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-干支鼠",
     "source": "pont",
@@ -18112,7 +18112,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1131796)",
     "sourceUrl": "https://pont.uz/product/1131796",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Molly-Bee",
     "source": "pont",
@@ -18131,7 +18131,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Molly Bee 2018 100400",
     "sourceUrl": "https://pont.uz/product/1134611",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Molly-Bear",
     "source": "pont",
@@ -18149,7 +18149,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Molly Bear 2018 100400",
     "sourceUrl": "https://pont.uz/product/1134614",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-瑞克和莫蒂100%",
     "source": "pont",
@@ -18167,7 +18167,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Bait Rick and Morty 100",
     "sourceUrl": "https://pont.uz/product/1135134",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-金眯眼开运超合金",
     "source": "pont",
@@ -18186,7 +18186,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1138717)",
     "sourceUrl": "https://pont.uz/product/1138717",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600963120",
     "source": "pont",
@@ -18202,7 +18202,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Daft Punk 100+100",
     "sourceUrl": "https://pont.uz/product/1138772",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蠢朋克超合金白",
     "source": "pont",
@@ -18220,7 +18220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Daft Punk 200",
     "sourceUrl": "https://pont.uz/product/1138818",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600994190",
     "source": "pont",
@@ -18236,7 +18236,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT so hi salute 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1143671",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Multicolor400",
     "source": "pont",
@@ -18255,7 +18255,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Multicolor 400",
     "sourceUrl": "https://pont.uz/product/1145811",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-天空树sea",
     "source": "pont",
@@ -18274,7 +18274,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Sky Tree Town Sea 100400",
     "sourceUrl": "https://pont.uz/product/1145841",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1145870",
     "source": "pont",
@@ -18293,7 +18293,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MARUKO BAND 100",
     "sourceUrl": "https://pont.uz/product/1145870",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝色天空",
     "source": "pont",
@@ -18312,7 +18312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ANA 100400",
     "sourceUrl": "https://pont.uz/product/1151901",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-枫叶千秋",
     "source": "pont",
@@ -18334,7 +18334,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY",
     "sourceUrl": "https://pont.uz/product/1176258",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-STUART",
     "source": "pont",
@@ -18357,7 +18357,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK STUART 4001000",
     "sourceUrl": "https://pont.uz/product/1177646",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4530956589992",
     "source": "pont",
@@ -18378,7 +18378,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MISHKA Madballs",
     "sourceUrl": "https://pont.uz/product/1186331",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-YURINO",
     "source": "pont",
@@ -18397,7 +18397,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x X-girl x YURINO E-girls 100400",
     "sourceUrl": "https://pont.uz/product/1186337",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-空山基超合银",
     "source": "pont",
@@ -18417,7 +18417,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK HAJIME SORAYAMA",
     "sourceUrl": "https://pont.uz/product/1186341",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-空山基米奇红",
     "source": "pont",
@@ -18437,7 +18437,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK FUTURE MICKEY",
     "sourceUrl": "https://pont.uz/product/1186346",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-失陷猩球100",
     "source": "pont",
@@ -18456,7 +18456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK General Ursus+Soldier Ape 2 100",
     "sourceUrl": "https://pont.uz/product/1188019",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Cornelius+Zira",
     "source": "pont",
@@ -18475,7 +18475,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Cornelius+Zira 2 100",
     "sourceUrl": "https://pont.uz/product/1188031",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-奥特曼+杰顿",
     "source": "pont",
@@ -18494,7 +18494,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1188048)",
     "sourceUrl": "https://pont.uz/product/1188048",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-序初号机+碇真嗣",
     "source": "pont",
@@ -18514,7 +18514,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1216325)",
     "sourceUrl": "https://pont.uz/product/1216325",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-初号机觉醒版",
     "source": "pont",
@@ -18532,7 +18532,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1216342",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-8特赏",
     "source": "pont",
@@ -18551,7 +18551,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BB-8",
     "sourceUrl": "https://pont.uz/product/1216354",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-汤吞",
     "source": "pont",
@@ -18572,7 +18572,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1220636)",
     "sourceUrl": "https://pont.uz/product/1220636",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-安娜苏蜷川实花",
     "source": "pont",
@@ -18593,7 +18593,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ANNA SUI x MMika Ninagawa",
     "sourceUrl": "https://pont.uz/product/1220651",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-凯斯哈林-国旗",
     "source": "pont",
@@ -18610,7 +18610,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Keith Haring DesignerCon 7cm28cm70cm",
     "sourceUrl": "https://pont.uz/product/1232337",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Greeting-结婚2",
     "source": "pont",
@@ -18629,7 +18629,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Greeting 2 100+100",
     "sourceUrl": "https://pont.uz/product/1232338",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫开运黑色",
     "source": "pont",
@@ -18650,7 +18650,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Fujiya 招财猫 Black",
     "sourceUrl": "https://pont.uz/product/1234514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-午马",
     "source": "pont",
@@ -18669,7 +18669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1242715)",
     "sourceUrl": "https://pont.uz/product/1242715",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Greeting1",
     "source": "pont",
@@ -18691,7 +18691,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Greeting 1 PLUS 2",
     "sourceUrl": "https://pont.uz/product/1242734",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝黄背带",
     "source": "pont",
@@ -18709,7 +18709,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK HELLO KITTY 400",
     "sourceUrl": "https://pont.uz/product/1242762",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-查理布朗初代红",
     "source": "pont",
@@ -18728,7 +18728,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Peanuts Charlie Brown 400",
     "sourceUrl": "https://pont.uz/product/1242763",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-荷马辛普森+巴特辛普森",
     "source": "pont",
@@ -18748,7 +18748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1263640)",
     "sourceUrl": "https://pont.uz/product/1263640",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-活了100万次的猫",
     "source": "pont",
@@ -18767,7 +18767,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1268383)",
     "sourceUrl": "https://pont.uz/product/1268383",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招福白",
     "source": "pont",
@@ -18784,7 +18784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1274796)",
     "sourceUrl": "https://pont.uz/product/1274796",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601820810",
     "source": "pont",
@@ -18800,7 +18800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Snoopy Marbles",
     "sourceUrl": "https://pont.uz/product/1274797",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601820699",
     "source": "pont",
@@ -18816,7 +18816,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Betty Boop 100+4001000",
     "sourceUrl": "https://pont.uz/product/1274804",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0254",
     "source": "pont",
@@ -18835,7 +18835,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 1984 28cm",
     "sourceUrl": "https://pont.uz/product/1274925",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-结婚4",
     "source": "pont",
@@ -18853,7 +18853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 4 PLUS 100400 7cm28cm",
     "sourceUrl": "https://pont.uz/product/1274937",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0214",
     "source": "pont",
@@ -18876,7 +18876,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Simpsons Cyclops",
     "sourceUrl": "https://pont.uz/product/1319603",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-无敌掌门狗",
     "source": "pont",
@@ -18895,7 +18895,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Gromit",
     "sourceUrl": "https://pont.uz/product/1319604",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4902555158150",
     "source": "pont",
@@ -18914,7 +18914,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x ANNA SUI 7cm28cm",
     "sourceUrl": "https://pont.uz/product/1319628",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-豆腐机器人",
     "source": "pont",
@@ -18934,7 +18934,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Devilrobots TO-TU ROBO",
     "sourceUrl": "https://pont.uz/product/1346637",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4902555158112",
     "source": "pont",
@@ -18956,7 +18956,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x",
     "sourceUrl": "https://pont.uz/product/1367612",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602435306",
     "source": "pont",
@@ -18972,7 +18972,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "MESM x BE@RBRICK Tokyo Waves 2020",
     "sourceUrl": "https://pont.uz/product/1381798",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MEDICOM玩具",
     "source": "pont",
@@ -18993,7 +18993,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MEDICOM TOY PLUS SILVER CHROME Ver.",
     "sourceUrl": "https://pont.uz/product/1429402",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CAMO-迷彩",
     "source": "pont",
@@ -19009,7 +19009,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE CAMO 1 100 24",
     "sourceUrl": "https://pont.uz/product/1429417",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-东京镀银",
     "source": "pont",
@@ -19028,7 +19028,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1498777)",
     "sourceUrl": "https://pont.uz/product/1498777",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-机械锡熊",
     "source": "pont",
@@ -19047,7 +19047,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Royal Selangor Steampunk Gold",
     "sourceUrl": "https://pont.uz/product/1498778",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫-梅花镀金",
     "source": "pont",
@@ -19065,7 +19065,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1498785)",
     "sourceUrl": "https://pont.uz/product/1498785",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫发光",
     "source": "pont",
@@ -19084,7 +19084,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1498787)",
     "sourceUrl": "https://pont.uz/product/1498787",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-东京镀金",
     "source": "pont",
@@ -19102,7 +19102,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1498788)",
     "sourceUrl": "https://pont.uz/product/1498788",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE太空入侵者",
     "source": "pont",
@@ -19123,7 +19123,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SPACE INVADERS 1000",
     "sourceUrl": "https://pont.uz/product/1498804",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-假面骑士新1号-1000%",
     "source": "pont",
@@ -19141,7 +19141,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1568910)",
     "sourceUrl": "https://pont.uz/product/1568910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CHUCKY",
     "source": "pont",
@@ -19160,7 +19160,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Child's Play CHUCKY",
     "sourceUrl": "https://pont.uz/product/1568954",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-bb-ryan",
     "source": "pont",
@@ -19178,7 +19178,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x KAKAO FRIENDS ryan 1004001000",
     "sourceUrl": "https://pont.uz/product/1622507",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-豆腐机器人-2",
     "source": "pont",
@@ -19196,7 +19196,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Devilrobots TO-TU ROBO 100+400",
     "sourceUrl": "https://pont.uz/product/1628474",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫-镀白",
     "source": "pont",
@@ -19215,7 +19215,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1643273)",
     "sourceUrl": "https://pont.uz/product/1643273",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝透云朵",
     "source": "pont",
@@ -19235,7 +19235,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x SMFK Peter Paquin 100400",
     "sourceUrl": "https://pont.uz/product/1663048",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A3051769",
     "source": "pont",
@@ -19255,7 +19255,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. A3051769)",
     "sourceUrl": "https://pont.uz/product/1685499",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NBA-100-70th",
     "source": "pont",
@@ -19274,7 +19274,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK NBA 70 6 100",
     "sourceUrl": "https://pont.uz/product/1685575",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BT21",
     "source": "pont",
@@ -19296,7 +19296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK BT21 10",
     "sourceUrl": "https://pont.uz/product/1685593",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-M系列相机",
     "source": "pont",
@@ -19320,7 +19320,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x LEICA M",
     "sourceUrl": "https://pont.uz/product/1766364",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-西瓜100%+400%/1000%",
     "source": "pont",
@@ -19340,7 +19340,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CLOT Watermelon Series 2",
     "sourceUrl": "https://pont.uz/product/1776900",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-LW100%",
     "source": "pont",
@@ -19359,7 +19359,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK LOOPWHEELER 100",
     "sourceUrl": "https://pont.uz/product/1790588",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1794727",
     "source": "pont",
@@ -19378,7 +19378,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1794727)",
     "sourceUrl": "https://pont.uz/product/1794727",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-STÜSSY100%/1000%",
     "source": "pont",
@@ -19399,7 +19399,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK STSSY 35 1001000",
     "sourceUrl": "https://pont.uz/product/1817881",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-尼农100%",
     "source": "pont",
@@ -19418,7 +19418,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK No.000LINON-WF LINON 100",
     "sourceUrl": "https://pont.uz/product/1840415",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-巴麻美100%",
     "source": "pont",
@@ -19437,7 +19437,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK No.000MM MAMI 100",
     "sourceUrl": "https://pont.uz/product/1840483",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-生日快乐PLUS1000%",
     "source": "pont",
@@ -19457,7 +19457,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PLUS 70cm",
     "sourceUrl": "https://pont.uz/product/1846008",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-白绿100%+400%/1000%",
     "source": "pont",
@@ -19478,7 +19478,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1846022)",
     "sourceUrl": "https://pont.uz/product/1846022",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-GARIGARIKUN100%",
     "source": "pont",
@@ -19497,7 +19497,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK No.000 GARIGARIKUN 100",
     "sourceUrl": "https://pont.uz/product/1851212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-加勒比海盗400%",
     "source": "pont",
@@ -19516,7 +19516,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Pirates of the Caribbean 400",
     "sourceUrl": "https://pont.uz/product/1861257",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TRFO02",
     "source": "pont",
@@ -19535,7 +19535,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK TRANSFORMERS BUMBLEBEE +BARRICADE 2 7.5cm",
     "sourceUrl": "https://pont.uz/product/1874618",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PUFT400%",
     "source": "pont",
@@ -19554,7 +19554,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK STAY PUFT MARSHMALLOW MAN puft 400",
     "sourceUrl": "https://pont.uz/product/1879165",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-摄像机不要停100%",
     "source": "pont",
@@ -19573,7 +19573,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK ONE CUT OF THE DEAD 100",
     "sourceUrl": "https://pont.uz/product/1879366",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-GD04-100%",
     "source": "pont",
@@ -19592,7 +19592,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. GD04-100%)",
     "sourceUrl": "https://pont.uz/product/1879997",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DAFTPUNK2只套装100%",
     "source": "pont",
@@ -19611,7 +19611,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK DAFT PUNK 2 100",
     "sourceUrl": "https://pont.uz/product/1896332",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-StevenHarrington1000%",
     "source": "pont",
@@ -19630,7 +19630,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Steven Harrington 70cm",
     "sourceUrl": "https://pont.uz/product/1905938",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PLANET",
     "source": "pont",
@@ -19647,7 +19647,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK SAIKO OTAKE PLANET 100400",
     "sourceUrl": "https://pont.uz/product/1970185",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-皇家雪兰莪",
     "source": "pont",
@@ -19666,7 +19666,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 1970336)",
     "sourceUrl": "https://pont.uz/product/1970336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BADMOOD100％+400％",
     "source": "pont",
@@ -19685,7 +19685,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x atmos BADMOOD",
     "sourceUrl": "https://pont.uz/product/1970393",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑铬千秋",
     "source": "pont",
@@ -19704,7 +19704,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY CLEAR BLACK CHROME",
     "sourceUrl": "https://pont.uz/product/1970496",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0097",
     "source": "pont",
@@ -19723,7 +19723,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK CASPER",
     "sourceUrl": "https://pont.uz/product/1970545",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Piet-Mondrian",
     "source": "pont",
@@ -19742,7 +19742,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Piet Mondrian 100+400",
     "sourceUrl": "https://pont.uz/product/1970583",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0043-1",
     "source": "pont",
@@ -19760,7 +19760,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Banksy MONKEY SIGN",
     "sourceUrl": "https://pont.uz/product/1975450",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Magritte-1000%",
     "source": "pont",
@@ -19779,7 +19779,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Rene Magritte 1965",
     "sourceUrl": "https://pont.uz/product/1976189",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-UFO-1000%",
     "source": "pont",
@@ -19797,7 +19797,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK U.F.O. 70cm",
     "sourceUrl": "https://pont.uz/product/1976276",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Piet-Mondrian-1000%",
     "source": "pont",
@@ -19817,7 +19817,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Piet Mondrian 70cm",
     "sourceUrl": "https://pont.uz/product/1976334",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JIMMYCHOO-1000%",
     "source": "pont",
@@ -19837,7 +19837,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x Jimmy Choo",
     "sourceUrl": "https://pont.uz/product/1977099",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1982573",
     "source": "pont",
@@ -19856,7 +19856,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK STANDARD CALIFORNIA 100",
     "sourceUrl": "https://pont.uz/product/1982573",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-GIZMO-100%",
     "source": "pont",
@@ -19876,7 +19876,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MUVEIL GREMLINS GIZMO 100",
     "sourceUrl": "https://pont.uz/product/1988030",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-彩色-双色-A",
     "source": "pont",
@@ -19893,7 +19893,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK AROMA ORNAMENT No.0 -A 12cm",
     "sourceUrl": "https://pont.uz/product/2012964",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-彩色-双色-C",
     "source": "pont",
@@ -19911,7 +19911,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK AROMA ORNAMENT No.0 -C 12cm",
     "sourceUrl": "https://pont.uz/product/2012996",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-彩色-双色-D",
     "source": "pont",
@@ -19930,7 +19930,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK AROMA ORNAMENT No.0 -D 12cm",
     "sourceUrl": "https://pont.uz/product/2013195",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-超合金银色-200%",
     "source": "pont",
@@ -19949,7 +19949,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE CAMO SHARK 200",
     "sourceUrl": "https://pont.uz/product/2026514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-德川家康-100%",
     "source": "pont",
@@ -19969,7 +19969,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2032590)",
     "sourceUrl": "https://pont.uz/product/2032590",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-上杉谦信-100%",
     "source": "pont",
@@ -19990,7 +19990,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2032610)",
     "sourceUrl": "https://pont.uz/product/2032610",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-松野一松-睡衣版本",
     "source": "pont",
@@ -20009,7 +20009,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2053242)",
     "sourceUrl": "https://pont.uz/product/2053242",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-万圣节-透明橙色",
     "source": "pont",
@@ -20029,7 +20029,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Halloween 2014 100%",
     "sourceUrl": "https://pont.uz/product/2064030",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80年代-100%",
     "source": "pont",
@@ -20048,7 +20048,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Andy Warhol 80 100",
     "sourceUrl": "https://pont.uz/product/2082462",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-不二家-玩偶装",
     "source": "pont",
@@ -20067,7 +20067,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Peko Poko 2 100",
     "sourceUrl": "https://pont.uz/product/2087706",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-芝加哥白袜队100%+400%",
     "source": "pont",
@@ -20085,7 +20085,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x F.C.R.B. x MLB CHICAGO WHITE SOX 100400",
     "sourceUrl": "https://pont.uz/product/2096308",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2096346",
     "source": "pont",
@@ -20103,7 +20103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK F.C.R.B. x MLB (ALL TEAM)",
     "sourceUrl": "https://pont.uz/product/2096346",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2096628",
     "source": "pont",
@@ -20122,7 +20122,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK atmos Dalmatian",
     "sourceUrl": "https://pont.uz/product/2096628",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑色千秋",
     "source": "pont",
@@ -20141,7 +20141,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BBY",
     "sourceUrl": "https://pont.uz/product/2096872",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PINKGOLDCHROME粉金铬",
     "source": "pont",
@@ -20159,7 +20159,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MEDICOM TOY PLUS PINK GOLD CHROME Ver. 1000",
     "sourceUrl": "https://pont.uz/product/2096940",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-粉金铬100%+400%",
     "source": "pont",
@@ -20178,7 +20178,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MEDICOM TOY PLUS Pink Gold Chrome Ver.",
     "sourceUrl": "https://pont.uz/product/2097152",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-大眼仔米奇1000％",
     "source": "pont",
@@ -20197,7 +20197,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Javier Calleja MICKEY MOUSE 1000",
     "sourceUrl": "https://pont.uz/product/2097187",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-米妮-1000%",
     "source": "pont",
@@ -20216,7 +20216,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MINNIE MOUSE",
     "sourceUrl": "https://pont.uz/product/2097502",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-田名网敬一米老鼠100％+400％",
     "source": "pont",
@@ -20235,7 +20235,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MICKEY MOUSE 100400",
     "sourceUrl": "https://pont.uz/product/2097867",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-大眼仔米奇100%+400%",
     "source": "pont",
@@ -20254,7 +20254,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Javier Calleja MICKEY MOUSE 100400",
     "sourceUrl": "https://pont.uz/product/2097973",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-蓝染千秋-100%+400%",
     "source": "pont",
@@ -20273,7 +20273,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MY FIRST BABY BLUE INNERSECT 2021 7cm28cm",
     "sourceUrl": "https://pont.uz/product/2107031",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SUBARU-香槟色",
     "source": "pont",
@@ -20293,7 +20293,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x TOKYO TOWER SUBARU360 60 2 100",
     "sourceUrl": "https://pont.uz/product/2131581",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Marni-1000%",
     "source": "pont",
@@ -20313,7 +20313,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x MARNI",
     "sourceUrl": "https://pont.uz/product/2143122",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-happy-达摩-粉色",
     "source": "pont",
@@ -20333,7 +20333,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Happy 70",
     "sourceUrl": "https://pont.uz/product/2160915",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CARS2-100%",
     "source": "pont",
@@ -20353,7 +20353,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. CARS2-100%)",
     "sourceUrl": "https://pont.uz/product/2165862",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-星矢-1000%",
     "source": "pont",
@@ -20372,7 +20372,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2223405)",
     "sourceUrl": "https://pont.uz/product/2223405",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FUTUREMICKEY-1000%",
     "source": "pont",
@@ -20391,7 +20391,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK FUTURE MICKEY 2021 70cm",
     "sourceUrl": "https://pont.uz/product/2223412",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-干支寅-100%",
     "source": "pont",
@@ -20410,7 +20410,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2223716)",
     "sourceUrl": "https://pont.uz/product/2223716",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫金运镀金-400%",
     "source": "pont",
@@ -20429,7 +20429,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2223733)",
     "sourceUrl": "https://pont.uz/product/2223733",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MULTI-#2-400%",
     "source": "pont",
@@ -20448,7 +20448,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE 28 MULTI 400",
     "sourceUrl": "https://pont.uz/product/2223767",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MULTI-#3-400%",
     "source": "pont",
@@ -20466,7 +20466,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE(R) CAMO MULTI 400 28",
     "sourceUrl": "https://pont.uz/product/2223780",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MULTI-#2-1000%",
     "source": "pont",
@@ -20485,7 +20485,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE(R) CAMO MULTI 28",
     "sourceUrl": "https://pont.uz/product/2223818",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-RAT-FINK-1000%",
     "source": "pont",
@@ -20505,7 +20505,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK RAT FINK 1000",
     "sourceUrl": "https://pont.uz/product/2224769",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-STEAL-YOUR-FACE-1000%",
     "source": "pont",
@@ -20524,7 +20524,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK GRATEFUL DEAD STEAL YOUR FACE",
     "sourceUrl": "https://pont.uz/product/2225610",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2225671",
     "source": "pont",
@@ -20542,7 +20542,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 1000 20DEEP CHROME Ver. 70cm",
     "sourceUrl": "https://pont.uz/product/2225671",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NEIGHBORHOOD-1000%",
     "source": "pont",
@@ -20564,7 +20564,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x NEIGHBORHOOD 1000 70cm",
     "sourceUrl": "https://pont.uz/product/2225683",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Dogs-100%+400%",
     "source": "pont",
@@ -20583,7 +20583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Dogs",
     "sourceUrl": "https://pont.uz/product/2225686",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-20周年纪念模型-1000%",
     "source": "pont",
@@ -20602,7 +20602,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 20th Anniversary Model 20",
     "sourceUrl": "https://pont.uz/product/2225692",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25周年纪念模型-100%+400%",
     "source": "pont",
@@ -20620,7 +20620,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 25th Anniversary Model Electroplated Gold",
     "sourceUrl": "https://pont.uz/product/2225695",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PORTERTANKER-1000%",
     "source": "pont",
@@ -20639,7 +20639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PORTER TANKER IRON BLUE Special Edition",
     "sourceUrl": "https://pont.uz/product/2225739",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PORTERTANKER-100%+400%",
     "source": "pont",
@@ -20657,7 +20657,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK PORTER TANKER IRON BLUE Special Edition 100400",
     "sourceUrl": "https://pont.uz/product/2225759",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0084",
     "source": "pont",
@@ -20678,7 +20678,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OASIS KNEBWORTH 1996 Noel Gallagher",
     "sourceUrl": "https://pont.uz/product/2225775",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BB-0085",
     "source": "pont",
@@ -20699,7 +20699,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK OASIS KNEBWORTH 1996 Noel Gallagher 1000",
     "sourceUrl": "https://pont.uz/product/2225787",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-皮卡丘-电镀版-100%+400%",
     "source": "pont",
@@ -20718,7 +20718,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 7cm28cm",
     "sourceUrl": "https://pont.uz/product/2225789",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-PEKO牛奶装-100%+400%",
     "source": "pont",
@@ -20737,7 +20737,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 70 Peko 100400",
     "sourceUrl": "https://pont.uz/product/2225881",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-电镀泼墨-1000%",
     "source": "pont",
@@ -20756,7 +20756,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Jackson Pollock",
     "sourceUrl": "https://pont.uz/product/2225900",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-初号机-铬版-1000%",
     "source": "pont",
@@ -20774,7 +20774,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2225982)",
     "sourceUrl": "https://pont.uz/product/2225982",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Skywalker-1000％",
     "source": "pont",
@@ -20793,7 +20793,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK C-3PO TM The Rise of Skywalker Ver. C-3PO",
     "sourceUrl": "https://pont.uz/product/2226024",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-老夫子农历新年-1000%",
     "source": "pont",
@@ -20815,7 +20815,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 70cm",
     "sourceUrl": "https://pont.uz/product/2283153",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A11662412",
     "source": "pont",
@@ -20834,7 +20834,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "JPX x BERBRICK THAILAND TOY EXPO2021 100+400",
     "sourceUrl": "https://pont.uz/product/2288318",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-迪克弗里德-100%",
     "source": "pont",
@@ -20853,7 +20853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK UFO 100",
     "sourceUrl": "https://pont.uz/product/2292511",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-SGT-100%",
     "source": "pont",
@@ -20871,7 +20871,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK Xmas Stained-glass tree 2016 100",
     "sourceUrl": "https://pont.uz/product/2296662",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MIYAGI-DO-KARATE-1000%",
     "source": "pont",
@@ -20890,7 +20890,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK MIYAGI DO KARATE 70cm",
     "sourceUrl": "https://pont.uz/product/2329119",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-擎天柱红色-200%",
     "source": "pont",
@@ -20910,7 +20910,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x BAPE 14.5cm",
     "sourceUrl": "https://pont.uz/product/2329132",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫福入夜光",
     "source": "pont",
@@ -20931,7 +20931,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 28cm",
     "sourceUrl": "https://pont.uz/product/2330343",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HAJIMESORAYAMAGOLD超合金",
     "source": "pont",
@@ -20950,7 +20950,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2G HAJIME SORAYAMA GOLD 14.5cm",
     "sourceUrl": "https://pont.uz/product/2330529",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-紫龙-100％+400％",
     "source": "pont",
@@ -20968,7 +20968,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK (арт. 2433338)",
     "sourceUrl": "https://pont.uz/product/2433338",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-招财猫镀银发光-1000%",
     "source": "pont",
@@ -20987,7 +20987,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 70cm",
     "sourceUrl": "https://pont.uz/product/2433380",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Anniversary-100％+400％",
     "source": "pont",
@@ -21008,7 +21008,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x CASETIFY 10th Anniversary 100400",
     "sourceUrl": "https://pont.uz/product/2433412",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Coffee-milky-100％+400％",
     "source": "pont",
@@ -21027,7 +21027,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK x PEKO Coffee Milky潮流公仔",
     "sourceUrl": "https://pont.uz/product/2433420",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-MOHAWK-1000%",
     "source": "pont",
@@ -21047,7 +21047,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK 2 MOHAWK 70cm",
     "sourceUrl": "https://pont.uz/product/2433674",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-红蜘蛛100％+400％",
     "source": "pont",
@@ -21066,5 +21066,5 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BE@RBRICK TRANSFORMERS STARSCREAM 100+400",
     "sourceUrl": "https://pont.uz/product/2433860",
     "gender": "unisex"
-  },
+  }
 ];

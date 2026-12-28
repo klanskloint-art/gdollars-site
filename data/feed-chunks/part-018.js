@@ -27,7 +27,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2342149",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80684671",
     "source": "pont",
@@ -49,7 +49,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80684671)",
     "sourceUrl": "https://pont.uz/product/4123032",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-762676730",
     "source": "pont",
@@ -83,7 +83,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17324641",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80781751",
     "source": "pont",
@@ -100,7 +100,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Check Tassel Scarf Kids Green",
     "sourceUrl": "https://pont.uz/product/7555593",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80420401",
     "source": "pont",
@@ -125,7 +125,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Camo Waist Bag",
     "sourceUrl": "https://pont.uz/product/1681183",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE4392U405587",
     "source": "pont",
@@ -156,7 +156,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5202447",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600356902",
     "source": "pont",
@@ -188,7 +188,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1053366",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80683761",
     "source": "pont",
@@ -218,7 +218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4777772",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607212256",
     "source": "pont",
@@ -249,7 +249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2096585",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600058225",
     "source": "pont",
@@ -276,7 +276,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1009177",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600258756",
     "source": "pont",
@@ -306,7 +306,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1040179",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611546175",
     "source": "pont",
@@ -335,7 +335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2841137",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3048720",
     "source": "pont",
@@ -355,7 +355,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Hero",
     "sourceUrl": "https://pont.uz/product/3048720",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80528711",
     "source": "pont",
@@ -377,7 +377,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80528711)",
     "sourceUrl": "https://pont.uz/product/5266910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8072030-1004",
     "source": "pont",
@@ -408,7 +408,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10998903",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80686601",
     "source": "pont",
@@ -439,7 +439,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4100890",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611321823",
     "source": "pont",
@@ -466,7 +466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2807696",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618468771",
     "source": "pont",
@@ -493,7 +493,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3987732",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632728386",
     "source": "pont",
@@ -522,7 +522,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6279946",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650624345",
     "source": "pont",
@@ -551,7 +551,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8455267",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601667751",
     "source": "pont",
@@ -577,7 +577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1249848",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604778821",
     "source": "pont",
@@ -604,7 +604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1754488",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608479536",
     "source": "pont",
@@ -632,7 +632,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2319956",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615713709",
     "source": "pont",
@@ -664,7 +664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3490697",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80706691",
     "source": "pont",
@@ -695,7 +695,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4762304",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B2393-D-3464",
     "source": "pont",
@@ -726,7 +726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7634950",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-博柏利周末女士香水",
     "source": "pont",
@@ -747,7 +747,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Weekend EDP",
     "sourceUrl": "https://pont.uz/product/1096115",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80462511",
     "source": "pont",
@@ -767,7 +767,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80462511)",
     "sourceUrl": "https://pont.uz/product/1849919",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80481561",
     "source": "pont",
@@ -798,7 +798,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2365675",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617891317",
     "source": "pont",
@@ -826,7 +826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3882568",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80748751",
     "source": "pont",
@@ -852,7 +852,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry одежда (арт. 80748751)",
     "sourceUrl": "https://pont.uz/product/6282849",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-Burberry博柏利香水樱花告白礼盒",
     "source": "pont",
@@ -879,7 +879,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry (арт. 6430025)",
     "sourceUrl": "https://pont.uz/product/6430025",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644293760",
     "source": "pont",
@@ -910,7 +910,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7718150",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80792371",
     "source": "pont",
@@ -929,7 +929,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Check Fringed Wool Scarf Gray",
     "sourceUrl": "https://pont.uz/product/7862101",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658312398",
     "source": "pont",
@@ -957,7 +957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9498709",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80843391",
     "source": "pont",
@@ -993,7 +993,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9540223",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-女神馥郁香水",
     "source": "pont",
@@ -1018,7 +1018,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry (арт. 15814142)",
     "sourceUrl": "https://pont.uz/product/15814142",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-763346566",
     "source": "pont",
@@ -1045,7 +1045,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17288224",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-444042980",
     "source": "pont",
@@ -1074,7 +1074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74008",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80477781",
     "source": "pont",
@@ -1104,7 +1104,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2301118",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80519971",
     "source": "pont",
@@ -1124,7 +1124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумка (арт. 80519971)",
     "sourceUrl": "https://pont.uz/product/3061573",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615031091",
     "source": "pont",
@@ -1151,7 +1151,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3375472",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-80587441",
     "source": "pont",
@@ -1182,7 +1182,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3420971",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-725410468",
     "source": "pont",
@@ -1213,7 +1213,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14974954",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-853935888",
     "source": "pont",
@@ -1244,7 +1244,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22879268",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80631211",
     "source": "pont",
@@ -1267,7 +1267,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Tote Bag",
     "sourceUrl": "https://pont.uz/product/3629207",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618737348",
     "source": "pont",
@@ -1298,7 +1298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4034176",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE2381D",
     "source": "pont",
@@ -1330,7 +1330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4299197",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625839848",
     "source": "pont",
@@ -1358,7 +1358,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5214354",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80776251",
     "source": "pont",
@@ -1375,7 +1375,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Wool Beanie",
     "sourceUrl": "https://pont.uz/product/7306478",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-794613006",
     "source": "pont",
@@ -1405,7 +1405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19269257",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796609985",
     "source": "pont",
@@ -1437,7 +1437,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19387124",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-103177239",
     "source": "pont",
@@ -1464,7 +1464,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17197",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600221955",
     "source": "pont",
@@ -1495,7 +1495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035217",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80666731",
     "source": "pont",
@@ -1525,7 +1525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4286830",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626227939",
     "source": "pont",
@@ -1553,7 +1553,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5272784",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8076576",
     "source": "pont",
@@ -1575,7 +1575,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 8076576)",
     "sourceUrl": "https://pont.uz/product/13848227",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-黑色帆布化妆包(Team16-铆带星潮)",
     "source": "pont",
@@ -1594,7 +1594,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry YXYY",
     "sourceUrl": "https://pont.uz/product/31240308",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616772975",
     "source": "pont",
@@ -1622,7 +1622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3675651",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-444162980",
     "source": "pont",
@@ -1648,7 +1648,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74028",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600200703",
     "source": "pont",
@@ -1679,7 +1679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1031681",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600200776",
     "source": "pont",
@@ -1710,7 +1710,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1032263",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40616521",
     "source": "pont",
@@ -1741,7 +1741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1625687",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80505801",
     "source": "pont",
@@ -1764,7 +1764,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Olympia",
     "sourceUrl": "https://pont.uz/product/2232829",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618737946",
     "source": "pont",
@@ -1794,7 +1794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4034174",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80662261",
     "source": "pont",
@@ -1820,7 +1820,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Note",
     "sourceUrl": "https://pont.uz/product/4046915",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-骏勇之心男士淡香水组合",
     "source": "pont",
@@ -1840,7 +1840,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Hero EDT",
     "sourceUrl": "https://pont.uz/product/6862616",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643365830",
     "source": "pont",
@@ -1871,7 +1871,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7610186",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80942621",
     "source": "pont",
@@ -1907,7 +1907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11671926",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-697604578",
     "source": "pont",
@@ -1934,7 +1934,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13265843",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600196979",
     "source": "pont",
@@ -1966,7 +1966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1031706",
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602116383",
     "source": "pont",
@@ -1994,7 +1994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1327324",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611336032",
     "source": "pont",
@@ -2025,7 +2025,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2810033",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80556911",
     "source": "pont",
@@ -2047,7 +2047,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80556911)",
     "sourceUrl": "https://pont.uz/product/2885528",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616992000",
     "source": "pont",
@@ -2077,7 +2077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3714964",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661735387",
     "source": "pont",
@@ -2107,7 +2107,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10016029",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81055711",
     "source": "pont",
@@ -2128,7 +2128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry T-Shirt FW24 White Kids",
     "sourceUrl": "https://pont.uz/product/17946048",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605418781",
     "source": "pont",
@@ -2157,7 +2157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1852797",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611308969",
     "source": "pont",
@@ -2189,7 +2189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2805916",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617791831",
     "source": "pont",
@@ -2219,7 +2219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3862758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619661430",
     "source": "pont",
@@ -2247,7 +2247,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4193983",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632071705",
     "source": "pont",
@@ -2275,7 +2275,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6197410",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-女神香水30ml/50ml/100ml/147.9ml",
     "source": "pont",
@@ -2293,7 +2293,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry EDP 30ml50ml100ml147.9ml",
     "sourceUrl": "https://pont.uz/product/6351188",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642460668",
     "source": "pont",
@@ -2321,7 +2321,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7481333",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80206801",
     "source": "pont",
@@ -2351,7 +2351,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1033636",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608750864",
     "source": "pont",
@@ -2381,7 +2381,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2372913",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40823051",
     "source": "pont",
@@ -2400,7 +2400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Sunglasses",
     "sourceUrl": "https://pont.uz/product/3869330",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80824191",
     "source": "pont",
@@ -2420,7 +2420,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Peg Mini Bag",
     "sourceUrl": "https://pont.uz/product/8409394",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693947603",
     "source": "pont",
@@ -2451,7 +2451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12981504",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-497826980",
     "source": "pont",
@@ -2481,7 +2481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82972",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80393651",
     "source": "pont",
@@ -2503,7 +2503,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry TB Metal Buckle Messenger Bag Small Natural Malt Brown",
     "sourceUrl": "https://pont.uz/product/1038209",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600595567",
     "source": "pont",
@@ -2530,7 +2530,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1084969",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603914215",
     "source": "pont",
@@ -2560,7 +2560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1625688",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612419927",
     "source": "pont",
@@ -2589,7 +2589,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2982312",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612643604",
     "source": "pont",
@@ -2616,7 +2616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3021251",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80575791",
     "source": "pont",
@@ -2645,7 +2645,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3447098",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600227486",
     "source": "pont",
@@ -2673,7 +2673,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035851",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80405361",
     "source": "pont",
@@ -2701,7 +2701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1849951",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609466059",
     "source": "pont",
@@ -2728,7 +2728,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2498804",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610772741",
     "source": "pont",
@@ -2755,7 +2755,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2730058",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611050277",
     "source": "pont",
@@ -2782,7 +2782,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2768319",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80656371",
     "source": "pont",
@@ -2804,7 +2804,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Check Card Holder Beige",
     "sourceUrl": "https://pont.uz/product/4122759",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620466468",
     "source": "pont",
@@ -2832,7 +2832,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4321310",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621442415",
     "source": "pont",
@@ -2859,7 +2859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4468716",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601050003",
     "source": "pont",
@@ -2890,7 +2890,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1143264",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602284755",
     "source": "pont",
@@ -2918,7 +2918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1357818",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605349274",
     "source": "pont",
@@ -2947,7 +2947,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1842146",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635142987",
     "source": "pont",
@@ -2976,7 +2976,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2027628",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623257369",
     "source": "pont",
@@ -3005,7 +3005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4762290",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644076836",
     "source": "pont",
@@ -3034,7 +3034,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6832528",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-OBE4419F-300187",
     "source": "pont",
@@ -3066,7 +3066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11280320",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626589883",
     "source": "pont",
@@ -3096,7 +3096,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5357098",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8018453",
     "source": "pont",
@@ -3126,7 +3126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76883",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601951661",
     "source": "pont",
@@ -3154,7 +3154,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1296938",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609184406",
     "source": "pont",
@@ -3185,7 +3185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2448003",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615790120",
     "source": "pont",
@@ -3215,7 +3215,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3500328",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE4381U300283",
     "source": "pont",
@@ -3246,7 +3246,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3635327",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619240505",
     "source": "pont",
@@ -3277,7 +3277,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4129428",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623268710",
     "source": "pont",
@@ -3308,7 +3308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4762279",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623622834",
     "source": "pont",
@@ -3335,7 +3335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4815463",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627522972",
     "source": "pont",
@@ -3363,7 +3363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5502157",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632101184",
     "source": "pont",
@@ -3390,7 +3390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6207933",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632523248",
     "source": "pont",
@@ -3421,7 +3421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6272101",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648994418",
     "source": "pont",
@@ -3448,7 +3448,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8241649",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80908581",
     "source": "pont",
@@ -3468,7 +3468,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Tote Bag",
     "sourceUrl": "https://pont.uz/product/11083709",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738717140",
     "source": "pont",
@@ -3496,7 +3496,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15802741",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80070331",
     "source": "pont",
@@ -3526,7 +3526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/48828",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600344741",
     "source": "pont",
@@ -3554,7 +3554,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1051889",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604152045",
     "source": "pont",
@@ -3587,7 +3587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1661380",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611312230",
     "source": "pont",
@@ -3619,7 +3619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2805925",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611752308",
     "source": "pont",
@@ -3647,7 +3647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2871933",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2948766",
     "source": "pont",
@@ -3668,7 +3668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry очки (арт. B3132 1109/13)",
     "sourceUrl": "https://pont.uz/product/2948766",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612642994",
     "source": "pont",
@@ -3696,7 +3696,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3021289",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3963481",
     "source": "pont",
@@ -3727,7 +3727,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3963481",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80678831",
     "source": "pont",
@@ -3761,7 +3761,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4193972",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80774891",
     "source": "pont",
@@ -3788,7 +3788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6489690",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80776111",
     "source": "pont",
@@ -3821,7 +3821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6808316",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-675061706",
     "source": "pont",
@@ -3848,7 +3848,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11415443",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-767128102",
     "source": "pont",
@@ -3877,7 +3877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17531430",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE-S-4446D-30021357",
     "source": "pont",
@@ -3903,7 +3903,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23208104",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600199719",
     "source": "pont",
@@ -3931,7 +3931,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1032092",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600327909",
     "source": "pont",
@@ -3957,7 +3957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1049894",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602284572",
     "source": "pont",
@@ -3983,7 +3983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1357830",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603542393",
     "source": "pont",
@@ -4011,7 +4011,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1567396",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2939319",
     "source": "pont",
@@ -4031,7 +4031,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry 4363F Tortoise",
     "sourceUrl": "https://pont.uz/product/2939319",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80610201",
     "source": "pont",
@@ -4048,7 +4048,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Children's Scarf Brown",
     "sourceUrl": "https://pont.uz/product/3776057",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624020499",
     "source": "pont",
@@ -4075,7 +4075,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4893131",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80535981#",
     "source": "pont",
@@ -4091,7 +4091,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 80535981#)",
     "sourceUrl": "https://pont.uz/product/5928223",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80824801",
     "source": "pont",
@@ -4110,7 +4110,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 80824801)",
     "sourceUrl": "https://pont.uz/product/7846953",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80984571",
     "source": "pont",
@@ -4132,7 +4132,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80984571)",
     "sourceUrl": "https://pont.uz/product/14939883",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE4389F",
     "source": "pont",
@@ -4171,7 +4171,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4356085",
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601222161",
     "source": "pont",
@@ -4198,7 +4198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1176006",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616694227",
     "source": "pont",
@@ -4227,7 +4227,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3662202",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602094173",
     "source": "pont",
@@ -4256,7 +4256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1323141",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777982792",
     "source": "pont",
@@ -4288,7 +4288,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18212272",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604868358",
     "source": "pont",
@@ -4316,7 +4316,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1770467",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605416315",
     "source": "pont",
@@ -4345,7 +4345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1852412",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622897929",
     "source": "pont",
@@ -4372,7 +4372,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4707285",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601096383",
     "source": "pont",
@@ -4402,7 +4402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1156530",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80656471",
     "source": "pont",
@@ -4432,7 +4432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3987995",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620885353",
     "source": "pont",
@@ -4463,7 +4463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4386580",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636221953",
     "source": "pont",
@@ -4492,7 +4492,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6712649",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602164340",
     "source": "pont",
@@ -4521,7 +4521,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1336434",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607972865",
     "source": "pont",
@@ -4548,7 +4548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2222649",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613658493",
     "source": "pont",
@@ -4577,7 +4577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3170067",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632077163",
     "source": "pont",
@@ -4604,7 +4604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6202117",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632526269",
     "source": "pont",
@@ -4636,7 +4636,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6272633",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640072949",
     "source": "pont",
@@ -4664,7 +4664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7201780",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0JB434039241150",
     "source": "pont",
@@ -4693,7 +4693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11293445",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81021711",
     "source": "pont",
@@ -4715,7 +4715,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Bucket Bag Beige",
     "sourceUrl": "https://pont.uz/product/24618599",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80659331",
     "source": "pont",
@@ -4735,7 +4735,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Paddy",
     "sourceUrl": "https://pont.uz/product/4020394",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621438512",
     "source": "pont",
@@ -4762,7 +4762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4471069",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0JB434037787350",
     "source": "pont",
@@ -4792,7 +4792,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12168029",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734895558",
     "source": "pont",
@@ -4822,7 +4822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15581916",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8016889",
     "source": "pont",
@@ -4850,7 +4850,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1239256",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602381341",
     "source": "pont",
@@ -4877,7 +4877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1376063",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615739634",
     "source": "pont",
@@ -4907,7 +4907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3495490",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624637413",
     "source": "pont",
@@ -4938,7 +4938,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4971548",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625166830",
     "source": "pont",
@@ -4968,7 +4968,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5106595",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80953761",
     "source": "pont",
@@ -4988,7 +4988,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Check Mini Tote Bag Red",
     "sourceUrl": "https://pont.uz/product/12568579",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B2411-F-3002",
     "source": "pont",
@@ -5019,7 +5019,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14301312",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609719143",
     "source": "pont",
@@ -5045,7 +5045,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2551302",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80595141",
     "source": "pont",
@@ -5065,7 +5065,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Brown",
     "sourceUrl": "https://pont.uz/product/3304121",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615695138",
     "source": "pont",
@@ -5093,7 +5093,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3487362",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632107238",
     "source": "pont",
@@ -5123,7 +5123,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6208791",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635775810",
     "source": "pont",
@@ -5152,7 +5152,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6653107",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717197872",
     "source": "pont",
@@ -5178,7 +5178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14516592",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729174424",
     "source": "pont",
@@ -5209,7 +5209,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15195326",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80258791",
     "source": "pont",
@@ -5240,7 +5240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1082946",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80273991",
     "source": "pont",
@@ -5270,7 +5270,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1443254",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620108446",
     "source": "pont",
@@ -5297,7 +5297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4265061",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80704991",
     "source": "pont",
@@ -5317,7 +5317,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Mini Camera Bag",
     "sourceUrl": "https://pont.uz/product/4859910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632506913",
     "source": "pont",
@@ -5347,7 +5347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6269553",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8078780",
     "source": "pont",
@@ -5365,7 +5365,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Scarf",
     "sourceUrl": "https://pont.uz/product/7618033",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647773442",
     "source": "pont",
@@ -5404,7 +5404,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8119369",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-660334957",
     "source": "pont",
@@ -5435,7 +5435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9737690",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729145626",
     "source": "pont",
@@ -5464,7 +5464,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15193312",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE4463D-300187",
     "source": "pont",
@@ -5494,7 +5494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22782778",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-881697150",
     "source": "pont",
@@ -5531,7 +5531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24571626",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-885310459",
     "source": "pont",
@@ -5562,7 +5562,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24814865",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-438798589",
     "source": "pont",
@@ -5590,7 +5590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/73134",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607526466",
     "source": "pont",
@@ -5619,7 +5619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1040347",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609602626",
     "source": "pont",
@@ -5646,7 +5646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2526040",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2772202",
     "source": "pont",
@@ -5670,7 +5670,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Optical Glasses Black/Check",
     "sourceUrl": "https://pont.uz/product/2772202",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40823111",
     "source": "pont",
@@ -5690,7 +5690,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry очки (арт. 40823111)",
     "sourceUrl": "https://pont.uz/product/3763835",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636400626",
     "source": "pont",
@@ -5717,7 +5717,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6734750",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694257611",
     "source": "pont",
@@ -5746,7 +5746,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12976358",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B4429-D-4112-87",
     "source": "pont",
@@ -5775,7 +5775,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14304584",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-795832101",
     "source": "pont",
@@ -5803,7 +5803,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19338597",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-我的巴宝莉女士香水",
     "source": "pont",
@@ -5825,7 +5825,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "My Burberry Parfum",
     "sourceUrl": "https://pont.uz/product/1264353",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602757980",
     "source": "pont",
@@ -5852,7 +5852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1443430",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606227032",
     "source": "pont",
@@ -5881,7 +5881,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1965251",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610644451",
     "source": "pont",
@@ -5909,7 +5909,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2711838",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612121488",
     "source": "pont",
@@ -5936,7 +5936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2931822",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80573851",
     "source": "pont",
@@ -5954,7 +5954,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Horseferry Scarf",
     "sourceUrl": "https://pont.uz/product/2931824",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8060948",
     "source": "pont",
@@ -5976,7 +5976,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 8060948)",
     "sourceUrl": "https://pont.uz/product/3987476",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8056927",
     "source": "pont",
@@ -6006,7 +6006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4145467",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625674098",
     "source": "pont",
@@ -6033,7 +6033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5186687",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-80792941",
     "source": "pont",
@@ -6054,7 +6054,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Equestrian Knight Logo T-Shirt Kids Postbox Red",
     "sourceUrl": "https://pont.uz/product/7704165",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647954019",
     "source": "pont",
@@ -6082,7 +6082,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7976819",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649564207",
     "source": "pont",
@@ -6110,7 +6110,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8305382",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0JB4339F37787348",
     "source": "pont",
@@ -6140,7 +6140,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12167251",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80834461",
     "source": "pont",
@@ -6160,7 +6160,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Crossbody Waist Bag",
     "sourceUrl": "https://pont.uz/product/8552496",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-177918997",
     "source": "pont",
@@ -6189,7 +6189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601097510",
     "source": "pont",
@@ -6221,7 +6221,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1159276",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80116941",
     "source": "pont",
@@ -6239,7 +6239,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Silk Tie Beige",
     "sourceUrl": "https://pont.uz/product/1235684",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80086471",
     "source": "pont",
@@ -6271,7 +6271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1310442",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602156268",
     "source": "pont",
@@ -6298,7 +6298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1334356",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605806012",
     "source": "pont",
@@ -6325,7 +6325,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1907758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611315725",
     "source": "pont",
@@ -6355,7 +6355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2805955",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80560571",
     "source": "pont",
@@ -6386,7 +6386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2821161",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8058270",
     "source": "pont",
@@ -6407,7 +6407,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 8058270)",
     "sourceUrl": "https://pont.uz/product/3462205",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615786226",
     "source": "pont",
@@ -6435,7 +6435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3503255",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616560217",
     "source": "pont",
@@ -6463,7 +6463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3637570",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618362961",
     "source": "pont",
@@ -6490,7 +6490,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3965776",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80697851",
     "source": "pont",
@@ -6519,7 +6519,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4129460",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80653121",
     "source": "pont",
@@ -6540,7 +6540,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80653121)",
     "sourceUrl": "https://pont.uz/product/4445593",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3991397",
     "source": "pont",
@@ -6572,7 +6572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5088066",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628408094",
     "source": "pont",
@@ -6601,7 +6601,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5627586",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634238383",
     "source": "pont",
@@ -6629,7 +6629,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6470663",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80741051",
     "source": "pont",
@@ -6646,7 +6646,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Beanie Deep Green",
     "sourceUrl": "https://pont.uz/product/6487012",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80800381",
     "source": "pont",
@@ -6677,7 +6677,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7656814",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80826691",
     "source": "pont",
@@ -6707,7 +6707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8472813",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-664492627",
     "source": "pont",
@@ -6738,7 +6738,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10577847",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4392U40558752",
     "source": "pont",
@@ -6769,7 +6769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7428165",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80213471",
     "source": "pont",
@@ -6800,7 +6800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1030904",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80228311",
     "source": "pont",
@@ -6832,7 +6832,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1099745",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600747650",
     "source": "pont",
@@ -6863,7 +6863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1105513",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8024374",
     "source": "pont",
@@ -6881,7 +6881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Check Cashmere Scarf Camel",
     "sourceUrl": "https://pont.uz/product/1115149",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40249171",
     "source": "pont",
@@ -6911,7 +6911,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1229382",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603725866",
     "source": "pont",
@@ -6939,7 +6939,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1595764",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80366681",
     "source": "pont",
@@ -6959,7 +6959,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80366681)",
     "sourceUrl": "https://pont.uz/product/1992897",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607944438",
     "source": "pont",
@@ -6986,7 +6986,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2217270",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608041331",
     "source": "pont",
@@ -7021,7 +7021,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2234932",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-2627641",
     "source": "pont",
@@ -7042,7 +7042,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry 4345F Tortoise",
     "sourceUrl": "https://pont.uz/product/2627641",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80594921",
     "source": "pont",
@@ -7063,7 +7063,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Mini",
     "sourceUrl": "https://pont.uz/product/3361555",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615866332",
     "source": "pont",
@@ -7090,7 +7090,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3516134",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3963526",
     "source": "pont",
@@ -7121,7 +7121,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3963526",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618919451",
     "source": "pont",
@@ -7148,7 +7148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4069875",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619110068",
     "source": "pont",
@@ -7175,7 +7175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4096077",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80637721",
     "source": "pont",
@@ -7206,7 +7206,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4113981",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622779751",
     "source": "pont",
@@ -7234,7 +7234,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4689485",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623620116",
     "source": "pont",
@@ -7261,7 +7261,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4815448",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80788061",
     "source": "pont",
@@ -7278,7 +7278,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 80788061)",
     "sourceUrl": "https://pont.uz/product/6983595",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642231945",
     "source": "pont",
@@ -7305,7 +7305,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7455699",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647129645",
     "source": "pont",
@@ -7332,7 +7332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8054077",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787633109",
     "source": "pont",
@@ -7363,7 +7363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18832411",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-OBE2430F-4161",
     "source": "pont",
@@ -7383,7 +7383,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Square Optical Glasses Black",
     "sourceUrl": "https://pont.uz/product/25346941",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-377514997",
     "source": "pont",
@@ -7410,7 +7410,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/62920",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80270161",
     "source": "pont",
@@ -7440,7 +7440,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1046013",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601603496",
     "source": "pont",
@@ -7467,7 +7467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1238707",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80175631",
     "source": "pont",
@@ -7498,7 +7498,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1296913",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3930472",
     "source": "pont",
@@ -7518,7 +7518,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Vintage Check Long Flap Leather Wallet Red",
     "sourceUrl": "https://pont.uz/product/1465174",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80265241",
     "source": "pont",
@@ -7548,7 +7548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1831046",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80470251",
     "source": "pont",
@@ -7572,7 +7572,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola",
     "sourceUrl": "https://pont.uz/product/1851713",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609369756",
     "source": "pont",
@@ -7601,7 +7601,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2480958",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610155219",
     "source": "pont",
@@ -7628,7 +7628,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2618609",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611341977",
     "source": "pont",
@@ -7658,7 +7658,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2810052",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612506801",
     "source": "pont",
@@ -7685,7 +7685,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2997121",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80593911",
     "source": "pont",
@@ -7707,7 +7707,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 80593911)",
     "sourceUrl": "https://pont.uz/product/3192914",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614941918",
     "source": "pont",
@@ -7737,7 +7737,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3365180",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615503465",
     "source": "pont",
@@ -7767,7 +7767,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3452959",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615795433",
     "source": "pont",
@@ -7794,7 +7794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3503120",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616418913",
     "source": "pont",
@@ -7821,7 +7821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3611168",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-80648541",
     "source": "pont",
@@ -7841,7 +7841,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Mini Camera Bag Black",
     "sourceUrl": "https://pont.uz/product/3658352",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80631601",
     "source": "pont",
@@ -7870,7 +7870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3668514",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80368741",
     "source": "pont",
@@ -7887,7 +7887,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Scarf Brown",
     "sourceUrl": "https://pont.uz/product/4130276",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619873098",
     "source": "pont",
@@ -7918,7 +7918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4230899",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623631351",
     "source": "pont",
@@ -7944,7 +7944,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4814758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625160806",
     "source": "pont",
@@ -7972,7 +7972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5106681",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625431846",
     "source": "pont",
@@ -8006,7 +8006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5142637",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625789204",
     "source": "pont",
@@ -8034,7 +8034,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5207429",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632052391",
     "source": "pont",
@@ -8063,7 +8063,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6195295",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632064222",
     "source": "pont",
@@ -8090,7 +8090,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6196504",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643678773",
     "source": "pont",
@@ -8123,7 +8123,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7657017",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646057834",
     "source": "pont",
@@ -8150,7 +8150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7931038",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40838611",
     "source": "pont",
@@ -8169,7 +8169,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry очки (арт. 40838611)",
     "sourceUrl": "https://pont.uz/product/13075851",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE4411D",
     "source": "pont",
@@ -8190,7 +8190,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Sunglasses",
     "sourceUrl": "https://pont.uz/product/14166576",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40228121",
     "source": "pont",
@@ -8219,7 +8219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15217466",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-736419674",
     "source": "pont",
@@ -8248,7 +8248,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15398421",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-750727717",
     "source": "pont",
@@ -8281,7 +8281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16585650",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-857348807",
     "source": "pont",
@@ -8313,7 +8313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23065974",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-864546812",
     "source": "pont",
@@ -8341,7 +8341,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23518585",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81153961",
     "source": "pont",
@@ -8362,7 +8362,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Horseshoe Check Backpack",
     "sourceUrl": "https://pont.uz/product/27359862",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600260608",
     "source": "pont",
@@ -8394,7 +8394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1040448",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600675707",
     "source": "pont",
@@ -8420,7 +8420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1095697",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-45652141",
     "source": "pont",
@@ -8450,7 +8450,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1221847",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80366661",
     "source": "pont",
@@ -8477,7 +8477,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Wallet",
     "sourceUrl": "https://pont.uz/product/1317319",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603631012",
     "source": "pont",
@@ -8505,7 +8505,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1580762",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607945319",
     "source": "pont",
@@ -8532,7 +8532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2217268",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80481201",
     "source": "pont",
@@ -8561,7 +8561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2372923",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80524601",
     "source": "pont",
@@ -8581,7 +8581,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Monogram",
     "sourceUrl": "https://pont.uz/product/2533940",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80468831",
     "source": "pont",
@@ -8609,7 +8609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2558355",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80557931",
     "source": "pont",
@@ -8629,7 +8629,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Orange",
     "sourceUrl": "https://pont.uz/product/2656056",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80523651",
     "source": "pont",
@@ -8649,7 +8649,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Camera Bag TB Logo Matte Chain Pink",
     "sourceUrl": "https://pont.uz/product/2823791",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80592561",
     "source": "pont",
@@ -8679,7 +8679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3575196",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-45635401",
     "source": "pont",
@@ -8710,7 +8710,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4081739",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4164450",
     "source": "pont",
@@ -8728,7 +8728,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Logo Scarf Beige",
     "sourceUrl": "https://pont.uz/product/4164450",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623014043",
     "source": "pont",
@@ -8759,7 +8759,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4724178",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80704961",
     "source": "pont",
@@ -8780,7 +8780,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Mini Gold",
     "sourceUrl": "https://pont.uz/product/4937301",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8077887GIANTCHKA1211",
     "source": "pont",
@@ -8796,7 +8796,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Checked Tassel Scarf Brown",
     "sourceUrl": "https://pont.uz/product/6593035",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642223184",
     "source": "pont",
@@ -8824,7 +8824,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7470178",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650382684",
     "source": "pont",
@@ -8853,7 +8853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8426517",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80825761",
     "source": "pont",
@@ -8881,7 +8881,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8797569",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658143615",
     "source": "pont",
@@ -8912,7 +8912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9471831",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668667887",
     "source": "pont",
@@ -8940,7 +8940,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10915510",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80910281",
     "source": "pont",
@@ -8961,7 +8961,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Equestrian Polka Dot Sweatshirt Kids Black",
     "sourceUrl": "https://pont.uz/product/11715144",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B3151-1109-87",
     "source": "pont",
@@ -8992,7 +8992,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14303373",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81097971",
     "source": "pont",
@@ -9011,7 +9011,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Check Backpack",
     "sourceUrl": "https://pont.uz/product/23857580",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-米白色太空棉(Team79-花与巧心犬)",
     "source": "pont",
@@ -9033,7 +9033,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry 22*10*12.5cm",
     "sourceUrl": "https://pont.uz/product/29145383",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600527154",
     "source": "pont",
@@ -9062,7 +9062,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075669",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-439998980",
     "source": "pont",
@@ -9090,7 +9090,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/73334",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600699725",
     "source": "pont",
@@ -9117,7 +9117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1098787",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600966151",
     "source": "pont",
@@ -9145,7 +9145,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1124208",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80322941",
     "source": "pont",
@@ -9175,7 +9175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1143240",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601097425",
     "source": "pont",
@@ -9204,7 +9204,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1159254",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601185282",
     "source": "pont",
@@ -9234,7 +9234,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1169263",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601437991",
     "source": "pont",
@@ -9262,7 +9262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1210432",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80371471",
     "source": "pont",
@@ -9282,7 +9282,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 80371471)",
     "sourceUrl": "https://pont.uz/product/1211079",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80370821",
     "source": "pont",
@@ -9304,7 +9304,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry худи (арт. 80370821)",
     "sourceUrl": "https://pont.uz/product/1286388",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602157941",
     "source": "pont",
@@ -9334,7 +9334,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1334352",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602481014",
     "source": "pont",
@@ -9364,7 +9364,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1393930",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8042383",
     "source": "pont",
@@ -9381,7 +9381,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Check Silk Tie Beige",
     "sourceUrl": "https://pont.uz/product/1439663",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603514671",
     "source": "pont",
@@ -9409,7 +9409,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1563421",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603708990",
     "source": "pont",
@@ -9436,7 +9436,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1591694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603698811",
     "source": "pont",
@@ -9465,7 +9465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1591805",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80049621",
     "source": "pont",
@@ -9496,7 +9496,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1616304",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604243467",
     "source": "pont",
@@ -9523,7 +9523,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1672984",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605404172",
     "source": "pont",
@@ -9551,7 +9551,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1849955",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605907338",
     "source": "pont",
@@ -9579,7 +9579,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1922466",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610087152",
     "source": "pont",
@@ -9606,7 +9606,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2616274",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-611312417",
     "source": "pont",
@@ -9638,7 +9638,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2805913",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611308687",
     "source": "pont",
@@ -9670,7 +9670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2805915",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611867268",
     "source": "pont",
@@ -9698,7 +9698,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2890580",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611957814",
     "source": "pont",
@@ -9726,7 +9726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2899656",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612911989",
     "source": "pont",
@@ -9752,7 +9752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3064296",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80566381",
     "source": "pont",
@@ -9782,7 +9782,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3522265",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3743478",
     "source": "pont",
@@ -9813,7 +9813,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3743478",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80654481",
     "source": "pont",
@@ -9843,7 +9843,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4026409",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619632835",
     "source": "pont",
@@ -9871,7 +9871,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4184722",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624125008",
     "source": "pont",
@@ -9901,7 +9901,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4897394",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8077877",
     "source": "pont",
@@ -9920,7 +9920,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 8077877)",
     "sourceUrl": "https://pont.uz/product/5981267",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632044298",
     "source": "pont",
@@ -9946,7 +9946,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6194505",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-638312803",
     "source": "pont",
@@ -9976,7 +9976,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6965264",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643368049",
     "source": "pont",
@@ -10007,7 +10007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7610121",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644049995",
     "source": "pont",
@@ -10036,7 +10036,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7688877",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80835301",
     "source": "pont",
@@ -10061,7 +10061,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Chess Embossed Calfskin Crossbody Bag",
     "sourceUrl": "https://pont.uz/product/8005781",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80806551",
     "source": "pont",
@@ -10092,7 +10092,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9243065",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700698300",
     "source": "pont",
@@ -10119,7 +10119,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13472630",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE4422U411287",
     "source": "pont",
@@ -10148,7 +10148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13766517",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713950477",
     "source": "pont",
@@ -10178,7 +10178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14355884",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-828416718",
     "source": "pont",
@@ -10206,7 +10206,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21427919",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0JB4355F-3001",
     "source": "pont",
@@ -10237,7 +10237,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22209447",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81097511",
     "source": "pont",
@@ -10256,7 +10256,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Equestrian Cashmere Scarf Brown",
     "sourceUrl": "https://pont.uz/product/25997580",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81140821",
     "source": "pont",
@@ -10276,7 +10276,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Logo Alpaca Wool Scarf Sand",
     "sourceUrl": "https://pont.uz/product/26646677",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE4475U",
     "source": "pont",
@@ -10306,7 +10306,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29793984",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-270012980",
     "source": "pont",
@@ -10333,7 +10333,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/45003",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80163951",
     "source": "pont",
@@ -10352,7 +10352,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Classic Check Cashmere Scarf",
     "sourceUrl": "https://pont.uz/product/66123",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-449982980",
     "source": "pont",
@@ -10378,7 +10378,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74998",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-478086980",
     "source": "pont",
@@ -10405,7 +10405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/79682",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600011565",
     "source": "pont",
@@ -10433,7 +10433,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1001598",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600076991",
     "source": "pont",
@@ -10462,7 +10462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1012160",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-39833381",
     "source": "pont",
@@ -10494,7 +10494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035331",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80268821",
     "source": "pont",
@@ -10525,7 +10525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035399",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-45587461",
     "source": "pont",
@@ -10556,7 +10556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1036794",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600261525",
     "source": "pont",
@@ -10582,7 +10582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1040603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8018433",
     "source": "pont",
@@ -10612,7 +10612,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1046266",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600302009",
     "source": "pont",
@@ -10640,7 +10640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1046326",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80262331",
     "source": "pont",
@@ -10669,7 +10669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Tote",
     "sourceUrl": "https://pont.uz/product/1124816",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80252661",
     "source": "pont",
@@ -10692,7 +10692,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Title Vintage Mini Bag",
     "sourceUrl": "https://pont.uz/product/1201561",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80339921",
     "source": "pont",
@@ -10710,7 +10710,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry TB",
     "sourceUrl": "https://pont.uz/product/1239430",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80377961",
     "source": "pont",
@@ -10731,7 +10731,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Pocket bag Tote",
     "sourceUrl": "https://pont.uz/product/1292903",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601952939",
     "source": "pont",
@@ -10762,7 +10762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1296929",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602207085",
     "source": "pont",
@@ -10788,7 +10788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1345194",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80400611",
     "source": "pont",
@@ -10819,7 +10819,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1411955",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8040532",
     "source": "pont",
@@ -10845,7 +10845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1411999",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603545295",
     "source": "pont",
@@ -10872,7 +10872,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1567453",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80434121",
     "source": "pont",
@@ -10904,7 +10904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1661391",
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611305165",
     "source": "pont",
@@ -10934,7 +10934,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1841739",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80462461",
     "source": "pont",
@@ -10958,7 +10958,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80462461)",
     "sourceUrl": "https://pont.uz/product/1851714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605430725",
     "source": "pont",
@@ -10985,7 +10985,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1853578",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605533389",
     "source": "pont",
@@ -11012,7 +11012,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1869243",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-8043247",
     "source": "pont",
@@ -11042,7 +11042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2073118",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608374164",
     "source": "pont",
@@ -11072,7 +11072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2301119",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608375015",
     "source": "pont",
@@ -11099,7 +11099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2301120",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608373855",
     "source": "pont",
@@ -11128,7 +11128,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2301124",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608433385",
     "source": "pont",
@@ -11154,7 +11154,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2311717",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80506491",
     "source": "pont",
@@ -11183,7 +11183,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2415759",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80502801",
     "source": "pont",
@@ -11215,7 +11215,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2670246",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80514331",
     "source": "pont",
@@ -11236,7 +11236,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Horseferry T-Shirt Midnight",
     "sourceUrl": "https://pont.uz/product/2788844",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80557491",
     "source": "pont",
@@ -11259,7 +11259,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Freya Mini",
     "sourceUrl": "https://pont.uz/product/2904381",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612670384",
     "source": "pont",
@@ -11287,7 +11287,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3026040",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613078627",
     "source": "pont",
@@ -11315,7 +11315,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3090300",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619026940",
     "source": "pont",
@@ -11343,7 +11343,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3261836",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80595121",
     "source": "pont",
@@ -11363,7 +11363,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola",
     "sourceUrl": "https://pont.uz/product/3304123",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614645057",
     "source": "pont",
@@ -11392,7 +11392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3321099",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615312960",
     "source": "pont",
@@ -11420,7 +11420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3420907",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80586031",
     "source": "pont",
@@ -11451,7 +11451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3420968",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616673529",
     "source": "pont",
@@ -11480,7 +11480,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3659283",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616733649",
     "source": "pont",
@@ -11510,7 +11510,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3668465",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616765172",
     "source": "pont",
@@ -11540,7 +11540,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3674288",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80532671",
     "source": "pont",
@@ -11561,7 +11561,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Scarf",
     "sourceUrl": "https://pont.uz/product/3742514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617349015",
     "source": "pont",
@@ -11589,7 +11589,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3785744",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617890459",
     "source": "pont",
@@ -11617,7 +11617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3882548",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80651751",
     "source": "pont",
@@ -11647,7 +11647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3882550",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622857057",
     "source": "pont",
@@ -11674,7 +11674,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4696806",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80610531",
     "source": "pont",
@@ -11694,7 +11694,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Logo",
     "sourceUrl": "https://pont.uz/product/5659028",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80719411",
     "source": "pont",
@@ -11725,7 +11725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6033706",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632453074",
     "source": "pont",
@@ -11752,7 +11752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6263522",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE2359-3002",
     "source": "pont",
@@ -11785,7 +11785,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6925325",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8023520",
     "source": "pont",
@@ -11802,7 +11802,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Logo Pendant Black",
     "sourceUrl": "https://pont.uz/product/7214453",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641233890",
     "source": "pont",
@@ -11832,7 +11832,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7332035",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644022220",
     "source": "pont",
@@ -11865,7 +11865,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7691062",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644328659",
     "source": "pont",
@@ -11891,7 +11891,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7726527",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648356537",
     "source": "pont",
@@ -11924,7 +11924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8177111",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650373950",
     "source": "pont",
@@ -11951,7 +11951,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8424602",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80392781",
     "source": "pont",
@@ -11981,7 +11981,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8794125",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80226421",
     "source": "pont",
@@ -12012,7 +12012,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9421809",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667290661",
     "source": "pont",
@@ -12040,7 +12040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10778539",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0JB4339F39628E48",
     "source": "pont",
@@ -12070,7 +12070,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12167139",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0JB4355F39727343",
     "source": "pont",
@@ -12101,7 +12101,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12168477",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-692406266",
     "source": "pont",
@@ -12128,7 +12128,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12789313",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80927221",
     "source": "pont",
@@ -12150,7 +12150,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry сумки (арт. 80927221)",
     "sourceUrl": "https://pont.uz/product/12898899",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8091041",
     "source": "pont",
@@ -12178,7 +12178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16854364",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80756291-围巾",
     "source": "pont",
@@ -12196,7 +12196,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Shawl",
     "sourceUrl": "https://pont.uz/product/17745511",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-784518872",
     "source": "pont",
@@ -12227,7 +12227,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18639100",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81039271",
     "source": "pont",
@@ -12259,7 +12259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19439189",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-大容量粉色帆布化妆收纳包（Team1223-红色蝴蝶结）",
     "source": "pont",
@@ -12279,7 +12279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry (арт. 26835178)",
     "sourceUrl": "https://pont.uz/product/26835178",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-940369614",
     "source": "pont",
@@ -12311,7 +12311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27637164",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81092451包",
     "source": "pont",
@@ -12331,7 +12331,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Backpack",
     "sourceUrl": "https://pont.uz/product/28284268",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-米色帆布款22*13*9cm(team189-酷飒博瑞D)",
     "source": "pont",
@@ -12351,7 +12351,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry 22*13*9cm",
     "sourceUrl": "https://pont.uz/product/29288369",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE2376D-3002-54",
     "source": "pont",
@@ -12369,7 +12369,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry logo",
     "sourceUrl": "https://pont.uz/product/30824394",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-269178980",
     "source": "pont",
@@ -12397,7 +12397,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44864",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80119511",
     "source": "pont",
@@ -12413,7 +12413,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry TB Logo Classic Check Silk Scarf",
     "sourceUrl": "https://pont.uz/product/1003958",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8017485",
     "source": "pont",
@@ -12436,7 +12436,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Series TB T",
     "sourceUrl": "https://pont.uz/product/1022442",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600172881",
     "source": "pont",
@@ -12465,7 +12465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1028051",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3117-1007-73",
     "source": "pont",
@@ -12486,7 +12486,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry B.Contemporary",
     "sourceUrl": "https://pont.uz/product/1033264",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80210111",
     "source": "pont",
@@ -12516,7 +12516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1038501",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80171531",
     "source": "pont",
@@ -12553,7 +12553,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1040372",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80264661",
     "source": "pont",
@@ -12586,7 +12586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1052687",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600352791",
     "source": "pont",
@@ -12613,7 +12613,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1052882",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600366382",
     "source": "pont",
@@ -12641,7 +12641,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1054614",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8028582",
     "source": "pont",
@@ -12668,7 +12668,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1109490",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601117869",
     "source": "pont",
@@ -12695,7 +12695,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1159244",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80343781",
     "source": "pont",
@@ -12726,7 +12726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1189595",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-38414031",
     "source": "pont",
@@ -12746,7 +12746,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 38414031)",
     "sourceUrl": "https://pont.uz/product/1193784",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80333301",
     "source": "pont",
@@ -12765,7 +12765,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry аксессуары (арт. 80333301)",
     "sourceUrl": "https://pont.uz/product/1199357",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601841214",
     "source": "pont",
@@ -12792,7 +12792,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1278106",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601889796",
     "source": "pont",
@@ -12822,7 +12822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1286390",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602285102",
     "source": "pont",
@@ -12849,7 +12849,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1357765",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8037666",
     "source": "pont",
@@ -12869,7 +12869,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Loane Scarf",
     "sourceUrl": "https://pont.uz/product/1393550",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602735249",
     "source": "pont",
@@ -12898,7 +12898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1439079",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603290915",
     "source": "pont",
@@ -12926,7 +12926,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1528129",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80415451",
     "source": "pont",
@@ -12957,7 +12957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1591708",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604237990",
     "source": "pont",
@@ -12986,7 +12986,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1673099",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80409381",
     "source": "pont",
@@ -13010,7 +13010,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry топы (арт. 80409381)",
     "sourceUrl": "https://pont.uz/product/1683577",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604746478",
     "source": "pont",
@@ -13038,7 +13038,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1752252",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80431051",
     "source": "pont",
@@ -13060,7 +13060,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Pocket Bag Tote",
     "sourceUrl": "https://pont.uz/product/1773807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-B4325-3002/73-59",
     "source": "pont",
@@ -13081,7 +13081,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry очки (арт. B4325-3002/73-59)",
     "sourceUrl": "https://pont.uz/product/1839365",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605435636",
     "source": "pont",
@@ -13108,7 +13108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1853579",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80233831",
     "source": "pont",
@@ -13126,7 +13126,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Check Scarf Camel",
     "sourceUrl": "https://pont.uz/product/1889377",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605806821",
     "source": "pont",
@@ -13153,7 +13153,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1907944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80501331",
     "source": "pont",
@@ -13184,7 +13184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2408869",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609576439",
     "source": "pont",
@@ -13212,7 +13212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2519595",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80523401",
     "source": "pont",
@@ -13242,7 +13242,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2545404",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611315689",
     "source": "pont",
@@ -13270,7 +13270,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2805932",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611608569",
     "source": "pont",
@@ -13298,7 +13298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2851950",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611887071",
     "source": "pont",
@@ -13329,7 +13329,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2893762",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612644734",
     "source": "pont",
@@ -13359,7 +13359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3021234",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612643802",
     "source": "pont",
@@ -13386,7 +13386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3021238",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80556011",
     "source": "pont",
@@ -13415,7 +13415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3125201",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80608361",
     "source": "pont",
@@ -13438,7 +13438,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola Mini Camera Bag Black",
     "sourceUrl": "https://pont.uz/product/3149897",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613783234",
     "source": "pont",
@@ -13465,7 +13465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3192802",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80606991",
     "source": "pont",
@@ -13496,7 +13496,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3382615",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615764749",
     "source": "pont",
@@ -13523,7 +13523,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3497718",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616268394",
     "source": "pont",
@@ -13550,7 +13550,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3587442",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-80630081",
     "source": "pont",
@@ -13570,7 +13570,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola",
     "sourceUrl": "https://pont.uz/product/3629206",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616702229",
     "source": "pont",
@@ -13597,7 +13597,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3663553",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616731136",
     "source": "pont",
@@ -13625,7 +13625,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3668257",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616785612",
     "source": "pont",
@@ -13653,7 +13653,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3677588",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80487301",
     "source": "pont",
@@ -13683,7 +13683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3883969",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80661681",
     "source": "pont",
@@ -13703,7 +13703,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Lola",
     "sourceUrl": "https://pont.uz/product/4049525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80690481",
     "source": "pont",
@@ -13733,7 +13733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4100893",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619085850",
     "source": "pont",
@@ -13761,7 +13761,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4101866",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619561522",
     "source": "pont",
@@ -13789,7 +13789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4177983",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620505968",
     "source": "pont",
@@ -13818,7 +13818,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4327332",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80482641",
     "source": "pont",
@@ -13835,7 +13835,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Tie Brown",
     "sourceUrl": "https://pont.uz/product/4524652",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622866731",
     "source": "pont",
@@ -13862,7 +13862,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4695981",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622879152",
     "source": "pont",
@@ -13889,7 +13889,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4696802",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625979364",
     "source": "pont",
@@ -13916,7 +13916,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5233386",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626592859",
     "source": "pont",
@@ -13943,7 +13943,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5357106",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628066034",
     "source": "pont",
@@ -13974,7 +13974,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5572561",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628149905",
     "source": "pont",
@@ -14003,7 +14003,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5589997",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633571591",
     "source": "pont",
@@ -14030,7 +14030,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6395023",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80746741",
     "source": "pont",
@@ -14048,7 +14048,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Scarf Black",
     "sourceUrl": "https://pont.uz/product/6484443",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636342895",
     "source": "pont",
@@ -14077,7 +14077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6725872",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE-2390F",
     "source": "pont",
@@ -14108,7 +14108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7023976",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE4402U-4038F2",
     "source": "pont",
@@ -14139,7 +14139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7303401",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641904473",
     "source": "pont",
@@ -14169,7 +14169,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7426720",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642211631",
     "source": "pont",
@@ -14199,7 +14199,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7455684",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80818151",
     "source": "pont",
@@ -14220,7 +14220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Sweater",
     "sourceUrl": "https://pont.uz/product/7683594",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646696909",
     "source": "pont",
@@ -14249,7 +14249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7960893",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648325946",
     "source": "pont",
@@ -14278,7 +14278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8174375",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80793881",
     "source": "pont",
@@ -14309,7 +14309,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8471678",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693953835",
     "source": "pont",
@@ -14338,7 +14338,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12981937",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80787791",
     "source": "pont",
@@ -14356,7 +14356,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Wool Scarf Brown",
     "sourceUrl": "https://pont.uz/product/19544197",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-81065631",
     "source": "pont",
@@ -14376,7 +14376,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Check Folded Card Holder Black",
     "sourceUrl": "https://pont.uz/product/19792705",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-842646708",
     "source": "pont",
@@ -14408,7 +14408,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22239503",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-BE-S-4458U-30027355",
     "source": "pont",
@@ -14434,7 +14434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23178969",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80172251",
     "source": "pont",
@@ -14465,7 +14465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44904",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-460434980",
     "source": "pont",
@@ -14492,7 +14492,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76740",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-497748980",
     "source": "pont",
@@ -14518,7 +14518,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82959",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600014379",
     "source": "pont",
@@ -14548,7 +14548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1002123",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600222678",
     "source": "pont",
@@ -14575,7 +14575,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035323",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0BE310510178G60",
     "source": "pont",
@@ -14599,7 +14599,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Burberry Gradient Round Sunglasses Grey",
     "sourceUrl": "https://pont.uz/product/1045214",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600404853",
     "source": "pont",
@@ -14627,7 +14627,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1059731",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601464377",
     "source": "pont",
@@ -14658,7 +14658,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1215142",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH2806-001",
     "source": "pont",
@@ -14681,7 +14681,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумка (арт. DH2806-001)",
     "sourceUrl": "https://pont.uz/product/2312723",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602287285",
     "source": "pont",
@@ -14712,7 +14712,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1357582",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601464263",
     "source": "pont",
@@ -14744,7 +14744,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1215087",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-622917454",
     "source": "pont",
@@ -14773,7 +14773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4691524",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-【CKJ】23660",
     "source": "pont",
@@ -14812,7 +14812,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6756623",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HH2622-001",
     "source": "pont",
@@ -14835,7 +14835,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Backpack",
     "sourceUrl": "https://pont.uz/product/2312721",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3237001包",
     "source": "pont",
@@ -14861,7 +14861,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 3719513)",
     "sourceUrl": "https://pont.uz/product/3719513",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-【CKJ】24637",
     "source": "pont",
@@ -14881,7 +14881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Cat Eye Sunglasses",
     "sourceUrl": "https://pont.uz/product/11206716",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HC551H19-003",
     "source": "pont",
@@ -14909,7 +14909,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3532681",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629571794",
     "source": "pont",
@@ -14939,7 +14939,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5797231",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610019574",
     "source": "pont",
@@ -14968,7 +14968,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2604625",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645674873",
     "source": "pont",
@@ -14997,7 +14997,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7883337",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602314641",
     "source": "pont",
@@ -15027,7 +15027,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1363850",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-620591942",
     "source": "pont",
@@ -15057,7 +15057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4340818",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622633611",
     "source": "pont",
@@ -15088,7 +15088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4668896",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601464434",
     "source": "pont",
@@ -15118,7 +15118,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1215151",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606776522",
     "source": "pont",
@@ -15148,7 +15148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2046936",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-CKJ24639SLB",
     "source": "pont",
@@ -15169,7 +15169,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Cat Eye Sunglasses",
     "sourceUrl": "https://pont.uz/product/11206792",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629694613",
     "source": "pont",
@@ -15198,7 +15198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5815140",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616924400",
     "source": "pont",
@@ -15228,7 +15228,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3705472",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613937545",
     "source": "pont",
@@ -15258,7 +15258,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3189127",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625883409",
     "source": "pont",
@@ -15285,7 +15285,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5220924",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3485-283",
     "source": "pont",
@@ -15305,7 +15305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH3485-283)",
     "sourceUrl": "https://pont.uz/product/5867649",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CKJ23602S",
     "source": "pont",
@@ -15326,7 +15326,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein очки (арт. CKJ23602S)",
     "sourceUrl": "https://pont.uz/product/8598825",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40HM256-002",
     "source": "pont",
@@ -15355,7 +15355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4541701",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610012371",
     "source": "pont",
@@ -15384,7 +15384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2603064",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636556971",
     "source": "pont",
@@ -15413,7 +15413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6754382",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J322847-YAF",
     "source": "pont",
@@ -15443,7 +15443,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4545444",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618213146",
     "source": "pont",
@@ -15470,7 +15470,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3940013",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CKJ23229LB",
     "source": "pont",
@@ -15509,7 +15509,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6834551",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-【CKJ】22625",
     "source": "pont",
@@ -15530,7 +15530,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein очки (арт. 【CKJ】22625)",
     "sourceUrl": "https://pont.uz/product/2395674",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622101064",
     "source": "pont",
@@ -15560,7 +15560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4570197",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618949930",
     "source": "pont",
@@ -15588,7 +15588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4079477",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-605116434",
     "source": "pont",
@@ -15616,7 +15616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1807212",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-one卡雷优中性淡香水香氛CK",
     "source": "pont",
@@ -15636,7 +15636,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein CK One",
     "sourceUrl": "https://pont.uz/product/70225",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J324901-PED",
     "source": "pont",
@@ -15664,7 +15664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5350222",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625587541",
     "source": "pont",
@@ -15691,7 +15691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5172449",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K3187G-UB1",
     "source": "pont",
@@ -15713,7 +15713,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Backpack Black",
     "sourceUrl": "https://pont.uz/product/17845274",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-723204739",
     "source": "pont",
@@ -15741,7 +15741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14863266",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602661068",
     "source": "pont",
@@ -15767,7 +15767,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1424825",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609521983",
     "source": "pont",
@@ -15797,7 +15797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2510807",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606026571",
     "source": "pont",
@@ -15826,7 +15826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1939079",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629565650",
     "source": "pont",
@@ -15854,7 +15854,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5796619",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629882792",
     "source": "pont",
@@ -15887,7 +15887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5844832",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800789988",
     "source": "pont",
@@ -15916,7 +15916,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19671729",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-828149843",
     "source": "pont",
@@ -15943,7 +15943,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21402413",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622153044",
     "source": "pont",
@@ -15972,7 +15972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4583744",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606593578",
     "source": "pont",
@@ -16001,7 +16001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1363905",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-642970403",
     "source": "pont",
@@ -16029,7 +16029,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7555944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-809101257",
     "source": "pont",
@@ -16058,7 +16058,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20415101",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-4G5039G-LHK",
     "source": "pont",
@@ -16078,7 +16078,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Embroidered Cap Blue",
     "sourceUrl": "https://pont.uz/product/15219110",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3237-280",
     "source": "pont",
@@ -16098,7 +16098,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH3237-280)",
     "sourceUrl": "https://pont.uz/product/5825995",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700545363",
     "source": "pont",
@@ -16127,7 +16127,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13457295",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40KC439-BAE",
     "source": "pont",
@@ -16157,7 +16157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3962978",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608388649",
     "source": "pont",
@@ -16185,7 +16185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2304817",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-808813015",
     "source": "pont",
@@ -16213,7 +16213,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20417313",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-708879104",
     "source": "pont",
@@ -16242,7 +16242,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14014607",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-F3785AD-020+F3787AD-020",
     "source": "pont",
@@ -16271,7 +16271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4340349",
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-923190721",
     "source": "pont",
@@ -16304,7 +16304,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620066479",
     "source": "pont",
@@ -16332,7 +16332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4259875",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720536921",
     "source": "pont",
@@ -16360,7 +16360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14696239",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626087247",
     "source": "pont",
@@ -16390,7 +16390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5253499",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NP2421O-5Z1",
     "source": "pont",
@@ -16418,7 +16418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3496528",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630960292",
     "source": "pont",
@@ -16446,7 +16446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6029431",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620868241",
     "source": "pont",
@@ -16475,7 +16475,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4380188",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627631404",
     "source": "pont",
@@ -16503,7 +16503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5520741",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687849040",
     "source": "pont",
@@ -16531,7 +16531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12450427",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150588308",
     "source": "pont",
@@ -16560,7 +16560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59134423",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655652677",
     "source": "pont",
@@ -16589,7 +16589,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9180460",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719178970",
     "source": "pont",
@@ -16617,7 +16617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14646501",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603419696",
     "source": "pont",
@@ -16647,7 +16647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1549855",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K3000G-UB1",
     "source": "pont",
@@ -16667,7 +16667,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4K3000G-UB1)",
     "sourceUrl": "https://pont.uz/product/14017223",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40521WF-YAS",
     "source": "pont",
@@ -16695,7 +16695,7 @@ window.__GD_FEED_CHUNK__ = [
       }
     },
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1150579702",
     "source": "pont",
@@ -16728,7 +16728,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59144541",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652460188",
     "source": "pont",
@@ -16758,7 +16758,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8762791",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688421200",
     "source": "pont",
@@ -16787,7 +16787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12495769",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653494199",
     "source": "pont",
@@ -16817,7 +16817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8919505",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608611523",
     "source": "pont",
@@ -16846,7 +16846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2348305",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-651577474",
     "source": "pont",
@@ -16876,7 +16876,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8563674",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CK墨镜02-260",
     "source": "pont",
@@ -16896,7 +16896,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Sunglasses",
     "sourceUrl": "https://pont.uz/product/15352673",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672111018",
     "source": "pont",
@@ -16924,7 +16924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11179134",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3240-001",
     "source": "pont",
@@ -16951,7 +16951,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Saddle Bag Black",
     "sourceUrl": "https://pont.uz/product/5841473",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4F3217G-VGO",
     "source": "pont",
@@ -16972,7 +16972,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Denim Shoulder Bag",
     "sourceUrl": "https://pont.uz/product/20430243",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717680115",
     "source": "pont",
@@ -17002,7 +17002,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14563091",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J323229-BEH",
     "source": "pont",
@@ -17032,7 +17032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7881685",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622005630",
     "source": "pont",
@@ -17063,7 +17063,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4558576",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-818041678",
     "source": "pont",
@@ -17092,7 +17092,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20907420",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-NM2459-PET",
     "source": "pont",
@@ -17123,7 +17123,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7497089",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-956667142",
     "source": "pont",
@@ -17154,7 +17154,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28448992",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-70227",
     "source": "pont",
@@ -17174,7 +17174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein (арт. CK be)",
     "sourceUrl": "https://pont.uz/product/70227",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622461492",
     "source": "pont",
@@ -17201,7 +17201,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4632937",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629693915",
     "source": "pont",
@@ -17228,7 +17228,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5815074",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-新香众我中性香水",
     "source": "pont",
@@ -17248,7 +17248,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein EDP",
     "sourceUrl": "https://pont.uz/product/2948088",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608299106",
     "source": "pont",
@@ -17277,7 +17277,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2287332",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-DH2806-PC6",
     "source": "pont",
@@ -17296,7 +17296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH2806-PC6)",
     "sourceUrl": "https://pont.uz/product/8911754",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NP2443O-L6J",
     "source": "pont",
@@ -17326,7 +17326,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12727388",
     "sizePriceMode": "shared_public_price",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-638066268",
     "source": "pont",
@@ -17356,7 +17356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6943009",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600797188",
     "source": "pont",
@@ -17385,7 +17385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1112681",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679202009",
     "source": "pont",
@@ -17414,7 +17414,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11713944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3240-391",
     "source": "pont",
@@ -17439,7 +17439,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Moonlight White",
     "sourceUrl": "https://pont.uz/product/8819775",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-896537035",
     "source": "pont",
@@ -17468,7 +17468,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25428201",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-722175847",
     "source": "pont",
@@ -17497,7 +17497,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14800523",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616923498",
     "source": "pont",
@@ -17525,7 +17525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3705362",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618449113",
     "source": "pont",
@@ -17552,7 +17552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3983841",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-631732024",
     "source": "pont",
@@ -17581,7 +17581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6130399",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-676951368",
     "source": "pont",
@@ -17609,7 +17609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11546875",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-724729389",
     "source": "pont",
@@ -17639,7 +17639,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14946635",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-喜欢你因为你男士持久淡香水",
     "source": "pont",
@@ -17659,7 +17659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein (арт. 1044631)",
     "sourceUrl": "https://pont.uz/product/1044631",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649407637",
     "source": "pont",
@@ -17690,7 +17690,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8288019",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650315443",
     "source": "pont",
@@ -17720,7 +17720,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8419907",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-903763523",
     "source": "pont",
@@ -17748,7 +17748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21350045",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649636469",
     "source": "pont",
@@ -17778,7 +17778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8321017",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-764362434",
     "source": "pont",
@@ -17805,7 +17805,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17412125",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629339269",
     "source": "pont",
@@ -17833,7 +17833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5766357",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604623411",
     "source": "pont",
@@ -17862,7 +17862,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1736064",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-743381110",
     "source": "pont",
@@ -17890,7 +17890,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16117216",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J220640-1AA",
     "source": "pont",
@@ -17920,7 +17920,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5170930",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630253574",
     "source": "pont",
@@ -17949,7 +17949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5911842",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605856021",
     "source": "pont",
@@ -17981,7 +17981,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1914943",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4G3097G-UB1",
     "source": "pont",
@@ -18003,7 +18003,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумка (арт. 4G3097G-UB1)",
     "sourceUrl": "https://pont.uz/product/18624702",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J322218",
     "source": "pont",
@@ -18031,7 +18031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5815078",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NP2682O",
     "source": "pont",
@@ -18060,7 +18060,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17250271",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DP1632-001",
     "source": "pont",
@@ -18080,7 +18080,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Monogram Crossbody Wallet",
     "sourceUrl": "https://pont.uz/product/7461870",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652554765",
     "source": "pont",
@@ -18109,7 +18109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8781522",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600417007",
     "source": "pont",
@@ -18139,7 +18139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1061202",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3714-YBI",
     "source": "pont",
@@ -18161,7 +18161,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH3714-YBI)",
     "sourceUrl": "https://pont.uz/product/11324511",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-【CK】光学24639",
     "source": "pont",
@@ -18180,7 +18180,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein очки (арт. 21537844)",
     "sourceUrl": "https://pont.uz/product/21537844",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH2806-625",
     "source": "pont",
@@ -18200,7 +18200,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH2806-625)",
     "sourceUrl": "https://pont.uz/product/4950838",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-723322581",
     "source": "pont",
@@ -18232,7 +18232,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14870167",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713636812",
     "source": "pont",
@@ -18261,7 +18261,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14335091",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3237-67U",
     "source": "pont",
@@ -18286,7 +18286,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Shoulder Bag Milk White",
     "sourceUrl": "https://pont.uz/product/21337059",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622633454",
     "source": "pont",
@@ -18313,7 +18313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4668852",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653439132",
     "source": "pont",
@@ -18342,7 +18342,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8911019",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625563079",
     "source": "pont",
@@ -18369,7 +18369,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5167809",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627415202",
     "source": "pont",
@@ -18399,7 +18399,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5491809",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607931003",
     "source": "pont",
@@ -18429,7 +18429,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2214677",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-677415114",
     "source": "pont",
@@ -18457,7 +18457,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11579078",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729479308",
     "source": "pont",
@@ -18486,7 +18486,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15216666",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627945255",
     "source": "pont",
@@ -18513,7 +18513,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5557516",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651268985",
     "source": "pont",
@@ -18540,7 +18540,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8530962",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629571614",
     "source": "pont",
@@ -18569,7 +18569,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5797211",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621392112",
     "source": "pont",
@@ -18598,7 +18598,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4463856",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-621904760",
     "source": "pont",
@@ -18626,7 +18626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4543148",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-euphoria迷情香水",
     "source": "pont",
@@ -18649,7 +18649,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Euphoria",
     "sourceUrl": "https://pont.uz/product/1243900",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713634683",
     "source": "pont",
@@ -18683,7 +18683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14334950",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798192396",
     "source": "pont",
@@ -18714,7 +18714,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19492920",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609525772",
     "source": "pont",
@@ -18741,7 +18741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2511773",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NP2551OA12",
     "source": "pont",
@@ -18771,7 +18771,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5323481",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777003714",
     "source": "pont",
@@ -18801,7 +18801,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18154693",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-664841332",
     "source": "pont",
@@ -18828,7 +18828,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10606785",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628765048",
     "source": "pont",
@@ -18855,7 +18855,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5680963",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702124157",
     "source": "pont",
@@ -18887,7 +18887,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-894431024",
     "source": "pont",
@@ -18915,7 +18915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25318098",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781149410",
     "source": "pont",
@@ -18942,7 +18942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18419262",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-742059918",
     "source": "pont",
@@ -18971,7 +18971,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16029267",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-K3M21126",
     "source": "pont",
@@ -18990,7 +18990,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein K3M21126",
     "sourceUrl": "https://pont.uz/product/1105846",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3571-UB1",
     "source": "pont",
@@ -19010,7 +19010,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумка (арт. DH3571-UB1)",
     "sourceUrl": "https://pont.uz/product/11581502",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796779317",
     "source": "pont",
@@ -19039,7 +19039,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19395752",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-626577308",
     "source": "pont",
@@ -19069,7 +19069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5358278",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659079005",
     "source": "pont",
@@ -19098,7 +19098,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9595500",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NB2616-100",
     "source": "pont",
@@ -19127,7 +19127,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11722600",
     "sizePriceMode": "shared_public_price",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-604276849",
     "source": "pont",
@@ -19156,7 +19156,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1680825",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CK墨镜63-001",
     "source": "pont",
@@ -19178,7 +19178,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Aviator Sunglasses",
     "sourceUrl": "https://pont.uz/product/15353755",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619288880",
     "source": "pont",
@@ -19205,7 +19205,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4137419",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631499291",
     "source": "pont",
@@ -19233,7 +19233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6100850",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619288494",
     "source": "pont",
@@ -19261,7 +19261,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4137372",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620585455",
     "source": "pont",
@@ -19290,7 +19290,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4340078",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25200441",
     "source": "pont",
@@ -19312,7 +19312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200441)",
     "sourceUrl": "https://pont.uz/product/11126496",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734374432",
     "source": "pont",
@@ -19339,7 +19339,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15544116",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798269698",
     "source": "pont",
@@ -19368,7 +19368,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19501605",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-764928036",
     "source": "pont",
@@ -19396,7 +19396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17444755",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713134740",
     "source": "pont",
@@ -19424,7 +19424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14295969",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620850480",
     "source": "pont",
@@ -19455,7 +19455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4379788",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-K3M23126",
     "source": "pont",
@@ -19476,7 +19476,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein K3M23126",
     "sourceUrl": "https://pont.uz/product/1105860",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649513952",
     "source": "pont",
@@ -19507,7 +19507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8299835",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-YM01431-0GJ",
     "source": "pont",
@@ -19537,7 +19537,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26216556",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-众我淡香水",
     "source": "pont",
@@ -19556,7 +19556,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein EDT",
     "sourceUrl": "https://pont.uz/product/1126783",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630869906",
     "source": "pont",
@@ -19583,7 +19583,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6011766",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648104362",
     "source": "pont",
@@ -19613,7 +19613,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8152793",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620743409",
     "source": "pont",
@@ -19641,7 +19641,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4365202",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-3402492",
     "source": "pont",
@@ -19664,7 +19664,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein CK One EDT",
     "sourceUrl": "https://pont.uz/product/3402492",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651468190",
     "source": "pont",
@@ -19693,7 +19693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8551019",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707188138",
     "source": "pont",
@@ -19722,7 +19722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13915864",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609545239",
     "source": "pont",
@@ -19751,7 +19751,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2515489",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-731004291",
     "source": "pont",
@@ -19780,7 +19780,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15315233",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-687670174",
     "source": "pont",
@@ -19807,7 +19807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12437008",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688261915",
     "source": "pont",
@@ -19835,7 +19835,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12485371",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609802377",
     "source": "pont",
@@ -19864,7 +19864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2567917",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604276419",
     "source": "pont",
@@ -19893,7 +19893,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1680778",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-614506125",
     "source": "pont",
@@ -19920,7 +19920,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3306555",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CK墨镜39-002",
     "source": "pont",
@@ -19941,7 +19941,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Sunglasses",
     "sourceUrl": "https://pont.uz/product/15355213",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-764353740",
     "source": "pont",
@@ -19969,7 +19969,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17411756",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672045772",
     "source": "pont",
@@ -19996,7 +19996,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11173589",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610139660",
     "source": "pont",
@@ -20026,7 +20026,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2626845",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622250832",
     "source": "pont",
@@ -20054,7 +20054,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4600966",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-QF1654E-2NT",
     "source": "pont",
@@ -20083,7 +20083,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4985213",
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-648105655",
     "source": "pont",
@@ -20111,7 +20111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8152877",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657499413",
     "source": "pont",
@@ -20150,7 +20150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9401921",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799516121",
     "source": "pont",
@@ -20181,7 +20181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19580942",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-866781762",
     "source": "pont",
@@ -20220,7 +20220,7 @@ window.__GD_FEED_CHUNK__ = [
     ],
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-877560275",
     "source": "pont",
@@ -20250,7 +20250,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24334074",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609521979",
     "source": "pont",
@@ -20278,7 +20278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2510806",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656361527",
     "source": "pont",
@@ -20305,7 +20305,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9256878",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4G5004G-C3I",
     "source": "pont",
@@ -20324,7 +20324,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Cap",
     "sourceUrl": "https://pont.uz/product/22887274",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720928466",
     "source": "pont",
@@ -20351,7 +20351,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14726365",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-741985088",
     "source": "pont",
@@ -20379,7 +20379,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16023837",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-1030375484",
     "source": "pont",
@@ -20408,7 +20408,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33263564",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1066335215",
     "source": "pont",
@@ -20436,7 +20436,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36495268",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25200032",
     "source": "pont",
@@ -20456,7 +20456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200032)",
     "sourceUrl": "https://pont.uz/product/2742450",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CK光学64-001",
     "source": "pont",
@@ -20478,7 +20478,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Optical Frame",
     "sourceUrl": "https://pont.uz/product/15354844",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645514026",
     "source": "pont",
@@ -20506,7 +20506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7865044",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40JM230-BAE",
     "source": "pont",
@@ -20534,7 +20534,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5172385",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25100061",
     "source": "pont",
@@ -20554,7 +20554,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25100061)",
     "sourceUrl": "https://pont.uz/product/16781278",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609522192",
     "source": "pont",
@@ -20582,7 +20582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2510843",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700545586",
     "source": "pont",
@@ -20611,7 +20611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13457320",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-884279543",
     "source": "pont",
@@ -20641,7 +20641,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24788080",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631511062",
     "source": "pont",
@@ -20670,7 +20670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6101944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625562588",
     "source": "pont",
@@ -20698,7 +20698,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5167747",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25100017",
     "source": "pont",
@@ -20720,7 +20720,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25100017)",
     "sourceUrl": "https://pont.uz/product/11585510",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630261715",
     "source": "pont",
@@ -20750,7 +20750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5911767",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-727161430",
     "source": "pont",
@@ -20780,7 +20780,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15086546",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713606341",
     "source": "pont",
@@ -20809,7 +20809,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14331963",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667708288",
     "source": "pont",
@@ -20837,7 +20837,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10830975",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-740566775",
     "source": "pont",
@@ -20866,7 +20866,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15927630",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609525821",
     "source": "pont",
@@ -20893,7 +20893,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2511805",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627004513",
     "source": "pont",
@@ -20923,7 +20923,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5427202",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685600225",
     "source": "pont",
@@ -20950,7 +20950,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12214209",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J325908",
     "source": "pont",
@@ -20983,7 +20983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8529964",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-906775633",
     "source": "pont",
@@ -21011,7 +21011,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25952888",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-780466910",
     "source": "pont",
@@ -21054,7 +21054,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18374458",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-ZM02448BEH",
     "source": "pont",
@@ -21085,7 +21085,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5523925",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629882730",
     "source": "pont",
@@ -21112,7 +21112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5844823",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656457428",
     "source": "pont",
@@ -21142,7 +21142,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9268281",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777153997",
     "source": "pont",
@@ -21174,7 +21174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18161230",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622461771",
     "source": "pont",
@@ -21202,7 +21202,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4632992",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3571-001",
     "source": "pont",
@@ -21222,7 +21222,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Chain Flap Bag Black",
     "sourceUrl": "https://pont.uz/product/7890714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-723302149",
     "source": "pont",
@@ -21251,7 +21251,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14869213",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-965127129",
     "source": "pont",
@@ -21280,7 +21280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28956343",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797304508",
     "source": "pont",
@@ -21309,7 +21309,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19435738",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-K511158",
     "source": "pont",
@@ -21338,7 +21338,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6445905",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CM008985",
     "source": "pont",
@@ -21366,7 +21366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8421000",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1020382784",
     "source": "pont",
@@ -21394,7 +21394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32617206",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-0000U2662G-MWR",
     "source": "pont",
@@ -21420,7 +21420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11543848",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702945392",
     "source": "pont",
@@ -21448,7 +21448,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13636856",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-YW0YW016110GM",
     "source": "pont",
@@ -21479,7 +21479,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15957033",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-784718201",
     "source": "pont",
@@ -21506,7 +21506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18650361",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787202629",
     "source": "pont",
@@ -21536,7 +21536,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18801958",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622250841",
     "source": "pont",
@@ -21563,7 +21563,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4600979",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778848208",
     "source": "pont",
@@ -21591,7 +21591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18272105",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-862832206",
     "source": "pont",
@@ -21621,7 +21621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23433888",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-622503959",
     "source": "pont",
@@ -21649,7 +21649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4643224",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713617660",
     "source": "pont",
@@ -21678,7 +21678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14332562",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713630549",
     "source": "pont",
@@ -21708,7 +21708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14334727",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-897521931",
     "source": "pont",
@@ -21724,7 +21724,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Ido Shoulder Bag Black",
     "sourceUrl": "https://pont.uz/product/25438946",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J400173-YAF",
     "source": "pont",
@@ -21754,7 +21754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4318060",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HC593H36001",
     "source": "pont",
@@ -21773,7 +21773,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein аксессуары (арт. HC593H36001)",
     "sourceUrl": "https://pont.uz/product/5469826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641062341",
     "source": "pont",
@@ -21800,7 +21800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7321894",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653166806",
     "source": "pont",
@@ -21829,7 +21829,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8868002",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-801099781",
     "source": "pont",
@@ -21859,7 +21859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19692637",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HH3946-001",
     "source": "pont",
@@ -21879,7 +21879,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Backpack",
     "sourceUrl": "https://pont.uz/product/7521318",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649402004",
     "source": "pont",
@@ -21907,7 +21907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8286386",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651590864",
     "source": "pont",
@@ -21935,7 +21935,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8564630",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-701878561",
     "source": "pont",
@@ -21963,7 +21963,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13560805",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NP2607O-Y1B",
     "source": "pont",
@@ -21990,7 +21990,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19928613",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-872049675",
     "source": "pont",
@@ -22019,7 +22019,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23938532",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150795563",
     "source": "pont",
@@ -22046,7 +22046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/58923111",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NB3411ACA",
     "source": "pont",
@@ -22074,7 +22074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4600983",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J324246YAF",
     "source": "pont",
@@ -22103,7 +22103,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4632982",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623675307",
     "source": "pont",
@@ -22132,7 +22132,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4821324",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-K3M2212Z/2112Z",
     "source": "pont",
@@ -22154,7 +22154,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein K3M2212Z/2112Z",
     "sourceUrl": "https://pont.uz/product/10811352",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4F3009G-NZ8",
     "source": "pont",
@@ -22174,7 +22174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Crescent Shoulder Bag Taupe",
     "sourceUrl": "https://pont.uz/product/14017140",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-722780223",
     "source": "pont",
@@ -22202,7 +22202,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14836154",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K3094G-UB1",
     "source": "pont",
@@ -22222,7 +22222,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4K3094G-UB1)",
     "sourceUrl": "https://pont.uz/product/19101480",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150542373",
     "source": "pont",
@@ -22251,7 +22251,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59128441",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603420132",
     "source": "pont",
@@ -22280,7 +22280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1549947",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619039134",
     "source": "pont",
@@ -22309,7 +22309,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4093621",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622152735",
     "source": "pont",
@@ -22336,7 +22336,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4583703",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622251192",
     "source": "pont",
@@ -22365,7 +22365,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4601057",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622633495",
     "source": "pont",
@@ -22392,7 +22392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4668865",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622947196",
     "source": "pont",
@@ -22421,7 +22421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4712341",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-684499541",
     "source": "pont",
@@ -22448,7 +22448,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12128733",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-827557857",
     "source": "pont",
@@ -22478,7 +22478,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21404263",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622817109",
     "source": "pont",
@@ -22506,7 +22506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4694688",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651586920",
     "source": "pont",
@@ -22536,7 +22536,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8564283",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-824719633",
     "source": "pont",
@@ -22552,7 +22552,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 21260528)",
     "sourceUrl": "https://pont.uz/product/21260528",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150545365",
     "source": "pont",
@@ -22584,7 +22584,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59128430",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH2806-67U",
     "source": "pont",
@@ -22604,7 +22604,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH2806-67U)",
     "sourceUrl": "https://pont.uz/product/16851309",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-793802787",
     "source": "pont",
@@ -22637,7 +22637,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19179283",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1151128135",
     "source": "pont",
@@ -22666,7 +22666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59318821",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632054554",
     "source": "pont",
@@ -22693,7 +22693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6171243",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632823676",
     "source": "pont",
@@ -22721,7 +22721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6310481",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J324856-1A4",
     "source": "pont",
@@ -22750,7 +22750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7106465",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DP1672-001",
     "source": "pont",
@@ -22771,7 +22771,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Saddle Bag Space Black",
     "sourceUrl": "https://pont.uz/product/7507394",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645668116",
     "source": "pont",
@@ -22799,7 +22799,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7882640",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645690583",
     "source": "pont",
@@ -22826,7 +22826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7886168",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655609105",
     "source": "pont",
@@ -22859,7 +22859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9176265",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-676457050",
     "source": "pont",
@@ -22888,7 +22888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11507703",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-913120775",
     "source": "pont",
@@ -22920,7 +22920,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26173774",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1151079589",
     "source": "pont",
@@ -22947,7 +22947,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59123023",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622250927",
     "source": "pont",
@@ -22974,7 +22974,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4600988",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-U2664H4X",
     "source": "pont",
@@ -23008,7 +23008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5613843",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631487267",
     "source": "pont",
@@ -23038,7 +23038,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6099508",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J324406",
     "source": "pont",
@@ -23068,7 +23068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6131397",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632800348",
     "source": "pont",
@@ -23095,7 +23095,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6307127",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668386021",
     "source": "pont",
@@ -23122,7 +23122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10889414",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717447644",
     "source": "pont",
@@ -23151,7 +23151,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14543435",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-4G3122G-PCG",
     "source": "pont",
@@ -23174,7 +23174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Granite Grey Backpack",
     "sourceUrl": "https://pont.uz/product/21372375",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605116785",
     "source": "pont",
@@ -23204,7 +23204,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1807244",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-608105454",
     "source": "pont",
@@ -23231,7 +23231,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2247882",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25200350",
     "source": "pont",
@@ -23252,7 +23252,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200350)",
     "sourceUrl": "https://pont.uz/product/7070514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH2806-GRP",
     "source": "pont",
@@ -23273,7 +23273,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. DH2806-GRP)",
     "sourceUrl": "https://pont.uz/product/7521309",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25200437",
     "source": "pont",
@@ -23294,7 +23294,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200437)",
     "sourceUrl": "https://pont.uz/product/11124714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3571-QDV",
     "source": "pont",
@@ -23314,7 +23314,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Crossbody Bag",
     "sourceUrl": "https://pont.uz/product/11581498",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-809108801",
     "source": "pont",
@@ -23344,7 +23344,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20480975",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K3198G-VGO",
     "source": "pont",
@@ -23367,7 +23367,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4K3198G-VGO)",
     "sourceUrl": "https://pont.uz/product/20781310",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-727173294",
     "source": "pont",
@@ -23397,7 +23397,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15087893",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605007769",
     "source": "pont",
@@ -23426,7 +23426,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1791308",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-NB3074-139",
     "source": "pont",
@@ -23455,7 +23455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3136636",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4MS3O500-001",
     "source": "pont",
@@ -23483,7 +23483,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4137505",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622250933",
     "source": "pont",
@@ -23510,7 +23510,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4600998",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623104369",
     "source": "pont",
@@ -23539,7 +23539,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4728677",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630016071",
     "source": "pont",
@@ -23567,7 +23567,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5869028",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631502351",
     "source": "pont",
@@ -23597,7 +23597,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6101091",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638477802",
     "source": "pont",
@@ -23625,7 +23625,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7014948",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650064705",
     "source": "pont",
@@ -23654,7 +23654,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8387872",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655513373",
     "source": "pont",
@@ -23682,7 +23682,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9164599",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656966685",
     "source": "pont",
@@ -23710,7 +23710,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9319587",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-705483097",
     "source": "pont",
@@ -23739,7 +23739,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13792529",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K3094G-WGY",
     "source": "pont",
@@ -23761,7 +23761,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4K3094G-WGY)",
     "sourceUrl": "https://pont.uz/product/19101475",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40423MF-YAS",
     "source": "pont",
@@ -23787,7 +23787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59134427",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600716864",
     "source": "pont",
@@ -23815,7 +23815,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1101155",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J320775-CFQ",
     "source": "pont",
@@ -23845,7 +23845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9056155",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-676762902",
     "source": "pont",
@@ -23874,7 +23874,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11523692",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4G5002G001",
     "source": "pont",
@@ -23893,7 +23893,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein аксессуары (арт. 4G5002G001)",
     "sourceUrl": "https://pont.uz/product/17332251",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-739070829",
     "source": "pont",
@@ -23922,7 +23922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15832112",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601071303",
     "source": "pont",
@@ -23950,7 +23950,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1155599",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-707519211",
     "source": "pont",
@@ -23979,7 +23979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13938530",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608105131",
     "source": "pont",
@@ -24008,7 +24008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2247828",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-913110497",
     "source": "pont",
@@ -24036,7 +24036,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26228029",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CM155201",
     "source": "pont",
@@ -24066,7 +24066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4821379",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694491471",
     "source": "pont",
@@ -24095,7 +24095,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13029199",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-868221674",
     "source": "pont",
@@ -24122,7 +24122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23760736",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-969692995",
     "source": "pont",
@@ -24151,7 +24151,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29251934",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713646192",
     "source": "pont",
@@ -24180,7 +24180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14335566",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696394524",
     "source": "pont",
@@ -24207,7 +24207,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13173572",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-686010516",
     "source": "pont",
@@ -24234,7 +24234,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12248493",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713628449",
     "source": "pont",
@@ -24263,7 +24263,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14334420",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-KJAQME0904",
     "source": "pont",
@@ -24282,7 +24282,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Empower",
     "sourceUrl": "https://pont.uz/product/1794996",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4F3001G-BAE",
     "source": "pont",
@@ -24305,7 +24305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4F3001G-BAE)",
     "sourceUrl": "https://pont.uz/product/14017202",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650007064",
     "source": "pont",
@@ -24334,7 +24334,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8378686",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-683530690",
     "source": "pont",
@@ -24362,7 +24362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12060610",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150588493",
     "source": "pont",
@@ -24392,7 +24392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59144551",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601383192",
     "source": "pont",
@@ -24419,7 +24419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1201690",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672169591",
     "source": "pont",
@@ -24448,7 +24448,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11183077",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150545550",
     "source": "pont",
@@ -24475,7 +24475,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59117082",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609801349",
     "source": "pont",
@@ -24502,7 +24502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2567441",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-J30J320051BEH",
     "source": "pont",
@@ -24532,7 +24532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3024770",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J324344",
     "source": "pont",
@@ -24560,7 +24560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5772951",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639123134",
     "source": "pont",
@@ -24587,7 +24587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7090627",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645370563",
     "source": "pont",
@@ -24615,7 +24615,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7847352",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651265729",
     "source": "pont",
@@ -24644,7 +24644,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8530065",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655034353",
     "source": "pont",
@@ -24673,7 +24673,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9112259",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-757663151",
     "source": "pont",
@@ -24703,7 +24703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17038360",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-844423967",
     "source": "pont",
@@ -24733,7 +24733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22340542",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4D8080G-UB1",
     "source": "pont",
@@ -24752,7 +24752,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Beanie Space Black",
     "sourceUrl": "https://pont.uz/product/27358497",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CKJ26624SLB",
     "source": "pont",
@@ -24781,7 +24781,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein logo",
     "sourceUrl": "https://pont.uz/product/34913096",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1150573491",
     "source": "pont",
@@ -24809,7 +24809,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59105671",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40LM206CEF",
     "source": "pont",
@@ -24837,7 +24837,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4632974",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-QF7201ADUB1",
     "source": "pont",
@@ -24865,7 +24865,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5464777",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629971522",
     "source": "pont",
@@ -24893,7 +24893,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5860369",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3570-001",
     "source": "pont",
@@ -24918,7 +24918,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Space Black Crossbody Bag",
     "sourceUrl": "https://pont.uz/product/7788613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J223108",
     "source": "pont",
@@ -24952,7 +24952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8463067",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-J224926-1AP",
     "source": "pont",
@@ -24980,7 +24980,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14277393",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4G5024G-UB1",
     "source": "pont",
@@ -25003,7 +25003,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Space Black Cap",
     "sourceUrl": "https://pont.uz/product/19699709",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K5059G-X7M",
     "source": "pont",
@@ -25025,7 +25025,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein аксессуары (арт. 4K5059G-X7M)",
     "sourceUrl": "https://pont.uz/product/22910904",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-877790284",
     "source": "pont",
@@ -25052,7 +25052,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24347690",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622633625",
     "source": "pont",
@@ -25082,7 +25082,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4668899",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625021581",
     "source": "pont",
@@ -25109,7 +25109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5076306",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-629694069",
     "source": "pont",
@@ -25137,7 +25137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5815089",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631510400",
     "source": "pont",
@@ -25164,7 +25164,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6101895",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667794826",
     "source": "pont",
@@ -25192,7 +25192,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10838357",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25300011",
     "source": "pont",
@@ -25212,7 +25212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25300011)",
     "sourceUrl": "https://pont.uz/product/11133185",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25200453",
     "source": "pont",
@@ -25233,7 +25233,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200453)",
     "sourceUrl": "https://pont.uz/product/11635563",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K3110G-WGY",
     "source": "pont",
@@ -25255,7 +25255,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4K3110G-WGY)",
     "sourceUrl": "https://pont.uz/product/18152600",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799246368",
     "source": "pont",
@@ -25285,7 +25285,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19555383",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799965938",
     "source": "pont",
@@ -25313,7 +25313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19612851",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-837240944",
     "source": "pont",
@@ -25340,7 +25340,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21940775",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622250959",
     "source": "pont",
@@ -25367,7 +25367,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4600986",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25200237",
     "source": "pont",
@@ -25388,7 +25388,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200237)",
     "sourceUrl": "https://pont.uz/product/4837991",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652506799",
     "source": "pont",
@@ -25416,7 +25416,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8772894",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659455488",
     "source": "pont",
@@ -25444,7 +25444,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9630486",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25100015",
     "source": "pont",
@@ -25463,7 +25463,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25100015)",
     "sourceUrl": "https://pont.uz/product/10935501",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-669880994",
     "source": "pont",
@@ -25490,7 +25490,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11004055",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-35000542",
     "source": "pont",
@@ -25511,7 +25511,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Steel Bracelet",
     "sourceUrl": "https://pont.uz/product/11166614",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-676864440",
     "source": "pont",
@@ -25538,7 +25538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11540317",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-685317305",
     "source": "pont",
@@ -25567,7 +25567,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12195527",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696634242",
     "source": "pont",
@@ -25583,7 +25583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Luggage",
     "sourceUrl": "https://pont.uz/product/13192970",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698890547",
     "source": "pont",
@@ -25611,7 +25611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13341038",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-722213731",
     "source": "pont",
@@ -25641,7 +25641,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14802342",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-757083361",
     "source": "pont",
@@ -25669,7 +25669,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17002956",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778591326",
     "source": "pont",
@@ -25697,7 +25697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18249663",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4K5059G-UB1",
     "source": "pont",
@@ -25719,7 +25719,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Bucket Hat Space Black",
     "sourceUrl": "https://pont.uz/product/18801932",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-961198327",
     "source": "pont",
@@ -25748,7 +25748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28744476",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-966438531",
     "source": "pont",
@@ -25777,7 +25777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29058061",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612225353",
     "source": "pont",
@@ -25804,7 +25804,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2949741",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-QS6981-UB1",
     "source": "pont",
@@ -25834,7 +25834,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4092924",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622461098",
     "source": "pont",
@@ -25862,7 +25862,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4632753",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-45003382-499",
     "source": "pont",
@@ -25881,7 +25881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Embroidered Logo Cap Blue",
     "sourceUrl": "https://pont.uz/product/6926582",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638069668",
     "source": "pont",
@@ -25915,7 +25915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6943617",
     "sizePriceMode": "shared_public_price",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-J321555-1A4",
     "source": "pont",
@@ -25943,7 +25943,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6986315",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639618570",
     "source": "pont",
@@ -25969,7 +25969,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7154050",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DH3504-001",
     "source": "pont",
@@ -25989,7 +25989,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Moon Bag",
     "sourceUrl": "https://pont.uz/product/7507387",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649243070",
     "source": "pont",
@@ -26018,7 +26018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8271472",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650750950",
     "source": "pont",
@@ -26046,7 +26046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8471992",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-651032199",
     "source": "pont",
@@ -26076,7 +26076,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8504197",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651701410",
     "source": "pont",
@@ -26104,7 +26104,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8577168",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656451825",
     "source": "pont",
@@ -26134,7 +26134,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9267914",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656971724",
     "source": "pont",
@@ -26161,7 +26161,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9320130",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-677374927",
     "source": "pont",
@@ -26190,7 +26190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11576107",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-679441520",
     "source": "pont",
@@ -26219,7 +26219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11732350",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-703069567",
     "source": "pont",
@@ -26246,7 +26246,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13645604",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712680061",
     "source": "pont",
@@ -26274,7 +26274,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14259790",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712806939",
     "source": "pont",
@@ -26302,7 +26302,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14269776",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713004714",
     "source": "pont",
@@ -26329,7 +26329,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14285092",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720901294",
     "source": "pont",
@@ -26356,7 +26356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14724945",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-721340051",
     "source": "pont",
@@ -26386,7 +26386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14747777",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HH3774-001",
     "source": "pont",
@@ -26406,7 +26406,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. HH3774-001)",
     "sourceUrl": "https://pont.uz/product/15023358",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-733888515",
     "source": "pont",
@@ -26435,7 +26435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15508228",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798710400",
     "source": "pont",
@@ -26466,7 +26466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19531444",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798766718",
     "source": "pont",
@@ -26496,7 +26496,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19536536",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-812824694",
     "source": "pont",
@@ -26524,7 +26524,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20681764",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-919319571",
     "source": "pont",
@@ -26553,7 +26553,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26586017",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623587658",
     "source": "pont",
@@ -26580,7 +26580,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4809301",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600717037",
     "source": "pont",
@@ -26609,7 +26609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1101180",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609521960",
     "source": "pont",
@@ -26636,7 +26636,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2510803",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637082234",
     "source": "pont",
@@ -26652,7 +26652,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein часы (арт. 25200213)",
     "sourceUrl": "https://pont.uz/product/3559266",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NB1463AIXY",
     "source": "pont",
@@ -26680,7 +26680,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3596602",
     "sizePriceMode": "shared_public_price",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616737604",
     "source": "pont",
@@ -26708,7 +26708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3670084",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NB3543-AN8",
     "source": "pont",
@@ -26741,7 +26741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4509098",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CK-40KM785",
     "source": "pont",
@@ -26771,7 +26771,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6763405",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-NB3019-UB1",
     "source": "pont",
@@ -26797,7 +26797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7014497",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638648817",
     "source": "pont",
@@ -26826,7 +26826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7035886",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643826785",
     "source": "pont",
@@ -26853,7 +26853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7672380",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645704661",
     "source": "pont",
@@ -26882,7 +26882,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7888569",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651266183",
     "source": "pont",
@@ -26912,7 +26912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8530607",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651879074",
     "source": "pont",
@@ -26938,7 +26938,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8613360",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655031712",
     "source": "pont",
@@ -26967,7 +26967,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9111984",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-000NB1463A-IXY",
     "source": "pont",
@@ -26993,7 +26993,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11346858",
     "sizePriceMode": "shared_public_price",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-677493751",
     "source": "pont",
@@ -27020,7 +27020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11584294",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717865440",
     "source": "pont",
@@ -27049,7 +27049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14575066",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4G5042G-LHK",
     "source": "pont",
@@ -27079,7 +27079,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16316754",
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-17102767",
     "source": "pont",
@@ -27097,7 +27097,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein CK Embroidered Logo Cap",
     "sourceUrl": "https://pont.uz/product/17102767",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-773831815",
     "source": "pont",
@@ -27125,7 +27125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17964712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-40476WG-UB1",
     "source": "pont",
@@ -27146,7 +27146,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein аксессуары (арт. 40476WG-UB1)",
     "sourceUrl": "https://pont.uz/product/18222418",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788191198",
     "source": "pont",
@@ -27175,7 +27175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18861947",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-807556593",
     "source": "pont",
@@ -27204,7 +27204,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20065486",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-827183588",
     "source": "pont",
@@ -27232,7 +27232,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21347140",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-872683583",
     "source": "pont",
@@ -27261,7 +27261,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23982141",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CK墨镜-25-002",
     "source": "pont",
@@ -27282,7 +27282,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein Classic Sunglasses",
     "sourceUrl": "https://pont.uz/product/25038311",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-4F3132G-UB1",
     "source": "pont",
@@ -27303,7 +27303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Calvin Klein сумки (арт. 4F3132G-UB1)",
     "sourceUrl": "https://pont.uz/product/25634794",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1023298078",
     "source": "pont",
@@ -27334,7 +27334,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32829529",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1070947515",
     "source": "pont",
@@ -27370,7 +27370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38174122",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600412965",
     "source": "pont",
@@ -27400,5 +27400,5 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1060755",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },
+  }
 ];

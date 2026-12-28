@@ -23,7 +23,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma LaFrance \"Untouchable\"",
     "sourceUrl": "https://pont.uz/product/13208875",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619543340",
     "source": "pont",
@@ -65,7 +65,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4171271",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-396323-01",
     "source": "pont",
@@ -182,7 +182,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-832147764",
     "source": "pont",
@@ -207,7 +207,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat OG Black",
     "sourceUrl": "https://pont.uz/product/21628699",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618341451",
     "source": "pont",
@@ -249,7 +249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3963690",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-963794140",
     "source": "pont",
@@ -280,7 +280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28866831",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-755540469",
     "source": "pont",
@@ -305,7 +305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Inhale \"Spider-Man Black Red\"",
     "sourceUrl": "https://pont.uz/product/16914552",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-798002877",
     "source": "pont",
@@ -341,7 +341,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19484579",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-646697898",
     "source": "pont",
@@ -386,7 +386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8004313",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603178112",
     "source": "pont",
@@ -431,7 +431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1509983",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-633029037",
     "source": "pont",
@@ -461,7 +461,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6333891",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-794196615",
     "source": "pont",
@@ -486,7 +486,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Retro Brown",
     "sourceUrl": "https://pont.uz/product/19202429",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-947848870",
     "source": "pont",
@@ -511,7 +511,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Ballet",
     "sourceUrl": "https://pont.uz/product/28007017",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620817913",
     "source": "pont",
@@ -552,7 +552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4376004",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-390738-01",
     "source": "pont",
@@ -662,7 +662,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624637196",
     "source": "pont",
@@ -687,7 +687,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Caven 2.0 White",
     "sourceUrl": "https://pont.uz/product/5000993",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641492114",
     "source": "pont",
@@ -724,7 +724,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7370723",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612626986",
     "source": "pont",
@@ -766,7 +766,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3019030",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-945212287",
     "source": "pont",
@@ -802,7 +802,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27883076",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-388774-16",
     "source": "pont",
@@ -939,7 +939,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603209699",
     "source": "pont",
@@ -964,7 +964,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mirage Mox Mono Grey",
     "sourceUrl": "https://pont.uz/product/1515113",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643090429",
     "source": "pont",
@@ -1007,7 +1007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7579586",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609724133",
     "source": "pont",
@@ -1051,7 +1051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2552846",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-643266011",
     "source": "pont",
@@ -1086,7 +1086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7603756",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-731568746",
     "source": "pont",
@@ -1117,7 +1117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15361240",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609432159",
     "source": "pont",
@@ -1159,7 +1159,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2493778",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-699507414",
     "source": "pont",
@@ -1189,7 +1189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13384216",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650483329",
     "source": "pont",
@@ -1233,7 +1233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8440491",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606346330",
     "source": "pont",
@@ -1275,7 +1275,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1986796",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-328152565",
     "source": "pont",
@@ -1319,7 +1319,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/54693",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-740059588",
     "source": "pont",
@@ -1350,7 +1350,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15894250",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-742691169",
     "source": "pont",
@@ -1375,7 +1375,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Beige",
     "sourceUrl": "https://pont.uz/product/16062514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601076233",
     "source": "pont",
@@ -1411,7 +1411,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1156369",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-927001001",
     "source": "pont",
@@ -1436,7 +1436,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Alexander McQueen x PUMA Joustesse Mid Wedge Beige",
     "sourceUrl": "https://pont.uz/product/26992158",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693563749",
     "source": "pont",
@@ -1477,7 +1477,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12907783",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-824063590",
     "source": "pont",
@@ -1514,7 +1514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21202356",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-889709283",
     "source": "pont",
@@ -1543,7 +1543,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25046213",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613358732",
     "source": "pont",
@@ -1588,7 +1588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3128694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613730658",
     "source": "pont",
@@ -1629,7 +1629,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3187960",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-659158691",
     "source": "pont",
@@ -1654,7 +1654,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL White Black Pink",
     "sourceUrl": "https://pont.uz/product/9603341",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615887707",
     "source": "pont",
@@ -1695,7 +1695,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3519552",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621247042",
     "source": "pont",
@@ -1740,7 +1740,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4443474",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-427098537",
     "source": "pont",
@@ -1783,7 +1783,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/71184",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-747208957",
     "source": "pont",
@@ -1815,7 +1815,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16389247",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647526841",
     "source": "pont",
@@ -1858,7 +1858,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8090215",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613395461",
     "source": "pont",
@@ -1895,7 +1895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3134674",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617648825",
     "source": "pont",
@@ -1937,7 +1937,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3836889",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637112322",
     "source": "pont",
@@ -1972,7 +1972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6751374",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608299944",
     "source": "pont",
@@ -2013,7 +2013,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2287435",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-440058537",
     "source": "pont",
@@ -2049,7 +2049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/73344",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-633607199",
     "source": "pont",
@@ -2088,7 +2088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6393204",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-65784565",
     "source": "pont",
@@ -2125,7 +2125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10965",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-869387413",
     "source": "pont",
@@ -2158,7 +2158,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23825157",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-641085466",
     "source": "pont",
@@ -2183,7 +2183,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "FENTY x PUMA Rihanna Fenty Creeper Phatty",
     "sourceUrl": "https://pont.uz/product/7324726",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628423036",
     "source": "pont",
@@ -2224,7 +2224,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5629995",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-693844590",
     "source": "pont",
@@ -2259,7 +2259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12965288",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-729147171",
     "source": "pont",
@@ -2284,7 +2284,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL Grey Silver",
     "sourceUrl": "https://pont.uz/product/15185002",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-762864861",
     "source": "pont",
@@ -2309,7 +2309,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Inhale White",
     "sourceUrl": "https://pont.uz/product/17332739",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643089922",
     "source": "pont",
@@ -2352,7 +2352,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7579382",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-873090117",
     "source": "pont",
@@ -2384,7 +2384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24038440",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615076424",
     "source": "pont",
@@ -2428,7 +2428,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3390118",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604934457",
     "source": "pont",
@@ -2461,7 +2461,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1779450",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628510190",
     "source": "pont",
@@ -2503,7 +2503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5643398",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-666624316",
     "source": "pont",
@@ -2534,7 +2534,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10735483",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604080745",
     "source": "pont",
@@ -2575,7 +2575,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1652083",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-776217432",
     "source": "pont",
@@ -2604,7 +2604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18117281",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-759106535",
     "source": "pont",
@@ -2632,7 +2632,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17114180",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-56760537",
     "source": "pont",
@@ -2671,7 +2671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9461",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-691540858",
     "source": "pont",
@@ -2713,7 +2713,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12729383",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-638046715",
     "source": "pont",
@@ -2754,7 +2754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6925746",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-814958655",
     "source": "pont",
@@ -2790,7 +2790,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20772163",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647943425",
     "source": "pont",
@@ -2835,7 +2835,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8136928",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-311335-01",
     "source": "pont",
@@ -2974,7 +2974,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611903913",
     "source": "pont",
@@ -3015,7 +3015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2896795",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-729470042",
     "source": "pont",
@@ -3040,7 +3040,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL",
     "sourceUrl": "https://pont.uz/product/15216091",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652519892",
     "source": "pont",
@@ -3065,7 +3065,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Pink",
     "sourceUrl": "https://pont.uz/product/8775186",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641290457",
     "source": "pont",
@@ -3101,7 +3101,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7346818",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-389267-05",
     "source": "pont",
@@ -3211,7 +3211,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613134164",
     "source": "pont",
@@ -3253,7 +3253,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3100818",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-852892598",
     "source": "pont",
@@ -3290,7 +3290,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22787256",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636629322",
     "source": "pont",
@@ -3318,7 +3318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6764130",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608300132",
     "source": "pont",
@@ -3360,7 +3360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2287466",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628936276",
     "source": "pont",
@@ -3405,7 +3405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5707528",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-830379594",
     "source": "pont",
@@ -3430,7 +3430,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat OG Grey White",
     "sourceUrl": "https://pont.uz/product/21532770",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718181863",
     "source": "pont",
@@ -3465,7 +3465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14591143",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-664661794",
     "source": "pont",
@@ -3490,7 +3490,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Easy Rider Black White",
     "sourceUrl": "https://pont.uz/product/10590617",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606558494",
     "source": "pont",
@@ -3531,7 +3531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1301226",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605321004",
     "source": "pont",
@@ -3572,7 +3572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1837044",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642662475",
     "source": "pont",
@@ -3616,7 +3616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7524374",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-797289596",
     "source": "pont",
@@ -3641,7 +3641,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat White",
     "sourceUrl": "https://pont.uz/product/19434432",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609129558",
     "source": "pont",
@@ -3682,7 +3682,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2438560",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-873266468",
     "source": "pont",
@@ -3716,7 +3716,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24020706",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632955349",
     "source": "pont",
@@ -3748,7 +3748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6325828",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607414660",
     "source": "pont",
@@ -3778,7 +3778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2122786",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605738357",
     "source": "pont",
@@ -3818,7 +3818,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1897966",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659774622",
     "source": "pont",
@@ -3843,7 +3843,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Carina White Grey",
     "sourceUrl": "https://pont.uz/product/9660715",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618124069",
     "source": "pont",
@@ -3885,7 +3885,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3924603",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-696799290",
     "source": "pont",
@@ -3910,7 +3910,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma LaMelo Ball LaFrance \"Moment\"",
     "sourceUrl": "https://pont.uz/product/13208564",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628332355",
     "source": "pont",
@@ -3946,7 +3946,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5617980",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-892293286",
     "source": "pont",
@@ -3977,7 +3977,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25226505",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-317562537",
     "source": "pont",
@@ -4018,7 +4018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/52928",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-733237831",
     "source": "pont",
@@ -4046,7 +4046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15462731",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600738994",
     "source": "pont",
@@ -4071,7 +4071,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Axis Plus 90s White Red",
     "sourceUrl": "https://pont.uz/product/1104245",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631988781",
     "source": "pont",
@@ -4096,7 +4096,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Caven 2.0",
     "sourceUrl": "https://pont.uz/product/6182442",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617686908",
     "source": "pont",
@@ -4137,7 +4137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3844504",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-712609259",
     "source": "pont",
@@ -4174,7 +4174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14254474",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606746477",
     "source": "pont",
@@ -4214,7 +4214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2043338",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650303220",
     "source": "pont",
@@ -4260,7 +4260,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8418922",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615707108",
     "source": "pont",
@@ -4298,7 +4298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3490475",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636666231",
     "source": "pont",
@@ -4327,7 +4327,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6768507",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-898570666",
     "source": "pont",
@@ -4362,7 +4362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25498999",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615972367",
     "source": "pont",
@@ -4403,7 +4403,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3535017",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-297288537",
     "source": "pont",
@@ -4428,7 +4428,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rebound Layup Lo Sd",
     "sourceUrl": "https://pont.uz/product/49549",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643079894",
     "source": "pont",
@@ -4473,7 +4473,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7578044",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600101046",
     "source": "pont",
@@ -4516,7 +4516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015970",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601622097",
     "source": "pont",
@@ -4552,7 +4552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1241363",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-700174476",
     "source": "pont",
@@ -4577,7 +4577,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Supertifo",
     "sourceUrl": "https://pont.uz/product/13389837",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-156738980",
     "source": "pont",
@@ -4605,7 +4605,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26124",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-769537985",
     "source": "pont",
@@ -4637,7 +4637,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17733187",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612877772",
     "source": "pont",
@@ -4678,7 +4678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3057554",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-777405898",
     "source": "pont",
@@ -4709,7 +4709,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18173867",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-653756945",
     "source": "pont",
@@ -4737,7 +4737,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8951568",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627429-86",
     "source": "pont",
@@ -4792,7 +4792,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607326961",
     "source": "pont",
@@ -4817,7 +4817,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Retro",
     "sourceUrl": "https://pont.uz/product/2107162",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648358696",
     "source": "pont",
@@ -4858,7 +4858,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8177276",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601395449",
     "source": "pont",
@@ -4894,7 +4894,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1203072",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-682552630",
     "source": "pont",
@@ -4925,7 +4925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11982591",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615407651",
     "source": "pont",
@@ -4966,7 +4966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3436336",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-374556-01",
     "source": "pont",
@@ -5071,7 +5071,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648995804",
     "source": "pont",
@@ -5096,7 +5096,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Basket Platform Canvas Beige",
     "sourceUrl": "https://pont.uz/product/8246709",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613395205",
     "source": "pont",
@@ -5137,7 +5137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3134638",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612575896",
     "source": "pont",
@@ -5178,7 +5178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3010616",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618663733",
     "source": "pont",
@@ -5208,7 +5208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4022378",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610086081",
     "source": "pont",
@@ -5249,7 +5249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2616196",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643897366",
     "source": "pont",
@@ -5289,7 +5289,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7678148",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608704849",
     "source": "pont",
@@ -5334,7 +5334,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2365962",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600146282",
     "source": "pont",
@@ -5359,7 +5359,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Whirlwind Classic Black",
     "sourceUrl": "https://pont.uz/product/1024416",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602029287",
     "source": "pont",
@@ -5392,7 +5392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1311207",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778139340",
     "source": "pont",
@@ -5433,7 +5433,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18223050",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602591557",
     "source": "pont",
@@ -5458,7 +5458,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Capri Raw Cut",
     "sourceUrl": "https://pont.uz/product/1413811",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-730362104",
     "source": "pont",
@@ -5483,7 +5483,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Archive Brown",
     "sourceUrl": "https://pont.uz/product/15276765",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624790162",
     "source": "pont",
@@ -5508,7 +5508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma 180 Corduroy",
     "sourceUrl": "https://pont.uz/product/5036375",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601422660",
     "source": "pont",
@@ -5545,7 +5545,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1207695",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603780348",
     "source": "pont",
@@ -5589,7 +5589,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1604851",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-383148-01",
     "source": "pont",
@@ -5709,7 +5709,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-970779893",
     "source": "pont",
@@ -5734,7 +5734,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "RIPNDIP x PUMA Suede XL",
     "sourceUrl": "https://pont.uz/product/29363695",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746218921",
     "source": "pont",
@@ -5769,7 +5769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16313392",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617901146",
     "source": "pont",
@@ -5810,7 +5810,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3884805",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-390776-34",
     "source": "pont",
@@ -5915,7 +5915,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601098236",
     "source": "pont",
@@ -5956,7 +5956,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1159377",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-740195624",
     "source": "pont",
@@ -5994,7 +5994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15903822",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622180758",
     "source": "pont",
@@ -6031,7 +6031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4587550",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-948285012",
     "source": "pont",
@@ -6056,7 +6056,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Wild Brown",
     "sourceUrl": "https://pont.uz/product/28027488",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604285940",
     "source": "pont",
@@ -6091,7 +6091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1682633",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653084595",
     "source": "pont",
@@ -6122,7 +6122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8859312",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615703975",
     "source": "pont",
@@ -6155,7 +6155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3489731",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-884558740",
     "source": "pont",
@@ -6180,7 +6180,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Grey",
     "sourceUrl": "https://pont.uz/product/24772505",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608840402",
     "source": "pont",
@@ -6221,7 +6221,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2390386",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-778381499",
     "source": "pont",
@@ -6246,7 +6246,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat OG Black Orange",
     "sourceUrl": "https://pont.uz/product/18229603",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613540195",
     "source": "pont",
@@ -6287,7 +6287,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3157343",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637229418",
     "source": "pont",
@@ -6331,7 +6331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6717788",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600839708",
     "source": "pont",
@@ -6363,7 +6363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1118707",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606211461",
     "source": "pont",
@@ -6394,7 +6394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1966709",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-662643631",
     "source": "pont",
@@ -6423,7 +6423,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9441925",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-852904040",
     "source": "pont",
@@ -6459,7 +6459,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22793337",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608828507",
     "source": "pont",
@@ -6504,7 +6504,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2388912",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-907268697",
     "source": "pont",
@@ -6529,7 +6529,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma ROS speedcat Capsule",
     "sourceUrl": "https://pont.uz/product/25919636",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605514383",
     "source": "pont",
@@ -6570,7 +6570,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1866681",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-375870-02",
     "source": "pont",
@@ -6680,7 +6680,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615972792",
     "source": "pont",
@@ -6705,7 +6705,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma REBOUND Joy Camo",
     "sourceUrl": "https://pont.uz/product/3535022",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-381174-01",
     "source": "pont",
@@ -6835,7 +6835,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687770124",
     "source": "pont",
@@ -6870,7 +6870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12445069",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-696847824",
     "source": "pont",
@@ -6895,7 +6895,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mostro Perf White Black",
     "sourceUrl": "https://pont.uz/product/13211927",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-733653347",
     "source": "pont",
@@ -6929,7 +6929,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15492775",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616401316",
     "source": "pont",
@@ -6970,7 +6970,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3611369",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632192810",
     "source": "pont",
@@ -7004,7 +7004,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6206502",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605501103",
     "source": "pont",
@@ -7032,7 +7032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1865062",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-676851050",
     "source": "pont",
@@ -7057,7 +7057,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma SKope Forever",
     "sourceUrl": "https://pont.uz/product/11539093",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-318270537",
     "source": "pont",
@@ -7099,7 +7099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/53046",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652823767",
     "source": "pont",
@@ -7143,7 +7143,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8825159",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613460597",
     "source": "pont",
@@ -7182,7 +7182,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1791286",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616330227",
     "source": "pont",
@@ -7207,7 +7207,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Slipstream Retro",
     "sourceUrl": "https://pont.uz/product/3598544",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601170504",
     "source": "pont",
@@ -7235,7 +7235,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1169743",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608841655",
     "source": "pont",
@@ -7277,7 +7277,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2390672",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613138331",
     "source": "pont",
@@ -7318,7 +7318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3101435",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612999133",
     "source": "pont",
@@ -7360,7 +7360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3079200",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619724905",
     "source": "pont",
@@ -7401,7 +7401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4208190",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626078010",
     "source": "pont",
@@ -7443,7 +7443,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5252322",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-430974537",
     "source": "pont",
@@ -7484,7 +7484,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/71830",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-776123558",
     "source": "pont",
@@ -7525,7 +7525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18112772",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614095773",
     "source": "pont",
@@ -7563,7 +7563,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3246575",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610785752",
     "source": "pont",
@@ -7604,7 +7604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2732290",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604764876",
     "source": "pont",
@@ -7638,7 +7638,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1756001",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604934029",
     "source": "pont",
@@ -7680,7 +7680,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1779428",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618389450",
     "source": "pont",
@@ -7725,7 +7725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3971275",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-770701523",
     "source": "pont",
@@ -7750,7 +7750,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Blktop Rider Black",
     "sourceUrl": "https://pont.uz/product/17789789",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746309722",
     "source": "pont",
@@ -7778,7 +7778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16321021",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616556123",
     "source": "pont",
@@ -7819,7 +7819,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3638332",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602028928",
     "source": "pont",
@@ -7863,7 +7863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1311160",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-714567910",
     "source": "pont",
@@ -7888,7 +7888,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL Green",
     "sourceUrl": "https://pont.uz/product/14373684",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609337180",
     "source": "pont",
@@ -7932,7 +7932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2476293",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612273320",
     "source": "pont",
@@ -7968,7 +7968,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2958368",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607188585",
     "source": "pont",
@@ -8009,7 +8009,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2092994",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-767969313",
     "source": "pont",
@@ -8040,7 +8040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17631796",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638663286",
     "source": "pont",
@@ -8073,7 +8073,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7037581",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-664654356",
     "source": "pont",
@@ -8098,7 +8098,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma MB.03 \"Miami\"",
     "sourceUrl": "https://pont.uz/product/10592570",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-452610537",
     "source": "pont",
@@ -8123,7 +8123,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma REBOUND Layup Lo White Black",
     "sourceUrl": "https://pont.uz/product/75436",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613798684",
     "source": "pont",
@@ -8164,7 +8164,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3198678",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1058654527",
     "source": "pont",
@@ -8196,7 +8196,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35054298",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600388348",
     "source": "pont",
@@ -8237,7 +8237,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1057640",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614095594",
     "source": "pont",
@@ -8262,7 +8262,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Milenio CN",
     "sourceUrl": "https://pont.uz/product/3246490",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-392725-07",
     "source": "pont",
@@ -8372,7 +8372,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626083653",
     "source": "pont",
@@ -8415,7 +8415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5253091",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619737578",
     "source": "pont",
@@ -8460,7 +8460,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4210435",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-730417295",
     "source": "pont",
@@ -8485,7 +8485,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Supertifo SD Beige",
     "sourceUrl": "https://pont.uz/product/15280610",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618304048",
     "source": "pont",
@@ -8514,7 +8514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3956777",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609183746",
     "source": "pont",
@@ -8555,7 +8555,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2447879",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-393872-01",
     "source": "pont",
@@ -8678,7 +8678,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613724736",
     "source": "pont",
@@ -8710,7 +8710,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3186366",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647192905",
     "source": "pont",
@@ -8735,7 +8735,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RS-X Efekt Prm Black",
     "sourceUrl": "https://pont.uz/product/8061335",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-194478537",
     "source": "pont",
@@ -8779,7 +8779,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32414",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600838950",
     "source": "pont",
@@ -8821,7 +8821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1118583",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606186030",
     "source": "pont",
@@ -8846,7 +8846,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Capri Para Wtr",
     "sourceUrl": "https://pont.uz/product/1962494",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618551997",
     "source": "pont",
@@ -8887,7 +8887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4003261",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-433074565",
     "source": "pont",
@@ -8926,7 +8926,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/72180",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-710682865",
     "source": "pont",
@@ -8957,7 +8957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14145375",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601974098",
     "source": "pont",
@@ -8982,7 +8982,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mirage Mox Prism",
     "sourceUrl": "https://pont.uz/product/1302192",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-814111538",
     "source": "pont",
@@ -9016,7 +9016,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20734343",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644886348",
     "source": "pont",
@@ -9041,7 +9041,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Nitro100",
     "sourceUrl": "https://pont.uz/product/7796947",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-705140676",
     "source": "pont",
@@ -9069,7 +9069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13768597",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-145182537",
     "source": "pont",
@@ -9110,7 +9110,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24198",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-662245255",
     "source": "pont",
@@ -9138,7 +9138,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10162613",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627683061",
     "source": "pont",
@@ -9168,7 +9168,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5526071",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601096737",
     "source": "pont",
@@ -9206,7 +9206,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1159134",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-698467732",
     "source": "pont",
@@ -9231,7 +9231,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Milenio Grey",
     "sourceUrl": "https://pont.uz/product/13312054",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-872309681",
     "source": "pont",
@@ -9256,7 +9256,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma speedcat Wine Club",
     "sourceUrl": "https://pont.uz/product/23965058",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620110998",
     "source": "pont",
@@ -9283,7 +9283,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4268119",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629095723",
     "source": "pont",
@@ -9316,7 +9316,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5731665",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654542412",
     "source": "pont",
@@ -9343,7 +9343,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9044665",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650482000",
     "source": "pont",
@@ -9368,7 +9368,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo LTH White Green",
     "sourceUrl": "https://pont.uz/product/8440394",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710772787",
     "source": "pont",
@@ -9393,7 +9393,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rebound Abrupt Khaki",
     "sourceUrl": "https://pont.uz/product/14150352",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600510846",
     "source": "pont",
@@ -9426,7 +9426,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1073592",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613779964",
     "source": "pont",
@@ -9470,7 +9470,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3195556",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-605321746",
     "source": "pont",
@@ -9511,7 +9511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1837141",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612827946",
     "source": "pont",
@@ -9544,7 +9544,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3049881",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602668456",
     "source": "pont",
@@ -9585,7 +9585,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1427524",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-620983768",
     "source": "pont",
@@ -9627,7 +9627,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4401145",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652388388",
     "source": "pont",
@@ -9659,7 +9659,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8725681",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608774956",
     "source": "pont",
@@ -9699,7 +9699,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2378175",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-375999-12",
     "source": "pont",
@@ -9809,7 +9809,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604934221",
     "source": "pont",
@@ -9851,7 +9851,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1779439",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601423129",
     "source": "pont",
@@ -9897,7 +9897,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1207894",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604671593",
     "source": "pont",
@@ -9922,7 +9922,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mirage Mox Suede",
     "sourceUrl": "https://pont.uz/product/1742528",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634507347",
     "source": "pont",
@@ -9947,7 +9947,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Caven 2.0",
     "sourceUrl": "https://pont.uz/product/6504621",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-731031459",
     "source": "pont",
@@ -9983,7 +9983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15323911",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600989832",
     "source": "pont",
@@ -10008,7 +10008,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Softride Vital",
     "sourceUrl": "https://pont.uz/product/1142901",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729718317",
     "source": "pont",
@@ -10037,7 +10037,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15232505",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617685371",
     "source": "pont",
@@ -10064,7 +10064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3844191",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603378769",
     "source": "pont",
@@ -10092,7 +10092,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1543242",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605515657",
     "source": "pont",
@@ -10122,7 +10122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1866852",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691441487",
     "source": "pont",
@@ -10147,7 +10147,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rs-Connect Off White",
     "sourceUrl": "https://pont.uz/product/12719171",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-691936061",
     "source": "pont",
@@ -10172,7 +10172,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rs-Connect",
     "sourceUrl": "https://pont.uz/product/12758320",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633085053",
     "source": "pont",
@@ -10214,7 +10214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6341093",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-648995213",
     "source": "pont",
@@ -10239,7 +10239,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Basket Platform Fringe Beige",
     "sourceUrl": "https://pont.uz/product/8246637",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626341043",
     "source": "pont",
@@ -10280,7 +10280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5314557",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-830380809",
     "source": "pont",
@@ -10311,7 +10311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21526808",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-380462-02",
     "source": "pont",
@@ -10423,7 +10423,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-389365-09",
     "source": "pont",
@@ -10555,7 +10555,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698713749",
     "source": "pont",
@@ -10580,7 +10580,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RS-X Efekt White",
     "sourceUrl": "https://pont.uz/product/13329096",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-691458632",
     "source": "pont",
@@ -10605,7 +10605,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Dribble Green White",
     "sourceUrl": "https://pont.uz/product/12720741",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700308857",
     "source": "pont",
@@ -10643,7 +10643,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13441150",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1088167609",
     "source": "pont",
@@ -10679,7 +10679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42980625",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-370551-03",
     "source": "pont",
@@ -10759,7 +10759,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601985317",
     "source": "pont",
@@ -10801,7 +10801,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1303999",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612470436",
     "source": "pont",
@@ -10845,7 +10845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2990763",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617821110",
     "source": "pont",
@@ -10888,7 +10888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3868152",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643079202",
     "source": "pont",
@@ -10932,7 +10932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7577955",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602051590",
     "source": "pont",
@@ -10965,7 +10965,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1315254",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601086500",
     "source": "pont",
@@ -10990,7 +10990,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Smash Platform White",
     "sourceUrl": "https://pont.uz/product/1157806",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644442149",
     "source": "pont",
@@ -11031,7 +11031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7743332",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600205066",
     "source": "pont",
@@ -11056,7 +11056,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma OSLO-CITY Prm White Red",
     "sourceUrl": "https://pont.uz/product/1032865",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611952969",
     "source": "pont",
@@ -11081,7 +11081,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Pwrframe Op-1 Lth Black",
     "sourceUrl": "https://pont.uz/product/2904668",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643898224",
     "source": "pont",
@@ -11106,7 +11106,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo White Grey",
     "sourceUrl": "https://pont.uz/product/7678218",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-318216542",
     "source": "pont",
@@ -11134,7 +11134,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/53037",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611871746",
     "source": "pont",
@@ -11175,7 +11175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2892382",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-892261158",
     "source": "pont",
@@ -11211,7 +11211,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25214931",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627094638",
     "source": "pont",
@@ -11241,7 +11241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5441293",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615073447",
     "source": "pont",
@@ -11283,7 +11283,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3388816",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610910261",
     "source": "pont",
@@ -11308,7 +11308,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Slipstream Low Retro White Green",
     "sourceUrl": "https://pont.uz/product/2750708",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602985208",
     "source": "pont",
@@ -11333,7 +11333,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Ls",
     "sourceUrl": "https://pont.uz/product/1478718",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616399433",
     "source": "pont",
@@ -11358,7 +11358,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Teveris Nitro Noughties White Grey",
     "sourceUrl": "https://pont.uz/product/3610877",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615072644",
     "source": "pont",
@@ -11389,7 +11389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3388623",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-938901402",
     "source": "pont",
@@ -11424,7 +11424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27568822",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-829476377",
     "source": "pont",
@@ -11449,7 +11449,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Go Light Pink",
     "sourceUrl": "https://pont.uz/product/21463806",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-920492299",
     "source": "pont",
@@ -11480,7 +11480,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26634857",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605317637",
     "source": "pont",
@@ -11505,7 +11505,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma X-Ray 2 Square Mid WTR Navy",
     "sourceUrl": "https://pont.uz/product/1836659",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663777126",
     "source": "pont",
@@ -11532,7 +11532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10511656",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-782821970",
     "source": "pont",
@@ -11557,7 +11557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Club II Era Grey",
     "sourceUrl": "https://pont.uz/product/18519451",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602472673",
     "source": "pont",
@@ -11602,7 +11602,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1054746",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-898057331",
     "source": "pont",
@@ -11636,7 +11636,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25465481",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-777255561",
     "source": "pont",
@@ -11671,7 +11671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18168381",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606186403",
     "source": "pont",
@@ -11715,7 +11715,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1962545",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613162618",
     "source": "pont",
@@ -11740,7 +11740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rider Future Vintage",
     "sourceUrl": "https://pont.uz/product/3105071",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699871769",
     "source": "pont",
@@ -11773,7 +11773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13408260",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601062601",
     "source": "pont",
@@ -11817,7 +11817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1153953",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600501321",
     "source": "pont",
@@ -11859,7 +11859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1072278",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639326045",
     "source": "pont",
@@ -11884,7 +11884,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Redon Bungee White",
     "sourceUrl": "https://pont.uz/product/7096866",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-370551-02",
     "source": "pont",
@@ -11959,7 +11959,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-270804542",
     "source": "pont",
@@ -12001,7 +12001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/45135",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626070186",
     "source": "pont",
@@ -12026,7 +12026,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Velophasis Phased White Blue Purple",
     "sourceUrl": "https://pont.uz/product/5251464",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601918624",
     "source": "pont",
@@ -12069,7 +12069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1291121",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636675878",
     "source": "pont",
@@ -12094,7 +12094,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma одежда (арт. 539230-01)",
     "sourceUrl": "https://pont.uz/product/6769507",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639280017",
     "source": "pont",
@@ -12139,7 +12139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7096058",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600197413",
     "source": "pont",
@@ -12172,7 +12172,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1031782",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606249254",
     "source": "pont",
@@ -12203,7 +12203,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1970598",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648553234",
     "source": "pont",
@@ -12240,7 +12240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8194123",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601045993",
     "source": "pont",
@@ -12267,7 +12267,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1151842",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602665884",
     "source": "pont",
@@ -12308,7 +12308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1427137",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603447139",
     "source": "pont",
@@ -12333,7 +12333,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Wild Rider Rollin White Grey Pink",
     "sourceUrl": "https://pont.uz/product/1553871",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648560911",
     "source": "pont",
@@ -12370,7 +12370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8199705",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600223014",
     "source": "pont",
@@ -12403,7 +12403,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035370",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616380585",
     "source": "pont",
@@ -12444,7 +12444,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3607787",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635623840",
     "source": "pont",
@@ -12489,7 +12489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6636711",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-687185875",
     "source": "pont",
@@ -12514,7 +12514,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Softride Frequence Black",
     "sourceUrl": "https://pont.uz/product/12394536",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624211981",
     "source": "pont",
@@ -12560,7 +12560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4922226",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636629152",
     "source": "pont",
@@ -12593,7 +12593,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6764108",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-948296977",
     "source": "pont",
@@ -12621,7 +12621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28046184",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-767973719",
     "source": "pont",
@@ -12662,7 +12662,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17631895",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-360444537",
     "source": "pont",
@@ -12692,7 +12692,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/60075",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607774564",
     "source": "pont",
@@ -12733,7 +12733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2185017",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612827939",
     "source": "pont",
@@ -12766,7 +12766,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3049880",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609041445",
     "source": "pont",
@@ -12808,7 +12808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2422941",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609013673",
     "source": "pont",
@@ -12833,7 +12833,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rebound Low White Eclipse Blue",
     "sourceUrl": "https://pont.uz/product/2417510",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-830013321",
     "source": "pont",
@@ -12871,7 +12871,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21481669",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-381640-01",
     "source": "pont",
@@ -12996,7 +12996,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602405936",
     "source": "pont",
@@ -13040,7 +13040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1380318",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-835859256",
     "source": "pont",
@@ -13072,7 +13072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21845091",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618389911",
     "source": "pont",
@@ -13117,7 +13117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3971327",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-373108-22",
     "source": "pont",
@@ -13244,7 +13244,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-895577154",
     "source": "pont",
@@ -13278,7 +13278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25382011",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609300394",
     "source": "pont",
@@ -13319,7 +13319,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2469119",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-392593-02",
     "source": "pont",
@@ -13419,7 +13419,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761673365",
     "source": "pont",
@@ -13449,7 +13449,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17265098",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-792205859",
     "source": "pont",
@@ -13474,7 +13474,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat",
     "sourceUrl": "https://pont.uz/product/19099571",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600163443",
     "source": "pont",
@@ -13499,7 +13499,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Anzarun Lite",
     "sourceUrl": "https://pont.uz/product/1026730",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604444533",
     "source": "pont",
@@ -13526,7 +13526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1706844",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609931817",
     "source": "pont",
@@ -13567,7 +13567,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2590382",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606210835",
     "source": "pont",
@@ -13600,7 +13600,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1966639",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606210830",
     "source": "pont",
@@ -13632,7 +13632,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1966638",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622783-01",
     "source": "pont",
@@ -13686,7 +13686,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654678950",
     "source": "pont",
@@ -13719,7 +13719,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9034893",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-875165916",
     "source": "pont",
@@ -13744,7 +13744,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Premium Grey",
     "sourceUrl": "https://pont.uz/product/24206464",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616178998",
     "source": "pont",
@@ -13769,7 +13769,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Teveris Nitro White",
     "sourceUrl": "https://pont.uz/product/3571022",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746383469",
     "source": "pont",
@@ -13797,7 +13797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16326593",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650479590",
     "source": "pont",
@@ -13830,7 +13830,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8440245",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-218862607",
     "source": "pont",
@@ -13857,7 +13857,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36478",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601103358",
     "source": "pont",
@@ -13886,7 +13886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1160286",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601072312",
     "source": "pont",
@@ -13928,7 +13928,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1155737",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-684643923",
     "source": "pont",
@@ -13966,7 +13966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12141431",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-630509946",
     "source": "pont",
@@ -13996,7 +13996,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5953351",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613801891",
     "source": "pont",
@@ -14037,7 +14037,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3199569",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-392912-04",
     "source": "pont",
@@ -14145,7 +14145,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602028653",
     "source": "pont",
@@ -14175,7 +14175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1311135",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612999665",
     "source": "pont",
@@ -14200,7 +14200,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RBD Game Low Black White",
     "sourceUrl": "https://pont.uz/product/3079233",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-825103967",
     "source": "pont",
@@ -14225,7 +14225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Black Pink",
     "sourceUrl": "https://pont.uz/product/21244088",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601342132",
     "source": "pont",
@@ -14250,7 +14250,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Smash Cat L White Black",
     "sourceUrl": "https://pont.uz/product/1195243",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-401782-01",
     "source": "pont",
@@ -14382,7 +14382,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617381297",
     "source": "pont",
@@ -14423,7 +14423,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3790553",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-393495-01",
     "source": "pont",
@@ -14489,7 +14489,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-814948209",
     "source": "pont",
@@ -14524,7 +14524,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20778238",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618987719",
     "source": "pont",
@@ -14562,7 +14562,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4086847",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-703395467",
     "source": "pont",
@@ -14587,7 +14587,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Indoor Feminine Pack White Grey Black",
     "sourceUrl": "https://pont.uz/product/13667916",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609552208",
     "source": "pont",
@@ -14628,7 +14628,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2516456",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622232968",
     "source": "pont",
@@ -14653,7 +14653,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Teveris Nitro Noughties Grey",
     "sourceUrl": "https://pont.uz/product/4598743",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615979089",
     "source": "pont",
@@ -14684,7 +14684,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3536031",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605517307",
     "source": "pont",
@@ -14721,7 +14721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1867047",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-651815666",
     "source": "pont",
@@ -14764,7 +14764,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8594099",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600101119",
     "source": "pont",
@@ -14807,7 +14807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015978",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613661606",
     "source": "pont",
@@ -14832,7 +14832,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Slipstream Leather",
     "sourceUrl": "https://pont.uz/product/3176786",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-218850565",
     "source": "pont",
@@ -14874,7 +14874,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36476",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609737759",
     "source": "pont",
@@ -14899,7 +14899,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Court Rider 2.0 обладает следующими особенностями: - Вдохновлены иконическими персонажами Бэтмена и Женщины-кошки, что придаёт уникальный стиль. - Подходят для игры в баскетбол благодаря полноразмерной пене Rider Foam, обеспечивающей амортизацию. - Верхняя часть укреплена шнуровкой и кабелями, что обеспечивает надёжную фиксацию стопы. - Предназначены для игроков, предпочитающих гибкость и комфорт во время игры. - Подошва обеспечивает хорошее сцепление, что важно для быстрых движений на площадке. - Подходят как для случайных игр, так и для тренировок, но могут не подойти для высококонкурентных игр. - Обеспечивают хорошую боковую устойчивость, что важно для интенсивных боковых движений. - Подошва из мягкой резины, что может ускорить износ при частом использовании на открытых площадках.",
     "sourceUrl": "https://pont.uz/product/2555212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600095741",
     "source": "pont",
@@ -14934,7 +14934,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015134",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-773924924",
     "source": "pont",
@@ -14971,7 +14971,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17960959",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609921669",
     "source": "pont",
@@ -15018,7 +15018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2588282",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601181871",
     "source": "pont",
@@ -15059,7 +15059,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1171415",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-778505987",
     "source": "pont",
@@ -15084,7 +15084,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Lifestyle Low White",
     "sourceUrl": "https://pont.uz/product/18244803",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600705006",
     "source": "pont",
@@ -15126,7 +15126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1099456",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608290436",
     "source": "pont",
@@ -15155,7 +15155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2285591",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-812386023",
     "source": "pont",
@@ -15180,7 +15180,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "FENTY x PUMA Avanti LS Yellow",
     "sourceUrl": "https://pont.uz/product/20684405",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-767401776",
     "source": "pont",
@@ -15205,7 +15205,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mostro Ecstasy Fluorescent Green",
     "sourceUrl": "https://pont.uz/product/17595106",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-370584-01",
     "source": "pont",
@@ -15315,7 +15315,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600210046",
     "source": "pont",
@@ -15347,7 +15347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1033553",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-829538833",
     "source": "pont",
@@ -15372,7 +15372,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat OG",
     "sourceUrl": "https://pont.uz/product/21518938",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648357956",
     "source": "pont",
@@ -15406,7 +15406,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8177226",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601134361",
     "source": "pont",
@@ -15436,7 +15436,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1164321",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616910725",
     "source": "pont",
@@ -15464,7 +15464,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3702610",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-680816665",
     "source": "pont",
@@ -15508,7 +15508,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11853376",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-695803194",
     "source": "pont",
@@ -15548,7 +15548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13122376",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-283758537",
     "source": "pont",
@@ -15590,7 +15590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/47294",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-778623483",
     "source": "pont",
@@ -15627,7 +15627,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18251628",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-682437394",
     "source": "pont",
@@ -15652,7 +15652,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma 180 Corduroy",
     "sourceUrl": "https://pont.uz/product/11974967",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652267480",
     "source": "pont",
@@ -15677,7 +15677,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Carina Street White Purple",
     "sourceUrl": "https://pont.uz/product/8704889",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-384871-02",
     "source": "pont",
@@ -15743,7 +15743,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608675744",
     "source": "pont",
@@ -15777,7 +15777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2360984",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601872966",
     "source": "pont",
@@ -15806,7 +15806,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1283624",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-794460698",
     "source": "pont",
@@ -15831,7 +15831,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Club II Era Beige",
     "sourceUrl": "https://pont.uz/product/19226366",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-813415624",
     "source": "pont",
@@ -15856,7 +15856,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL",
     "sourceUrl": "https://pont.uz/product/20739701",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600211387",
     "source": "pont",
@@ -15881,7 +15881,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Court Breaker Derby L White",
     "sourceUrl": "https://pont.uz/product/1033749",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601284388",
     "source": "pont",
@@ -15923,7 +15923,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1186269",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-900445223",
     "source": "pont",
@@ -15963,7 +15963,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25595120",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608991274",
     "source": "pont",
@@ -16009,7 +16009,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2413692",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-355674537",
     "source": "pont",
@@ -16039,7 +16039,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59280",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604130471",
     "source": "pont",
@@ -16080,7 +16080,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1659816",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615148650",
     "source": "pont",
@@ -16108,7 +16108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3400514",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602766745",
     "source": "pont",
@@ -16133,7 +16133,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Cali Star Mix",
     "sourceUrl": "https://pont.uz/product/1444548",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-839458798",
     "source": "pont",
@@ -16158,7 +16158,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Go",
     "sourceUrl": "https://pont.uz/product/22051340",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611084041",
     "source": "pont",
@@ -16200,7 +16200,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2773836",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614431495",
     "source": "pont",
@@ -16225,7 +16225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Pwrframe",
     "sourceUrl": "https://pont.uz/product/3297158",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778366792",
     "source": "pont",
@@ -16250,7 +16250,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Bella UT",
     "sourceUrl": "https://pont.uz/product/18235156",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-838469252",
     "source": "pont",
@@ -16275,7 +16275,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Grey",
     "sourceUrl": "https://pont.uz/product/22002962",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605374833",
     "source": "pont",
@@ -16311,7 +16311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1846049",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-328218565",
     "source": "pont",
@@ -16336,7 +16336,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Clyde Hardwood",
     "sourceUrl": "https://pont.uz/product/54704",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608774861",
     "source": "pont",
@@ -16366,7 +16366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2378148",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-796491051",
     "source": "pont",
@@ -16399,7 +16399,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19376970",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601578312",
     "source": "pont",
@@ -16427,7 +16427,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1234408",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618302164",
     "source": "pont",
@@ -16458,7 +16458,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3956126",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600163755",
     "source": "pont",
@@ -16503,7 +16503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1026764",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-371396-01",
     "source": "pont",
@@ -16583,7 +16583,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600274706",
     "source": "pont",
@@ -16611,7 +16611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1042526",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-690555372",
     "source": "pont",
@@ -16636,7 +16636,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede Classic Black White",
     "sourceUrl": "https://pont.uz/product/12643723",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608401989",
     "source": "pont",
@@ -16661,7 +16661,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Retro Sport Tracksuit Black",
     "sourceUrl": "https://pont.uz/product/2306359",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646699457",
     "source": "pont",
@@ -16701,7 +16701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8004571",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604091374",
     "source": "pont",
@@ -16726,7 +16726,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Triple",
     "sourceUrl": "https://pont.uz/product/1653616",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608786931",
     "source": "pont",
@@ -16769,7 +16769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2380665",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-147108537",
     "source": "pont",
@@ -16794,7 +16794,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Smash Vulc Cv",
     "sourceUrl": "https://pont.uz/product/24519",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-848762-01",
     "source": "pont",
@@ -16848,7 +16848,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604439074",
     "source": "pont",
@@ -16877,7 +16877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1706263",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628936579",
     "source": "pont",
@@ -16907,7 +16907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5707728",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-648332754",
     "source": "pont",
@@ -16936,7 +16936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8172691",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-649841738",
     "source": "pont",
@@ -16975,7 +16975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8354363",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602014551",
     "source": "pont",
@@ -17005,7 +17005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1308733",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635023470",
     "source": "pont",
@@ -17033,7 +17033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6539726",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601422842",
     "source": "pont",
@@ -17077,7 +17077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1207772",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-312055-01",
     "source": "pont",
@@ -17212,7 +17212,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604934846",
     "source": "pont",
@@ -17237,7 +17237,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mirage Mox Suede",
     "sourceUrl": "https://pont.uz/product/1779472",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-283686537",
     "source": "pont",
@@ -17278,7 +17278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/47282",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601121815",
     "source": "pont",
@@ -17303,7 +17303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Smash Vulc Canvas",
     "sourceUrl": "https://pont.uz/product/1162857",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604080946",
     "source": "pont",
@@ -17344,7 +17344,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1652119",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-633082697",
     "source": "pont",
@@ -17388,7 +17388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6340385",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611120443",
     "source": "pont",
@@ -17420,7 +17420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2778932",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-374213-01",
     "source": "pont",
@@ -17530,7 +17530,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-691042983",
     "source": "pont",
@@ -17561,7 +17561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12685074",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778124379",
     "source": "pont",
@@ -17603,7 +17603,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18222411",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601284220",
     "source": "pont",
@@ -17631,7 +17631,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1186259",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615608490",
     "source": "pont",
@@ -17664,7 +17664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3473571",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-699445823",
     "source": "pont",
@@ -17689,7 +17689,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fenty x Puma Creeper Phatty Black",
     "sourceUrl": "https://pont.uz/product/13380447",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601918185",
     "source": "pont",
@@ -17720,7 +17720,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1291282",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693539365",
     "source": "pont",
@@ -17754,7 +17754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12905168",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636632504",
     "source": "pont",
@@ -17783,7 +17783,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6764606",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-797443013",
     "source": "pont",
@@ -17808,7 +17808,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Grey",
     "sourceUrl": "https://pont.uz/product/19456745",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617280614",
     "source": "pont",
@@ -17853,7 +17853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3771434",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622180442",
     "source": "pont",
@@ -17878,7 +17878,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Ever FS CV Green White",
     "sourceUrl": "https://pont.uz/product/4587514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617827249",
     "source": "pont",
@@ -17910,7 +17910,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3870159",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-453774537",
     "source": "pont",
@@ -17935,7 +17935,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma 1948 Mid L обладает следующими особенностями: - Верх из замши обеспечивает комфорт и стиль для любителей баскетбола. - Подошва из резины улучшает сцепление с поверхностью. - Воротник и язычок с подкладкой для лучшей поддержки. - Предназначены для повседневного использования благодаря универсальному дизайну. - Включает в себя технологию DISC для быстрой шнуровки без шнурков, что обеспечивает оптимальную посадку. - Использует технологии амортизации TRINOMIC и CELL для комфорта при ходьбе. - Представлены в цветах черный и синий, подходящих для различных стилей.",
     "sourceUrl": "https://pont.uz/product/75630",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613800173",
     "source": "pont",
@@ -17976,7 +17976,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3198790",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-687201502",
     "source": "pont",
@@ -18015,7 +18015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12395806",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604762752",
     "source": "pont",
@@ -18057,7 +18057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1755792",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606005169",
     "source": "pont",
@@ -18086,7 +18086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1935944",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-692485445",
     "source": "pont",
@@ -18111,7 +18111,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Deviate NITRO 3",
     "sourceUrl": "https://pont.uz/product/12798790",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-384363-01",
     "source": "pont",
@@ -18196,7 +18196,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641968053",
     "source": "pont",
@@ -18240,7 +18240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7433850",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601299178",
     "source": "pont",
@@ -18265,7 +18265,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Clyde All Pro Khaki Orange",
     "sourceUrl": "https://pont.uz/product/1188473",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1058643555",
     "source": "pont",
@@ -18290,7 +18290,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma JiyongKim V-S1 DW",
     "sourceUrl": "https://pont.uz/product/35048503",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-100998537",
     "source": "pont",
@@ -18315,7 +18315,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma CELL Enedra White Black Green",
     "sourceUrl": "https://pont.uz/product/16834",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-917069726",
     "source": "pont",
@@ -18347,7 +18347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26464497",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601826498",
     "source": "pont",
@@ -18372,7 +18372,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Whirlwind Classic",
     "sourceUrl": "https://pont.uz/product/1276402",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778362340",
     "source": "pont",
@@ -18403,7 +18403,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18234962",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-371777-01",
     "source": "pont",
@@ -18513,7 +18513,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-773695657",
     "source": "pont",
@@ -18545,7 +18545,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17956056",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-754004037",
     "source": "pont",
@@ -18576,7 +18576,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16808586",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-372076-02",
     "source": "pont",
@@ -18687,7 +18687,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-828245723",
     "source": "pont",
@@ -18717,7 +18717,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21408805",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612764922",
     "source": "pont",
@@ -18758,7 +18758,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3039983",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602027572",
     "source": "pont",
@@ -18783,7 +18783,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Contempt Demi White Pink",
     "sourceUrl": "https://pont.uz/product/1311008",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603777744",
     "source": "pont",
@@ -18808,7 +18808,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede Fl",
     "sourceUrl": "https://pont.uz/product/1604358",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624643628",
     "source": "pont",
@@ -18852,7 +18852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5002357",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630162959",
     "source": "pont",
@@ -18888,7 +18888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5890197",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-640056729",
     "source": "pont",
@@ -18931,7 +18931,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7200190",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656145915",
     "source": "pont",
@@ -18956,7 +18956,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede OG Classics Beige",
     "sourceUrl": "https://pont.uz/product/9228329",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603553466",
     "source": "pont",
@@ -18981,7 +18981,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Lace Rider",
     "sourceUrl": "https://pont.uz/product/1569888",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609471726",
     "source": "pont",
@@ -19017,7 +19017,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2502482",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647196694",
     "source": "pont",
@@ -19047,7 +19047,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8061640",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613777717",
     "source": "pont",
@@ -19077,7 +19077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3195251",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-824623696",
     "source": "pont",
@@ -19108,7 +19108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21211892",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778975730",
     "source": "pont",
@@ -19156,7 +19156,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18280051",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604759772",
     "source": "pont",
@@ -19195,7 +19195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1755392",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609921760",
     "source": "pont",
@@ -19223,7 +19223,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2588292",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618124127",
     "source": "pont",
@@ -19264,7 +19264,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3924609",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606889721",
     "source": "pont",
@@ -19294,7 +19294,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2062739",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-380708-03",
     "source": "pont",
@@ -19395,7 +19395,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673577545",
     "source": "pont",
@@ -19420,7 +19420,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma MB.03",
     "sourceUrl": "https://pont.uz/product/11302032",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600163678",
     "source": "pont",
@@ -19464,7 +19464,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1026753",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-692538823",
     "source": "pont",
@@ -19489,7 +19489,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Vintage Red Purple",
     "sourceUrl": "https://pont.uz/product/12805047",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650287563",
     "source": "pont",
@@ -19516,7 +19516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8416495",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-381651-01",
     "source": "pont",
@@ -19598,7 +19598,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-395018-07",
     "source": "pont",
@@ -19718,7 +19718,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601284258",
     "source": "pont",
@@ -19760,7 +19760,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1186261",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643876650",
     "source": "pont",
@@ -19794,7 +19794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7676175",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-440886565",
     "source": "pont",
@@ -19828,7 +19828,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/73482",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-730345573",
     "source": "pont",
@@ -19853,7 +19853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Indoor Retro Reverie White Brown",
     "sourceUrl": "https://pont.uz/product/15275524",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620657671",
     "source": "pont",
@@ -19894,7 +19894,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4351654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620699711",
     "source": "pont",
@@ -19926,7 +19926,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4358276",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601780024",
     "source": "pont",
@@ -19964,7 +19964,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1268347",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-761663649",
     "source": "pont",
@@ -19989,7 +19989,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma x A$AP Rocky FW24",
     "sourceUrl": "https://pont.uz/product/17265092",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626002750",
     "source": "pont",
@@ -20032,7 +20032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5239458",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601171127",
     "source": "pont",
@@ -20062,7 +20062,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1169798",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645825235",
     "source": "pont",
@@ -20096,7 +20096,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7901688",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606209946",
     "source": "pont",
@@ -20121,7 +20121,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede Mayu Fur Beige",
     "sourceUrl": "https://pont.uz/product/1966520",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688119978",
     "source": "pont",
@@ -20146,7 +20146,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo White Grey",
     "sourceUrl": "https://pont.uz/product/12473420",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611765740",
     "source": "pont",
@@ -20180,7 +20180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2875532",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-646902077",
     "source": "pont",
@@ -20207,7 +20207,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8026684",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-754472467",
     "source": "pont",
@@ -20242,7 +20242,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16839401",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600852829",
     "source": "pont",
@@ -20280,7 +20280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1120939",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-687183632",
     "source": "pont",
@@ -20310,7 +20310,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12394396",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-369633-02",
     "source": "pont",
@@ -20425,7 +20425,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-397462-03",
     "source": "pont",
@@ -20515,7 +20515,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605417872",
     "source": "pont",
@@ -20540,7 +20540,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede Mayu",
     "sourceUrl": "https://pont.uz/product/1852683",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653330824",
     "source": "pont",
@@ -20582,7 +20582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8894998",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-907230344",
     "source": "pont",
@@ -20617,7 +20617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25914258",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778081960",
     "source": "pont",
@@ -20660,7 +20660,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18219074",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-767398689",
     "source": "pont",
@@ -20692,7 +20692,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17594803",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606188488",
     "source": "pont",
@@ -20733,7 +20733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1962784",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-624713883",
     "source": "pont",
@@ -20768,7 +20768,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5018451",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600134389",
     "source": "pont",
@@ -20808,7 +20808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1022519",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601007578",
     "source": "pont",
@@ -20839,7 +20839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1146077",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610146488",
     "source": "pont",
@@ -20869,7 +20869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2627628",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1088133335",
     "source": "pont",
@@ -20907,7 +20907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42980349",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-597149-89",
     "source": "pont",
@@ -20961,7 +20961,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-383113-01",
     "source": "pont",
@@ -21041,7 +21041,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604758981",
     "source": "pont",
@@ -21081,7 +21081,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1755264",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662872032",
     "source": "pont",
@@ -21114,7 +21114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10364278",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606185824",
     "source": "pont",
@@ -21155,7 +21155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1962472",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-763355655",
     "source": "pont",
@@ -21180,7 +21180,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL Goddess",
     "sourceUrl": "https://pont.uz/product/17354564",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-218886557",
     "source": "pont",
@@ -21207,7 +21207,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36482",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612648681",
     "source": "pont",
@@ -21248,7 +21248,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3022112",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-373020-02",
     "source": "pont",
@@ -21353,7 +21353,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-372838-01",
     "source": "pont",
@@ -21468,7 +21468,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632209327",
     "source": "pont",
@@ -21497,7 +21497,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6206494",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-779287035",
     "source": "pont",
@@ -21530,7 +21530,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18297398",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628764-30",
     "source": "pont",
@@ -21583,7 +21583,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-670361197",
     "source": "pont",
@@ -21614,7 +21614,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11044440",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-954685576",
     "source": "pont",
@@ -21639,7 +21639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Scuderia Ferrari FW25 Monza",
     "sourceUrl": "https://pont.uz/product/28341311",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639825011",
     "source": "pont",
@@ -21672,7 +21672,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7172766",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-830042381",
     "source": "pont",
@@ -21703,7 +21703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21475163",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607925443",
     "source": "pont",
@@ -21734,7 +21734,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2214072",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609723950",
     "source": "pont",
@@ -21776,7 +21776,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2552834",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-768382406",
     "source": "pont",
@@ -21801,7 +21801,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma-180 Navy",
     "sourceUrl": "https://pont.uz/product/17663709",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613408472",
     "source": "pont",
@@ -21831,7 +21831,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3137803",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643874675",
     "source": "pont",
@@ -21856,7 +21856,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Red Blue",
     "sourceUrl": "https://pont.uz/product/7676028",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605054838",
     "source": "pont",
@@ -21885,7 +21885,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1798118",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-731577002",
     "source": "pont",
@@ -21910,7 +21910,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL Blue",
     "sourceUrl": "https://pont.uz/product/15361738",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615074973",
     "source": "pont",
@@ -21951,7 +21951,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3389627",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613141987",
     "source": "pont",
@@ -21989,7 +21989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3101860",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628699861",
     "source": "pont",
@@ -22020,7 +22020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5672457",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629730458",
     "source": "pont",
@@ -22049,7 +22049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5815040",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618427362",
     "source": "pont",
@@ -22081,7 +22081,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3979695",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-663188408",
     "source": "pont",
@@ -22106,7 +22106,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Velocity Nitro 3 Black Yellow",
     "sourceUrl": "https://pont.uz/product/10444012",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608576860",
     "source": "pont",
@@ -22147,7 +22147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2341085",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601554419",
     "source": "pont",
@@ -22174,7 +22174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1230194",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620186914",
     "source": "pont",
@@ -22203,7 +22203,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4278446",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-328182565",
     "source": "pont",
@@ -22236,7 +22236,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/54698",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-761679110",
     "source": "pont",
@@ -22261,7 +22261,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma x A$AP Rocky FW24 Black",
     "sourceUrl": "https://pont.uz/product/17265094",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643063773",
     "source": "pont",
@@ -22286,7 +22286,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Ca Pro White Grey",
     "sourceUrl": "https://pont.uz/product/7576102",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603178345",
     "source": "pont",
@@ -22311,7 +22311,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rs-Connect Mono Green",
     "sourceUrl": "https://pont.uz/product/1510013",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604134568",
     "source": "pont",
@@ -22353,7 +22353,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1660275",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-617286321",
     "source": "pont",
@@ -22395,7 +22395,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3772181",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607777105",
     "source": "pont",
@@ -22436,7 +22436,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2185603",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604015711",
     "source": "pont",
@@ -22473,7 +22473,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1642234",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-740596429",
     "source": "pont",
@@ -22500,7 +22500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15929485",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608894361",
     "source": "pont",
@@ -22528,7 +22528,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2394860",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-723378916",
     "source": "pont",
@@ -22553,7 +22553,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo",
     "sourceUrl": "https://pont.uz/product/14833224",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-752179246",
     "source": "pont",
@@ -22578,7 +22578,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma REBOUND Abrupt WTR Brown",
     "sourceUrl": "https://pont.uz/product/16682952",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-396246-01",
     "source": "pont",
@@ -22702,7 +22702,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688116183",
     "source": "pont",
@@ -22727,7 +22727,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Brown Green",
     "sourceUrl": "https://pont.uz/product/12473021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-838846863",
     "source": "pont",
@@ -22752,7 +22752,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma V-S1 Metallic",
     "sourceUrl": "https://pont.uz/product/22024461",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668569993",
     "source": "pont",
@@ -22777,7 +22777,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "FENTY x PUMA Creeper Phatty Green Brown",
     "sourceUrl": "https://pont.uz/product/10890759",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608053628",
     "source": "pont",
@@ -22809,7 +22809,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2237501",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612406678",
     "source": "pont",
@@ -22852,7 +22852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2980202",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608682900",
     "source": "pont",
@@ -22885,7 +22885,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362001",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616463701",
     "source": "pont",
@@ -22918,7 +22918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3621340",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600133762",
     "source": "pont",
@@ -22948,7 +22948,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1022385",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-793841538",
     "source": "pont",
@@ -22978,7 +22978,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19181517",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614431879",
     "source": "pont",
@@ -23019,7 +23019,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3297251",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617154279",
     "source": "pont",
@@ -23044,7 +23044,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Pwrframe Staffonly Metal Fuzz",
     "sourceUrl": "https://pont.uz/product/3748161",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609860615",
     "source": "pont",
@@ -23074,7 +23074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2577111",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608831674",
     "source": "pont",
@@ -23115,7 +23115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2389438",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606415348",
     "source": "pont",
@@ -23146,7 +23146,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1995639",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626076500",
     "source": "pont",
@@ -23174,7 +23174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5252074",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626335414",
     "source": "pont",
@@ -23218,7 +23218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5313831",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-737205519",
     "source": "pont",
@@ -23256,7 +23256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15705173",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602297775",
     "source": "pont",
@@ -23295,7 +23295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1360745",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-697475606",
     "source": "pont",
@@ -23320,7 +23320,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Blktop Rider",
     "sourceUrl": "https://pont.uz/product/13257471",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602987240",
     "source": "pont",
@@ -23348,7 +23348,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1479007",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601171344",
     "source": "pont",
@@ -23389,7 +23389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1169819",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608933254",
     "source": "pont",
@@ -23418,7 +23418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2404422",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608814860",
     "source": "pont",
@@ -23462,7 +23462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1985013",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616979997",
     "source": "pont",
@@ -23496,7 +23496,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3715940",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601922234",
     "source": "pont",
@@ -23523,7 +23523,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1293148",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600644539",
     "source": "pont",
@@ -23557,7 +23557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091460",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-667644923",
     "source": "pont",
@@ -23582,7 +23582,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Kidsuper Palermo",
     "sourceUrl": "https://pont.uz/product/10827463",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778621622",
     "source": "pont",
@@ -23623,7 +23623,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18251463",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-862112711",
     "source": "pont",
@@ -23653,7 +23653,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23392528",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-377320-01",
     "source": "pont",
@@ -23755,7 +23755,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600386711",
     "source": "pont",
@@ -23796,7 +23796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1057448",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-750022721",
     "source": "pont",
@@ -23821,7 +23821,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Carina Street",
     "sourceUrl": "https://pont.uz/product/16539476",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603757311",
     "source": "pont",
@@ -23854,7 +23854,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1601711",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604934373",
     "source": "pont",
@@ -23895,7 +23895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1779446",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606371229",
     "source": "pont",
@@ -23928,7 +23928,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1990389",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627010123",
     "source": "pont",
@@ -23964,7 +23964,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5428376",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632938569",
     "source": "pont",
@@ -24005,7 +24005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6323728",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604934071",
     "source": "pont",
@@ -24046,7 +24046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1779432",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602815664",
     "source": "pont",
@@ -24071,7 +24071,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mayze White Black",
     "sourceUrl": "https://pont.uz/product/1451884",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-356622542",
     "source": "pont",
@@ -24096,7 +24096,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rebound Layup Mesh",
     "sourceUrl": "https://pont.uz/product/59438",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-373549-01",
     "source": "pont",
@@ -24202,7 +24202,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-847665-01",
     "source": "pont",
@@ -24255,7 +24255,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601271495",
     "source": "pont",
@@ -24280,7 +24280,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Contempt Demi",
     "sourceUrl": "https://pont.uz/product/1184652",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620917250",
     "source": "pont",
@@ -24314,7 +24314,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4390564",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-687730657",
     "source": "pont",
@@ -24339,7 +24339,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo",
     "sourceUrl": "https://pont.uz/product/12441968",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600915713",
     "source": "pont",
@@ -24366,7 +24366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1130911",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643885261",
     "source": "pont",
@@ -24391,7 +24391,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo",
     "sourceUrl": "https://pont.uz/product/7676665",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606415573",
     "source": "pont",
@@ -24422,7 +24422,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1996819",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601180186",
     "source": "pont",
@@ -24450,7 +24450,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1171236",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-079136-01",
     "source": "pont",
@@ -24469,7 +24469,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Backpack Black",
     "sourceUrl": "https://pont.uz/product/3891689",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-812390871",
     "source": "pont",
@@ -24502,7 +24502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20702183",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-665581131",
     "source": "pont",
@@ -24527,7 +24527,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma MB.04",
     "sourceUrl": "https://pont.uz/product/10658680",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-910210060",
     "source": "pont",
@@ -24569,7 +24569,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26072664",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-346056537",
     "source": "pont",
@@ -24600,7 +24600,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/57677",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-779172086",
     "source": "pont",
@@ -24643,7 +24643,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18287817",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605314709",
     "source": "pont",
@@ -24668,7 +24668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Carina Lift Ivory",
     "sourceUrl": "https://pont.uz/product/1836339",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604090649",
     "source": "pont",
@@ -24693,7 +24693,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Triple",
     "sourceUrl": "https://pont.uz/product/1653416",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601281646",
     "source": "pont",
@@ -24722,7 +24722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1185071",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-966536947",
     "source": "pont",
@@ -24747,7 +24747,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL Low Top Off-White Blue",
     "sourceUrl": "https://pont.uz/product/29058680",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615470496",
     "source": "pont",
@@ -24787,7 +24787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3447135",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-855650867",
     "source": "pont",
@@ -24812,7 +24812,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mostro MESH White",
     "sourceUrl": "https://pont.uz/product/22968984",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606312898",
     "source": "pont",
@@ -24843,7 +24843,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1981059",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-930717796",
     "source": "pont",
@@ -24876,7 +24876,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27171349",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-761702374",
     "source": "pont",
@@ -24903,7 +24903,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17265099",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617629769",
     "source": "pont",
@@ -24933,7 +24933,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3827781",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600796547",
     "source": "pont",
@@ -24975,7 +24975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1112601",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797546680",
     "source": "pont",
@@ -25000,7 +25000,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Piping WMNS Grey Blue",
     "sourceUrl": "https://pont.uz/product/19465791",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-251550560",
     "source": "pont",
@@ -25040,7 +25040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/41926",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-896106278",
     "source": "pont",
@@ -25079,7 +25079,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25396616",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634504098",
     "source": "pont",
@@ -25111,7 +25111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6504283",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600555193",
     "source": "pont",
@@ -25144,7 +25144,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1079547",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-13926561",
     "source": "pont",
@@ -25169,7 +25169,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rihanna Fenty Creeper Velvet Purple",
     "sourceUrl": "https://pont.uz/product/2322",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-026594-02",
     "source": "pont",
@@ -25186,7 +25186,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma аксессуары (арт. 026594-02)",
     "sourceUrl": "https://pont.uz/product/17466351",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618425929",
     "source": "pont",
@@ -25229,7 +25229,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3979595",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-396778-01",
     "source": "pont",
@@ -25353,7 +25353,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606494877",
     "source": "pont",
@@ -25384,7 +25384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2007608",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696851574",
     "source": "pont",
@@ -25421,7 +25421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13212709",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612273269",
     "source": "pont",
@@ -25454,7 +25454,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2958361",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602816282",
     "source": "pont",
@@ -25486,7 +25486,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1451975",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-889505640",
     "source": "pont",
@@ -25523,7 +25523,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25054125",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625105381",
     "source": "pont",
@@ -25548,7 +25548,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Ca Pro Lux II",
     "sourceUrl": "https://pont.uz/product/5091871",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-383107-01",
     "source": "pont",
@@ -25673,7 +25673,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602055008",
     "source": "pont",
@@ -25700,7 +25700,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1315743",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608705520",
     "source": "pont",
@@ -25725,7 +25725,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Wild Rider Botanics Cactus",
     "sourceUrl": "https://pont.uz/product/2366052",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602369577",
     "source": "pont",
@@ -25750,7 +25750,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mirage Mox Core",
     "sourceUrl": "https://pont.uz/product/1373553",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616372013",
     "source": "pont",
@@ -25789,7 +25789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3606602",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601895054",
     "source": "pont",
@@ -25818,7 +25818,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1287481",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-854261945",
     "source": "pont",
@@ -25843,7 +25843,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Ballet Black",
     "sourceUrl": "https://pont.uz/product/22923319",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-218808537",
     "source": "pont",
@@ -25874,7 +25874,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36469",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-711871947",
     "source": "pont",
@@ -25904,7 +25904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14218853",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-662312827",
     "source": "pont",
@@ -25945,7 +25945,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10183080",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-735188531",
     "source": "pont",
@@ -25973,7 +25973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15598468",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-633388-02",
     "source": "pont",
@@ -26034,7 +26034,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771823526",
     "source": "pont",
@@ -26059,7 +26059,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Carina Street",
     "sourceUrl": "https://pont.uz/product/17863376",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619990349",
     "source": "pont",
@@ -26084,7 +26084,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RBD Game Low White Grey",
     "sourceUrl": "https://pont.uz/product/4249972",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603853033",
     "source": "pont",
@@ -26111,7 +26111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30333",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650482735",
     "source": "pont",
@@ -26136,7 +26136,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo LTH White Blue",
     "sourceUrl": "https://pont.uz/product/8440438",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607101678",
     "source": "pont",
@@ -26161,7 +26161,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma одежда (арт. 534486-36)",
     "sourceUrl": "https://pont.uz/product/2076693",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-360426537",
     "source": "pont",
@@ -26194,7 +26194,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/60072",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-838867303",
     "source": "pont",
@@ -26219,7 +26219,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma King Indoor NeverWorn V",
     "sourceUrl": "https://pont.uz/product/21870461",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-371008-12",
     "source": "pont",
@@ -26289,7 +26289,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610086041",
     "source": "pont",
@@ -26330,7 +26330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2616193",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-820177569",
     "source": "pont",
@@ -26355,7 +26355,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Ferrari x PUMA Speedcat Red White",
     "sourceUrl": "https://pont.uz/product/21016293",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612567002",
     "source": "pont",
@@ -26391,7 +26391,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3008099",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600823744",
     "source": "pont",
@@ -26422,7 +26422,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1116602",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601495857",
     "source": "pont",
@@ -26456,7 +26456,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1220475",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604129766",
     "source": "pont",
@@ -26497,7 +26497,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1659748",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600595325",
     "source": "pont",
@@ -26538,7 +26538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1084942",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-732648337",
     "source": "pont",
@@ -26570,7 +26570,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15422932",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-877511262",
     "source": "pont",
@@ -26598,7 +26598,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24291849",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600053478",
     "source": "pont",
@@ -26623,7 +26623,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RS-X Toys Coral Red",
     "sourceUrl": "https://pont.uz/product/1008506",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-898269081",
     "source": "pont",
@@ -26648,7 +26648,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Park Lifestyle",
     "sourceUrl": "https://pont.uz/product/25502709",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-923682119",
     "source": "pont",
@@ -26678,7 +26678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26742203",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600454803",
     "source": "pont",
@@ -26703,7 +26703,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Skye White Silver",
     "sourceUrl": "https://pont.uz/product/1066099",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-390206-03",
     "source": "pont",
@@ -26813,7 +26813,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-776151053",
     "source": "pont",
@@ -26838,7 +26838,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat OG \"Team Royal White\"",
     "sourceUrl": "https://pont.uz/product/18114330",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720442259",
     "source": "pont",
@@ -26870,7 +26870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14692992",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618990246",
     "source": "pont",
@@ -26899,7 +26899,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4087159",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618070610",
     "source": "pont",
@@ -26930,7 +26930,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3916203",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618575443",
     "source": "pont",
@@ -26958,7 +26958,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4006167",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778521365",
     "source": "pont",
@@ -27000,7 +27000,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18245810",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619148696",
     "source": "pont",
@@ -27037,7 +27037,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4116189",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-079194-01",
     "source": "pont",
@@ -27057,7 +27057,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Backpack Black",
     "sourceUrl": "https://pont.uz/product/3098841",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-684431548",
     "source": "pont",
@@ -27082,7 +27082,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Hypnotic LS",
     "sourceUrl": "https://pont.uz/product/12123873",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609041825",
     "source": "pont",
@@ -27124,7 +27124,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2423010",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-700737258",
     "source": "pont",
@@ -27157,7 +27157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13400484",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-648638542",
     "source": "pont",
@@ -27187,7 +27187,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8207694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602922068",
     "source": "pont",
@@ -27215,7 +27215,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1469373",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632213266",
     "source": "pont",
@@ -27240,7 +27240,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fenty x PUMA Avanti",
     "sourceUrl": "https://pont.uz/product/6225947",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-837652429",
     "source": "pont",
@@ -27280,7 +27280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21962858",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-836001042",
     "source": "pont",
@@ -27305,7 +27305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Ballet",
     "sourceUrl": "https://pont.uz/product/21859509",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-374763-01",
     "source": "pont",
@@ -27426,7 +27426,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646223620",
     "source": "pont",
@@ -27456,7 +27456,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7950186",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647198280",
     "source": "pont",
@@ -27488,7 +27488,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8061792",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-392370537",
     "source": "pont",
@@ -27524,7 +27524,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/65396",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613379074",
     "source": "pont",
@@ -27549,7 +27549,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rider FV \"Future Vintage\"",
     "sourceUrl": "https://pont.uz/product/3131773",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-907537841",
     "source": "pont",
@@ -27582,7 +27582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25921735",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605374023",
     "source": "pont",
@@ -27624,7 +27624,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1845950",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608989845",
     "source": "pont",
@@ -27649,7 +27649,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma MB.01",
     "sourceUrl": "https://pont.uz/product/2413291",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720677223",
     "source": "pont",
@@ -27674,7 +27674,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Club SUEDE Blue White",
     "sourceUrl": "https://pont.uz/product/14700221",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817802410",
     "source": "pont",
@@ -27699,7 +27699,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma x Ferrari ScuderiaTeam HP 2025",
     "sourceUrl": "https://pont.uz/product/20855141",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-396463-16",
     "source": "pont",
@@ -27823,7 +27823,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-893902010",
     "source": "pont",
@@ -27848,7 +27848,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat Red White",
     "sourceUrl": "https://pont.uz/product/25261312",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603312273",
     "source": "pont",
@@ -27875,7 +27875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1531917",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604282561",
     "source": "pont",
@@ -27900,7 +27900,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rs-Connect Splash",
     "sourceUrl": "https://pont.uz/product/1682130",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600298684",
     "source": "pont",
@@ -27935,7 +27935,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1045765",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-661244491",
     "source": "pont",
@@ -27965,7 +27965,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9973376",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-653335425",
     "source": "pont",
@@ -27999,7 +27999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8895746",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-710646951",
     "source": "pont",
@@ -28037,7 +28037,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14143508",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604132383",
     "source": "pont",
@@ -28078,7 +28078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1660003",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-797614399",
     "source": "pont",
@@ -28103,7 +28103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Tmnt x PUMA Suede XL 2 Pink",
     "sourceUrl": "https://pont.uz/product/19467426",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-829289533",
     "source": "pont",
@@ -28128,7 +28128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma LeadCat City Warm White",
     "sourceUrl": "https://pont.uz/product/21488212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-471606537",
     "source": "pont",
@@ -28169,7 +28169,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/78602",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-225090537",
     "source": "pont",
@@ -28208,7 +28208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37516",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-691507467",
     "source": "pont",
@@ -28243,7 +28243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12726282",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604311627",
     "source": "pont",
@@ -28268,7 +28268,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Kaia Mid",
     "sourceUrl": "https://pont.uz/product/1687012",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-671239733",
     "source": "pont",
@@ -28293,7 +28293,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma 180 Leather Olive Green",
     "sourceUrl": "https://pont.uz/product/11116932",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607779631",
     "source": "pont",
@@ -28318,7 +28318,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Wild Rider Rollin Black",
     "sourceUrl": "https://pont.uz/product/2186211",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699820955",
     "source": "pont",
@@ -28360,7 +28360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13404410",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620676930",
     "source": "pont",
@@ -28396,7 +28396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4355323",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-698890278",
     "source": "pont",
@@ -28435,7 +28435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13341011",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-751064658",
     "source": "pont",
@@ -28462,7 +28462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16605659",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-777249700",
     "source": "pont",
@@ -28502,7 +28502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18168000",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612397808",
     "source": "pont",
@@ -28543,7 +28543,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2978397",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612827876",
     "source": "pont",
@@ -28568,7 +28568,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Bari Mid",
     "sourceUrl": "https://pont.uz/product/3049878",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-380190-19",
     "source": "pont",
@@ -28680,7 +28680,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696467856",
     "source": "pont",
@@ -28710,7 +28710,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13179431",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605978534",
     "source": "pont",
@@ -28735,7 +28735,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Oslo Maya",
     "sourceUrl": "https://pont.uz/product/1932209",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636664990",
     "source": "pont",
@@ -28760,7 +28760,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma одежда (арт. 674277-40)",
     "sourceUrl": "https://pont.uz/product/6768360",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605058891",
     "source": "pont",
@@ -28785,7 +28785,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede Mayu Black White",
     "sourceUrl": "https://pont.uz/product/1798581",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625578427",
     "source": "pont",
@@ -28830,7 +28830,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5170486",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604174893",
     "source": "pont",
@@ -28872,7 +28872,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1666157",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720438525",
     "source": "pont",
@@ -28903,7 +28903,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14692876",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601408444",
     "source": "pont",
@@ -28936,7 +28936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1205423",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604677469",
     "source": "pont",
@@ -28977,7 +28977,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1743120",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-648553517",
     "source": "pont",
@@ -29006,7 +29006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8194151",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601170910",
     "source": "pont",
@@ -29031,7 +29031,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RS 2.0 Winterized",
     "sourceUrl": "https://pont.uz/product/1169773",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600109370",
     "source": "pont",
@@ -29056,7 +29056,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Style Rider Play On Black Blue",
     "sourceUrl": "https://pont.uz/product/1017207",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-381983-03",
     "source": "pont",
@@ -29141,7 +29141,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618754278",
     "source": "pont",
@@ -29166,7 +29166,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Teveris Nitro",
     "sourceUrl": "https://pont.uz/product/4037443",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-403589-07",
     "source": "pont",
@@ -29256,7 +29256,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-849620077",
     "source": "pont",
@@ -29289,7 +29289,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22660070",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602109600",
     "source": "pont",
@@ -29314,7 +29314,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Disc Rebirth White Black Yellow",
     "sourceUrl": "https://pont.uz/product/1325778",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-369771-01",
     "source": "pont",
@@ -29444,7 +29444,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618563223",
     "source": "pont",
@@ -29469,7 +29469,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Teveris Nitro Noughties White Grey Blue",
     "sourceUrl": "https://pont.uz/product/4004685",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643072342",
     "source": "pont",
@@ -29494,7 +29494,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Enzo SOFTRIDE",
     "sourceUrl": "https://pont.uz/product/7576826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606495443",
     "source": "pont",
@@ -29526,7 +29526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2007653",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1064766939",
     "source": "pont",
@@ -29555,7 +29555,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36113467",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615998702",
     "source": "pont",
@@ -29582,7 +29582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3539747",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-646998399",
     "source": "pont",
@@ -29619,7 +29619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8027140",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-889595142",
     "source": "pont",
@@ -29661,7 +29661,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25048712",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-646698791",
     "source": "pont",
@@ -29705,7 +29705,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8004485",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620919101",
     "source": "pont",
@@ -29739,7 +29739,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4391067",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-642232510",
     "source": "pont",
@@ -29764,7 +29764,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Spirex Speed White Grey",
     "sourceUrl": "https://pont.uz/product/7471244",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-692434519",
     "source": "pont",
@@ -29789,7 +29789,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Caven 2.0 Lux",
     "sourceUrl": "https://pont.uz/product/12793863",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609690557",
     "source": "pont",
@@ -29817,7 +29817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2546572",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608179302",
     "source": "pont",
@@ -29861,7 +29861,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2262564",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614680721",
     "source": "pont",
@@ -29898,7 +29898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3329748",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628761316",
     "source": "pont",
@@ -29923,7 +29923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Spina Nitro",
     "sourceUrl": "https://pont.uz/product/5680541",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608799140",
     "source": "pont",
@@ -29964,7 +29964,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2383490",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653228759",
     "source": "pont",
@@ -29992,7 +29992,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8879656",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611851348",
     "source": "pont",
@@ -30032,7 +30032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2888452",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-660908851",
     "source": "pont",
@@ -30062,7 +30062,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9920147",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600069967",
     "source": "pont",
@@ -30097,7 +30097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1010945",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639235846",
     "source": "pont",
@@ -30122,7 +30122,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma одежда (арт. 674276-01)",
     "sourceUrl": "https://pont.uz/product/7101251",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616818584",
     "source": "pont",
@@ -30147,7 +30147,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Slipstream Cordura",
     "sourceUrl": "https://pont.uz/product/3685929",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604672852",
     "source": "pont",
@@ -30172,7 +30172,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma City Rider",
     "sourceUrl": "https://pont.uz/product/1742631",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612637726",
     "source": "pont",
@@ -30202,7 +30202,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3020899",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600049724",
     "source": "pont",
@@ -30235,7 +30235,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1007955",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-905228751",
     "source": "pont",
@@ -30260,7 +30260,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Talon",
     "sourceUrl": "https://pont.uz/product/25841017",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613493042",
     "source": "pont",
@@ -30287,7 +30287,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3149426",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-701325519",
     "source": "pont",
@@ -30312,7 +30312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Deviate NITRO 3 Black",
     "sourceUrl": "https://pont.uz/product/13517270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601988259",
     "source": "pont",
@@ -30354,7 +30354,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1304363",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712575892",
     "source": "pont",
@@ -30379,7 +30379,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Indoor Birdy White Black",
     "sourceUrl": "https://pont.uz/product/14251528",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-165006537",
     "source": "pont",
@@ -30413,7 +30413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27502",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600915998",
     "source": "pont",
@@ -30442,7 +30442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1130964",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962515355",
     "source": "pont",
@@ -30475,7 +30475,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28810423",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629697220",
     "source": "pont",
@@ -30503,7 +30503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5815474",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-385849-02",
     "source": "pont",
@@ -30615,7 +30615,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617154163",
     "source": "pont",
@@ -30646,7 +30646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3748153",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-731013193",
     "source": "pont",
@@ -30681,7 +30681,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15323202",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-920679595",
     "source": "pont",
@@ -30706,7 +30706,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Speedcat",
     "sourceUrl": "https://pont.uz/product/26672635",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-820561985",
     "source": "pont",
@@ -30731,7 +30731,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma x Scuderia Ferrari",
     "sourceUrl": "https://pont.uz/product/21000884",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-429612537",
     "source": "pont",
@@ -30773,7 +30773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/71603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602967970",
     "source": "pont",
@@ -30807,7 +30807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1475789",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618610814",
     "source": "pont",
@@ -30849,7 +30849,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4012695",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605303668",
     "source": "pont",
@@ -30887,7 +30887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1835082",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-640321209",
     "source": "pont",
@@ -30929,7 +30929,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7235874",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601180164",
     "source": "pont",
@@ -30961,7 +30961,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1171235",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617280719",
     "source": "pont",
@@ -30989,7 +30989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3771443",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-639234392",
     "source": "pont",
@@ -31032,7 +31032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7096648",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-830982894",
     "source": "pont",
@@ -31068,7 +31068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21602248",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602129721",
     "source": "pont",
@@ -31099,7 +31099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1329853",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611883171",
     "source": "pont",
@@ -31124,7 +31124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Mirage Sport Glow Wns White Light Purple",
     "sourceUrl": "https://pont.uz/product/2893579",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601975211",
     "source": "pont",
@@ -31166,7 +31166,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1302326",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-645941700",
     "source": "pont",
@@ -31203,7 +31203,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7916516",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602006245",
     "source": "pont",
@@ -31243,7 +31243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1307646",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-699450554",
     "source": "pont",
@@ -31282,7 +31282,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13380888",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600528865",
     "source": "pont",
@@ -31322,7 +31322,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075897",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-646700743",
     "source": "pont",
@@ -31347,7 +31347,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Ca Pro White Brown",
     "sourceUrl": "https://pont.uz/product/8005444",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605230860",
     "source": "pont",
@@ -31377,7 +31377,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1823077",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600095217",
     "source": "pont",
@@ -31412,7 +31412,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015062",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-390052-03",
     "source": "pont",
@@ -31512,7 +31512,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-381111-22",
     "source": "pont",
@@ -31623,7 +31623,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641041812",
     "source": "pont",
@@ -31667,7 +31667,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7319325",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609922125",
     "source": "pont",
@@ -31709,7 +31709,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2588372",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-663157708",
     "source": "pont",
@@ -31745,7 +31745,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10440903",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620235170",
     "source": "pont",
@@ -31770,7 +31770,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Ca Pro Lux Mint",
     "sourceUrl": "https://pont.uz/product/4284710",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611712171",
     "source": "pont",
@@ -31795,7 +31795,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Graviton Tera",
     "sourceUrl": "https://pont.uz/product/2867807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613805043",
     "source": "pont",
@@ -31833,7 +31833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3200259",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-810004955",
     "source": "pont",
@@ -31858,7 +31858,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Inhale F1 Green Black",
     "sourceUrl": "https://pont.uz/product/20554793",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781395573",
     "source": "pont",
@@ -31883,7 +31883,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Rebound v6 Grey",
     "sourceUrl": "https://pont.uz/product/18440586",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-695856502",
     "source": "pont",
@@ -31925,7 +31925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13126290",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-255498537",
     "source": "pont",
@@ -31953,7 +31953,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42584",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611688386",
     "source": "pont",
@@ -31978,7 +31978,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma R78",
     "sourceUrl": "https://pont.uz/product/2864574",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600465736",
     "source": "pont",
@@ -32005,7 +32005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1067666",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601992028",
     "source": "pont",
@@ -32040,7 +32040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1305427",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-370552-08",
     "source": "pont",
@@ -32116,7 +32116,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-376919-05",
     "source": "pont",
@@ -32192,7 +32192,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-935403433",
     "source": "pont",
@@ -32217,7 +32217,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Inhale OG",
     "sourceUrl": "https://pont.uz/product/27361223",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612568344",
     "source": "pont",
@@ -32242,7 +32242,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Future Rider",
     "sourceUrl": "https://pont.uz/product/3008546",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672471-24",
     "source": "pont",
@@ -32290,7 +32290,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636900493",
     "source": "pont",
@@ -32315,7 +32315,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Court Rider 1.0 Chaos Superman 85th",
     "sourceUrl": "https://pont.uz/product/6795868",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643629424",
     "source": "pont",
@@ -32340,7 +32340,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Caracal Brown White",
     "sourceUrl": "https://pont.uz/product/7651906",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-374915-06",
     "source": "pont",
@@ -32471,7 +32471,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601434401",
     "source": "pont",
@@ -32513,7 +32513,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1209830",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-850255830",
     "source": "pont",
@@ -32542,7 +32542,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22686397",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-736548667",
     "source": "pont",
@@ -32567,7 +32567,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Suede XL Brown",
     "sourceUrl": "https://pont.uz/product/15661967",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616774913",
     "source": "pont",
@@ -32592,7 +32592,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma MB.02 Black",
     "sourceUrl": "https://pont.uz/product/3676550",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-706330250",
     "source": "pont",
@@ -32622,7 +32622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13852225",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-386290-01",
     "source": "pont",
@@ -32728,7 +32728,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607816379",
     "source": "pont",
@@ -32758,7 +32758,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2192452",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644413023",
     "source": "pont",
@@ -32795,7 +32795,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7738984",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-828621009",
     "source": "pont",
@@ -32825,7 +32825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19786645",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-665997886",
     "source": "pont",
@@ -32855,7 +32855,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10696023",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601554205",
     "source": "pont",
@@ -32897,7 +32897,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1230156",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616908598",
     "source": "pont",
@@ -32938,7 +32938,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3702378",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-794204813",
     "source": "pont",
@@ -32963,7 +32963,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Softride Cruise 2 Navy",
     "sourceUrl": "https://pont.uz/product/19202224",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-079372-02",
     "source": "pont",
@@ -32983,7 +32983,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Core Base Shoulder Bag White",
     "sourceUrl": "https://pont.uz/product/2548186",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648369400",
     "source": "pont",
@@ -33008,7 +33008,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo Brown",
     "sourceUrl": "https://pont.uz/product/8178148",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650481477",
     "source": "pont",
@@ -33033,7 +33033,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Palermo V-Day",
     "sourceUrl": "https://pont.uz/product/8440346",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603111000",
     "source": "pont",
@@ -33076,7 +33076,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1380457",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618357194",
     "source": "pont",
@@ -33103,7 +33103,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3965908",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617159352",
     "source": "pont",
@@ -33130,7 +33130,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3749633",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-151590537",
     "source": "pont",
@@ -33173,7 +33173,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25266",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600814779",
     "source": "pont",
@@ -33200,7 +33200,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1115314",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-737120045",
     "source": "pont",
@@ -33241,7 +33241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15699705",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612648904",
     "source": "pont",
@@ -33266,7 +33266,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Deviate NITRO Elite \"Fireglow\"",
     "sourceUrl": "https://pont.uz/product/3022138",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-459504537",
     "source": "pont",
@@ -33291,7 +33291,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Smash V2 Mid",
     "sourceUrl": "https://pont.uz/product/76585",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-346044607",
     "source": "pont",
@@ -33316,7 +33316,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ADER ERROR x PUMA RS 9.8",
     "sourceUrl": "https://pont.uz/product/57675",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-401780-01",
     "source": "pont",
@@ -33435,7 +33435,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-937184999",
     "source": "pont",
@@ -33472,7 +33472,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27478964",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600933622",
     "source": "pont",
@@ -33497,7 +33497,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Vulc Low Red",
     "sourceUrl": "https://pont.uz/product/1133841",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603790637",
     "source": "pont",
@@ -33525,7 +33525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1440935",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627343504",
     "source": "pont",
@@ -33550,7 +33550,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Velophasis TECHNISCH White",
     "sourceUrl": "https://pont.uz/product/5479795",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-194526607",
     "source": "pont",
@@ -33582,7 +33582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32422",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-670398586",
     "source": "pont",
@@ -33607,7 +33607,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Slipstream HI XTREME",
     "sourceUrl": "https://pont.uz/product/11047922",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605584564",
     "source": "pont",
@@ -33648,7 +33648,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1876444",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602443150",
     "source": "pont",
@@ -33678,7 +33678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1387106",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627687613",
     "source": "pont",
@@ -33705,7 +33705,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5526396",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600594552",
     "source": "pont",
@@ -33732,7 +33732,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1084861",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616097687",
     "source": "pont",
@@ -33757,7 +33757,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma RBD Game White Purple Yellow",
     "sourceUrl": "https://pont.uz/product/3558213",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650334666",
     "source": "pont",
@@ -33784,7 +33784,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8422033",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600243942",
     "source": "pont",
@@ -33816,7 +33816,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1038082",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-208734537",
     "source": "pont",
@@ -33841,7 +33841,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Puma Leadcat YLM 19 Black White",
     "sourceUrl": "https://pont.uz/product/34790",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-359118537",
     "source": "pont",
@@ -33883,7 +33883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59854",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-58014534",
     "source": "pont",
@@ -33908,7 +33908,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s All Star Retro Black",
     "sourceUrl": "https://pont.uz/product/9670",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603867722",
     "source": "pont",
@@ -33954,7 +33954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1618887",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612723771",
     "source": "pont",
@@ -33999,7 +33999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3032145",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-330432534",
     "source": "pont",
@@ -34045,7 +34045,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/55073",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-13698534",
     "source": "pont",
@@ -34070,7 +34070,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Особенности модели Converse Chuck Taylor All Star 70s Hi Comme des Garcons PLAY включают: - Белый холстовый верх с двойной строчкой и блестящими металлическими люверсами. - Иконический красный логотип в форме сердца, разработанный художником Филипом Паговски. - Вулканизированная резиновая промежуточная подошва и подметка. - Логотип в виде сердца и глаз, разработанный графическим художником из Нью-Йорка Филипом Паговски и Рей Кавакубо из Comme des Garçons. - Высококачественный холст для повышенного комфорта. - Внутренняя стелька OrthoLite для амортизации и комфорта на весь день. - Наследственные детали, такие как логотип на пятке 1970-х годов, отсылающий к его наследию. - Модель обычно идет на полразмера больше, поэтому рекомендуется выбирать на полразмера меньше. - Немного выше резиновая окантовка, амортизирующая стелька для длительного комфорта и более мощный резиновый носок.",
     "sourceUrl": "https://pont.uz/product/2284",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-266706534",
     "source": "pont",
@@ -34114,7 +34114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44452",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614279799",
     "source": "pont",
@@ -34159,7 +34159,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3280508",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-416640534",
     "source": "pont",
@@ -34205,7 +34205,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/69441",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626520437",
     "source": "pont",
@@ -34253,7 +34253,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5347804",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618009465",
     "source": "pont",
@@ -34298,7 +34298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3904881",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618086308",
     "source": "pont",
@@ -34346,7 +34346,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3918244",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-647121369",
     "source": "pont",
@@ -34394,7 +34394,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8053159",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-59820534",
     "source": "pont",
@@ -34442,7 +34442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9971",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-266682534",
     "source": "pont",
@@ -34487,7 +34487,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44448",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605951456",
     "source": "pont",
@@ -34530,7 +34530,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1927947",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615259915",
     "source": "pont",
@@ -34578,7 +34578,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3413387",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623252086",
     "source": "pont",
@@ -34623,7 +34623,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4764127",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-658098635",
     "source": "pont",
@@ -34648,7 +34648,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Cruise Black",
     "sourceUrl": "https://pont.uz/product/9475392",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617733184",
     "source": "pont",
@@ -34696,7 +34696,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3852249",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634469487",
     "source": "pont",
@@ -34743,7 +34743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6499571",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604698541",
     "source": "pont",
@@ -34789,7 +34789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1746005",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-48942534",
     "source": "pont",
@@ -34832,7 +34832,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8158",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600611662",
     "source": "pont",
@@ -34877,7 +34877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1087194",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617626235",
     "source": "pont",
@@ -34925,7 +34925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833375",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600191978",
     "source": "pont",
@@ -34973,7 +34973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1030992",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609511094",
     "source": "pont",
@@ -35017,7 +35017,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2509501",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602757210",
     "source": "pont",
@@ -35062,7 +35062,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1443329",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-631198010",
     "source": "pont",
@@ -35111,7 +35111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6063546",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-454020534",
     "source": "pont",
@@ -35149,7 +35149,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/75671",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-722196643",
     "source": "pont",
@@ -35174,7 +35174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s chuck taylor NO.205",
     "sourceUrl": "https://pont.uz/product/14801552",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1044228671",
     "source": "pont",
@@ -35216,7 +35216,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34135881",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-13710534",
     "source": "pont",
@@ -35265,7 +35265,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2286",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-191082534",
     "source": "pont",
@@ -35311,7 +35311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/31848",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607661358",
     "source": "pont",
@@ -35356,7 +35356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2163132",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607661567",
     "source": "pont",
@@ -35401,7 +35401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2163158",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612658281",
     "source": "pont",
@@ -35446,7 +35446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3024205",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-645853169",
     "source": "pont",
@@ -35471,7 +35471,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor",
     "sourceUrl": "https://pont.uz/product/7903908",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778513504",
     "source": "pont",
@@ -35496,7 +35496,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Rick Owens DRKSHDW x Converse TURBOWPN Mid White",
     "sourceUrl": "https://pont.uz/product/18234561",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-258420534",
     "source": "pont",
@@ -35544,7 +35544,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43071",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652292442",
     "source": "pont",
@@ -35569,7 +35569,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Hi Black",
     "sourceUrl": "https://pont.uz/product/8710775",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-219348534",
     "source": "pont",
@@ -35615,7 +35615,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36559",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617627208",
     "source": "pont",
@@ -35660,7 +35660,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833460",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600276147",
     "source": "pont",
@@ -35698,7 +35698,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1042743",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-266724534",
     "source": "pont",
@@ -35743,7 +35743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44455",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615539845",
     "source": "pont",
@@ -35787,7 +35787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3460916",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-82620534",
     "source": "pont",
@@ -35833,7 +35833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13771",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-CV2213004PS-001",
     "source": "pont",
@@ -35853,7 +35853,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Backpack",
     "sourceUrl": "https://pont.uz/product/3973659",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612545280",
     "source": "pont",
@@ -35901,7 +35901,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3004581",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-269172534",
     "source": "pont",
@@ -35947,7 +35947,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44863",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-684264210",
     "source": "pont",
@@ -35983,7 +35983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12111217",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600929104",
     "source": "pont",
@@ -36029,7 +36029,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1133211",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612677186",
     "source": "pont",
@@ -36074,7 +36074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3026821",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608684466",
     "source": "pont",
@@ -36119,7 +36119,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362299",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-667301095",
     "source": "pont",
@@ -36144,7 +36144,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Rick Owens DRKSHDW x Converse Weapon Brown",
     "sourceUrl": "https://pont.uz/product/10785373",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601814177",
     "source": "pont",
@@ -36190,7 +36190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1274310",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608684729",
     "source": "pont",
@@ -36234,7 +36234,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362339",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620735053",
     "source": "pont",
@@ -36279,7 +36279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4364109",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-76014534",
     "source": "pont",
@@ -36327,7 +36327,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12670",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-629130342",
     "source": "pont",
@@ -36352,7 +36352,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Legacy Black",
     "sourceUrl": "https://pont.uz/product/5735943",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608685086",
     "source": "pont",
@@ -36396,7 +36396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362402",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-77160534",
     "source": "pont",
@@ -36442,7 +36442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12861",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-378978534",
     "source": "pont",
@@ -36487,7 +36487,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/63164",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623097393",
     "source": "pont",
@@ -36532,7 +36532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4737222",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606529990",
     "source": "pont",
@@ -36577,7 +36577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2011281",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-605951515",
     "source": "pont",
@@ -36621,7 +36621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1927958",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615733041",
     "source": "pont",
@@ -36670,7 +36670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3494929",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617621239",
     "source": "pont",
@@ -36715,7 +36715,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3832563",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609511062",
     "source": "pont",
@@ -36754,7 +36754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2509499",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613119036",
     "source": "pont",
@@ -36797,7 +36797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3098131",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-266694534",
     "source": "pont",
@@ -36842,7 +36842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44450",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637625596",
     "source": "pont",
@@ -36887,7 +36887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6871073",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1044212298",
     "source": "pont",
@@ -36912,7 +36912,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor Lo Beige",
     "sourceUrl": "https://pont.uz/product/34147002",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603820487",
     "source": "pont",
@@ -36957,7 +36957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1611268",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615455113",
     "source": "pont",
@@ -37002,7 +37002,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443814",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620983539",
     "source": "pont",
@@ -37030,7 +37030,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4393415",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600054015",
     "source": "pont",
@@ -37074,7 +37074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1008575",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610421006",
     "source": "pont",
@@ -37122,7 +37122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2676209",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615699408",
     "source": "pont",
@@ -37170,7 +37170,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3488923",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626654023",
     "source": "pont",
@@ -37195,7 +37195,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s",
     "sourceUrl": "https://pont.uz/product/5352523",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611060321",
     "source": "pont",
@@ -37240,7 +37240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2771723",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-204684534",
     "source": "pont",
@@ -37276,7 +37276,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34115",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610161748",
     "source": "pont",
@@ -37321,7 +37321,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2630083",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613189739",
     "source": "pont",
@@ -37370,7 +37370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3110020",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601814469",
     "source": "pont",
@@ -37395,7 +37395,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Coffee",
     "sourceUrl": "https://pont.uz/product/1274336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632523761",
     "source": "pont",
@@ -37433,7 +37433,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6272213",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-685450211",
     "source": "pont",
@@ -37458,7 +37458,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Rick Owens DRKSHDW x Converse Chuck 70 High Top Grey",
     "sourceUrl": "https://pont.uz/product/12205605",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613118212",
     "source": "pont",
@@ -37506,7 +37506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3097938",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621906886",
     "source": "pont",
@@ -37531,7 +37531,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Marquis",
     "sourceUrl": "https://pont.uz/product/4543528",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616382072",
     "source": "pont",
@@ -37582,7 +37582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3608218",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615539746",
     "source": "pont",
@@ -37611,7 +37611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3460878",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619331087",
     "source": "pont",
@@ -37655,7 +37655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4144577",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-162924557",
     "source": "pont",
@@ -37699,7 +37699,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27155",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608659615",
     "source": "pont",
@@ -37743,7 +37743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2357793",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-216906534",
     "source": "pont",
@@ -37790,7 +37790,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36152",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611596843",
     "source": "pont",
@@ -37835,7 +37835,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2849197",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625507312",
     "source": "pont",
@@ -37877,7 +37877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5159077",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-349914534",
     "source": "pont",
@@ -37920,7 +37920,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/58320",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600276110",
     "source": "pont",
@@ -37960,7 +37960,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1042740",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617625049",
     "source": "pont",
@@ -38007,7 +38007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833229",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626654101",
     "source": "pont",
@@ -38032,7 +38032,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Star Player 76 Black",
     "sourceUrl": "https://pont.uz/product/5369826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615455750",
     "source": "pont",
@@ -38077,7 +38077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443892",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-658101521",
     "source": "pont",
@@ -38115,7 +38115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9475697",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615455867",
     "source": "pont",
@@ -38160,7 +38160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443898",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601054420",
     "source": "pont",
@@ -38205,7 +38205,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1152839",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-213894534",
     "source": "pont",
@@ -38247,7 +38247,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35650",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-623259110",
     "source": "pont",
@@ -38292,7 +38292,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4763259",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-307602534",
     "source": "pont",
@@ -38329,7 +38329,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/51268",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612545461",
     "source": "pont",
@@ -38377,7 +38377,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3004602",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604791711",
     "source": "pont",
@@ -38402,7 +38402,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star \"Mystic World\"",
     "sourceUrl": "https://pont.uz/product/1758910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608730550",
     "source": "pont",
@@ -38450,7 +38450,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2370600",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625803752",
     "source": "pont",
@@ -38475,5 +38475,5 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor High Top White",
     "sourceUrl": "https://pont.uz/product/5209055",
     "gender": "unisex"
-  },
+  }
 ];

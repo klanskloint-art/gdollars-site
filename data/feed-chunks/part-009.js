@@ -25,7 +25,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9607124",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604803577",
     "source": "pont",
@@ -69,7 +69,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1760228",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623050254",
     "source": "pont",
@@ -113,7 +113,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4728723",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616113050",
     "source": "pont",
@@ -141,7 +141,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3560569",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600597240",
     "source": "pont",
@@ -184,7 +184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1085187",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-681986824",
     "source": "pont",
@@ -209,7 +209,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool DR Off-White",
     "sourceUrl": "https://pont.uz/product/11940459",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A3UI6BLK1",
     "source": "pont",
@@ -229,7 +229,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Backpack Black",
     "sourceUrl": "https://pont.uz/product/1059662",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634671255",
     "source": "pont",
@@ -264,7 +264,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6523652",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600960712",
     "source": "pont",
@@ -303,7 +303,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1138411",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600267363",
     "source": "pont",
@@ -332,7 +332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1041382",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613851537",
     "source": "pont",
@@ -375,7 +375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3210907",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602323335",
     "source": "pont",
@@ -419,7 +419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1365262",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612141591",
     "source": "pont",
@@ -462,7 +462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2935997",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-177210523",
     "source": "pont",
@@ -487,7 +487,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Classics Black White",
     "sourceUrl": "https://pont.uz/product/29536",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787137657",
     "source": "pont",
@@ -514,7 +514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18790793",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622373913",
     "source": "pont",
@@ -556,7 +556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4620688",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620549242",
     "source": "pont",
@@ -585,7 +585,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4333761",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600943818",
     "source": "pont",
@@ -628,7 +628,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1135619",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600169387",
     "source": "pont",
@@ -671,7 +671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1027538",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655887765",
     "source": "pont",
@@ -700,7 +700,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9205474",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608312727",
     "source": "pont",
@@ -743,7 +743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2289496",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622640180",
     "source": "pont",
@@ -786,7 +786,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4669466",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-666946423",
     "source": "pont",
@@ -811,7 +811,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool White",
     "sourceUrl": "https://pont.uz/product/10757462",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605678397",
     "source": "pont",
@@ -844,7 +844,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1890320",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628731546",
     "source": "pont",
@@ -891,7 +891,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5676601",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5KHPY28",
     "source": "pont",
@@ -915,7 +915,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool III Black Backpack",
     "sourceUrl": "https://pont.uz/product/1176975",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4U3B3I6",
     "source": "pont",
@@ -1035,7 +1035,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620661251",
     "source": "pont",
@@ -1078,7 +1078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4352942",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A4U168CP",
     "source": "pont",
@@ -1193,7 +1193,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600102803",
     "source": "pont",
@@ -1236,7 +1236,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1016199",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-629977665",
     "source": "pont",
@@ -1279,7 +1279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5862319",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622640134",
     "source": "pont",
@@ -1322,7 +1322,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4669462",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5KXWA6Y",
     "source": "pont",
@@ -1440,7 +1440,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618205502",
     "source": "pont",
@@ -1484,7 +1484,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3940261",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634091624",
     "source": "pont",
@@ -1527,7 +1527,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6454761",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-679273564",
     "source": "pont",
@@ -1563,7 +1563,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11710728",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-163002534",
     "source": "pont",
@@ -1594,7 +1594,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27168",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602306958",
     "source": "pont",
@@ -1637,7 +1637,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1362573",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601840844",
     "source": "pont",
@@ -1681,7 +1681,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1272556",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673159768",
     "source": "pont",
@@ -1706,7 +1706,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool",
     "sourceUrl": "https://pont.uz/product/11264322",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615909098",
     "source": "pont",
@@ -1750,7 +1750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3523700",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-633986435",
     "source": "pont",
@@ -1797,7 +1797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6442493",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A3I6RBZX",
     "source": "pont",
@@ -1819,7 +1819,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool III",
     "sourceUrl": "https://pont.uz/product/1063021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622640173",
     "source": "pont",
@@ -1856,7 +1856,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4669469",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-271446534",
     "source": "pont",
@@ -1899,7 +1899,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/45242",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650379825",
     "source": "pont",
@@ -1927,7 +1927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8427912",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612880001",
     "source": "pont",
@@ -1952,7 +1952,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 136 Deco VR3 SF Matcha Green",
     "sourceUrl": "https://pont.uz/product/3058718",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602542546",
     "source": "pont",
@@ -1995,7 +1995,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1404677",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-647698802",
     "source": "pont",
@@ -2025,7 +2025,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8113788",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-443556607",
     "source": "pont",
@@ -2050,7 +2050,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Ward Black",
     "sourceUrl": "https://pont.uz/product/73927",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-13104534",
     "source": "pont",
@@ -2097,7 +2097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2185",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608777349",
     "source": "pont",
@@ -2122,7 +2122,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Filmore Hi Black White",
     "sourceUrl": "https://pont.uz/product/2378663",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734296192",
     "source": "pont",
@@ -2152,7 +2152,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15539718",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-64788534",
     "source": "pont",
@@ -2195,7 +2195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10799",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613783530",
     "source": "pont",
@@ -2238,7 +2238,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3196073",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602307759",
     "source": "pont",
@@ -2281,7 +2281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1362771",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626056133",
     "source": "pont",
@@ -2313,7 +2313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5247741",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600468687",
     "source": "pont",
@@ -2356,7 +2356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1068043",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634667166",
     "source": "pont",
@@ -2390,7 +2390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6523273",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-165450534",
     "source": "pont",
@@ -2426,7 +2426,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27576",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607024726",
     "source": "pont",
@@ -2469,7 +2469,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2073254",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-746985130",
     "source": "pont",
@@ -2494,7 +2494,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Grey Green",
     "sourceUrl": "https://pont.uz/product/16372859",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702915125",
     "source": "pont",
@@ -2519,7 +2519,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Upland",
     "sourceUrl": "https://pont.uz/product/13622930",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607238675",
     "source": "pont",
@@ -2562,7 +2562,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2098943",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-664383447",
     "source": "pont",
@@ -2593,7 +2593,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10568155",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3HZWHU0",
     "source": "pont",
@@ -2609,7 +2609,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Checkered Woven Belt Black",
     "sourceUrl": "https://pont.uz/product/4015962",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-248682523",
     "source": "pont",
@@ -2634,7 +2634,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Classics",
     "sourceUrl": "https://pont.uz/product/41448",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-808053608",
     "source": "pont",
@@ -2659,7 +2659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Super Lowpro",
     "sourceUrl": "https://pont.uz/product/20451652",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615501201",
     "source": "pont",
@@ -2702,7 +2702,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3453026",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614731162",
     "source": "pont",
@@ -2746,7 +2746,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3336887",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613408355",
     "source": "pont",
@@ -2784,7 +2784,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3137789",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604612114",
     "source": "pont",
@@ -2828,7 +2828,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1731148",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602247446",
     "source": "pont",
@@ -2870,7 +2870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1351776",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600597994",
     "source": "pont",
@@ -2899,7 +2899,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1085295",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604835502",
     "source": "pont",
@@ -2942,7 +2942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1764259",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-688342615",
     "source": "pont",
@@ -2967,7 +2967,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "HIRONO x Vans Knu Skool White",
     "sourceUrl": "https://pont.uz/product/12490693",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A38G19FS",
     "source": "pont",
@@ -3090,7 +3090,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4BV7XKZ",
     "source": "pont",
@@ -3205,7 +3205,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A7YIUBLK",
     "source": "pont",
@@ -3259,7 +3259,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624992648",
     "source": "pont",
@@ -3303,7 +3303,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5071028",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A3I5SHU0",
     "source": "pont",
@@ -3323,7 +3323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans сумка (арт. VN0A3I5SHU0)",
     "sourceUrl": "https://pont.uz/product/1056281",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658796486",
     "source": "pont",
@@ -3358,7 +3358,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9564710",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600096763",
     "source": "pont",
@@ -3383,7 +3383,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Grey",
     "sourceUrl": "https://pont.uz/product/1015288",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-677194277",
     "source": "pont",
@@ -3411,7 +3411,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11559833",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-736581358",
     "source": "pont",
@@ -3448,7 +3448,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15663374",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600091241",
     "source": "pont",
@@ -3476,7 +3476,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1014506",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600644888",
     "source": "pont",
@@ -3503,7 +3503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091511",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-256662534",
     "source": "pont",
@@ -3542,7 +3542,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42778",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5F4JBLK",
     "source": "pont",
@@ -3561,7 +3561,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans сумка (арт. VN0A5F4JBLK)",
     "sourceUrl": "https://pont.uz/product/1651831",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610148789",
     "source": "pont",
@@ -3604,7 +3604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2627919",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626143696",
     "source": "pont",
@@ -3647,7 +3647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5256377",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615721848",
     "source": "pont",
@@ -3690,7 +3690,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3492921",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615908423",
     "source": "pont",
@@ -3722,7 +3722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3523647",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-458220534",
     "source": "pont",
@@ -3765,7 +3765,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76371",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600655377",
     "source": "pont",
@@ -3796,7 +3796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1092801",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-163182534",
     "source": "pont",
@@ -3821,7 +3821,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Comfycush",
     "sourceUrl": "https://pont.uz/product/27198",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619357395",
     "source": "pont",
@@ -3846,7 +3846,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 OG Vault LX Blue White",
     "sourceUrl": "https://pont.uz/product/4137279",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601247739",
     "source": "pont",
@@ -3874,7 +3874,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1180711",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-786154220",
     "source": "pont",
@@ -3912,7 +3912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18727227",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN000E54NWD",
     "source": "pont",
@@ -4022,7 +4022,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631253531",
     "source": "pont",
@@ -4066,7 +4066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6071303",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-647282530",
     "source": "pont",
@@ -4100,7 +4100,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8069480",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615631375",
     "source": "pont",
@@ -4143,7 +4143,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3477418",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604045502",
     "source": "pont",
@@ -4185,7 +4185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1646938",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607468395",
     "source": "pont",
@@ -4210,7 +4210,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Blue Red",
     "sourceUrl": "https://pont.uz/product/2131738",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-246492534",
     "source": "pont",
@@ -4235,7 +4235,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Racing Red",
     "sourceUrl": "https://pont.uz/product/41083",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612915848",
     "source": "pont",
@@ -4278,7 +4278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3065279",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-222582544",
     "source": "pont",
@@ -4303,7 +4303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black White",
     "sourceUrl": "https://pont.uz/product/37098",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603489943",
     "source": "pont",
@@ -4346,7 +4346,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1560570",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-74586542",
     "source": "pont",
@@ -4389,7 +4389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12432",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616399543",
     "source": "pont",
@@ -4417,7 +4417,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3610884",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A4BX7BKM",
     "source": "pont",
@@ -4527,7 +4527,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624310486",
     "source": "pont",
@@ -4570,7 +4570,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4919913",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-681129806",
     "source": "pont",
@@ -4612,7 +4612,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11874687",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601474739",
     "source": "pont",
@@ -4647,7 +4647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1217169",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610150642",
     "source": "pont",
@@ -4690,7 +4690,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2628060",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-807616376",
     "source": "pont",
@@ -4715,7 +4715,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Grey",
     "sourceUrl": "https://pont.uz/product/20070737",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623205390",
     "source": "pont",
@@ -4740,7 +4740,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic",
     "sourceUrl": "https://pont.uz/product/4756081",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618671933",
     "source": "pont",
@@ -4772,7 +4772,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4024400",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635000733",
     "source": "pont",
@@ -4803,7 +4803,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6562880",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607096743",
     "source": "pont",
@@ -4846,7 +4846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2078958",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602323308",
     "source": "pont",
@@ -4875,7 +4875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1365259",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-729134772",
     "source": "pont",
@@ -4900,7 +4900,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Harbor Mule Vr3 Brown",
     "sourceUrl": "https://pont.uz/product/15192206",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616182472",
     "source": "pont",
@@ -4934,7 +4934,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3571442",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627895383",
     "source": "pont",
@@ -4959,7 +4959,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Oversized Laces White",
     "sourceUrl": "https://pont.uz/product/5553323",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605650498",
     "source": "pont",
@@ -5002,7 +5002,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1886595",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-346302542",
     "source": "pont",
@@ -5031,7 +5031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/57718",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-384858523",
     "source": "pont",
@@ -5070,7 +5070,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/64144",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-747319862",
     "source": "pont",
@@ -5105,7 +5105,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16392643",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610291434",
     "source": "pont",
@@ -5148,7 +5148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2654251",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606688393",
     "source": "pont",
@@ -5175,7 +5175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2032375",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-196764544",
     "source": "pont",
@@ -5222,7 +5222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32795",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-VN0A38FRU8J",
     "source": "pont",
@@ -5342,7 +5342,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620004716",
     "source": "pont",
@@ -5367,7 +5367,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 238 Dakota Roche Bmx",
     "sourceUrl": "https://pont.uz/product/4251654",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-448968542",
     "source": "pont",
@@ -5392,7 +5392,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On OG Classic LX Black",
     "sourceUrl": "https://pont.uz/product/74829",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-182358534",
     "source": "pont",
@@ -5431,7 +5431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30394",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643991142",
     "source": "pont",
@@ -5456,7 +5456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Half Cab Green",
     "sourceUrl": "https://pont.uz/product/7688340",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605610273",
     "source": "pont",
@@ -5499,7 +5499,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1880744",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602854172",
     "source": "pont",
@@ -5524,7 +5524,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Vault Og LX",
     "sourceUrl": "https://pont.uz/product/1458750",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-681120151",
     "source": "pont",
@@ -5560,7 +5560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11874081",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-766193371",
     "source": "pont",
@@ -5587,7 +5587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17523936",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-722010086",
     "source": "pont",
@@ -5620,7 +5620,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14774963",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602306414",
     "source": "pont",
@@ -5664,7 +5664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1362526",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608941257",
     "source": "pont",
@@ -5691,7 +5691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2405876",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-78336542",
     "source": "pont",
@@ -5716,7 +5716,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Reissue Retro Sports Burgundy",
     "sourceUrl": "https://pont.uz/product/13057",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741253887",
     "source": "pont",
@@ -5741,7 +5741,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Purple",
     "sourceUrl": "https://pont.uz/product/15971686",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622640202",
     "source": "pont",
@@ -5779,7 +5779,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4669465",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601027313",
     "source": "pont",
@@ -5822,7 +5822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1148811",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603937989",
     "source": "pont",
@@ -5866,7 +5866,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1620269",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609636903",
     "source": "pont",
@@ -5891,7 +5891,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Pro Skate Lizzie High Black",
     "sourceUrl": "https://pont.uz/product/2535484",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604157003",
     "source": "pont",
@@ -5934,7 +5934,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1663672",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618388880",
     "source": "pont",
@@ -5978,7 +5978,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3971178",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628115053",
     "source": "pont",
@@ -6023,7 +6023,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5584819",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610450156",
     "source": "pont",
@@ -6051,7 +6051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2680932",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0005UFBYM",
     "source": "pont",
@@ -6170,7 +6170,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638105019",
     "source": "pont",
@@ -6212,7 +6212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6946014",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-369384589",
     "source": "pont",
@@ -6239,7 +6239,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/61565",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-677776098",
     "source": "pont",
@@ -6267,7 +6267,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11605677",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602922392",
     "source": "pont",
@@ -6292,7 +6292,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 High White Orange",
     "sourceUrl": "https://pont.uz/product/1469400",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605284129",
     "source": "pont",
@@ -6335,7 +6335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1832458",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-213486523",
     "source": "pont",
@@ -6378,7 +6378,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35582",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-638531455",
     "source": "pont",
@@ -6403,7 +6403,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gallery Dept. x Vans Rowley",
     "sourceUrl": "https://pont.uz/product/7023831",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618388934",
     "source": "pont",
@@ -6428,7 +6428,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Vlt Lx",
     "sourceUrl": "https://pont.uz/product/3971196",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-220836534",
     "source": "pont",
@@ -6453,7 +6453,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black Checkerboard",
     "sourceUrl": "https://pont.uz/product/36807",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606733790",
     "source": "pont",
@@ -6485,7 +6485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2039806",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609299903",
     "source": "pont",
@@ -6528,7 +6528,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2469054",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605680190",
     "source": "pont",
@@ -6556,7 +6556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1890494",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603066062",
     "source": "pont",
@@ -6599,7 +6599,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1491377",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604074621",
     "source": "pont",
@@ -6628,7 +6628,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1651167",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613595153",
     "source": "pont",
@@ -6671,7 +6671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3166142",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600469593",
     "source": "pont",
@@ -6696,7 +6696,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Pig Suede Grey",
     "sourceUrl": "https://pont.uz/product/1068166",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621138943",
     "source": "pont",
@@ -6721,7 +6721,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool",
     "sourceUrl": "https://pont.uz/product/4428670",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613585242",
     "source": "pont",
@@ -6748,7 +6748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3164352",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610909936",
     "source": "pont",
@@ -6773,7 +6773,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Low Smell The Flowers",
     "sourceUrl": "https://pont.uz/product/2750698",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-809208285",
     "source": "pont",
@@ -6798,7 +6798,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MTE Crosspath XC Black",
     "sourceUrl": "https://pont.uz/product/20470041",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707327916",
     "source": "pont",
@@ -6825,7 +6825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13924822",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615634387",
     "source": "pont",
@@ -6850,7 +6850,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "NEIGHBORHOOD x Vans Old Skool 36 DX Brown",
     "sourceUrl": "https://pont.uz/product/3477803",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619577250",
     "source": "pont",
@@ -6894,7 +6894,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4183064",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604429864",
     "source": "pont",
@@ -6937,7 +6937,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1704610",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-395358542",
     "source": "pont",
@@ -6962,7 +6962,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Pro",
     "sourceUrl": "https://pont.uz/product/65894",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616114604",
     "source": "pont",
@@ -6989,7 +6989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3560629",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-225330544",
     "source": "pont",
@@ -7032,7 +7032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37556",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627885171",
     "source": "pont",
@@ -7066,7 +7066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5552523",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602358381",
     "source": "pont",
@@ -7109,7 +7109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1371567",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608655335",
     "source": "pont",
@@ -7152,7 +7152,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2356672",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616328810",
     "source": "pont",
@@ -7180,7 +7180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3598135",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608295273",
     "source": "pont",
@@ -7223,7 +7223,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2286388",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-62538523",
     "source": "pont",
@@ -7269,7 +7269,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10424",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605693454",
     "source": "pont",
@@ -7312,7 +7312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1891891",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-617231193",
     "source": "pont",
@@ -7355,7 +7355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3763366",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-890772497",
     "source": "pont",
@@ -7380,7 +7380,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Black Pink",
     "sourceUrl": "https://pont.uz/product/25122098",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616472363",
     "source": "pont",
@@ -7405,7 +7405,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Vault OG LX White Black Blue",
     "sourceUrl": "https://pont.uz/product/3623114",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614549149",
     "source": "pont",
@@ -7430,7 +7430,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Thrasher x Vans SK8 High Black Yellow",
     "sourceUrl": "https://pont.uz/product/3312508",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729483849",
     "source": "pont",
@@ -7466,7 +7466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15217062",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-94284542",
     "source": "pont",
@@ -7495,7 +7495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15715",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602448618",
     "source": "pont",
@@ -7525,7 +7525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1388024",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-734281808",
     "source": "pont",
@@ -7554,7 +7554,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15539212",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-667163686",
     "source": "pont",
@@ -7583,7 +7583,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10772821",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607376939",
     "source": "pont",
@@ -7626,7 +7626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2116258",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-631257123",
     "source": "pont",
@@ -7651,7 +7651,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Stack",
     "sourceUrl": "https://pont.uz/product/6071937",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771473237",
     "source": "pont",
@@ -7676,7 +7676,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Hylane Grey",
     "sourceUrl": "https://pont.uz/product/17844789",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607377542",
     "source": "pont",
@@ -7707,7 +7707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2116345",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-117330534",
     "source": "pont",
@@ -7743,7 +7743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19556",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-661391766",
     "source": "pont",
@@ -7789,7 +7789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9990424",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634673529",
     "source": "pont",
@@ -7824,7 +7824,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6523886",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609188962",
     "source": "pont",
@@ -7849,7 +7849,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Black Orange",
     "sourceUrl": "https://pont.uz/product/2448603",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604572574",
     "source": "pont",
@@ -7886,7 +7886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1728110",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN000CR7CL3",
     "source": "pont",
@@ -8001,7 +8001,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610013915",
     "source": "pont",
@@ -8034,7 +8034,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2603203",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636364492",
     "source": "pont",
@@ -8068,7 +8068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6731115",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601065812",
     "source": "pont",
@@ -8099,7 +8099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1154324",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625135162",
     "source": "pont",
@@ -8131,7 +8131,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5105234",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625938739",
     "source": "pont",
@@ -8156,7 +8156,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Vlt Lx",
     "sourceUrl": "https://pont.uz/product/5229618",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603512722",
     "source": "pont",
@@ -8184,7 +8184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1563919",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A7Q2JY6Z",
     "source": "pont",
@@ -8299,7 +8299,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636355670",
     "source": "pont",
@@ -8324,7 +8324,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic DX",
     "sourceUrl": "https://pont.uz/product/6729875",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609188851",
     "source": "pont",
@@ -8349,7 +8349,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Tiger Embroidery",
     "sourceUrl": "https://pont.uz/product/2448597",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000H4XY28",
     "source": "pont",
@@ -8368,7 +8368,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Checkerboard Backpack",
     "sourceUrl": "https://pont.uz/product/7291869",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602107533",
     "source": "pont",
@@ -8410,7 +8410,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1325560",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN000CT8BRO",
     "source": "pont",
@@ -8535,7 +8535,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611228843",
     "source": "pont",
@@ -8578,7 +8578,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2794362",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602399976",
     "source": "pont",
@@ -8603,7 +8603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Classic Sport Grey Blue",
     "sourceUrl": "https://pont.uz/product/1379389",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-726709833",
     "source": "pont",
@@ -8631,7 +8631,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15056348",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622852459",
     "source": "pont",
@@ -8660,7 +8660,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4700171",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609267611",
     "source": "pont",
@@ -8704,7 +8704,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2462385",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A4BV5VZP",
     "source": "pont",
@@ -8828,7 +8828,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610451026",
     "source": "pont",
@@ -8857,7 +8857,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2681077",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626154128",
     "source": "pont",
@@ -8882,7 +8882,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans UltraRange Neo Vr3 Black",
     "sourceUrl": "https://pont.uz/product/5256416",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665554069",
     "source": "pont",
@@ -8907,7 +8907,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black",
     "sourceUrl": "https://pont.uz/product/10656328",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649058595",
     "source": "pont",
@@ -8940,7 +8940,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8253674",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-833367970",
     "source": "pont",
@@ -8972,7 +8972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21716125",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608560506",
     "source": "pont",
@@ -9002,7 +9002,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2337558",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610034947",
     "source": "pont",
@@ -9027,7 +9027,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Tapered",
     "sourceUrl": "https://pont.uz/product/2606875",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607487009",
     "source": "pont",
@@ -9070,7 +9070,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2134693",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615957150",
     "source": "pont",
@@ -9095,7 +9095,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Blue",
     "sourceUrl": "https://pont.uz/product/3531387",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600097187",
     "source": "pont",
@@ -9134,7 +9134,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015337",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608784577",
     "source": "pont",
@@ -9177,7 +9177,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2380386",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-67464542",
     "source": "pont",
@@ -9208,7 +9208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11245",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5FCCBLK",
     "source": "pont",
@@ -9323,7 +9323,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800288945",
     "source": "pont",
@@ -9354,7 +9354,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19630451",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-212970534",
     "source": "pont",
@@ -9397,7 +9397,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35496",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-960569668",
     "source": "pont",
@@ -9422,7 +9422,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool \"Cherry Blossom Grey\"",
     "sourceUrl": "https://pont.uz/product/28668328",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-421338534",
     "source": "pont",
@@ -9447,7 +9447,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8-Hi Pink",
     "sourceUrl": "https://pont.uz/product/70224",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-70122534",
     "source": "pont",
@@ -9478,7 +9478,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11688",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5HZZY8J",
     "source": "pont",
@@ -9597,7 +9597,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617230468",
     "source": "pont",
@@ -9640,7 +9640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3762704",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-229908534",
     "source": "pont",
@@ -9684,7 +9684,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38319",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601158950",
     "source": "pont",
@@ -9727,7 +9727,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1167548",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-654068001",
     "source": "pont",
@@ -9752,7 +9752,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Sport Low",
     "sourceUrl": "https://pont.uz/product/8987047",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609195588",
     "source": "pont",
@@ -9796,7 +9796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2449933",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-739442036",
     "source": "pont",
@@ -9826,7 +9826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15857048",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608409569",
     "source": "pont",
@@ -9860,7 +9860,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2308220",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606335167",
     "source": "pont",
@@ -9889,7 +9889,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1984598",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707330088",
     "source": "pont",
@@ -9914,7 +9914,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "BAPE x Vans SK8 Reissue 83 Camo",
     "sourceUrl": "https://pont.uz/product/13925123",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655129119",
     "source": "pont",
@@ -9939,7 +9939,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Half Cab Reissue 33 Vibram",
     "sourceUrl": "https://pont.uz/product/9122856",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610190755",
     "source": "pont",
@@ -9973,7 +9973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2634316",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-688199620",
     "source": "pont",
@@ -9998,7 +9998,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MTE Authentic Reissue 44 Black",
     "sourceUrl": "https://pont.uz/product/12480687",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612882163",
     "source": "pont",
@@ -10042,7 +10042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3058969",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A2Z3RFOG",
     "source": "pont",
@@ -10156,7 +10156,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799976008",
     "source": "pont",
@@ -10181,7 +10181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36 LX Premium",
     "sourceUrl": "https://pont.uz/product/19607174",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-872801328",
     "source": "pont",
@@ -10220,7 +10220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23977317",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601296342",
     "source": "pont",
@@ -10263,7 +10263,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1187821",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-159348544",
     "source": "pont",
@@ -10288,7 +10288,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8-Hi Led Zeppelin",
     "sourceUrl": "https://pont.uz/product/26559",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608204163",
     "source": "pont",
@@ -10324,7 +10324,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2267315",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-658819750",
     "source": "pont",
@@ -10355,7 +10355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9567415",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610583516",
     "source": "pont",
@@ -10382,7 +10382,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2702870",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617622742",
     "source": "pont",
@@ -10422,7 +10422,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833010",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN000DARBKA",
     "source": "pont",
@@ -10531,7 +10531,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1061851592",
     "source": "pont",
@@ -10564,7 +10564,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35363491",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-658824090",
     "source": "pont",
@@ -10591,7 +10591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9567769",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635262079",
     "source": "pont",
@@ -10616,7 +10616,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Half Cab Green",
     "sourceUrl": "https://pont.uz/product/6588355",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611402430",
     "source": "pont",
@@ -10641,7 +10641,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Imran Potato x Vans Old Skool VR3 LX",
     "sourceUrl": "https://pont.uz/product/2820307",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603892492",
     "source": "pont",
@@ -10678,7 +10678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1623130",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603542339",
     "source": "pont",
@@ -10721,7 +10721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1568206",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-413262523",
     "source": "pont",
@@ -10746,7 +10746,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Reissue",
     "sourceUrl": "https://pont.uz/product/68878",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658842845",
     "source": "pont",
@@ -10771,7 +10771,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Rowley XLT",
     "sourceUrl": "https://pont.uz/product/9571131",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608560426",
     "source": "pont",
@@ -10798,7 +10798,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2337551",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601130849",
     "source": "pont",
@@ -10841,7 +10841,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1161366",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612141851",
     "source": "pont",
@@ -10884,7 +10884,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2936009",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606734084",
     "source": "pont",
@@ -10924,7 +10924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2039867",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609283850",
     "source": "pont",
@@ -10958,7 +10958,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2465476",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601013872",
     "source": "pont",
@@ -10983,7 +10983,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MoMA Slip-On",
     "sourceUrl": "https://pont.uz/product/1147190",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607468499",
     "source": "pont",
@@ -11008,7 +11008,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 CAP",
     "sourceUrl": "https://pont.uz/product/2131753",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614943434",
     "source": "pont",
@@ -11033,7 +11033,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Thrasher x Vans Old Skool Black Yellow",
     "sourceUrl": "https://pont.uz/product/3366959",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-888920003",
     "source": "pont",
@@ -11063,7 +11063,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25025304",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-792021378",
     "source": "pont",
@@ -11105,7 +11105,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19090647",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611635224",
     "source": "pont",
@@ -11130,7 +11130,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black",
     "sourceUrl": "https://pont.uz/product/2856851",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-78318523",
     "source": "pont",
@@ -11163,7 +11163,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13054",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606623378",
     "source": "pont",
@@ -11206,7 +11206,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2023900",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615450025",
     "source": "pont",
@@ -11249,7 +11249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443075",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-655885822",
     "source": "pont",
@@ -11274,7 +11274,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans UltraRange Black Grey",
     "sourceUrl": "https://pont.uz/product/9205331",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606231631",
     "source": "pont",
@@ -11317,7 +11317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1969027",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A7Q5DBMA",
     "source": "pont",
@@ -11436,7 +11436,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607027700",
     "source": "pont",
@@ -11479,7 +11479,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2073757",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-384834534",
     "source": "pont",
@@ -11511,7 +11511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/64140",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A36C8NTI",
     "source": "pont",
@@ -11631,7 +11631,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611401923",
     "source": "pont",
@@ -11674,7 +11674,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2820255",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-751165549",
     "source": "pont",
@@ -11713,7 +11713,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16612530",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615280898",
     "source": "pont",
@@ -11738,7 +11738,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Pig Suede Pink White",
     "sourceUrl": "https://pont.uz/product/3416883",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613890566",
     "source": "pont",
@@ -11763,7 +11763,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Stranger Things x Vans Authentic Checkerboard",
     "sourceUrl": "https://pont.uz/product/3220372",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-220104534",
     "source": "pont",
@@ -11788,7 +11788,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Pro Black White",
     "sourceUrl": "https://pont.uz/product/36685",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1061856880",
     "source": "pont",
@@ -11823,7 +11823,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35372560",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A4BX5BD2",
     "source": "pont",
@@ -11948,7 +11948,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787209207",
     "source": "pont",
@@ -11990,7 +11990,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18797138",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-741246999",
     "source": "pont",
@@ -12015,7 +12015,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 HI Waterproof Green",
     "sourceUrl": "https://pont.uz/product/15971288",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-271980534",
     "source": "pont",
@@ -12052,7 +12052,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/45331",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5KX6BES",
     "source": "pont",
@@ -12177,7 +12177,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A3MV85I5",
     "source": "pont",
@@ -12292,7 +12292,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4USCBLK",
     "source": "pont",
@@ -12358,7 +12358,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602465558",
     "source": "pont",
@@ -12401,7 +12401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1389930",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-636666842",
     "source": "pont",
@@ -12426,7 +12426,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "White Mountaineering x Vans Chukka 49 DX Brown",
     "sourceUrl": "https://pont.uz/product/6768566",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638102510",
     "source": "pont",
@@ -12451,7 +12451,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Disney x Vans SK8 Brown Orange",
     "sourceUrl": "https://pont.uz/product/6945792",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600179544",
     "source": "pont",
@@ -12485,7 +12485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1028976",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622375076",
     "source": "pont",
@@ -12519,7 +12519,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4620772",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603149555",
     "source": "pont",
@@ -12552,7 +12552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1505625",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604643773",
     "source": "pont",
@@ -12577,7 +12577,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Bolt",
     "sourceUrl": "https://pont.uz/product/1738309",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608096819",
     "source": "pont",
@@ -12608,7 +12608,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2244906",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607491822",
     "source": "pont",
@@ -12651,7 +12651,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2135237",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615956507",
     "source": "pont",
@@ -12679,7 +12679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3531341",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-250716523",
     "source": "pont",
@@ -12720,7 +12720,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/41787",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608685553",
     "source": "pont",
@@ -12757,7 +12757,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362495",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618955283",
     "source": "pont",
@@ -12800,7 +12800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4080442",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611148667",
     "source": "pont",
@@ -12834,7 +12834,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2782441",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600249229",
     "source": "pont",
@@ -12861,7 +12861,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1038850",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615683922",
     "source": "pont",
@@ -12886,7 +12886,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bruce Lee x Vans Half Cab Yellow Black",
     "sourceUrl": "https://pont.uz/product/3485719",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600598031",
     "source": "pont",
@@ -12911,7 +12911,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans x The Simpsons SK8 High Purple",
     "sourceUrl": "https://pont.uz/product/1085299",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5KX48EJ",
     "source": "pont",
@@ -13025,7 +13025,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-908428534",
     "source": "pont",
@@ -13050,7 +13050,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Red Smiley",
     "sourceUrl": "https://pont.uz/product/25962032",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614923798",
     "source": "pont",
@@ -13082,7 +13082,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3363921",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607453505",
     "source": "pont",
@@ -13107,7 +13107,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic MOCA",
     "sourceUrl": "https://pont.uz/product/2128998",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609315900",
     "source": "pont",
@@ -13135,7 +13135,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2472165",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615632207",
     "source": "pont",
@@ -13179,7 +13179,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3477484",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-739000530",
     "source": "pont",
@@ -13208,7 +13208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15796689",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617503312",
     "source": "pont",
@@ -13251,7 +13251,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3813568",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611074680",
     "source": "pont",
@@ -13279,7 +13279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2773101",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A31J1Y281",
     "source": "pont",
@@ -13297,7 +13297,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Checkerboard Belt",
     "sourceUrl": "https://pont.uz/product/1144768",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600940312",
     "source": "pont",
@@ -13322,7 +13322,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36 Dx",
     "sourceUrl": "https://pont.uz/product/1135129",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655878370",
     "source": "pont",
@@ -13347,7 +13347,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Blue White",
     "sourceUrl": "https://pont.uz/product/9204601",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600121913",
     "source": "pont",
@@ -13386,7 +13386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1019131",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A4BX5Y7V",
     "source": "pont",
@@ -13511,7 +13511,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4U165GU",
     "source": "pont",
@@ -13631,7 +13631,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615266631",
     "source": "pont",
@@ -13660,7 +13660,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3414812",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-356160523",
     "source": "pont",
@@ -13685,7 +13685,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 High Red Blue",
     "sourceUrl": "https://pont.uz/product/59361",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607681647",
     "source": "pont",
@@ -13717,7 +13717,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2167794",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-213468544",
     "source": "pont",
@@ -13742,7 +13742,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool \"Starry Night Purple\"",
     "sourceUrl": "https://pont.uz/product/35579",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601474131",
     "source": "pont",
@@ -13767,7 +13767,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Decon SF Khaki",
     "sourceUrl": "https://pont.uz/product/1217120",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-935737073",
     "source": "pont",
@@ -13810,7 +13810,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27428747",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-242508534",
     "source": "pont",
@@ -13837,7 +13837,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/40419",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601468925",
     "source": "pont",
@@ -13864,7 +13864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1215934",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3DZ3BOC",
     "source": "pont",
@@ -13979,7 +13979,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607458118",
     "source": "pont",
@@ -14008,7 +14008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2130101",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610451196",
     "source": "pont",
@@ -14051,7 +14051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2681109",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-VN0A391FCHC",
     "source": "pont",
@@ -14165,7 +14165,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624753143",
     "source": "pont",
@@ -14190,7 +14190,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Black Green",
     "sourceUrl": "https://pont.uz/product/5025693",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798727194",
     "source": "pont",
@@ -14215,7 +14215,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Red",
     "sourceUrl": "https://pont.uz/product/19532324",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600334487",
     "source": "pont",
@@ -14247,7 +14247,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1050675",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614417454",
     "source": "pont",
@@ -14272,7 +14272,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool LX Black",
     "sourceUrl": "https://pont.uz/product/3295148",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650436567",
     "source": "pont",
@@ -14297,7 +14297,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/8433728",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606426733",
     "source": "pont",
@@ -14322,7 +14322,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Green Brown",
     "sourceUrl": "https://pont.uz/product/1998317",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600644803",
     "source": "pont",
@@ -14349,7 +14349,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091500",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-740667473",
     "source": "pont",
@@ -14376,7 +14376,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15934072",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610777865",
     "source": "pont",
@@ -14407,7 +14407,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2731235",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-83964534",
     "source": "pont",
@@ -14435,7 +14435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13995",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600149383",
     "source": "pont",
@@ -14468,7 +14468,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1024824",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608171882",
     "source": "pont",
@@ -14507,7 +14507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2260611",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A4UUKB7W",
     "source": "pont",
@@ -14627,7 +14627,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-500316534",
     "source": "pont",
@@ -14652,7 +14652,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Anaheim Factory 36 Dx Grey Black",
     "sourceUrl": "https://pont.uz/product/83387",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602022378",
     "source": "pont",
@@ -14681,7 +14681,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1309417",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600407876",
     "source": "pont",
@@ -14708,7 +14708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1060172",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617738006",
     "source": "pont",
@@ -14733,7 +14733,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Red White",
     "sourceUrl": "https://pont.uz/product/3854597",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600069664",
     "source": "pont",
@@ -14765,7 +14765,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1010882",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-735953061",
     "source": "pont",
@@ -14796,7 +14796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15627431",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609189097",
     "source": "pont",
@@ -14839,7 +14839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2448615",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600494446",
     "source": "pont",
@@ -14864,7 +14864,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8-Hi 138 Decon SF Black Yellow Poker",
     "sourceUrl": "https://pont.uz/product/1071467",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638094494",
     "source": "pont",
@@ -14895,7 +14895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6945463",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-141990544",
     "source": "pont",
@@ -14925,7 +14925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23666",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605618635",
     "source": "pont",
@@ -14968,7 +14968,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1881716",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-155874534",
     "source": "pont",
@@ -15005,7 +15005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25980",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-437304534",
     "source": "pont",
@@ -15030,7 +15030,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 38 DX",
     "sourceUrl": "https://pont.uz/product/72885",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603930041",
     "source": "pont",
@@ -15074,7 +15074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1628746",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625007427",
     "source": "pont",
@@ -15106,7 +15106,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5073950",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601053912",
     "source": "pont",
@@ -15131,7 +15131,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Bold Low Green White",
     "sourceUrl": "https://pont.uz/product/1152722",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606428303",
     "source": "pont",
@@ -15156,7 +15156,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Vlt LX",
     "sourceUrl": "https://pont.uz/product/1998552",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729718980",
     "source": "pont",
@@ -15181,7 +15181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MTE Old Skool",
     "sourceUrl": "https://pont.uz/product/15232563",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-229362534",
     "source": "pont",
@@ -15212,7 +15212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38228",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-720822458",
     "source": "pont",
@@ -15237,7 +15237,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Caldrone Black",
     "sourceUrl": "https://pont.uz/product/14707228",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607570329",
     "source": "pont",
@@ -15271,7 +15271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2148895",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606698326",
     "source": "pont",
@@ -15296,7 +15296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Brown",
     "sourceUrl": "https://pont.uz/product/2034312",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613231038",
     "source": "pont",
@@ -15326,7 +15326,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3114997",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-754723159",
     "source": "pont",
@@ -15362,7 +15362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16857280",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1070032492",
     "source": "pont",
@@ -15402,7 +15402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37809659",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5FCDZF5",
     "source": "pont",
@@ -15516,7 +15516,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-677803460",
     "source": "pont",
@@ -15556,7 +15556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11607254",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-739460865",
     "source": "pont",
@@ -15581,7 +15581,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Half Cab Light Brown",
     "sourceUrl": "https://pont.uz/product/15858060",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-880185851",
     "source": "pont",
@@ -15606,7 +15606,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool",
     "sourceUrl": "https://pont.uz/product/24498459",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622195577",
     "source": "pont",
@@ -15633,7 +15633,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3570793",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634081750",
     "source": "pont",
@@ -15664,7 +15664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6453593",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5EDXB6D",
     "source": "pont",
@@ -15779,7 +15779,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-209382534",
     "source": "pont",
@@ -15804,7 +15804,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 White",
     "sourceUrl": "https://pont.uz/product/34898",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-399966542",
     "source": "pont",
@@ -15829,7 +15829,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Checkerboard",
     "sourceUrl": "https://pont.uz/product/66662",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604568351",
     "source": "pont",
@@ -15854,7 +15854,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 White Green",
     "sourceUrl": "https://pont.uz/product/1727389",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-836414021",
     "source": "pont",
@@ -15893,7 +15893,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21869539",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-657126558",
     "source": "pont",
@@ -15936,7 +15936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9350033",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610150396",
     "source": "pont",
@@ -15964,7 +15964,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2628049",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607367527",
     "source": "pont",
@@ -15994,7 +15994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2114347",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600938049",
     "source": "pont",
@@ -16024,7 +16024,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1134702",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604643995",
     "source": "pont",
@@ -16051,7 +16051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1738307",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603586999",
     "source": "pont",
@@ -16094,7 +16094,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1575005",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-722267999",
     "source": "pont",
@@ -16119,7 +16119,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Skate Half Black Purple",
     "sourceUrl": "https://pont.uz/product/14804880",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607491541",
     "source": "pont",
@@ -16162,7 +16162,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2135207",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602317249",
     "source": "pont",
@@ -16187,7 +16187,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Decon Sf Blue White",
     "sourceUrl": "https://pont.uz/product/1364516",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-669012580",
     "source": "pont",
@@ -16212,7 +16212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Stack",
     "sourceUrl": "https://pont.uz/product/10943676",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738412315",
     "source": "pont",
@@ -16237,7 +16237,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Brown",
     "sourceUrl": "https://pont.uz/product/15792478",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613568697",
     "source": "pont",
@@ -16270,7 +16270,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3161215",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629956264",
     "source": "pont",
@@ -16295,7 +16295,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic VR3",
     "sourceUrl": "https://pont.uz/product/5859108",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600646249",
     "source": "pont",
@@ -16330,7 +16330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091663",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-962975416",
     "source": "pont",
@@ -16369,7 +16369,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28837051",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602402096",
     "source": "pont",
@@ -16401,7 +16401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1379689",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5HZZMUL",
     "source": "pont",
@@ -16521,7 +16521,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650396557",
     "source": "pont",
@@ -16546,7 +16546,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Grey",
     "sourceUrl": "https://pont.uz/product/8429803",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000CRSBMC",
     "source": "pont",
@@ -16651,7 +16651,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-880007268",
     "source": "pont",
@@ -16679,7 +16679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24478055",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626327676",
     "source": "pont",
@@ -16724,7 +16724,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5306466",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-222648523",
     "source": "pont",
@@ -16749,7 +16749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 White Blue",
     "sourceUrl": "https://pont.uz/product/37109",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-424158557",
     "source": "pont",
@@ -16777,7 +16777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/70694",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615908438",
     "source": "pont",
@@ -16802,7 +16802,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "IRENEISGOOD x Vans SK8 Tapered White",
     "sourceUrl": "https://pont.uz/product/3523649",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-470172443",
     "source": "pont",
@@ -16834,7 +16834,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/78363",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658823732",
     "source": "pont",
@@ -16859,7 +16859,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Burgundy",
     "sourceUrl": "https://pont.uz/product/9567737",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-990178511",
     "source": "pont",
@@ -16884,7 +16884,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36 Premium Pearlized",
     "sourceUrl": "https://pont.uz/product/30723069",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A3MVLK0B",
     "source": "pont",
@@ -16998,7 +16998,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633096554",
     "source": "pont",
@@ -17025,7 +17025,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6342784",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-655128584",
     "source": "pont",
@@ -17056,7 +17056,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9122782",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615077735",
     "source": "pont",
@@ -17088,7 +17088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3386993",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635040543",
     "source": "pont",
@@ -17116,7 +17116,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6566308",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3QXY5VF",
     "source": "pont",
@@ -17231,7 +17231,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600215120",
     "source": "pont",
@@ -17273,7 +17273,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1034249",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603511908",
     "source": "pont",
@@ -17298,7 +17298,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Lowland CC White Green",
     "sourceUrl": "https://pont.uz/product/1563764",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601065494",
     "source": "pont",
@@ -17323,7 +17323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 High White Black",
     "sourceUrl": "https://pont.uz/product/1154292",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-905014482",
     "source": "pont",
@@ -17359,7 +17359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25807395",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611368553",
     "source": "pont",
@@ -17384,7 +17384,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Camo",
     "sourceUrl": "https://pont.uz/product/2814547",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616546436",
     "source": "pont",
@@ -17409,7 +17409,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Green",
     "sourceUrl": "https://pont.uz/product/3636421",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611636227",
     "source": "pont",
@@ -17434,7 +17434,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Sailor Moon Black White",
     "sourceUrl": "https://pont.uz/product/2856907",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783842715",
     "source": "pont",
@@ -17466,7 +17466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18594768",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-354978534",
     "source": "pont",
@@ -17494,7 +17494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59164",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611074700",
     "source": "pont",
@@ -17526,7 +17526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2773102",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-449004565",
     "source": "pont",
@@ -17556,7 +17556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74835",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN000MT6BLU",
     "source": "pont",
@@ -17666,7 +17666,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610149096",
     "source": "pont",
@@ -17691,7 +17691,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/2627959",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617230967",
     "source": "pont",
@@ -17716,7 +17716,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8-Hi Gray White",
     "sourceUrl": "https://pont.uz/product/3763267",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-298542534",
     "source": "pont",
@@ -17741,7 +17741,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vivienne Westwood x Vans SK8 Pink",
     "sourceUrl": "https://pont.uz/product/49758",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615634865",
     "source": "pont",
@@ -17774,7 +17774,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3477876",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621326437",
     "source": "pont",
@@ -17818,7 +17818,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4455511",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606427070",
     "source": "pont",
@@ -17843,7 +17843,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Cultivate Care",
     "sourceUrl": "https://pont.uz/product/1998379",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-882901201",
     "source": "pont",
@@ -17875,7 +17875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24686920",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-973313397",
     "source": "pont",
@@ -17900,7 +17900,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool",
     "sourceUrl": "https://pont.uz/product/29518798",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000H4XCHO",
     "source": "pont",
@@ -17921,7 +17921,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Check Backpack Pink",
     "sourceUrl": "https://pont.uz/product/11135598",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-309858523",
     "source": "pont",
@@ -17946,7 +17946,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Era Disney",
     "sourceUrl": "https://pont.uz/product/51644",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608199277",
     "source": "pont",
@@ -17974,7 +17974,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2266436",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604456700",
     "source": "pont",
@@ -18017,7 +18017,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1709140",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602680907",
     "source": "pont",
@@ -18046,7 +18046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1429597",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622375639",
     "source": "pont",
@@ -18078,7 +18078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4620783",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-739493493",
     "source": "pont",
@@ -18103,7 +18103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SKATE WAYVEE White",
     "sourceUrl": "https://pont.uz/product/15860379",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761774845",
     "source": "pont",
@@ -18138,7 +18138,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17274600",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600621816",
     "source": "pont",
@@ -18177,7 +18177,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1088583",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-180696523",
     "source": "pont",
@@ -18202,7 +18202,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Classic Slip-on White",
     "sourceUrl": "https://pont.uz/product/30117",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601812411",
     "source": "pont",
@@ -18227,7 +18227,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "They Are x Vans Old Skool Green",
     "sourceUrl": "https://pont.uz/product/1274113",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000CZFCFB",
     "source": "pont",
@@ -18310,7 +18310,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616464587",
     "source": "pont",
@@ -18342,7 +18342,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3621903",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-78660534",
     "source": "pont",
@@ -18367,7 +18367,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic 44 DX Green",
     "sourceUrl": "https://pont.uz/product/13111",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-292782534",
     "source": "pont",
@@ -18395,7 +18395,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/48798",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-397794523",
     "source": "pont",
@@ -18420,7 +18420,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 138 Sf",
     "sourceUrl": "https://pont.uz/product/66300",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636369010",
     "source": "pont",
@@ -18455,7 +18455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6731654",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601435060",
     "source": "pont",
@@ -18488,7 +18488,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1209921",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-656524875",
     "source": "pont",
@@ -18531,7 +18531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9276836",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600666356",
     "source": "pont",
@@ -18565,7 +18565,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1094427",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-78000561",
     "source": "pont",
@@ -18594,7 +18594,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13001",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622640170",
     "source": "pont",
@@ -18619,7 +18619,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 136 Decon VR3 SF Khaki",
     "sourceUrl": "https://pont.uz/product/4669468",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-909652622",
     "source": "pont",
@@ -18644,7 +18644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Ward",
     "sourceUrl": "https://pont.uz/product/26051380",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-973644187",
     "source": "pont",
@@ -18684,7 +18684,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29527354",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-681929440",
     "source": "pont",
@@ -18712,7 +18712,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11935266",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-684957097",
     "source": "pont",
@@ -18740,7 +18740,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12158604",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-750516229",
     "source": "pont",
@@ -18765,7 +18765,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Sk8-Hi MTE Red",
     "sourceUrl": "https://pont.uz/product/16573118",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5F74CX9",
     "source": "pont",
@@ -18824,7 +18824,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612503292",
     "source": "pont",
@@ -18849,7 +18849,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On OG Classic LX Green",
     "sourceUrl": "https://pont.uz/product/2997069",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600249705",
     "source": "pont",
@@ -18882,7 +18882,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1038924",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-677807215",
     "source": "pont",
@@ -18914,7 +18914,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11607449",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-127032523",
     "source": "pont",
@@ -18952,7 +18952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21173",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-77334542",
     "source": "pont",
@@ -18982,7 +18982,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12890",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605776285",
     "source": "pont",
@@ -19016,7 +19016,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1903190",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-799985901",
     "source": "pont",
@@ -19043,7 +19043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19607156",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-692677809",
     "source": "pont",
@@ -19068,7 +19068,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Rowley XLT Black White",
     "sourceUrl": "https://pont.uz/product/12815826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603043503",
     "source": "pont",
@@ -19093,7 +19093,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Black Multicolor",
     "sourceUrl": "https://pont.uz/product/1487508",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604288968",
     "source": "pont",
@@ -19120,7 +19120,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1683700",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608096518",
     "source": "pont",
@@ -19145,7 +19145,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans одежда (арт. VN0A5F6LGWT)",
     "sourceUrl": "https://pont.uz/product/2244899",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A3WF17VJ",
     "source": "pont",
@@ -19201,7 +19201,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601532502",
     "source": "pont",
@@ -19233,7 +19233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1226511",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611402180",
     "source": "pont",
@@ -19262,7 +19262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2820265",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-808066353",
     "source": "pont",
@@ -19287,7 +19287,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Super Lowpro",
     "sourceUrl": "https://pont.uz/product/20445629",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600597463",
     "source": "pont",
@@ -19316,7 +19316,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1085219",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604761605",
     "source": "pont",
@@ -19345,7 +19345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1753073",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-669011755",
     "source": "pont",
@@ -19374,7 +19374,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10934936",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613540772",
     "source": "pont",
@@ -19405,7 +19405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3156498",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625936886",
     "source": "pont",
@@ -19430,7 +19430,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Vlt Lx",
     "sourceUrl": "https://pont.uz/product/5229386",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-108354542",
     "source": "pont",
@@ -19455,7 +19455,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Reissue",
     "sourceUrl": "https://pont.uz/product/18060",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600336618",
     "source": "pont",
@@ -19489,7 +19489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1050909",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-751600593",
     "source": "pont",
@@ -19514,7 +19514,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MTE Sk8-Hi Olive Green",
     "sourceUrl": "https://pont.uz/product/16640583",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-957283453",
     "source": "pont",
@@ -19539,7 +19539,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Harbor Mule VR3",
     "sourceUrl": "https://pont.uz/product/28472558",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610264341",
     "source": "pont",
@@ -19582,7 +19582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2648919",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616202567",
     "source": "pont",
@@ -19626,7 +19626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3575097",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618389216",
     "source": "pont",
@@ -19654,7 +19654,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3971220",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-222666534",
     "source": "pont",
@@ -19679,7 +19679,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Green",
     "sourceUrl": "https://pont.uz/product/37112",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615306759",
     "source": "pont",
@@ -19722,7 +19722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3420600",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644087609",
     "source": "pont",
@@ -19752,7 +19752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7699969",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602684900",
     "source": "pont",
@@ -19795,7 +19795,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1430040",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A3NG756M1",
     "source": "pont",
@@ -19815,7 +19815,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans сумки (арт. VN0A3NG756M1)",
     "sourceUrl": "https://pont.uz/product/1086269",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600637270",
     "source": "pont",
@@ -19842,7 +19842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1090487",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602311347",
     "source": "pont",
@@ -19879,7 +19879,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1363184",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-809110369",
     "source": "pont",
@@ -19913,7 +19913,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20475061",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-866962891",
     "source": "pont",
@@ -19946,7 +19946,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23674165",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-728915412",
     "source": "pont",
@@ -19971,7 +19971,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Green",
     "sourceUrl": "https://pont.uz/product/15180385",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608685694",
     "source": "pont",
@@ -19996,7 +19996,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/2362529",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-706910728",
     "source": "pont",
@@ -20032,7 +20032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13892964",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601538110",
     "source": "pont",
@@ -20057,7 +20057,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Green White",
     "sourceUrl": "https://pont.uz/product/1227813",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612272385",
     "source": "pont",
@@ -20082,7 +20082,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Tapered Black White",
     "sourceUrl": "https://pont.uz/product/2958202",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600522520",
     "source": "pont",
@@ -20107,7 +20107,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Lx",
     "sourceUrl": "https://pont.uz/product/1075077",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600533524",
     "source": "pont",
@@ -20138,7 +20138,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1076494",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600788588",
     "source": "pont",
@@ -20172,7 +20172,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1111484",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606335268",
     "source": "pont",
@@ -20200,7 +20200,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1984618",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-645467967",
     "source": "pont",
@@ -20233,7 +20233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7862364",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-763238943",
     "source": "pont",
@@ -20264,7 +20264,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17350295",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-755421201",
     "source": "pont",
@@ -20289,7 +20289,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Filmore Hi",
     "sourceUrl": "https://pont.uz/product/16905999",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707875849",
     "source": "pont",
@@ -20314,7 +20314,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Burgundy",
     "sourceUrl": "https://pont.uz/product/13959628",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613806250",
     "source": "pont",
@@ -20339,7 +20339,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 High Black Brown",
     "sourceUrl": "https://pont.uz/product/3200476",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-808086335",
     "source": "pont",
@@ -20376,7 +20376,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20433770",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603080379",
     "source": "pont",
@@ -20408,7 +20408,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1493187",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-658782734",
     "source": "pont",
@@ -20433,7 +20433,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans OTW",
     "sourceUrl": "https://pont.uz/product/9563506",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-866828440",
     "source": "pont",
@@ -20463,7 +20463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23672241",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-681906988",
     "source": "pont",
@@ -20488,7 +20488,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Checkerboard Sage",
     "sourceUrl": "https://pont.uz/product/11932978",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609526668",
     "source": "pont",
@@ -20519,7 +20519,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2511880",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645450525",
     "source": "pont",
@@ -20544,7 +20544,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Blue",
     "sourceUrl": "https://pont.uz/product/7859301",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-794404983",
     "source": "pont",
@@ -20583,7 +20583,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19218835",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN000D7QWWW",
     "source": "pont",
@@ -20663,7 +20663,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5F421O7",
     "source": "pont",
@@ -20719,7 +20719,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617193946",
     "source": "pont",
@@ -20751,7 +20751,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3755955",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-782922744",
     "source": "pont",
@@ -20776,7 +20776,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Black",
     "sourceUrl": "https://pont.uz/product/18533135",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719102700",
     "source": "pont",
@@ -20810,7 +20810,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14641925",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-392460542",
     "source": "pont",
@@ -20839,7 +20839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/65411",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622131454",
     "source": "pont",
@@ -20864,7 +20864,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36 DX обладает следующими особенностями: - Включает детали, вдохновленные оригинальными моделями Vans, такие как более высокая глянцевая лента фоксинга и оригинальный вес подкладки. - Использует хлопковые шнурки, что придает им классический и стильный вид. - Внутренняя стелька Ultracush обеспечивает дополнительный комфорт благодаря улучшенной амортизации. - Разработаны для повседневного использования с акцентом на комфорт и долговечность. - Привлекают внимание любителей культуры скейтбординга и уличной моды. - Предлагают улучшенные материалы и качество пошива по сравнению с более стандартными моделями.",
     "sourceUrl": "https://pont.uz/product/4579146",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605824538",
     "source": "pont",
@@ -20889,7 +20889,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic LX обладает следующими особенностями: - Произведены в рамках серии Vans Vault, что подразумевает использование премиальных материалов. - Оснащены классической резиновой вафельной подошвой, характерной для многих моделей Vans. - Предназначены для широкой аудитории, включая любителей скейтбординга и моды. - Изготовлены из качественного холста, что обеспечивает долговечность и комфорт. - Дизайн включает минималистичный стиль с акцентом на функциональность и удобство. - Предлагаются в различных цветовых решениях, позволяя выбрать оптимальный вариант для личного стиля. - Идеально подходят для повседневного использования благодаря своей универсальности и стилю.",
     "sourceUrl": "https://pont.uz/product/1910420",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608419992",
     "source": "pont",
@@ -20914,7 +20914,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Era Black White",
     "sourceUrl": "https://pont.uz/product/2310613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729178323",
     "source": "pont",
@@ -20944,7 +20944,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15195606",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638929012",
     "source": "pont",
@@ -20975,7 +20975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7066044",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655905442",
     "source": "pont",
@@ -21019,7 +21019,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9206940",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5KIOBLK",
     "source": "pont",
@@ -21035,7 +21035,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Beanie",
     "sourceUrl": "https://pont.uz/product/3457233",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797385944",
     "source": "pont",
@@ -21063,7 +21063,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19448439",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-803268039",
     "source": "pont",
@@ -21096,7 +21096,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19768796",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602224192",
     "source": "pont",
@@ -21133,7 +21133,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1347866",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602244048",
     "source": "pont",
@@ -21168,7 +21168,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1351447",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-310008534",
     "source": "pont",
@@ -21196,7 +21196,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/51669",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3WKTQW7",
     "source": "pont",
@@ -21316,7 +21316,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-666429760",
     "source": "pont",
@@ -21341,7 +21341,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 HI SF Black Brown",
     "sourceUrl": "https://pont.uz/product/10720786",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-755333370",
     "source": "pont",
@@ -21370,7 +21370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16901475",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601637075",
     "source": "pont",
@@ -21399,7 +21399,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1244346",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-816852974",
     "source": "pont",
@@ -21433,7 +21433,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20864479",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5JIC6BT",
     "source": "pont",
@@ -21553,7 +21553,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5KRCA5R",
     "source": "pont",
@@ -21673,7 +21673,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-957285185",
     "source": "pont",
@@ -21698,7 +21698,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Atiba Jefferson x Vans Old Skool 36",
     "sourceUrl": "https://pont.uz/product/28460650",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-737605993",
     "source": "pont",
@@ -21729,7 +21729,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15739239",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600114697",
     "source": "pont",
@@ -21758,7 +21758,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1018092",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-256242534",
     "source": "pont",
@@ -21789,7 +21789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42708",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-399576523",
     "source": "pont",
@@ -21822,7 +21822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/66597",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-727542387",
     "source": "pont",
@@ -21849,7 +21849,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15111507",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601089679",
     "source": "pont",
@@ -21879,7 +21879,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1158283",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603543546",
     "source": "pont",
@@ -21922,7 +21922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1568419",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A4BX5CCM",
     "source": "pont",
@@ -22040,7 +22040,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0009QCB9M",
     "source": "pont",
@@ -22154,7 +22154,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-458268980",
     "source": "pont",
@@ -22185,7 +22185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76379",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-175494613",
     "source": "pont",
@@ -22210,7 +22210,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "David Bowie x Vans SK8 Checkerboard High-Top",
     "sourceUrl": "https://pont.uz/product/29250",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-953371972",
     "source": "pont",
@@ -22235,7 +22235,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MTE Sk8-Hi",
     "sourceUrl": "https://pont.uz/product/28280838",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622640160",
     "source": "pont",
@@ -22265,7 +22265,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4669463",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-623206413",
     "source": "pont",
@@ -22290,7 +22290,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic White Pink",
     "sourceUrl": "https://pont.uz/product/4756180",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654140526",
     "source": "pont",
@@ -22322,7 +22322,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8994113",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601224473",
     "source": "pont",
@@ -22353,7 +22353,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1178566",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-726860822",
     "source": "pont",
@@ -22382,7 +22382,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15067013",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-785790849",
     "source": "pont",
@@ -22410,7 +22410,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18703127",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-651708694",
     "source": "pont",
@@ -22435,7 +22435,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Reissue 136",
     "sourceUrl": "https://pont.uz/product/8578342",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600049951",
     "source": "pont",
@@ -22460,7 +22460,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Reissue",
     "sourceUrl": "https://pont.uz/product/1007993",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-681138964",
     "source": "pont",
@@ -22495,7 +22495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11875314",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616810428",
     "source": "pont",
@@ -22520,7 +22520,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Cordura Sherpa",
     "sourceUrl": "https://pont.uz/product/3683516",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601781004",
     "source": "pont",
@@ -22545,7 +22545,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36 DX",
     "sourceUrl": "https://pont.uz/product/1268460",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605435447",
     "source": "pont",
@@ -22572,7 +22572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1855366",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615127382",
     "source": "pont",
@@ -22597,7 +22597,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans OG Authentic LX White Blue",
     "sourceUrl": "https://pont.uz/product/3398517",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608784517",
     "source": "pont",
@@ -22640,7 +22640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2380380",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-213720534",
     "source": "pont",
@@ -22665,7 +22665,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Gryffindor",
     "sourceUrl": "https://pont.uz/product/35621",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604071980",
     "source": "pont",
@@ -22690,7 +22690,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Y/Project x Vans Old Skool Black Yellow",
     "sourceUrl": "https://pont.uz/product/1650843",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729842948",
     "source": "pont",
@@ -22725,7 +22725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15240747",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-686666684",
     "source": "pont",
@@ -22755,7 +22755,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12346085",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638882725",
     "source": "pont",
@@ -22786,7 +22786,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7059013",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3I6R1UB1",
     "source": "pont",
@@ -22805,7 +22805,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans x MOMA Old Skool Backpack",
     "sourceUrl": "https://pont.uz/product/1230312",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5KLZZ3O",
     "source": "pont",
@@ -22858,7 +22858,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603023632",
     "source": "pont",
@@ -22891,7 +22891,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1484958",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-695879140",
     "source": "pont",
@@ -22928,7 +22928,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13128327",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603489904",
     "source": "pont",
@@ -22953,7 +22953,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "C2H4 x Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/1560566",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618156838",
     "source": "pont",
@@ -22978,7 +22978,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Vr3 Classics",
     "sourceUrl": "https://pont.uz/product/3931301",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635020461",
     "source": "pont",
@@ -23009,7 +23009,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6564147",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600507909",
     "source": "pont",
@@ -23034,7 +23034,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Era Pro Ltd",
     "sourceUrl": "https://pont.uz/product/1073213",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603180810",
     "source": "pont",
@@ -23059,7 +23059,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 White Green",
     "sourceUrl": "https://pont.uz/product/1510448",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613744496",
     "source": "pont",
@@ -23084,7 +23084,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bianca Chandôn x Vans SK8 Vault Reissue VLT LX",
     "sourceUrl": "https://pont.uz/product/3190143",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-492414523",
     "source": "pont",
@@ -23111,7 +23111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82070",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601065557",
     "source": "pont",
@@ -23139,7 +23139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1154300",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-760428567",
     "source": "pont",
@@ -23180,7 +23180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17196928",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-799036765",
     "source": "pont",
@@ -23219,7 +23219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19554502",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3DQ5T3X",
     "source": "pont",
@@ -23334,7 +23334,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603959102",
     "source": "pont",
@@ -23377,7 +23377,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1633170",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626714361",
     "source": "pont",
@@ -23402,7 +23402,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 136 DECON VR3 SF",
     "sourceUrl": "https://pont.uz/product/5379688",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610180598",
     "source": "pont",
@@ -23445,7 +23445,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2632698",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627426968",
     "source": "pont",
@@ -23474,7 +23474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5493482",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-879370042",
     "source": "pont",
@@ -23513,7 +23513,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24443778",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650088719",
     "source": "pont",
@@ -23538,7 +23538,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Brown",
     "sourceUrl": "https://pont.uz/product/8390708",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600468080",
     "source": "pont",
@@ -23569,7 +23569,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1067963",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-49818542",
     "source": "pont",
@@ -23594,7 +23594,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Peanuts Charlie Brown Yellow",
     "sourceUrl": "https://pont.uz/product/8304",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600127735",
     "source": "pont",
@@ -23624,7 +23624,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1020871",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-760455213",
     "source": "pont",
@@ -23649,7 +23649,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool GORE-TEX Green",
     "sourceUrl": "https://pont.uz/product/17199361",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A54I3BLK",
     "source": "pont",
@@ -23703,7 +23703,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688044425",
     "source": "pont",
@@ -23733,7 +23733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12467023",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707400674",
     "source": "pont",
@@ -23774,7 +23774,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13929622",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-697960363",
     "source": "pont",
@@ -23801,7 +23801,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13293039",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601125429",
     "source": "pont",
@@ -23826,7 +23826,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SID DX",
     "sourceUrl": "https://pont.uz/product/1163205",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603587683",
     "source": "pont",
@@ -23869,7 +23869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1575079",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-787198433",
     "source": "pont",
@@ -23904,7 +23904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18796931",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603540718",
     "source": "pont",
@@ -23929,7 +23929,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "C2H4 x Vans Mountain Edition Grey White",
     "sourceUrl": "https://pont.uz/product/1568087",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613802267",
     "source": "pont",
@@ -23954,7 +23954,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Classic Black White",
     "sourceUrl": "https://pont.uz/product/3199672",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-363168523",
     "source": "pont",
@@ -23998,7 +23998,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/60529",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611312979",
     "source": "pont",
@@ -24031,7 +24031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806852",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-661503068",
     "source": "pont",
@@ -24056,7 +24056,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Caldrone White",
     "sourceUrl": "https://pont.uz/product/10002239",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604845648",
     "source": "pont",
@@ -24083,7 +24083,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1753075",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-448716523",
     "source": "pont",
@@ -24108,7 +24108,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Lx",
     "sourceUrl": "https://pont.uz/product/74787",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600006962",
     "source": "pont",
@@ -24136,7 +24136,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1000951",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616547838",
     "source": "pont",
@@ -24166,7 +24166,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3636625",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-761776604",
     "source": "pont",
@@ -24198,7 +24198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17274793",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617979974",
     "source": "pont",
@@ -24244,7 +24244,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3899698",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-250674534",
     "source": "pont",
@@ -24277,7 +24277,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/41780",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-711403725",
     "source": "pont",
@@ -24302,7 +24302,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic 44",
     "sourceUrl": "https://pont.uz/product/14190682",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602561470",
     "source": "pont",
@@ -24327,7 +24327,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Mule White Black Checkerboard",
     "sourceUrl": "https://pont.uz/product/1407926",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617746112",
     "source": "pont",
@@ -24371,7 +24371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3855707",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-747311308",
     "source": "pont",
@@ -24406,7 +24406,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16392667",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601501219",
     "source": "pont",
@@ -24434,7 +24434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1221090",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602022287",
     "source": "pont",
@@ -24477,7 +24477,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1309419",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604477753",
     "source": "pont",
@@ -24502,7 +24502,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 \"Tie Print Mix\"",
     "sourceUrl": "https://pont.uz/product/1712498",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000CRPJCN1",
     "source": "pont",
@@ -24617,7 +24617,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615905823",
     "source": "pont",
@@ -24649,7 +24649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3523327",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-677813621",
     "source": "pont",
@@ -24685,7 +24685,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11607861",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-64794534",
     "source": "pont",
@@ -24729,7 +24729,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10800",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601812341",
     "source": "pont",
@@ -24764,7 +24764,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1274104",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611402873",
     "source": "pont",
@@ -24794,7 +24794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2820449",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A4UUH2TC",
     "source": "pont",
@@ -24909,7 +24909,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-287730534",
     "source": "pont",
@@ -24952,7 +24952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/47956",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-879364981",
     "source": "pont",
@@ -24977,7 +24977,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans LX Old Skool 36 FM Gray",
     "sourceUrl": "https://pont.uz/product/24425951",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0005UDBKP",
     "source": "pont",
@@ -25098,7 +25098,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-766212899",
     "source": "pont",
@@ -25123,7 +25123,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans LX SK8-MID REISSUE 83 Burgundy",
     "sourceUrl": "https://pont.uz/product/17525077",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-155868523",
     "source": "pont",
@@ -25148,7 +25148,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Era Big Daisies",
     "sourceUrl": "https://pont.uz/product/25979",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4UUH2TB",
     "source": "pont",
@@ -25268,7 +25268,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-355584542",
     "source": "pont",
@@ -25297,7 +25297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59265",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-657124693",
     "source": "pont",
@@ -25341,7 +25341,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9348873",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A4P3XTLW",
     "source": "pont",
@@ -25456,7 +25456,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-67476542",
     "source": "pont",
@@ -25486,7 +25486,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11247",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-196470534",
     "source": "pont",
@@ -25516,7 +25516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32746",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600646740",
     "source": "pont",
@@ -25543,7 +25543,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091731",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN000GRXAF11",
     "source": "pont",
@@ -25563,7 +25563,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans рюкзак (арт. VN000GRXAF11)",
     "sourceUrl": "https://pont.uz/product/19434334",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621015036",
     "source": "pont",
@@ -25588,7 +25588,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Vault",
     "sourceUrl": "https://pont.uz/product/4406134",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635115765",
     "source": "pont",
@@ -25619,7 +25619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6570473",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-492942612",
     "source": "pont",
@@ -25644,7 +25644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 36 Mismatch Military Green",
     "sourceUrl": "https://pont.uz/product/82158",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608776650",
     "source": "pont",
@@ -25669,7 +25669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Style44 DX",
     "sourceUrl": "https://pont.uz/product/2378487",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611032309",
     "source": "pont",
@@ -25701,7 +25701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2767229",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-736123006",
     "source": "pont",
@@ -25726,7 +25726,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans одежда (арт. VN000R14BLK)",
     "sourceUrl": "https://pont.uz/product/15636444",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606230030",
     "source": "pont",
@@ -25761,7 +25761,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1968855",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607570017",
     "source": "pont",
@@ -25786,7 +25786,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "MOCA x Vans SK8",
     "sourceUrl": "https://pont.uz/product/2148883",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610911238",
     "source": "pont",
@@ -25811,7 +25811,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Grey White Checkerboard",
     "sourceUrl": "https://pont.uz/product/2750757",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4BW3DJR",
     "source": "pont",
@@ -25933,7 +25933,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658844880",
     "source": "pont",
@@ -25964,7 +25964,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9571283",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A2Z3ZCJI",
     "source": "pont",
@@ -26083,7 +26083,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600096786",
     "source": "pont",
@@ -26115,7 +26115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1015292",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604834718",
     "source": "pont",
@@ -26144,7 +26144,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1764188",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-298248534",
     "source": "pont",
@@ -26173,7 +26173,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/49709",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-342708534",
     "source": "pont",
@@ -26200,7 +26200,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/57119",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-445962565",
     "source": "pont",
@@ -26225,7 +26225,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Ward Checkerboard",
     "sourceUrl": "https://pont.uz/product/74328",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637149722",
     "source": "pont",
@@ -26250,7 +26250,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Half Cab",
     "sourceUrl": "https://pont.uz/product/6823472",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-492522542",
     "source": "pont",
@@ -26280,7 +26280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/82088",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643518522",
     "source": "pont",
@@ -26305,7 +26305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Yellow Green",
     "sourceUrl": "https://pont.uz/product/7636325",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-751111701",
     "source": "pont",
@@ -26330,7 +26330,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Beige",
     "sourceUrl": "https://pont.uz/product/16608230",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-77346534",
     "source": "pont",
@@ -26355,7 +26355,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vincent Van Gogh x Vans Authentic \"Self-Portrait\"",
     "sourceUrl": "https://pont.uz/product/12892",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5KRSF3X",
     "source": "pont",
@@ -26470,7 +26470,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A3WM1TUW",
     "source": "pont",
@@ -26590,7 +26590,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602215553",
     "source": "pont",
@@ -26624,7 +26624,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1346731",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647694913",
     "source": "pont",
@@ -26655,7 +26655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8113459",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-216630542",
     "source": "pont",
@@ -26683,7 +26683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36106",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-108246523",
     "source": "pont",
@@ -26708,7 +26708,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "NASA x Vans SK8 46 MTE DX Space Voyager",
     "sourceUrl": "https://pont.uz/product/18042",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606581429",
     "source": "pont",
@@ -26733,7 +26733,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Checkerboard",
     "sourceUrl": "https://pont.uz/product/2018019",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602755755",
     "source": "pont",
@@ -26758,7 +26758,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36 DX обладает следующими особенностями: - Включает улучшенные детали, такие как более глянцевая лента фоксинга и оригинальные хлопковые шнурки. - Использует премиальные материалы, такие как замша и холст для верхней части. - Оснащены стельками Ortholite для повышенного комфорта. - Часть коллекции Anaheim Factory, отдающей дань уважения первоначальному заводу Vans в Анахайме. - Имеют уникальные детали, вдохновленные оригинальными моделями Vans. - Предназначены для повседневного использования с акцентом на комфорт и стиль. - Подошва выполнена в стиле вафельного рисунка, характерного для Vans, обеспечивающего хорошее сцепление. - Подходят как для мужчин, так и для женщин, благодаря универсальному дизайну.",
     "sourceUrl": "https://pont.uz/product/1443133",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-127002542",
     "source": "pont",
@@ -26785,7 +26785,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21168",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601342821",
     "source": "pont",
@@ -26815,7 +26815,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1195300",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629697318",
     "source": "pont",
@@ -26840,7 +26840,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Grey Green",
     "sourceUrl": "https://pont.uz/product/5815488",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606850998",
     "source": "pont",
@@ -26869,7 +26869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2058195",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-193224542",
     "source": "pont",
@@ -26912,7 +26912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32205",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-654718214",
     "source": "pont",
@@ -26941,7 +26941,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9065582",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600566973",
     "source": "pont",
@@ -26972,7 +26972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1081250",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609716115",
     "source": "pont",
@@ -27001,7 +27001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2551198",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612626024",
     "source": "pont",
@@ -27044,7 +27044,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3018836",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-292776542",
     "source": "pont",
@@ -27072,7 +27072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/48797",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601013780",
     "source": "pont",
@@ -27102,7 +27102,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1147180",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601065670",
     "source": "pont",
@@ -27127,7 +27127,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool White Grey",
     "sourceUrl": "https://pont.uz/product/1154310",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601841167",
     "source": "pont",
@@ -27161,7 +27161,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1272858",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-624595784",
     "source": "pont",
@@ -27193,7 +27193,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4986905",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-182352523",
     "source": "pont",
@@ -27218,7 +27218,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool OS Black",
     "sourceUrl": "https://pont.uz/product/30393",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600070290",
     "source": "pont",
@@ -27243,7 +27243,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic 44 Pink",
     "sourceUrl": "https://pont.uz/product/1010991",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600953461",
     "source": "pont",
@@ -27268,7 +27268,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Ward",
     "sourceUrl": "https://pont.uz/product/1137269",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5HYRB9C",
     "source": "pont",
@@ -27388,7 +27388,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702451450",
     "source": "pont",
@@ -27413,7 +27413,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans MTE Crosspath",
     "sourceUrl": "https://pont.uz/product/13598648",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-77526542",
     "source": "pont",
@@ -27440,7 +27440,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12922",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601144302",
     "source": "pont",
@@ -27465,7 +27465,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Lx",
     "sourceUrl": "https://pont.uz/product/1165547",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610875252",
     "source": "pont",
@@ -27492,7 +27492,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2744752",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A7Q5OY8J",
     "source": "pont",
@@ -27607,7 +27607,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602192587",
     "source": "pont",
@@ -27636,7 +27636,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1341954",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-809173552",
     "source": "pont",
@@ -27670,7 +27670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20469778",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-265296523",
     "source": "pont",
@@ -27711,7 +27711,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44217",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A4U3BWN0",
     "source": "pont",
@@ -27823,7 +27823,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606252523",
     "source": "pont",
@@ -27848,7 +27848,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 44 Anaheim Red White",
     "sourceUrl": "https://pont.uz/product/1972829",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613804629",
     "source": "pont",
@@ -27879,7 +27879,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3200212",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-729737856",
     "source": "pont",
@@ -27907,7 +27907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15233662",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-675501116",
     "source": "pont",
@@ -27938,7 +27938,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11446460",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600070243",
     "source": "pont",
@@ -27963,7 +27963,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic 44 Purple",
     "sourceUrl": "https://pont.uz/product/1010986",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605691705",
     "source": "pont",
@@ -28006,7 +28006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1891750",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A4U393I6",
     "source": "pont",
@@ -28128,7 +28128,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602021485",
     "source": "pont",
@@ -28160,7 +28160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1309423",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627871405",
     "source": "pont",
@@ -28191,7 +28191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5551313",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-168072534",
     "source": "pont",
@@ -28226,7 +28226,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28013",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609509233",
     "source": "pont",
@@ -28255,7 +28255,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2508903",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-736169116",
     "source": "pont",
@@ -28285,7 +28285,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15639665",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-624595271",
     "source": "pont",
@@ -28312,7 +28312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4986832",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627159797",
     "source": "pont",
@@ -28337,7 +28337,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 53",
     "sourceUrl": "https://pont.uz/product/5451027",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607625185",
     "source": "pont",
@@ -28362,7 +28362,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans одежда (арт. VN0A54HONC8)",
     "sourceUrl": "https://pont.uz/product/2155680",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688137994",
     "source": "pont",
@@ -28390,7 +28390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12475144",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-648364448",
     "source": "pont",
@@ -28415,7 +28415,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Rowley XLT Beige",
     "sourceUrl": "https://pont.uz/product/8177793",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621261181",
     "source": "pont",
@@ -28447,7 +28447,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4445178",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643515316",
     "source": "pont",
@@ -28472,7 +28472,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Brown",
     "sourceUrl": "https://pont.uz/product/7635946",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A4U3C19A",
     "source": "pont",
@@ -28587,7 +28587,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610257179",
     "source": "pont",
@@ -28612,7 +28612,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Era Grey Brown",
     "sourceUrl": "https://pont.uz/product/2648081",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-658822233",
     "source": "pont",
@@ -28647,7 +28647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9567625",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-762102491",
     "source": "pont",
@@ -28675,7 +28675,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17288063",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-309876534",
     "source": "pont",
@@ -28702,7 +28702,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/51647",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644808605",
     "source": "pont",
@@ -28732,7 +28732,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7788521",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-751111416",
     "source": "pont",
@@ -28757,7 +28757,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Half Cab",
     "sourceUrl": "https://pont.uz/product/16608214",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614910936",
     "source": "pont",
@@ -28789,7 +28789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3363149",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5KEYBLK",
     "source": "pont",
@@ -28842,7 +28842,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635099433",
     "source": "pont",
@@ -28867,7 +28867,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 MTE-2 Blue White",
     "sourceUrl": "https://pont.uz/product/6569634",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804440451",
     "source": "pont",
@@ -28892,7 +28892,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black White",
     "sourceUrl": "https://pont.uz/product/19889670",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607486870",
     "source": "pont",
@@ -28920,7 +28920,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2134680",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-729483036",
     "source": "pont",
@@ -28945,7 +28945,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Ward",
     "sourceUrl": "https://pont.uz/product/15217007",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A38G19G4",
     "source": "pont",
@@ -29067,7 +29067,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634674806",
     "source": "pont",
@@ -29092,7 +29092,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Ward Green",
     "sourceUrl": "https://pont.uz/product/6523980",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-357936523",
     "source": "pont",
@@ -29117,7 +29117,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Checkerboard Platform",
     "sourceUrl": "https://pont.uz/product/59657",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603587185",
     "source": "pont",
@@ -29145,7 +29145,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1575022",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A5KX68EI",
     "source": "pont",
@@ -29260,7 +29260,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618656474",
     "source": "pont",
@@ -29288,7 +29288,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4021256",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-624592309",
     "source": "pont",
@@ -29321,7 +29321,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4986606",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-323004534",
     "source": "pont",
@@ -29353,7 +29353,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/53835",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-360702607",
     "source": "pont",
@@ -29380,7 +29380,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/60118",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602244451",
     "source": "pont",
@@ -29412,7 +29412,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1351476",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-156486534",
     "source": "pont",
@@ -29437,7 +29437,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Flame Cut Out Black",
     "sourceUrl": "https://pont.uz/product/26082",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-858183337",
     "source": "pont",
@@ -29462,7 +29462,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans LX Old Skool Light Purple",
     "sourceUrl": "https://pont.uz/product/23077030",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-347064542",
     "source": "pont",
@@ -29489,7 +29489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/57845",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-452208523",
     "source": "pont",
@@ -29514,7 +29514,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8-Hi Black",
     "sourceUrl": "https://pont.uz/product/75369",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-502854523",
     "source": "pont",
@@ -29539,7 +29539,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Sports Low Yellow",
     "sourceUrl": "https://pont.uz/product/83810",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-669618586",
     "source": "pont",
@@ -29564,7 +29564,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Blue White",
     "sourceUrl": "https://pont.uz/product/10985566",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-477726523",
     "source": "pont",
@@ -29594,7 +29594,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/79622",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A32QGZAW",
     "source": "pont",
@@ -29708,7 +29708,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604510197",
     "source": "pont",
@@ -29739,7 +29739,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1716819",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605812126",
     "source": "pont",
@@ -29767,7 +29767,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1908713",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-979053173",
     "source": "pont",
@@ -29808,7 +29808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29944330",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-779034004",
     "source": "pont",
@@ -29833,7 +29833,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool White",
     "sourceUrl": "https://pont.uz/product/18283969",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615663176",
     "source": "pont",
@@ -29858,7 +29858,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ROKIT x Vans Old Skool Anaheim Grey",
     "sourceUrl": "https://pont.uz/product/3482199",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654717226",
     "source": "pont",
@@ -29883,7 +29883,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Reissue 98 Groovy",
     "sourceUrl": "https://pont.uz/product/9065493",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787479138",
     "source": "pont",
@@ -29918,7 +29918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18812439",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-798387850",
     "source": "pont",
@@ -29949,7 +29949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19502441",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606253383",
     "source": "pont",
@@ -29974,7 +29974,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Bold NI",
     "sourceUrl": "https://pont.uz/product/1972894",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777547442",
     "source": "pont",
@@ -30010,7 +30010,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18179976",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606056267",
     "source": "pont",
@@ -30035,7 +30035,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8-Hi Blue",
     "sourceUrl": "https://pont.uz/product/1944222",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606760730",
     "source": "pont",
@@ -30064,7 +30064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2045020",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-320220534",
     "source": "pont",
@@ -30089,7 +30089,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Realtree Xtra x Vans Era",
     "sourceUrl": "https://pont.uz/product/53371",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600655259",
     "source": "pont",
@@ -30117,7 +30117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1092782",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-VN0A3QT1BLK",
     "source": "pont",
@@ -30138,7 +30138,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Backpack Black",
     "sourceUrl": "https://pont.uz/product/1552644",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604061572",
     "source": "pont",
@@ -30167,7 +30167,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1649566",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605284351",
     "source": "pont",
@@ -30195,7 +30195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1832478",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616975599",
     "source": "pont",
@@ -30220,7 +30220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gramicci x Vans Lampin 86 DX Green Black",
     "sourceUrl": "https://pont.uz/product/3715298",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-226308534",
     "source": "pont",
@@ -30257,7 +30257,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37719",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600665564",
     "source": "pont",
@@ -30287,7 +30287,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1094311",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608171903",
     "source": "pont",
@@ -30312,7 +30312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Filmore Hi Black",
     "sourceUrl": "https://pont.uz/product/2260613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000H4ZBLK1",
     "source": "pont",
@@ -30332,7 +30332,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Backpack",
     "sourceUrl": "https://pont.uz/product/11135592",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600336539",
     "source": "pont",
@@ -30357,7 +30357,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On White",
     "sourceUrl": "https://pont.uz/product/1050899",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603065849",
     "source": "pont",
@@ -30391,7 +30391,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1491347",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609052414",
     "source": "pont",
@@ -30416,7 +30416,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans slip-on",
     "sourceUrl": "https://pont.uz/product/2424831",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-108240534",
     "source": "pont",
@@ -30451,7 +30451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18041",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609855071",
     "source": "pont",
@@ -30489,7 +30489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2575862",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601988915",
     "source": "pont",
@@ -30527,7 +30527,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1304427",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600338530",
     "source": "pont",
@@ -30568,7 +30568,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1051141",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-111738565",
     "source": "pont",
@@ -30609,7 +30609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18624",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628080845",
     "source": "pont",
@@ -30646,7 +30646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5579741",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600060927",
     "source": "pont",
@@ -30685,7 +30685,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1009533",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638528179",
     "source": "pont",
@@ -30710,7 +30710,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium 6-Inch Black",
     "sourceUrl": "https://pont.uz/product/7012035",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639277789",
     "source": "pont",
@@ -30748,7 +30748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7092692",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-14640537",
     "source": "pont",
@@ -30786,7 +30786,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2441",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652561096",
     "source": "pont",
@@ -30825,7 +30825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8782621",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600813676",
     "source": "pont",
@@ -30865,7 +30865,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1115159",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600631227",
     "source": "pont",
@@ -30904,7 +30904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1089785",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707656154",
     "source": "pont",
@@ -30940,7 +30940,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13946035",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600645225",
     "source": "pont",
@@ -30979,7 +30979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091545",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-402378589",
     "source": "pont",
@@ -31018,7 +31018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/67064",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718991899",
     "source": "pont",
@@ -31050,7 +31050,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14635210",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628636906",
     "source": "pont",
@@ -31086,7 +31086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5662854",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621221576",
     "source": "pont",
@@ -31126,7 +31126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4439782",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718849194",
     "source": "pont",
@@ -31158,7 +31158,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14626340",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629841689",
     "source": "pont",
@@ -31197,7 +31197,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5838422",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602236007",
     "source": "pont",
@@ -31235,7 +31235,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1292457",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601022720",
     "source": "pont",
@@ -31271,7 +31271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1148277",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600814393",
     "source": "pont",
@@ -31308,7 +31308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1115267",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600645297",
     "source": "pont",
@@ -31347,7 +31347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091552",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644389753",
     "source": "pont",
@@ -31383,7 +31383,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7736220",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A64YW(W)",
     "source": "pont",
@@ -31470,7 +31470,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614476690",
     "source": "pont",
@@ -31506,7 +31506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3302762",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600636290",
     "source": "pont",
@@ -31541,7 +31541,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1090369",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607990262",
     "source": "pont",
@@ -31582,7 +31582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2226396",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600636146",
     "source": "pont",
@@ -31621,7 +31621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1090352",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601961400",
     "source": "pont",
@@ -31656,7 +31656,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1294141",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600726030",
     "source": "pont",
@@ -31695,7 +31695,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1102461",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600645119",
     "source": "pont",
@@ -31735,7 +31735,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1091531",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687021727",
     "source": "pont",
@@ -31774,7 +31774,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12378983",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605645202",
     "source": "pont",
@@ -31809,7 +31809,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1885488",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601548842",
     "source": "pont",
@@ -31834,7 +31834,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium",
     "sourceUrl": "https://pont.uz/product/1229460",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632515876",
     "source": "pont",
@@ -31876,7 +31876,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6270766",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618722768",
     "source": "pont",
@@ -31913,7 +31913,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4032965",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-613546841",
     "source": "pont",
@@ -31954,7 +31954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3158431",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600725987",
     "source": "pont",
@@ -31988,7 +31988,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1102455",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TB0A6CH5EJT",
     "source": "pont",
@@ -32088,7 +32088,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634098728",
     "source": "pont",
@@ -32113,7 +32113,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland PREMIUM обладает следующими особенностями: - Разработаны для активного отдыха и повседневного использования. - Водонепроницаемые свойства обеспечивают сухость ног в любую погоду. - Изготовлены из качественной кожи, обеспечивающей долговечность и комфорт. - Подошва с технологией антипрокольного защитного слоя увеличивает безопасность при ходьбе по неровным поверхностям. - Теплоизоляционные свойства помогают сохранять тепло ног в холодное время года. - Эргономичный дизайн способствует правильному распределению нагрузки на стопу. - Целевая аудитория включает любителей активного отдыха и профессионалов, работающих в условиях внешней среды.",
     "sourceUrl": "https://pont.uz/product/6436021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-756860259",
     "source": "pont",
@@ -32148,7 +32148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16988761",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634127388",
     "source": "pont",
@@ -32184,7 +32184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6459039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607395187",
     "source": "pont",
@@ -32220,7 +32220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2119289",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651330176",
     "source": "pont",
@@ -32257,7 +32257,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8537245",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600813612",
     "source": "pont",
@@ -32294,7 +32294,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1115150",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634067111",
     "source": "pont",
@@ -32331,7 +32331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6451694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606288930",
     "source": "pont",
@@ -32371,7 +32371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1977712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718970856",
     "source": "pont",
@@ -32396,7 +32396,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion",
     "sourceUrl": "https://pont.uz/product/14634295",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630280865",
     "source": "pont",
@@ -32434,7 +32434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5920833",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617272975",
     "source": "pont",
@@ -32473,7 +32473,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3770461",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2CX8931",
     "source": "pont",
@@ -32570,7 +32570,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618071913",
     "source": "pont",
@@ -32608,7 +32608,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3914365",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600793514",
     "source": "pont",
@@ -32633,7 +32633,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Euro Hiker Brown",
     "sourceUrl": "https://pont.uz/product/1112187",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-770539481",
     "source": "pont",
@@ -32664,7 +32664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17748337",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632492704",
     "source": "pont",
@@ -32704,7 +32704,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6267933",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601981068",
     "source": "pont",
@@ -32742,7 +32742,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1292731",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718620189",
     "source": "pont",
@@ -32787,7 +32787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14612840",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604880834",
     "source": "pont",
@@ -32821,7 +32821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1741734",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606477850",
     "source": "pont",
@@ -32846,7 +32846,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Redwood Falls Moc Toe",
     "sourceUrl": "https://pont.uz/product/2005999",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614871323",
     "source": "pont",
@@ -32879,7 +32879,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3359307",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-736763767",
     "source": "pont",
@@ -32912,7 +32912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15680706",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653365728",
     "source": "pont",
@@ -32949,7 +32949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8899201",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5YQW001",
     "source": "pont",
@@ -33038,7 +33038,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606717143",
     "source": "pont",
@@ -33075,7 +33075,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2037426",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606049996",
     "source": "pont",
@@ -33114,7 +33114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1943414",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650505892",
     "source": "pont",
@@ -33153,7 +33153,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8442684",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-420606565",
     "source": "pont",
@@ -33192,7 +33192,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/70102",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634067116",
     "source": "pont",
@@ -33230,7 +33230,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6451692",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-768095719",
     "source": "pont",
@@ -33267,7 +33267,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17622524",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617710266",
     "source": "pont",
@@ -33307,7 +33307,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3848794",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601932330",
     "source": "pont",
@@ -33334,7 +33334,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1293594",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600804500",
     "source": "pont",
@@ -33371,7 +33371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1113786",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718976860",
     "source": "pont",
@@ -33396,7 +33396,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion",
     "sourceUrl": "https://pont.uz/product/14634613",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630279404",
     "source": "pont",
@@ -33432,7 +33432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5920611",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600631718",
     "source": "pont",
@@ -33467,7 +33467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1089842",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633117810",
     "source": "pont",
@@ -33504,7 +33504,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6345917",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-770539554",
     "source": "pont",
@@ -33529,7 +33529,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium Black Yellow",
     "sourceUrl": "https://pont.uz/product/17757912",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631695870",
     "source": "pont",
@@ -33566,7 +33566,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6123907",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A5TJ5",
     "source": "pont",
@@ -33646,7 +33646,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618534753",
     "source": "pont",
@@ -33685,7 +33685,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3999603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613003670",
     "source": "pont",
@@ -33717,7 +33717,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3081062",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-624502905",
     "source": "pont",
@@ -33754,7 +33754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4964850",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A2DZG033",
     "source": "pont",
@@ -33856,7 +33856,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606716510",
     "source": "pont",
@@ -33894,7 +33894,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2037321",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604848715",
     "source": "pont",
@@ -33925,7 +33925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1766139",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-645332986",
     "source": "pont",
@@ -33961,7 +33961,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7843688",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615790088",
     "source": "pont",
@@ -33999,7 +33999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3504505",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A29PN",
     "source": "pont",
@@ -34091,7 +34091,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645386658",
     "source": "pont",
@@ -34130,7 +34130,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7849018",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600671661",
     "source": "pont",
@@ -34164,7 +34164,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1095235",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2GYX231",
     "source": "pont",
@@ -34255,7 +34255,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2M1U",
     "source": "pont",
@@ -34326,7 +34326,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631340174",
     "source": "pont",
@@ -34362,7 +34362,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6081507",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-795560468",
     "source": "pont",
@@ -34396,7 +34396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19326661",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-823140788",
     "source": "pont",
@@ -34421,7 +34421,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Classic Boat Light Brown",
     "sourceUrl": "https://pont.uz/product/21153714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A62BH033",
     "source": "pont",
@@ -34510,7 +34510,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600614304",
     "source": "pont",
@@ -34546,7 +34546,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1087595",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-737642476",
     "source": "pont",
@@ -34584,7 +34584,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15742063",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-331824589",
     "source": "pont",
@@ -34619,7 +34619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/55305",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-761200215",
     "source": "pont",
@@ -34647,7 +34647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17228712",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-702833304",
     "source": "pont",
@@ -34683,7 +34683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13629124",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A629N-033",
     "source": "pont",
@@ -34773,7 +34773,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A66EF-CL6",
     "source": "pont",
@@ -34832,7 +34832,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625204017",
     "source": "pont",
@@ -34869,7 +34869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5115723",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-747398775",
     "source": "pont",
@@ -34911,7 +34911,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16400664",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626664538",
     "source": "pont",
@@ -34947,7 +34947,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5371254",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600664426",
     "source": "pont",
@@ -34972,7 +34972,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka Grey Pink",
     "sourceUrl": "https://pont.uz/product/1094158",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604942411",
     "source": "pont",
@@ -34999,7 +34999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1780271",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601022785",
     "source": "pont",
@@ -35024,7 +35024,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka Wheat Wide",
     "sourceUrl": "https://pont.uz/product/1148284",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-420972589",
     "source": "pont",
@@ -35065,7 +35065,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/70163",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617750641",
     "source": "pont",
@@ -35104,7 +35104,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3855786",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618065720",
     "source": "pont",
@@ -35147,7 +35147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3914366",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-771477376",
     "source": "pont",
@@ -35176,7 +35176,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17845114",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606286545",
     "source": "pont",
@@ -35208,7 +35208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1977318",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614383671",
     "source": "pont",
@@ -35248,7 +35248,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3290170",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-739727701",
     "source": "pont",
@@ -35281,7 +35281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15869535",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612782932",
     "source": "pont",
@@ -35306,7 +35306,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "CLOT x Timberland Classic 3-Eye Lug Wheat",
     "sourceUrl": "https://pont.uz/product/3043225",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600645409",
     "source": "pont",
@@ -35331,7 +35331,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka",
     "sourceUrl": "https://pont.uz/product/1091568",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600727346",
     "source": "pont",
@@ -35369,7 +35369,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1102636",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-604984015",
     "source": "pont",
@@ -35404,7 +35404,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1788556",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644784443",
     "source": "pont",
@@ -35442,7 +35442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7786577",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771472853",
     "source": "pont",
@@ -35483,7 +35483,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17844733",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-760579642",
     "source": "pont",
@@ -35508,7 +35508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium",
     "sourceUrl": "https://pont.uz/product/17204005",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612785212",
     "source": "pont",
@@ -35541,7 +35541,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3043516",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-750394962",
     "source": "pont",
@@ -35568,7 +35568,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16565382",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614098377",
     "source": "pont",
@@ -35595,7 +35595,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3247333",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5Z3Y-U31",
     "source": "pont",
@@ -35651,7 +35651,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-8329R",
     "source": "pont",
@@ -35717,7 +35717,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600661137",
     "source": "pont",
@@ -35750,7 +35750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1093666",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-651120043",
     "source": "pont",
@@ -35778,7 +35778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8503750",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625295775",
     "source": "pont",
@@ -35803,7 +35803,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Field Trekker Brown",
     "sourceUrl": "https://pont.uz/product/5127270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-736488766",
     "source": "pont",
@@ -35828,7 +35828,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Stone Street Brown",
     "sourceUrl": "https://pont.uz/product/15657877",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625137519",
     "source": "pont",
@@ -35863,7 +35863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5081277",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604829141",
     "source": "pont",
@@ -35899,7 +35899,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1763395",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-607733764",
     "source": "pont",
@@ -35937,7 +35937,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2177328",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614864576",
     "source": "pont",
@@ -35973,7 +35973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3358416",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608477573",
     "source": "pont",
@@ -36007,7 +36007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2321744",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602243003",
     "source": "pont",
@@ -36043,7 +36043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1292271",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602148930",
     "source": "pont",
@@ -36077,7 +36077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1333733",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604985144",
     "source": "pont",
@@ -36111,7 +36111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1788684",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605528895",
     "source": "pont",
@@ -36150,7 +36150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1868592",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644387876",
     "source": "pont",
@@ -36186,7 +36186,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7735989",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-91566231",
     "source": "pont",
@@ -36278,7 +36278,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606401073",
     "source": "pont",
@@ -36313,7 +36313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1995126",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601312862",
     "source": "pont",
@@ -36340,7 +36340,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1189840",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A6918M",
     "source": "pont",
@@ -36425,7 +36425,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5NMQ",
     "source": "pont",
@@ -36492,7 +36492,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796808258",
     "source": "pont",
@@ -36522,7 +36522,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19395747",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707669952",
     "source": "pont",
@@ -36557,7 +36557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13946834",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-779384264",
     "source": "pont",
@@ -36596,7 +36596,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18298688",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627422995",
     "source": "pont",
@@ -36630,7 +36630,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5492984",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-737035771",
     "source": "pont",
@@ -36667,7 +36667,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15687090",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5M6Z231",
     "source": "pont",
@@ -36753,7 +36753,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610278385",
     "source": "pont",
@@ -36782,7 +36782,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2651921",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626175677",
     "source": "pont",
@@ -36818,7 +36818,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5266751",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-629305068",
     "source": "pont",
@@ -36855,7 +36855,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5761416",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A2HB2AZ8",
     "source": "pont",
@@ -36940,7 +36940,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606709564",
     "source": "pont",
@@ -36975,7 +36975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2036523",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-771710383",
     "source": "pont",
@@ -37000,7 +37000,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Arbor Road Grey",
     "sourceUrl": "https://pont.uz/product/17857649",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741813065",
     "source": "pont",
@@ -37036,7 +37036,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16010403",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626691397",
     "source": "pont",
@@ -37072,7 +37072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5375673",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-700836986",
     "source": "pont",
@@ -37111,7 +37111,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13486589",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613862251",
     "source": "pont",
@@ -37136,7 +37136,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greyfield",
     "sourceUrl": "https://pont.uz/product/3213959",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644261353",
     "source": "pont",
@@ -37174,7 +37174,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7720889",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600614979",
     "source": "pont",
@@ -37208,7 +37208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1087659",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-737243601",
     "source": "pont",
@@ -37243,7 +37243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15707202",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5YPNW",
     "source": "pont",
@@ -37333,7 +37333,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717399455",
     "source": "pont",
@@ -37364,7 +37364,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14540955",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10061W(Team242-荒原边界)",
     "source": "pont",
@@ -37450,7 +37450,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637434424",
     "source": "pont",
@@ -37485,7 +37485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6797020",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-960718178",
     "source": "pont",
@@ -37510,7 +37510,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland FW25 Dark Brown",
     "sourceUrl": "https://pont.uz/product/28675485",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601914842",
     "source": "pont",
@@ -37543,7 +37543,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1288230",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A4187ES3",
     "source": "pont",
@@ -37618,7 +37618,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606715139",
     "source": "pont",
@@ -37647,7 +37647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2037181",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-814020596",
     "source": "pont",
@@ -37675,7 +37675,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20755138",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601936085",
     "source": "pont",
@@ -37707,7 +37707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1288244",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-776334456",
     "source": "pont",
@@ -37732,7 +37732,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland PREMIUM FOMO RO",
     "sourceUrl": "https://pont.uz/product/18121484",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2KWA015",
     "source": "pont",
@@ -37807,7 +37807,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-959954533",
     "source": "pont",
@@ -37846,7 +37846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28609118",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-764166523",
     "source": "pont",
@@ -37875,7 +37875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17396058",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606352831",
     "source": "pont",
@@ -37902,7 +37902,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1987751",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-744183546",
     "source": "pont",
@@ -37937,7 +37937,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16168958",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603568510",
     "source": "pont",
@@ -37972,7 +37972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1572365",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613860725",
     "source": "pont",
@@ -38012,7 +38012,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3213738",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601363028",
     "source": "pont",
@@ -38043,7 +38043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198191",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719236494",
     "source": "pont",
@@ -38068,7 +38068,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Stone Street Beige",
     "sourceUrl": "https://pont.uz/product/14650006",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600999800",
     "source": "pont",
@@ -38099,7 +38099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144589",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634461076",
     "source": "pont",
@@ -38136,7 +38136,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6498236",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-789280319",
     "source": "pont",
@@ -38161,7 +38161,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium Grey",
     "sourceUrl": "https://pont.uz/product/18935571",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601124723",
     "source": "pont",
@@ -38186,7 +38186,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium",
     "sourceUrl": "https://pont.uz/product/1163143",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614028916",
     "source": "pont",
@@ -38218,7 +38218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3237594",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601311799",
     "source": "pont",
@@ -38243,7 +38243,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A1Z3D-W63)",
     "sourceUrl": "https://pont.uz/product/1189838",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608477593",
     "source": "pont",
@@ -38277,7 +38277,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2321745",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600814466",
     "source": "pont",
@@ -38317,7 +38317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1115278",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-786862516",
     "source": "pont",
@@ -38355,7 +38355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18775627",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2DSCW",
     "source": "pont",
@@ -38430,5 +38430,5 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },
+  }
 ];

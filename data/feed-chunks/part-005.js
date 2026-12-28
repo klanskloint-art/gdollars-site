@@ -42,7 +42,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5125514",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647623473",
     "source": "pont",
@@ -75,7 +75,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8083349",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620976475",
     "source": "pont",
@@ -117,7 +117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4400060",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604980237",
     "source": "pont",
@@ -158,7 +158,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1788129",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604832143",
     "source": "pont",
@@ -183,7 +183,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "The North Face 1996 Nuptse Black",
     "sourceUrl": "https://pont.uz/product/1763792",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-670490430",
     "source": "pont",
@@ -225,7 +225,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11055063",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616908172",
     "source": "pont",
@@ -271,7 +271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3702267",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-664597069",
     "source": "pont",
@@ -296,7 +296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Air Zoom G.T. Jump 2 EP",
     "sourceUrl": "https://pont.uz/product/10587046",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-969139545",
     "source": "pont",
@@ -321,7 +321,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Nike Mind 001",
     "sourceUrl": "https://pont.uz/product/29247120",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601000864",
     "source": "pont",
@@ -368,7 +368,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144753",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600347285",
     "source": "pont",
@@ -413,7 +413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1052157",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-640435113",
     "source": "pont",
@@ -462,7 +462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7248692",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-169788565",
     "source": "pont",
@@ -507,7 +507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28299",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-641567460",
     "source": "pont",
@@ -557,7 +557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7383040",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621506081",
     "source": "pont",
@@ -585,7 +585,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4480920",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612034914",
     "source": "pont",
@@ -625,7 +625,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2911929",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-739239960",
     "source": "pont",
@@ -671,7 +671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15843603",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610397755",
     "source": "pont",
@@ -703,7 +703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2672384",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-694568244",
     "source": "pont",
@@ -751,7 +751,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13033588",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-683486842",
     "source": "pont",
@@ -785,7 +785,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12058365",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620663747",
     "source": "pont",
@@ -833,7 +833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4353497",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602171905",
     "source": "pont",
@@ -874,7 +874,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1338078",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613502504",
     "source": "pont",
@@ -911,7 +911,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3150723",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-M2002RPM",
     "source": "pont",
@@ -1038,7 +1038,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617767457",
     "source": "pont",
@@ -1084,7 +1084,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3859493",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617743782",
     "source": "pont",
@@ -1128,7 +1128,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3855530",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602131570",
     "source": "pont",
@@ -1176,7 +1176,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1330454",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620354351",
     "source": "pont",
@@ -1221,7 +1221,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4303773",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638230704",
     "source": "pont",
@@ -1265,7 +1265,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6957309",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606113970",
     "source": "pont",
@@ -1309,7 +1309,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1953894",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604105530",
     "source": "pont",
@@ -1347,7 +1347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1496353",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612378414",
     "source": "pont",
@@ -1389,7 +1389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2975744",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608706217",
     "source": "pont",
@@ -1420,7 +1420,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2366116",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603800241",
     "source": "pont",
@@ -1452,7 +1452,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1607930",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620828618",
     "source": "pont",
@@ -1484,7 +1484,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2943194",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611964621",
     "source": "pont",
@@ -1517,7 +1517,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2905857",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638525257",
     "source": "pont",
@@ -1560,7 +1560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7022791",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616863436",
     "source": "pont",
@@ -1610,7 +1610,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3694588",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613203147",
     "source": "pont",
@@ -1661,7 +1661,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3113386",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-672605866",
     "source": "pont",
@@ -1706,7 +1706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11214733",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600561008",
     "source": "pont",
@@ -1755,7 +1755,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1080325",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614498094",
     "source": "pont",
@@ -1800,7 +1800,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3305397",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-553558-165（Team701-反转黑棕F）",
     "source": "pont",
@@ -1906,7 +1906,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-178962607",
     "source": "pont",
@@ -1955,7 +1955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29828",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HA5507-010",
     "source": "pont",
@@ -1975,7 +1975,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Air Jordan Waist Bag Black",
     "sourceUrl": "https://pont.uz/product/3636481",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635214159",
     "source": "pont",
@@ -2007,7 +2007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6582758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615757146",
     "source": "pont",
@@ -2032,7 +2032,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Logo Joggers Black",
     "sourceUrl": "https://pont.uz/product/3495012",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621394242",
     "source": "pont",
@@ -2077,7 +2077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4464041",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JD2533091AD-001",
     "source": "pont",
@@ -2103,7 +2103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Monogram Boston Bag Light Brown",
     "sourceUrl": "https://pont.uz/product/25943826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625672543",
     "source": "pont",
@@ -2144,7 +2144,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5186213",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616163394",
     "source": "pont",
@@ -2191,7 +2191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3568130",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-675724920",
     "source": "pont",
@@ -2223,7 +2223,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11458845",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625582688",
     "source": "pont",
@@ -2248,7 +2248,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Mid SE \"Dune Red\"",
     "sourceUrl": "https://pont.uz/product/5171589",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608372095",
     "source": "pont",
@@ -2295,7 +2295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2301347",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618394033",
     "source": "pont",
@@ -2339,7 +2339,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3972030",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612444082",
     "source": "pont",
@@ -2384,7 +2384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2986931",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617739420",
     "source": "pont",
@@ -2429,7 +2429,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3854782",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-789390215",
     "source": "pont",
@@ -2474,7 +2474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18948564",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606180747",
     "source": "pont",
@@ -2506,7 +2506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1960339",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628703429",
     "source": "pont",
@@ -2557,7 +2557,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5672828",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618624249",
     "source": "pont",
@@ -2602,7 +2602,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4016129",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614074026",
     "source": "pont",
@@ -2644,7 +2644,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3243909",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643171999",
     "source": "pont",
@@ -2684,7 +2684,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7590563",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-689037932",
     "source": "pont",
@@ -2709,7 +2709,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Spizike Low \"Toro\"",
     "sourceUrl": "https://pont.uz/product/12537587",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611312098",
     "source": "pont",
@@ -2752,7 +2752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2806716",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634717873",
     "source": "pont",
@@ -2797,7 +2797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6529861",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618097120",
     "source": "pont",
@@ -2845,7 +2845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3920089",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609115172",
     "source": "pont",
@@ -2890,7 +2890,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2436398",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627862342",
     "source": "pont",
@@ -2941,7 +2941,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5549822",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-CV8121-100",
     "source": "pont",
@@ -3061,7 +3061,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648308362",
     "source": "pont",
@@ -3097,7 +3097,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8173116",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-797348023",
     "source": "pont",
@@ -3132,7 +3132,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19443946",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604997707",
     "source": "pont",
@@ -3176,7 +3176,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1790232",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611043525",
     "source": "pont",
@@ -3208,7 +3208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2768296",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600013262",
     "source": "pont",
@@ -3256,7 +3256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1001932",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-770798417",
     "source": "pont",
@@ -3281,7 +3281,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Luka 3 PF Black Purple",
     "sourceUrl": "https://pont.uz/product/17799361",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619671818",
     "source": "pont",
@@ -3327,7 +3327,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4200708",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-758630173",
     "source": "pont",
@@ -3367,7 +3367,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17086558",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600529579",
     "source": "pont",
@@ -3418,7 +3418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075989",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602431347",
     "source": "pont",
@@ -3466,7 +3466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1384584",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600201674",
     "source": "pont",
@@ -3514,7 +3514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1032378",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-864906294",
     "source": "pont",
@@ -3554,7 +3554,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23561672",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-451746542",
     "source": "pont",
@@ -3594,7 +3594,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/75292",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604575405",
     "source": "pont",
@@ -3634,7 +3634,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1728352",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617627692",
     "source": "pont",
@@ -3674,7 +3674,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833523",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609737155",
     "source": "pont",
@@ -3708,7 +3708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2554889",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612485441",
     "source": "pont",
@@ -3750,7 +3750,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2993955",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609361947",
     "source": "pont",
@@ -3791,7 +3791,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2480425",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628099035",
     "source": "pont",
@@ -3830,7 +3830,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5582520",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618901608",
     "source": "pont",
@@ -3872,7 +3872,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4066967",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626970796",
     "source": "pont",
@@ -3912,7 +3912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5420902",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601955272",
     "source": "pont",
@@ -3956,7 +3956,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299198",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621454944",
     "source": "pont",
@@ -4003,7 +4003,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4473151",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600525067",
     "source": "pont",
@@ -4046,7 +4046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075383",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600621380",
     "source": "pont",
@@ -4086,7 +4086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1088518",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617769490",
     "source": "pont",
@@ -4125,7 +4125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3859840",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-712553935",
     "source": "pont",
@@ -4158,7 +4158,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14249321",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-649344293",
     "source": "pont",
@@ -4200,7 +4200,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8281471",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617965321",
     "source": "pont",
@@ -4242,7 +4242,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3895905",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781318720",
     "source": "pont",
@@ -4271,7 +4271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18438258",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621452996",
     "source": "pont",
@@ -4318,7 +4318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4472988",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-793858462",
     "source": "pont",
@@ -4343,7 +4343,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-PICKAX",
     "sourceUrl": "https://pont.uz/product/19183062",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609361877",
     "source": "pont",
@@ -4382,7 +4382,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2480401",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-751172453",
     "source": "pont",
@@ -4421,7 +4421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16613424",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-642601428",
     "source": "pont",
@@ -4446,7 +4446,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Court Mz 2.0 White Grey",
     "sourceUrl": "https://pont.uz/product/7518585",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603285866",
     "source": "pont",
@@ -4485,7 +4485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1527395",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622283791",
     "source": "pont",
@@ -4531,7 +4531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4607144",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619005213",
     "source": "pont",
@@ -4573,7 +4573,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4089104",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600394169",
     "source": "pont",
@@ -4613,7 +4613,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1058395",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613265945",
     "source": "pont",
@@ -4659,7 +4659,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3122160",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-707105160",
     "source": "pont",
@@ -4684,7 +4684,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/13906826",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655380050",
     "source": "pont",
@@ -4726,7 +4726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9148226",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617768993",
     "source": "pont",
@@ -4769,7 +4769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3859767",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698033126",
     "source": "pont",
@@ -4803,7 +4803,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13297583",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612419027",
     "source": "pont",
@@ -4842,7 +4842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2982360",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618764991",
     "source": "pont",
@@ -4884,7 +4884,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4035621",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644469167",
     "source": "pont",
@@ -4923,7 +4923,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7747628",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612485396",
     "source": "pont",
@@ -4969,7 +4969,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2993944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606667651",
     "source": "pont",
@@ -5005,7 +5005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2029963",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627972654",
     "source": "pont",
@@ -5045,7 +5045,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5561365",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612389081",
     "source": "pont",
@@ -5088,7 +5088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2977083",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621525541",
     "source": "pont",
@@ -5133,7 +5133,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4485105",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604449989",
     "source": "pont",
@@ -5175,7 +5175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1707670",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651072911",
     "source": "pont",
@@ -5217,7 +5217,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8496836",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613674404",
     "source": "pont",
@@ -5259,7 +5259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3178977",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635289912",
     "source": "pont",
@@ -5301,7 +5301,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6591465",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613674313",
     "source": "pont",
@@ -5343,7 +5343,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3178963",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627161287",
     "source": "pont",
@@ -5385,7 +5385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5449686",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603209438",
     "source": "pont",
@@ -5424,7 +5424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1515081",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618736869",
     "source": "pont",
@@ -5466,7 +5466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4034923",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640112368",
     "source": "pont",
@@ -5491,7 +5491,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/7204998",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693135226",
     "source": "pont",
@@ -5516,7 +5516,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR Black Silver",
     "sourceUrl": "https://pont.uz/product/12855717",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607155004",
     "source": "pont",
@@ -5544,7 +5544,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2088137",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609167292",
     "source": "pont",
@@ -5586,7 +5586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2444881",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1051A058-101",
     "source": "pont",
@@ -5687,7 +5687,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611999384",
     "source": "pont",
@@ -5726,7 +5726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2911697",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-431226589",
     "source": "pont",
@@ -5768,7 +5768,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/71872",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654513685",
     "source": "pont",
@@ -5814,7 +5814,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9041114",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655380669",
     "source": "pont",
@@ -5839,7 +5839,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/9148279",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617764508",
     "source": "pont",
@@ -5875,7 +5875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3859244",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618902221",
     "source": "pont",
@@ -5917,7 +5917,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4067277",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608296093",
     "source": "pont",
@@ -5963,7 +5963,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2286601",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-657632659",
     "source": "pont",
@@ -6003,7 +6003,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9415911",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627004066",
     "source": "pont",
@@ -6037,7 +6037,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5427134",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643462849",
     "source": "pont",
@@ -6088,7 +6088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7629785",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615616229",
     "source": "pont",
@@ -6122,7 +6122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3475415",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642892547",
     "source": "pont",
@@ -6169,7 +6169,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7544014",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652541722",
     "source": "pont",
@@ -6194,7 +6194,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 6",
     "sourceUrl": "https://pont.uz/product/8708564",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645182518",
     "source": "pont",
@@ -6240,7 +6240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7824406",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-781078464",
     "source": "pont",
@@ -6275,7 +6275,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18416325",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628362297",
     "source": "pont",
@@ -6317,7 +6317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5622055",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618802371",
     "source": "pont",
@@ -6363,7 +6363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4043640",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601296925",
     "source": "pont",
@@ -6405,7 +6405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1187969",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642610285",
     "source": "pont",
@@ -6446,7 +6446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7519423",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615521366",
     "source": "pont",
@@ -6480,7 +6480,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3456726",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1013A130-400",
     "source": "pont",
@@ -6530,7 +6530,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1061A040-101",
     "source": "pont",
@@ -6641,7 +6641,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609797043",
     "source": "pont",
@@ -6680,7 +6680,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2566666",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615525031",
     "source": "pont",
@@ -6722,7 +6722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3457648",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626729844",
     "source": "pont",
@@ -6768,7 +6768,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5382216",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-649345840",
     "source": "pont",
@@ -6810,7 +6810,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8281576",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-751165075",
     "source": "pont",
@@ -6848,7 +6848,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16612507",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600314374",
     "source": "pont",
@@ -6887,7 +6887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1048046",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617627856",
     "source": "pont",
@@ -6926,7 +6926,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833544",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-693127751",
     "source": "pont",
@@ -6951,7 +6951,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-1090 White Grey",
     "sourceUrl": "https://pont.uz/product/12855167",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645318982",
     "source": "pont",
@@ -6996,7 +6996,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7832960",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642890692",
     "source": "pont",
@@ -7043,7 +7043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7544015",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617965379",
     "source": "pont",
@@ -7082,7 +7082,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3895914",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-917401988",
     "source": "pont",
@@ -7121,7 +7121,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26489495",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609362063",
     "source": "pont",
@@ -7160,7 +7160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2480439",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600523685",
     "source": "pont",
@@ -7199,7 +7199,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075221",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-645182330",
     "source": "pont",
@@ -7246,7 +7246,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7824378",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601401104",
     "source": "pont",
@@ -7271,7 +7271,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS JAPAN S Black White",
     "sourceUrl": "https://pont.uz/product/1204328",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655379744",
     "source": "pont",
@@ -7296,7 +7296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/9148216",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601955055",
     "source": "pont",
@@ -7329,7 +7329,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299170",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602450816",
     "source": "pont",
@@ -7371,7 +7371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1388418",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626299248",
     "source": "pont",
@@ -7418,7 +7418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5298228",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609797276",
     "source": "pont",
@@ -7457,7 +7457,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2566691",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653093691",
     "source": "pont",
@@ -7507,7 +7507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8860572",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653581127",
     "source": "pont",
@@ -7547,7 +7547,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8932012",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650078916",
     "source": "pont",
@@ -7593,7 +7593,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8389952",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-799069964",
     "source": "pont",
@@ -7640,7 +7640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19557356",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628093783",
     "source": "pont",
@@ -7680,7 +7680,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5581902",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1012B695-020",
     "source": "pont",
@@ -7750,7 +7750,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717618865",
     "source": "pont",
@@ -7775,7 +7775,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8 Silver Black",
     "sourceUrl": "https://pont.uz/product/14558873",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693412028",
     "source": "pont",
@@ -7800,7 +7800,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1",
     "sourceUrl": "https://pont.uz/product/12894539",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788407292",
     "source": "pont",
@@ -7842,7 +7842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18879530",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619698212",
     "source": "pont",
@@ -7888,7 +7888,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4205067",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601207331",
     "source": "pont",
@@ -7927,7 +7927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1174899",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607494548",
     "source": "pont",
@@ -7952,7 +7952,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Nandi SP V",
     "sourceUrl": "https://pont.uz/product/2135684",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626685821",
     "source": "pont",
@@ -7994,7 +7994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5347166",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-738728343",
     "source": "pont",
@@ -8033,7 +8033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15811678",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600523871",
     "source": "pont",
@@ -8072,7 +8072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075243",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603644965",
     "source": "pont",
@@ -8108,7 +8108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1583651",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617767290",
     "source": "pont",
@@ -8142,7 +8142,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3859448",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-702214830",
     "source": "pont",
@@ -8175,7 +8175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13579892",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-657637166",
     "source": "pont",
@@ -8217,7 +8217,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9416371",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643930698",
     "source": "pont",
@@ -8251,7 +8251,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7681101",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-693122002",
     "source": "pont",
@@ -8276,7 +8276,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-1090",
     "sourceUrl": "https://pont.uz/product/12854306",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617507150",
     "source": "pont",
@@ -8312,7 +8312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3814300",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655380812",
     "source": "pont",
@@ -8337,7 +8337,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/9148285",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601954463",
     "source": "pont",
@@ -8379,7 +8379,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299122",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620075718",
     "source": "pont",
@@ -8421,7 +8421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4264229",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613537959",
     "source": "pont",
@@ -8467,7 +8467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3156797",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1051A064-103",
     "source": "pont",
@@ -8584,7 +8584,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693132395",
     "source": "pont",
@@ -8609,7 +8609,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-1090 V1 White Silver",
     "sourceUrl": "https://pont.uz/product/12855518",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788382014",
     "source": "pont",
@@ -8650,7 +8650,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18877040",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-869955948",
     "source": "pont",
@@ -8698,7 +8698,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23833927",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1012B359-020",
     "source": "pont",
@@ -8768,7 +8768,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627006851",
     "source": "pont",
@@ -8807,7 +8807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5427632",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601214218",
     "source": "pont",
@@ -8839,7 +8839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1176397",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613147831",
     "source": "pont",
@@ -8867,7 +8867,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3102915",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-711756221",
     "source": "pont",
@@ -8892,7 +8892,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/14212951",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624652218",
     "source": "pont",
@@ -8939,7 +8939,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4988074",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635289967",
     "source": "pont",
@@ -8981,7 +8981,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6591471",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615784026",
     "source": "pont",
@@ -9029,7 +9029,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3503785",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607155302",
     "source": "pont",
@@ -9069,7 +9069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2088177",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618439718",
     "source": "pont",
@@ -9104,7 +9104,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3981456",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-712557377",
     "source": "pont",
@@ -9129,7 +9129,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8 Carbon Black",
     "sourceUrl": "https://pont.uz/product/14249971",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654143674",
     "source": "pont",
@@ -9154,7 +9154,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Nova Surge 2 Low",
     "sourceUrl": "https://pont.uz/product/8985800",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778568795",
     "source": "pont",
@@ -9201,7 +9201,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18234585",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1201A657-300",
     "source": "pont",
@@ -9333,7 +9333,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657076749",
     "source": "pont",
@@ -9369,7 +9369,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9334514",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620105136",
     "source": "pont",
@@ -9411,7 +9411,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4256339",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-728431418",
     "source": "pont",
@@ -9455,7 +9455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15160393",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1021A388-100",
     "source": "pont",
@@ -9580,7 +9580,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-728103413",
     "source": "pont",
@@ -9620,7 +9620,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15144606",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707030319",
     "source": "pont",
@@ -9645,7 +9645,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4 Brown",
     "sourceUrl": "https://pont.uz/product/13901192",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1013A137-400",
     "source": "pont",
@@ -9750,7 +9750,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656241834",
     "source": "pont",
@@ -9794,7 +9794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9243144",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603078488",
     "source": "pont",
@@ -9819,7 +9819,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 7",
     "sourceUrl": "https://pont.uz/product/1493293",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620073659",
     "source": "pont",
@@ -9844,7 +9844,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS FB1-S Gel-Preleus White Grey Red",
     "sourceUrl": "https://pont.uz/product/4263494",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1051A064-101",
     "source": "pont",
@@ -9956,7 +9956,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619701798",
     "source": "pont",
@@ -9996,7 +9996,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4195092",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632942348",
     "source": "pont",
@@ -10021,7 +10021,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Fuse OG White Red",
     "sourceUrl": "https://pont.uz/product/6324033",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626868180",
     "source": "pont",
@@ -10060,7 +10060,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5402427",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-795454167",
     "source": "pont",
@@ -10095,7 +10095,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19322425",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619811793",
     "source": "pont",
@@ -10125,7 +10125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4195095",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620073357",
     "source": "pont",
@@ -10153,7 +10153,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4263462",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-693970331",
     "source": "pont",
@@ -10191,7 +10191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12983237",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628228565",
     "source": "pont",
@@ -10238,7 +10238,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5602661",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-667018442",
     "source": "pont",
@@ -10288,7 +10288,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10762687",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600509218",
     "source": "pont",
@@ -10322,7 +10322,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1073375",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B831-250",
     "source": "pont",
@@ -10422,7 +10422,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712710973",
     "source": "pont",
@@ -10449,7 +10449,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14261684",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-652654658",
     "source": "pont",
@@ -10481,7 +10481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8800227",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-639126549",
     "source": "pont",
@@ -10506,7 +10506,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/7092378",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618781077",
     "source": "pont",
@@ -10531,7 +10531,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Court MZ White Grey",
     "sourceUrl": "https://pont.uz/product/4043532",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718373125",
     "source": "pont",
@@ -10556,7 +10556,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2000 13 Black White",
     "sourceUrl": "https://pont.uz/product/14601999",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635289950",
     "source": "pont",
@@ -10598,7 +10598,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6591468",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-659413542",
     "source": "pont",
@@ -10630,7 +10630,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9626219",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603632828",
     "source": "pont",
@@ -10675,7 +10675,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1582317",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600987213",
     "source": "pont",
@@ -10714,7 +10714,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1142570",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600524289",
     "source": "pont",
@@ -10754,7 +10754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075288",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-772299712",
     "source": "pont",
@@ -10796,7 +10796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17890150",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662678415",
     "source": "pont",
@@ -10843,7 +10843,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10314337",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625618537",
     "source": "pont",
@@ -10868,7 +10868,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Sonoma SE",
     "sourceUrl": "https://pont.uz/product/5173121",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633469434",
     "source": "pont",
@@ -10896,7 +10896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6384079",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654148172",
     "source": "pont",
@@ -10921,7 +10921,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Beyond White Black",
     "sourceUrl": "https://pont.uz/product/8994964",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629093340",
     "source": "pont",
@@ -10946,7 +10946,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "COSTS x Asics Gel-Lyte 3 Brown Tan",
     "sourceUrl": "https://pont.uz/product/5731357",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707034008",
     "source": "pont",
@@ -10971,7 +10971,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/13901355",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640110150",
     "source": "pont",
@@ -11015,7 +11015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7204735",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A275-022",
     "source": "pont",
@@ -11152,7 +11152,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604523462",
     "source": "pont",
@@ -11191,7 +11191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1718947",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620076325",
     "source": "pont",
@@ -11233,7 +11233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4264377",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605158524",
     "source": "pont",
@@ -11280,7 +11280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1813216",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655109238",
     "source": "pont",
@@ -11327,7 +11327,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9121047",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602436723",
     "source": "pont",
@@ -11352,7 +11352,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/1385627",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625952706",
     "source": "pont",
@@ -11400,7 +11400,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5232022",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628229702",
     "source": "pont",
@@ -11447,7 +11447,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5602828",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637149972",
     "source": "pont",
@@ -11495,7 +11495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6823499",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653100195",
     "source": "pont",
@@ -11529,7 +11529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8861136",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617809057",
     "source": "pont",
@@ -11571,7 +11571,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3866823",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-693147562",
     "source": "pont",
@@ -11596,7 +11596,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Truck",
     "sourceUrl": "https://pont.uz/product/12856551",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634128043",
     "source": "pont",
@@ -11629,7 +11629,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6459113",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619702267",
     "source": "pont",
@@ -11676,7 +11676,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4205566",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-619000065",
     "source": "pont",
@@ -11715,7 +11715,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4088218",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-624763781",
     "source": "pont",
@@ -11762,7 +11762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5026822",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-729639024",
     "source": "pont",
@@ -11811,7 +11811,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15220148",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653106853",
     "source": "pont",
@@ -11858,7 +11858,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8861779",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-656428333",
     "source": "pont",
@@ -11886,7 +11886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9265644",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-867504573",
     "source": "pont",
@@ -11932,7 +11932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23726015",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611881060",
     "source": "pont",
@@ -11973,7 +11973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2893291",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1201A838-001",
     "source": "pont",
@@ -12090,7 +12090,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788383156",
     "source": "pont",
@@ -12115,7 +12115,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/18877155",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610419862",
     "source": "pont",
@@ -12140,7 +12140,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "KIKO KOSTADINOV x Asics GEL-Nimbus 9 UB3-S",
     "sourceUrl": "https://pont.uz/product/2675897",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627007894",
     "source": "pont",
@@ -12180,7 +12180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5427948",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-649023349",
     "source": "pont",
@@ -12205,7 +12205,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 9 Black Silver",
     "sourceUrl": "https://pont.uz/product/8250008",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797050741",
     "source": "pont",
@@ -12249,7 +12249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19410121",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605513044",
     "source": "pont",
@@ -12295,7 +12295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1864487",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612122773",
     "source": "pont",
@@ -12342,7 +12342,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2933469",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-772024174",
     "source": "pont",
@@ -12387,7 +12387,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17876343",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628269159",
     "source": "pont",
@@ -12419,7 +12419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5608498",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628362246",
     "source": "pont",
@@ -12459,7 +12459,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5622054",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617811103",
     "source": "pont",
@@ -12502,7 +12502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3867092",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-673708309",
     "source": "pont",
@@ -12527,7 +12527,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V2 Sakura Pink",
     "sourceUrl": "https://pont.uz/product/11312482",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-774222895",
     "source": "pont",
@@ -12552,7 +12552,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2160 White Pure Silver",
     "sourceUrl": "https://pont.uz/product/17994178",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630634223",
     "source": "pont",
@@ -12596,7 +12596,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5969840",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600986468",
     "source": "pont",
@@ -12635,7 +12635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1142479",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-684164649",
     "source": "pont",
@@ -12660,7 +12660,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/12103168",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632944164",
     "source": "pont",
@@ -12687,7 +12687,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6324204",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602099019",
     "source": "pont",
@@ -12726,7 +12726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1322551",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-606893777",
     "source": "pont",
@@ -12770,7 +12770,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2063576",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-692641034",
     "source": "pont",
@@ -12807,7 +12807,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12813036",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-795451158",
     "source": "pont",
@@ -12832,7 +12832,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Aaron 2.0 Silver",
     "sourceUrl": "https://pont.uz/product/19322270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A405-020",
     "source": "pont",
@@ -12917,7 +12917,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712557057",
     "source": "pont",
@@ -12947,7 +12947,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14249827",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619698171",
     "source": "pont",
@@ -12988,7 +12988,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4195089",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610245669",
     "source": "pont",
@@ -13031,7 +13031,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2645977",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612063720",
     "source": "pont",
@@ -13078,7 +13078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2923555",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609737096",
     "source": "pont",
@@ -13112,7 +13112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2554882",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-818099910",
     "source": "pont",
@@ -13157,7 +13157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20901879",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617628291",
     "source": "pont",
@@ -13182,7 +13182,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4",
     "sourceUrl": "https://pont.uz/product/3833588",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610553515",
     "source": "pont",
@@ -13222,7 +13222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2699156",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-686353679",
     "source": "pont",
@@ -13247,7 +13247,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Court Mz 2.0 Beige",
     "sourceUrl": "https://pont.uz/product/12317336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613268975",
     "source": "pont",
@@ -13277,7 +13277,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3122596",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-781006466",
     "source": "pont",
@@ -13311,7 +13311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18413025",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-693141093",
     "source": "pont",
@@ -13336,7 +13336,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR",
     "sourceUrl": "https://pont.uz/product/12856104",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628362199",
     "source": "pont",
@@ -13378,7 +13378,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5622051",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-833933758",
     "source": "pont",
@@ -13426,7 +13426,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21748134",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1201A838-102",
     "source": "pont",
@@ -13537,7 +13537,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-810389333",
     "source": "pont",
@@ -13583,7 +13583,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20533274",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630514519",
     "source": "pont",
@@ -13622,7 +13622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5953846",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619803892",
     "source": "pont",
@@ -13664,7 +13664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4221522",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-659881143",
     "source": "pont",
@@ -13711,7 +13711,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9678367",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1051A064-005",
     "source": "pont",
@@ -13823,7 +13823,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626803423",
     "source": "pont",
@@ -13866,7 +13866,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5395164",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A175-100",
     "source": "pont",
@@ -13971,7 +13971,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665596755",
     "source": "pont",
@@ -14018,7 +14018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10660295",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655408529",
     "source": "pont",
@@ -14064,7 +14064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9151079",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600897670",
     "source": "pont",
@@ -14103,7 +14103,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1127935",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-660129707",
     "source": "pont",
@@ -14128,7 +14128,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 8",
     "sourceUrl": "https://pont.uz/product/9715774",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618625703",
     "source": "pont",
@@ -14170,7 +14170,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4016296",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-657017172",
     "source": "pont",
@@ -14200,7 +14200,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9327735",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601955418",
     "source": "pont",
@@ -14239,7 +14239,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299211",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012B359-101",
     "source": "pont",
@@ -14309,7 +14309,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601954030",
     "source": "pont",
@@ -14351,7 +14351,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299091",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600079143",
     "source": "pont",
@@ -14390,7 +14390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1012535",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626775588",
     "source": "pont",
@@ -14415,7 +14415,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 9 Black Silver",
     "sourceUrl": "https://pont.uz/product/5390950",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644322204",
     "source": "pont",
@@ -14440,7 +14440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Spotlyte Low Black White",
     "sourceUrl": "https://pont.uz/product/7726014",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1053A069-960",
     "source": "pont",
@@ -14555,7 +14555,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-784874502",
     "source": "pont",
@@ -14580,7 +14580,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 6 White Black",
     "sourceUrl": "https://pont.uz/product/18658318",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688479498",
     "source": "pont",
@@ -14605,7 +14605,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4",
     "sourceUrl": "https://pont.uz/product/12496845",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-795458603",
     "source": "pont",
@@ -14630,7 +14630,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Aaron 2.0 White",
     "sourceUrl": "https://pont.uz/product/19322657",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651793791",
     "source": "pont",
@@ -14669,7 +14669,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8591449",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-715211449",
     "source": "pont",
@@ -14708,7 +14708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14425306",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602435926",
     "source": "pont",
@@ -14733,7 +14733,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/1385515",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A418-750",
     "source": "pont",
@@ -14843,7 +14843,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-793569197",
     "source": "pont",
@@ -14872,7 +14872,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19162959",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620255525",
     "source": "pont",
@@ -14906,7 +14906,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4283053",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-673074032",
     "source": "pont",
@@ -14947,7 +14947,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11258661",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-651604853",
     "source": "pont",
@@ -14972,7 +14972,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 9",
     "sourceUrl": "https://pont.uz/product/8565978",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626440349",
     "source": "pont",
@@ -15020,7 +15020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5333881",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-684207993",
     "source": "pont",
@@ -15067,7 +15067,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12106259",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1203A405-103",
     "source": "pont",
@@ -15162,7 +15162,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638030267",
     "source": "pont",
@@ -15187,7 +15187,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Quantum Kinetic",
     "sourceUrl": "https://pont.uz/product/6939612",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-806287333",
     "source": "pont",
@@ -15212,7 +15212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-TASK 4 White Orange",
     "sourceUrl": "https://pont.uz/product/19990552",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628362271",
     "source": "pont",
@@ -15254,7 +15254,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5622050",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783026691",
     "source": "pont",
@@ -15279,7 +15279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR",
     "sourceUrl": "https://pont.uz/product/18535302",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612485302",
     "source": "pont",
@@ -15321,7 +15321,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2993934",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628102371",
     "source": "pont",
@@ -15360,7 +15360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5582960",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638121899",
     "source": "pont",
@@ -15389,7 +15389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6947794",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613674117",
     "source": "pont",
@@ -15416,7 +15416,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3178952",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-702227770",
     "source": "pont",
@@ -15456,7 +15456,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13581025",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-791655603",
     "source": "pont",
@@ -15481,7 +15481,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Trabuco Max 4",
     "sourceUrl": "https://pont.uz/product/19067730",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606581421",
     "source": "pont",
@@ -15508,7 +15508,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2018018",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-720784087",
     "source": "pont",
@@ -15533,7 +15533,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "KIKO KOSTADINOV x Asics GT-2160 UB7-S",
     "sourceUrl": "https://pont.uz/product/14716013",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604082788",
     "source": "pont",
@@ -15581,7 +15581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1652396",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-630720754",
     "source": "pont",
@@ -15606,7 +15606,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4 Beige",
     "sourceUrl": "https://pont.uz/product/5987333",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610123461",
     "source": "pont",
@@ -15649,7 +15649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2622345",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-781395950",
     "source": "pont",
@@ -15674,7 +15674,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS MAGIC SPEED 4 White Black",
     "sourceUrl": "https://pont.uz/product/18443001",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713698824",
     "source": "pont",
@@ -15699,7 +15699,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "TroubleSmile x Asics Gel-Kahana TR V4 Yellow",
     "sourceUrl": "https://pont.uz/product/14339266",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644955602",
     "source": "pont",
@@ -15729,7 +15729,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7801787",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604523607",
     "source": "pont",
@@ -15768,7 +15768,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1718965",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610123573",
     "source": "pont",
@@ -15811,7 +15811,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2622381",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601751721",
     "source": "pont",
@@ -15856,7 +15856,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1263467",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613114022",
     "source": "pont",
@@ -15899,7 +15899,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3096481",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1011B801-002",
     "source": "pont",
@@ -16039,7 +16039,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1201A818-200",
     "source": "pont",
@@ -16181,7 +16181,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612122952",
     "source": "pont",
@@ -16222,7 +16222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2933481",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-697857026",
     "source": "pont",
@@ -16267,7 +16267,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13285855",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645371192",
     "source": "pont",
@@ -16298,7 +16298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7847419",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-796934317",
     "source": "pont",
@@ -16323,7 +16323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/19402340",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1069758215",
     "source": "pont",
@@ -16365,7 +16365,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37571735",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A440-300",
     "source": "pont",
@@ -16492,7 +16492,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600549848",
     "source": "pont",
@@ -16532,7 +16532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1078728",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618721375",
     "source": "pont",
@@ -16579,7 +16579,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4032789",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614268121",
     "source": "pont",
@@ -16626,7 +16626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3278955",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600220343",
     "source": "pont",
@@ -16664,7 +16664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035039",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-761871793",
     "source": "pont",
@@ -16707,7 +16707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17281512",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-774239582",
     "source": "pont",
@@ -16753,7 +16753,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17995065",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783555160",
     "source": "pont",
@@ -16794,7 +16794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18577770",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638093456",
     "source": "pont",
@@ -16822,7 +16822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6945387",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-692661425",
     "source": "pont",
@@ -16847,7 +16847,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Upcourt 6 White Silver",
     "sourceUrl": "https://pont.uz/product/12814992",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615713692",
     "source": "pont",
@@ -16887,7 +16887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3491659",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626521408",
     "source": "pont",
@@ -16932,7 +16932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5347023",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-692563709",
     "source": "pont",
@@ -16957,7 +16957,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1",
     "sourceUrl": "https://pont.uz/product/12806702",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-735766212",
     "source": "pont",
@@ -16982,7 +16982,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 6 White",
     "sourceUrl": "https://pont.uz/product/15620937",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618751150",
     "source": "pont",
@@ -17030,7 +17030,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037013",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613372853",
     "source": "pont",
@@ -17069,7 +17069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3130883",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625063304",
     "source": "pont",
@@ -17113,7 +17113,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5084942",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602435068",
     "source": "pont",
@@ -17148,7 +17148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1385288",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637271056",
     "source": "pont",
@@ -17189,7 +17189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6834435",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624710389",
     "source": "pont",
@@ -17228,7 +17228,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5016226",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-694540849",
     "source": "pont",
@@ -17271,7 +17271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13031855",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-641224401",
     "source": "pont",
@@ -17318,7 +17318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7335697",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600823576",
     "source": "pont",
@@ -17357,7 +17357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1116575",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-872272745",
     "source": "pont",
@@ -17399,7 +17399,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23968035",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616290535",
     "source": "pont",
@@ -17427,7 +17427,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3591563",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-682883152",
     "source": "pont",
@@ -17474,7 +17474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12011051",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-645315923",
     "source": "pont",
@@ -17514,7 +17514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7832966",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606893855",
     "source": "pont",
@@ -17550,7 +17550,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2063590",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-746799354",
     "source": "pont",
@@ -17594,7 +17594,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16359061",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1203A383-020",
     "source": "pont",
@@ -17739,7 +17739,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-911379393",
     "source": "pont",
@@ -17764,7 +17764,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-PICKAX",
     "sourceUrl": "https://pont.uz/product/26110459",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600524782",
     "source": "pont",
@@ -17803,7 +17803,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1075353",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618998639",
     "source": "pont",
@@ -17842,7 +17842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4088061",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-686261887",
     "source": "pont",
@@ -17880,7 +17880,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12317565",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-653100784",
     "source": "pont",
@@ -17927,7 +17927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8861200",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-890944014",
     "source": "pont",
@@ -17962,7 +17962,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25111769",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011A680-002",
     "source": "pont",
@@ -18067,7 +18067,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612122852",
     "source": "pont",
@@ -18106,7 +18106,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2933475",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B772-020",
     "source": "pont",
@@ -18207,7 +18207,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603733125",
     "source": "pont",
@@ -18254,7 +18254,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1596930",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-834358866",
     "source": "pont",
@@ -18302,7 +18302,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21648005",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614268264",
     "source": "pont",
@@ -18349,7 +18349,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3278964",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-684642796",
     "source": "pont",
@@ -18396,7 +18396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12141333",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-631312011",
     "source": "pont",
@@ -18441,7 +18441,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6077938",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-796953078",
     "source": "pont",
@@ -18476,7 +18476,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19405304",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A688-001",
     "source": "pont",
@@ -18598,7 +18598,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618040889",
     "source": "pont",
@@ -18639,7 +18639,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3910519",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1011B550-003",
     "source": "pont",
@@ -18734,7 +18734,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673705187",
     "source": "pont",
@@ -18763,7 +18763,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11312143",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-794114803",
     "source": "pont",
@@ -18788,7 +18788,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1 Forest Green",
     "sourceUrl": "https://pont.uz/product/19199674",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-863983950",
     "source": "pont",
@@ -18836,7 +18836,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23471644",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611943622",
     "source": "pont",
@@ -18867,7 +18867,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2902712",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-776522319",
     "source": "pont",
@@ -18892,7 +18892,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2160 Beige",
     "sourceUrl": "https://pont.uz/product/18103138",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613293339",
     "source": "pont",
@@ -18926,7 +18926,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3126840",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-917274851",
     "source": "pont",
@@ -18951,7 +18951,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-PICKAX",
     "sourceUrl": "https://pont.uz/product/26465604",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643361251",
     "source": "pont",
@@ -18976,7 +18976,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Rocket Blue White",
     "sourceUrl": "https://pont.uz/product/7600967",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601954567",
     "source": "pont",
@@ -19005,7 +19005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299135",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-703495694",
     "source": "pont",
@@ -19051,7 +19051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13663173",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012A978-002",
     "source": "pont",
@@ -19129,7 +19129,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-690739548",
     "source": "pont",
@@ -19160,7 +19160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12659703",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-659856372",
     "source": "pont",
@@ -19198,7 +19198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9675307",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-688826473",
     "source": "pont",
@@ -19237,7 +19237,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12525563",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610506957",
     "source": "pont",
@@ -19272,7 +19272,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2689735",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625428125",
     "source": "pont",
@@ -19297,7 +19297,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Sonoma SE Graphite Grey",
     "sourceUrl": "https://pont.uz/product/5134896",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603113965",
     "source": "pont",
@@ -19339,7 +19339,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1499589",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B109-100",
     "source": "pont",
@@ -19439,7 +19439,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-884481715",
     "source": "pont",
@@ -19464,7 +19464,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Cecilie Bahnsen x Asics Gel-Cumulus 16 Grey Silver",
     "sourceUrl": "https://pont.uz/product/24760653",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1013647872",
     "source": "pont",
@@ -19489,7 +19489,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1",
     "sourceUrl": "https://pont.uz/product/32195388",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797210109",
     "source": "pont",
@@ -19518,7 +19518,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19426244",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B772-023",
     "source": "pont",
@@ -19618,7 +19618,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-683417026",
     "source": "pont",
@@ -19663,7 +19663,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12053151",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617986381",
     "source": "pont",
@@ -19707,7 +19707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3900563",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1072A093-100",
     "source": "pont",
@@ -19829,7 +19829,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613522381",
     "source": "pont",
@@ -19858,7 +19858,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3153801",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B440-002",
     "source": "pont",
@@ -19969,7 +19969,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1065509220",
     "source": "pont",
@@ -20012,7 +20012,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36316041",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617363136",
     "source": "pont",
@@ -20042,7 +20042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3788001",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-688665876",
     "source": "pont",
@@ -20067,7 +20067,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Lyte 5",
     "sourceUrl": "https://pont.uz/product/12514837",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-782360075",
     "source": "pont",
@@ -20092,7 +20092,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Truck",
     "sourceUrl": "https://pont.uz/product/18493947",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619751321",
     "source": "pont",
@@ -20131,7 +20131,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4212185",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778529577",
     "source": "pont",
@@ -20178,7 +20178,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18234653",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627926659",
     "source": "pont",
@@ -20226,7 +20226,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5555543",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613001416",
     "source": "pont",
@@ -20253,7 +20253,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3079662",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612064350",
     "source": "pont",
@@ -20297,7 +20297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2923626",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609051074",
     "source": "pont",
@@ -20331,7 +20331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2424702",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-780004381",
     "source": "pont",
@@ -20367,7 +20367,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18342006",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B328-002",
     "source": "pont",
@@ -20469,7 +20469,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633192644",
     "source": "pont",
@@ -20514,7 +20514,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6340843",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604154959",
     "source": "pont",
@@ -20561,7 +20561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1663397",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644951135",
     "source": "pont",
@@ -20588,7 +20588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7801592",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603180004",
     "source": "pont",
@@ -20635,7 +20635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1510320",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-691260425",
     "source": "pont",
@@ -20662,7 +20662,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12703728",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608122469",
     "source": "pont",
@@ -20703,7 +20703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2251504",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616159768",
     "source": "pont",
@@ -20747,7 +20747,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3567668",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1203A543-002",
     "source": "pont",
@@ -20877,7 +20877,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600726089",
     "source": "pont",
@@ -20902,7 +20902,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Lyte 3 OG Grey",
     "sourceUrl": "https://pont.uz/product/1102466",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643331338",
     "source": "pont",
@@ -20944,7 +20944,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7600995",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778909553",
     "source": "pont",
@@ -20983,7 +20983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18265787",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-727118922",
     "source": "pont",
@@ -21022,7 +21022,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15083985",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-795371497",
     "source": "pont",
@@ -21047,7 +21047,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4",
     "sourceUrl": "https://pont.uz/product/19313990",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625547426",
     "source": "pont",
@@ -21090,7 +21090,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5164734",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-630216872",
     "source": "pont",
@@ -21138,7 +21138,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5911031",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-632363140",
     "source": "pont",
@@ -21182,7 +21182,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6246944",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A129-203",
     "source": "pont",
@@ -21267,7 +21267,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642911114",
     "source": "pont",
@@ -21314,7 +21314,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7543788",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630588950",
     "source": "pont",
@@ -21357,7 +21357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5962665",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1039119384",
     "source": "pont",
@@ -21382,7 +21382,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1 CNY",
     "sourceUrl": "https://pont.uz/product/33828771",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624674941",
     "source": "pont",
@@ -21423,7 +21423,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5005687",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628095667",
     "source": "pont",
@@ -21448,7 +21448,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/5582150",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693439035",
     "source": "pont",
@@ -21491,7 +21491,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12896497",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617884521",
     "source": "pont",
@@ -21533,7 +21533,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3881656",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613449952",
     "source": "pont",
@@ -21576,7 +21576,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3144061",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-834230652",
     "source": "pont",
@@ -21601,7 +21601,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1",
     "sourceUrl": "https://pont.uz/product/21770859",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-690556021",
     "source": "pont",
@@ -21626,7 +21626,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Sonoma 15-50 Black",
     "sourceUrl": "https://pont.uz/product/12643766",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-889855304",
     "source": "pont",
@@ -21664,7 +21664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25056846",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-797206028",
     "source": "pont",
@@ -21693,7 +21693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19426057",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647595717",
     "source": "pont",
@@ -21723,7 +21723,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8098886",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A838-002",
     "source": "pont",
@@ -21814,7 +21814,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712553782",
     "source": "pont",
@@ -21844,7 +21844,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14249303",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626453529",
     "source": "pont",
@@ -21886,7 +21886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5334703",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-716211841",
     "source": "pont",
@@ -21911,7 +21911,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-TWIST Black",
     "sourceUrl": "https://pont.uz/product/14465582",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624773147",
     "source": "pont",
@@ -21952,7 +21952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5028666",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-796971703",
     "source": "pont",
@@ -21993,7 +21993,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19406694",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B441-021",
     "source": "pont",
@@ -22110,7 +22110,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626367659",
     "source": "pont",
@@ -22154,7 +22154,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5321360",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609592162",
     "source": "pont",
@@ -22187,7 +22187,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2526324",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781182651",
     "source": "pont",
@@ -22216,7 +22216,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18427554",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634421138",
     "source": "pont",
@@ -22244,7 +22244,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6493018",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609056878",
     "source": "pont",
@@ -22284,7 +22284,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2425819",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-791741314",
     "source": "pont",
@@ -22330,7 +22330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19071708",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618230254",
     "source": "pont",
@@ -22371,7 +22371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3944805",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643359286",
     "source": "pont",
@@ -22401,7 +22401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7600974",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-883619657",
     "source": "pont",
@@ -22426,7 +22426,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-RESOLUTION X Rose Pink",
     "sourceUrl": "https://pont.uz/product/24629092",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-911386047",
     "source": "pont",
@@ -22451,7 +22451,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-PICKAX",
     "sourceUrl": "https://pont.uz/product/26105101",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616159767",
     "source": "pont",
@@ -22483,7 +22483,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3567669",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-692112052",
     "source": "pont",
@@ -22508,7 +22508,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS MAGIC SPEED 4 Fluorescent Yellow",
     "sourceUrl": "https://pont.uz/product/12692406",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657630068",
     "source": "pont",
@@ -22539,7 +22539,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9415691",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-704854344",
     "source": "pont",
@@ -22564,7 +22564,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS MAGIC SPEED 4",
     "sourceUrl": "https://pont.uz/product/13752762",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-884358825",
     "source": "pont",
@@ -22589,7 +22589,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Sky Elite FF 3",
     "sourceUrl": "https://pont.uz/product/24753914",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600941246",
     "source": "pont",
@@ -22616,7 +22616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1135252",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613112138",
     "source": "pont",
@@ -22660,7 +22660,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3096480",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625734460",
     "source": "pont",
@@ -22705,7 +22705,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5197611",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626343483",
     "source": "pont",
@@ -22751,7 +22751,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5315840",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-668603861",
     "source": "pont",
@@ -22789,7 +22789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10910502",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605904258",
     "source": "pont",
@@ -22830,7 +22830,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1922055",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609194023",
     "source": "pont",
@@ -22860,7 +22860,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2449729",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-657519852",
     "source": "pont",
@@ -22885,7 +22885,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Metaspeed Edge Paris",
     "sourceUrl": "https://pont.uz/product/9401140",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610684198",
     "source": "pont",
@@ -22926,7 +22926,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2718471",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626802448",
     "source": "pont",
@@ -22951,7 +22951,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Spotlyte Low Grey White Black",
     "sourceUrl": "https://pont.uz/product/5395071",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-301074542",
     "source": "pont",
@@ -22976,7 +22976,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Japan S Tiger",
     "sourceUrl": "https://pont.uz/product/50180",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600009685",
     "source": "pont",
@@ -23019,7 +23019,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1001347",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717636002",
     "source": "pont",
@@ -23056,7 +23056,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14559520",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-753446733",
     "source": "pont",
@@ -23081,7 +23081,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "U.Sage x Asics GEL-PICKAX",
     "sourceUrl": "https://pont.uz/product/16765112",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1069753582",
     "source": "pont",
@@ -23106,7 +23106,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS SUPERBLAST 3",
     "sourceUrl": "https://pont.uz/product/37592026",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-674086668",
     "source": "pont",
@@ -23139,7 +23139,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11339737",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A807-001",
     "source": "pont",
@@ -23254,7 +23254,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A475-250",
     "source": "pont",
@@ -23370,7 +23370,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-725506119",
     "source": "pont",
@@ -23404,7 +23404,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14982154",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-660196901",
     "source": "pont",
@@ -23451,7 +23451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9734879",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-865433201",
     "source": "pont",
@@ -23494,7 +23494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23585198",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1203A146-201",
     "source": "pont",
@@ -23579,7 +23579,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645338561",
     "source": "pont",
@@ -23623,7 +23623,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7832964",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-659164721",
     "source": "pont",
@@ -23648,7 +23648,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Exalt 2 White Silver Black",
     "sourceUrl": "https://pont.uz/product/9603827",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-867549639",
     "source": "pont",
@@ -23696,7 +23696,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23712811",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-679563916",
     "source": "pont",
@@ -23743,7 +23743,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11746313",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-779844317",
     "source": "pont",
@@ -23772,7 +23772,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18324130",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600892505",
     "source": "pont",
@@ -23797,7 +23797,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/1127181",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781622295",
     "source": "pont",
@@ -23822,7 +23822,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/18461967",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-712562252",
     "source": "pont",
@@ -23854,7 +23854,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14250318",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619250418",
     "source": "pont",
@@ -23879,7 +23879,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Jolt 4",
     "sourceUrl": "https://pont.uz/product/4132645",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-377712542",
     "source": "pont",
@@ -23918,7 +23918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/62953",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602436045",
     "source": "pont",
@@ -23955,7 +23955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1384890",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1024307264",
     "source": "pont",
@@ -23998,7 +23998,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32902654",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-642490267",
     "source": "pont",
@@ -24030,7 +24030,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7504635",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638209424",
     "source": "pont",
@@ -24069,7 +24069,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6955419",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602435194",
     "source": "pont",
@@ -24108,7 +24108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1385317",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608754180",
     "source": "pont",
@@ -24143,7 +24143,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2374791",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634127908",
     "source": "pont",
@@ -24168,7 +24168,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2160 NS Black",
     "sourceUrl": "https://pont.uz/product/6459091",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1063A070-300",
     "source": "pont",
@@ -24275,7 +24275,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602633801",
     "source": "pont",
@@ -24318,7 +24318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1419961",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710623456",
     "source": "pont",
@@ -24346,7 +24346,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14141793",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691582059",
     "source": "pont",
@@ -24375,7 +24375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12733064",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-656883414",
     "source": "pont",
@@ -24400,7 +24400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "KIKO KOSTADINOV x MARC JACOBS x Asics Gel-Lokros Purple Pink",
     "sourceUrl": "https://pont.uz/product/9307869",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-791736306",
     "source": "pont",
@@ -24438,7 +24438,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19071443",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617230868",
     "source": "pont",
@@ -24465,7 +24465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3763101",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-653518925",
     "source": "pont",
@@ -24507,7 +24507,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8922957",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1021A475-021",
     "source": "pont",
@@ -24618,7 +24618,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1202A022-100",
     "source": "pont",
@@ -24699,7 +24699,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608586846",
     "source": "pont",
@@ -24726,7 +24726,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44264",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618766206",
     "source": "pont",
@@ -24751,7 +24751,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux",
     "sourceUrl": "https://pont.uz/product/4040901",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012B359-104",
     "source": "pont",
@@ -24821,7 +24821,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641212669",
     "source": "pont",
@@ -24863,7 +24863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7335728",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611999279",
     "source": "pont",
@@ -24898,7 +24898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2911691",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609242209",
     "source": "pont",
@@ -24942,7 +24942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2457018",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611005044",
     "source": "pont",
@@ -24967,7 +24967,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Metaspeed Sky+",
     "sourceUrl": "https://pont.uz/product/2763267",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642127098",
     "source": "pont",
@@ -24992,7 +24992,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4 Beige Black",
     "sourceUrl": "https://pont.uz/product/7456154",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605120850",
     "source": "pont",
@@ -25017,7 +25017,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Spotlyte",
     "sourceUrl": "https://pont.uz/product/1808693",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-445704557",
     "source": "pont",
@@ -25061,7 +25061,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74285",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-788385081",
     "source": "pont",
@@ -25103,7 +25103,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18877375",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-641209856",
     "source": "pont",
@@ -25151,7 +25151,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7336664",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B004-407",
     "source": "pont",
@@ -25257,7 +25257,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-789306327",
     "source": "pont",
@@ -25296,7 +25296,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18943005",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620549309",
     "source": "pont",
@@ -25335,7 +25335,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4333767",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-688775958",
     "source": "pont",
@@ -25360,7 +25360,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-1000 13 Black",
     "sourceUrl": "https://pont.uz/product/12521617",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717971426",
     "source": "pont",
@@ -25385,7 +25385,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2000 13 Black",
     "sourceUrl": "https://pont.uz/product/14580904",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637144997",
     "source": "pont",
@@ -25433,7 +25433,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6822843",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1191A310-301",
     "source": "pont",
@@ -25546,7 +25546,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788402512",
     "source": "pont",
@@ -25586,7 +25586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18879145",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603940926",
     "source": "pont",
@@ -25611,7 +25611,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS River CS White Gold",
     "sourceUrl": "https://pont.uz/product/1630438",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1021A184-001",
     "source": "pont",
@@ -25702,7 +25702,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B646-020(Team80-男款暗夜薄雾)",
     "source": "pont",
@@ -25783,7 +25783,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611042578",
     "source": "pont",
@@ -25808,7 +25808,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "KIKO KOSTADINOV x Asics Gel-Sonoma 15-50 HS4-S GTX",
     "sourceUrl": "https://pont.uz/product/2768887",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-885004572",
     "source": "pont",
@@ -25848,7 +25848,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24830210",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627671918",
     "source": "pont",
@@ -25887,7 +25887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5524163",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-612122917",
     "source": "pont",
@@ -25927,7 +25927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2933479",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-888028993",
     "source": "pont",
@@ -25952,7 +25952,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1 White Silver",
     "sourceUrl": "https://pont.uz/product/24976557",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-660194516",
     "source": "pont",
@@ -26000,7 +26000,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9734506",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623047478",
     "source": "pont",
@@ -26033,7 +26033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4729668",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-649198960",
     "source": "pont",
@@ -26058,7 +26058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Resolution 9 White Black",
     "sourceUrl": "https://pont.uz/product/8266876",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639953525",
     "source": "pont",
@@ -26086,7 +26086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7186954",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-624768660",
     "source": "pont",
@@ -26125,7 +26125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5027603",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611879986",
     "source": "pont",
@@ -26150,7 +26150,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Patriot 13",
     "sourceUrl": "https://pont.uz/product/2893160",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609246415",
     "source": "pont",
@@ -26198,7 +26198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2457400",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619594022",
     "source": "pont",
@@ -26243,7 +26243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4185758",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609294643",
     "source": "pont",
@@ -26268,7 +26268,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Metaspeed Sky",
     "sourceUrl": "https://pont.uz/product/2468389",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602148536",
     "source": "pont",
@@ -26312,7 +26312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1333685",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-794651533",
     "source": "pont",
@@ -26357,7 +26357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19274228",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-778684637",
     "source": "pont",
@@ -26388,7 +26388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18255194",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610486193",
     "source": "pont",
@@ -26415,7 +26415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2685997",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-812532885",
     "source": "pont",
@@ -26455,7 +26455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20697294",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-688704212",
     "source": "pont",
@@ -26493,7 +26493,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12517016",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626300764",
     "source": "pont",
@@ -26518,7 +26518,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2160 White Silver Green",
     "sourceUrl": "https://pont.uz/product/5298569",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603655148",
     "source": "pont",
@@ -26543,7 +26543,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4 Grey Gold",
     "sourceUrl": "https://pont.uz/product/1584454",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-844597255",
     "source": "pont",
@@ -26590,7 +26590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22377616",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617389134",
     "source": "pont",
@@ -26633,7 +26633,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3792514",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601026240",
     "source": "pont",
@@ -26678,7 +26678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1148684",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-797450606",
     "source": "pont",
@@ -26703,7 +26703,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1 Haven X Black",
     "sourceUrl": "https://pont.uz/product/19457343",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718322203",
     "source": "pont",
@@ -26730,7 +26730,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14599011",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A291-500",
     "source": "pont",
@@ -26855,7 +26855,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659878545",
     "source": "pont",
@@ -26902,7 +26902,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9678076",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-884381635",
     "source": "pont",
@@ -26937,7 +26937,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24634909",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B486-301",
     "source": "pont",
@@ -27022,7 +27022,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699306372",
     "source": "pont",
@@ -27053,7 +27053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13371029",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-702201080",
     "source": "pont",
@@ -27078,7 +27078,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 6 White Black",
     "sourceUrl": "https://pont.uz/product/13578862",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615784489",
     "source": "pont",
@@ -27103,7 +27103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Lyte 3 OG White",
     "sourceUrl": "https://pont.uz/product/3503913",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647290019",
     "source": "pont",
@@ -27151,7 +27151,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8069903",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632747665",
     "source": "pont",
@@ -27182,7 +27182,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6299335",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634197128",
     "source": "pont",
@@ -27207,7 +27207,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 8",
     "sourceUrl": "https://pont.uz/product/6469202",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634675592",
     "source": "pont",
@@ -27244,7 +27244,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6524021",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-795457493",
     "source": "pont",
@@ -27269,7 +27269,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Aaron 2.0",
     "sourceUrl": "https://pont.uz/product/19322587",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642119152",
     "source": "pont",
@@ -27294,7 +27294,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4 Silver Black",
     "sourceUrl": "https://pont.uz/product/7454226",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687405897",
     "source": "pont",
@@ -27333,7 +27333,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12412916",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-706936213",
     "source": "pont",
@@ -27358,7 +27358,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/13894425",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800484357",
     "source": "pont",
@@ -27395,7 +27395,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19650229",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A584-100",
     "source": "pont",
@@ -27512,7 +27512,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-795230776",
     "source": "pont",
@@ -27552,7 +27552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19302325",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-690290426",
     "source": "pont",
@@ -27581,7 +27581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12622650",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622030459",
     "source": "pont",
@@ -27627,7 +27627,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4559876",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1021A492-001",
     "source": "pont",
@@ -27719,7 +27719,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602213031",
     "source": "pont",
@@ -27746,7 +27746,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1345943",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691348152",
     "source": "pont",
@@ -27771,7 +27771,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Excite 10",
     "sourceUrl": "https://pont.uz/product/12711403",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777561698",
     "source": "pont",
@@ -27816,7 +27816,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18187717",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-687390514",
     "source": "pont",
@@ -27856,7 +27856,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12411858",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604156715",
     "source": "pont",
@@ -27883,7 +27883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1663632",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610123711",
     "source": "pont",
@@ -27910,7 +27910,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2622429",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626958988",
     "source": "pont",
@@ -27935,7 +27935,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend Cn",
     "sourceUrl": "https://pont.uz/product/5419178",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-660199405",
     "source": "pont",
@@ -27983,7 +27983,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9735381",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-898531034",
     "source": "pont",
@@ -28025,7 +28025,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25522184",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630634231",
     "source": "pont",
@@ -28070,7 +28070,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5969838",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-694089168",
     "source": "pont",
@@ -28108,7 +28108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12993034",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622777414",
     "source": "pont",
@@ -28149,7 +28149,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4688889",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-950118261",
     "source": "pont",
@@ -28191,7 +28191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28110788",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-656447885",
     "source": "pont",
@@ -28216,7 +28216,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "KIKO KOSTADINOV x Asics UB6-S GT-2160",
     "sourceUrl": "https://pont.uz/product/9267599",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-810355321",
     "source": "pont",
@@ -28254,7 +28254,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20563100",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1051A080-600",
     "source": "pont",
@@ -28361,7 +28361,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698726752",
     "source": "pont",
@@ -28392,7 +28392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13330002",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-630143352",
     "source": "pont",
@@ -28440,7 +28440,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5890137",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-731924510",
     "source": "pont",
@@ -28480,7 +28480,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15380654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1202A346-020",
     "source": "pont",
@@ -28555,7 +28555,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618769724",
     "source": "pont",
@@ -28594,7 +28594,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4041629",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-785293351",
     "source": "pont",
@@ -28624,7 +28624,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18631887",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619753546",
     "source": "pont",
@@ -28653,7 +28653,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4212787",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-788385699",
     "source": "pont",
@@ -28689,7 +28689,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18877440",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-797107885",
     "source": "pont",
@@ -28737,7 +28737,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19418436",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-890841660",
     "source": "pont",
@@ -28768,7 +28768,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25134617",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-247836589",
     "source": "pont",
@@ -28793,7 +28793,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS JAPAN S",
     "sourceUrl": "https://pont.uz/product/41307",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-808140404",
     "source": "pont",
@@ -28818,7 +28818,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-NUNOBIKI White",
     "sourceUrl": "https://pont.uz/product/20428404",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655629685",
     "source": "pont",
@@ -28868,7 +28868,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9178171",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618039311",
     "source": "pont",
@@ -28895,7 +28895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3910271",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-855745819",
     "source": "pont",
@@ -28939,7 +28939,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22989091",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-877997860",
     "source": "pont",
@@ -28964,7 +28964,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Cumulus 16 Beige Black",
     "sourceUrl": "https://pont.uz/product/24362202",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625355030",
     "source": "pont",
@@ -29011,7 +29011,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5135998",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604364925",
     "source": "pont",
@@ -29051,7 +29051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1694839",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613223047",
     "source": "pont",
@@ -29096,7 +29096,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3116266",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1041A370-401",
     "source": "pont",
@@ -29231,7 +29231,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-141150565",
     "source": "pont",
@@ -29274,7 +29274,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23526",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608801310",
     "source": "pont",
@@ -29313,7 +29313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2384281",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650067416",
     "source": "pont",
@@ -29350,7 +29350,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8388691",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619001993",
     "source": "pont",
@@ -29375,7 +29375,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux CN",
     "sourceUrl": "https://pont.uz/product/4088682",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-300732542",
     "source": "pont",
@@ -29419,7 +29419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/50123",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603390995",
     "source": "pont",
@@ -29462,7 +29462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1545293",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628245409",
     "source": "pont",
@@ -29487,7 +29487,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Matcontrol 3 Black Red",
     "sourceUrl": "https://pont.uz/product/5595853",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1201A789-001黑",
     "source": "pont",
@@ -29583,7 +29583,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734876919",
     "source": "pont",
@@ -29608,7 +29608,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 6 Grey Green",
     "sourceUrl": "https://pont.uz/product/15580827",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602436542",
     "source": "pont",
@@ -29633,7 +29633,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4",
     "sourceUrl": "https://pont.uz/product/1385604",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637148732",
     "source": "pont",
@@ -29681,7 +29681,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6823350",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1041A223-104",
     "source": "pont",
@@ -29781,7 +29781,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1201A822-102",
     "source": "pont",
@@ -29923,7 +29923,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617971698",
     "source": "pont",
@@ -29962,7 +29962,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3897865",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-613674491",
     "source": "pont",
@@ -29991,7 +29991,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3178983",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-717290754",
     "source": "pont",
@@ -30032,7 +30032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14532867",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616320636",
     "source": "pont",
@@ -30067,7 +30067,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3596845",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627289883",
     "source": "pont",
@@ -30107,7 +30107,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5471700",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-928525346",
     "source": "pont",
@@ -30149,7 +30149,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27029238",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-955205002",
     "source": "pont",
@@ -30174,7 +30174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS SKY ELITE FF MT 3",
     "sourceUrl": "https://pont.uz/product/28339604",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644563671",
     "source": "pont",
@@ -30199,7 +30199,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Sonoma 15-50 Beige",
     "sourceUrl": "https://pont.uz/product/7760591",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628362333",
     "source": "pont",
@@ -30224,7 +30224,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V2 \"Moon Pack\"",
     "sourceUrl": "https://pont.uz/product/5622056",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608295928",
     "source": "pont",
@@ -30272,7 +30272,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2286560",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628354706",
     "source": "pont",
@@ -30297,7 +30297,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Quantum Kinetic Silver Brown",
     "sourceUrl": "https://pont.uz/product/5621005",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797266929",
     "source": "pont",
@@ -30322,7 +30322,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-TRABUCO 13 GTX",
     "sourceUrl": "https://pont.uz/product/19430442",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624773985",
     "source": "pont",
@@ -30364,7 +30364,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5028871",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611790951",
     "source": "pont",
@@ -30396,7 +30396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2879755",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-685127929",
     "source": "pont",
@@ -30440,7 +30440,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12181862",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-688695036",
     "source": "pont",
@@ -30471,7 +30471,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12516524",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-718277976",
     "source": "pont",
@@ -30512,7 +30512,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14597056",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610001447",
     "source": "pont",
@@ -30541,7 +30541,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2601456",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A783-020",
     "source": "pont",
@@ -30668,7 +30668,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618752379",
     "source": "pont",
@@ -30716,7 +30716,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037230",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600384233",
     "source": "pont",
@@ -30741,7 +30741,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Nandi 360 Black Yellow Green",
     "sourceUrl": "https://pont.uz/product/1057140",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-728851726",
     "source": "pont",
@@ -30785,7 +30785,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15177448",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783281262",
     "source": "pont",
@@ -30810,7 +30810,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Spotlyte GAT Black",
     "sourceUrl": "https://pont.uz/product/18549824",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649182729",
     "source": "pont",
@@ -30838,7 +30838,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8264741",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1203A168-002",
     "source": "pont",
@@ -30928,7 +30928,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693401236",
     "source": "pont",
@@ -30953,7 +30953,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Spotlyte Beige",
     "sourceUrl": "https://pont.uz/product/12893607",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628841145",
     "source": "pont",
@@ -30987,7 +30987,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5689958",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603929565",
     "source": "pont",
@@ -31012,7 +31012,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "SVD x Asics Gel-Lyte 3 обладает следующими особенностями: - Экологически осознанный дизайн с использованием переработанных материалов. - Верх из растительного текстиля, стонвошенного хлопка и льна, с накладками из переработанной замши и кожи. - Язычок и внутренняя подкладка пятки из 100% переработанного ПЭТ и пены из неиспользуемых материалов фабрик ASICS. - Стельки из 100% переработанных пластиковых бутылок. - Шнурки из 100% джута и прочные швы с использованием переработанных волокон ТПУ. - Подошва из натурального латекса с технологией GEL ASICS. - Уникальный дизайн с разделенным язычком для оптимальной посадки и удобства надевания. - Вдохновлен традиционным японским ремесленным мастерством и символом инь-ян. - Предназначен для тех, кто ценит устойчивость и экологичность в моде.",
     "sourceUrl": "https://pont.uz/product/1628690",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693146348",
     "source": "pont",
@@ -31050,7 +31050,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12856473",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-678928743",
     "source": "pont",
@@ -31092,7 +31092,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11690559",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799024384",
     "source": "pont",
@@ -31129,7 +31129,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19553041",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626671053",
     "source": "pont",
@@ -31158,7 +31158,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5347191",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1201A050-021",
     "source": "pont",
@@ -31283,7 +31283,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618209061",
     "source": "pont",
@@ -31308,7 +31308,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR",
     "sourceUrl": "https://pont.uz/product/3940795",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-884318048",
     "source": "pont",
@@ -31337,7 +31337,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24782274",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B048-002",
     "source": "pont",
@@ -31437,7 +31437,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603654519",
     "source": "pont",
@@ -31462,7 +31462,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Pulse 11 Blue Gold",
     "sourceUrl": "https://pont.uz/product/1584374",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626298893",
     "source": "pont",
@@ -31487,7 +31487,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2160",
     "sourceUrl": "https://pont.uz/product/5298056",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634765236",
     "source": "pont",
@@ -31524,7 +31524,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6534983",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625433301",
     "source": "pont",
@@ -31570,7 +31570,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5134893",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-690311694",
     "source": "pont",
@@ -31595,7 +31595,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Resolution 9 White Blue",
     "sourceUrl": "https://pont.uz/product/12624468",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628541847",
     "source": "pont",
@@ -31627,7 +31627,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5647736",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621410508",
     "source": "pont",
@@ -31656,7 +31656,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4466721",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1203A412-200",
     "source": "pont",
@@ -31783,7 +31783,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634765198",
     "source": "pont",
@@ -31822,7 +31822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6534980",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B646-022",
     "source": "pont",
@@ -31916,7 +31916,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616333707",
     "source": "pont",
@@ -31950,7 +31950,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3599193",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-783930211",
     "source": "pont",
@@ -31975,7 +31975,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1 White Grey",
     "sourceUrl": "https://pont.uz/product/18602882",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650855702",
     "source": "pont",
@@ -32002,7 +32002,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8482756",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608992255",
     "source": "pont",
@@ -32042,7 +32042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2413864",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1011B440-404",
     "source": "pont",
@@ -32159,7 +32159,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609586078",
     "source": "pont",
@@ -32192,7 +32192,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2525197",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1203A096-103",
     "source": "pont",
@@ -32305,7 +32305,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-432882631",
     "source": "pont",
@@ -32353,7 +32353,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/72148",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-688757113",
     "source": "pont",
@@ -32378,7 +32378,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Trabuco Max 3",
     "sourceUrl": "https://pont.uz/product/12520265",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012B356-402",
     "source": "pont",
@@ -32453,7 +32453,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-791164745",
     "source": "pont",
@@ -32481,7 +32481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19040059",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601451793",
     "source": "pont",
@@ -32520,7 +32520,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1213367",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-882960551",
     "source": "pont",
@@ -32560,7 +32560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24658080",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654127769",
     "source": "pont",
@@ -32587,7 +32587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8992445",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707041466",
     "source": "pont",
@@ -32612,7 +32612,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4",
     "sourceUrl": "https://pont.uz/product/13901837",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-437268565",
     "source": "pont",
@@ -32651,7 +32651,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/72879",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-909991891",
     "source": "pont",
@@ -32676,7 +32676,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4 Silver",
     "sourceUrl": "https://pont.uz/product/26017095",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624941437",
     "source": "pont",
@@ -32713,7 +32713,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5062028",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614590858",
     "source": "pont",
@@ -32738,7 +32738,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "MYGE x Asics Gel-Spotlyte Low V2 Khaki",
     "sourceUrl": "https://pont.uz/product/3316295",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-681278015",
     "source": "pont",
@@ -32763,7 +32763,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Kiko Kostadinov x Asics GEL-Quantum Zientzia Black Gold",
     "sourceUrl": "https://pont.uz/product/11885013",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-708239690",
     "source": "pont",
@@ -32788,7 +32788,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/13983101",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-720764750",
     "source": "pont",
@@ -32822,7 +32822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14714079",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603914238",
     "source": "pont",
@@ -32865,7 +32865,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1626482",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B721-001",
     "source": "pont",
@@ -32965,7 +32965,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788393949",
     "source": "pont",
@@ -33007,7 +33007,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18878459",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613811463",
     "source": "pont",
@@ -33041,7 +33041,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3201552",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-814855857",
     "source": "pont",
@@ -33072,7 +33072,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20771981",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-878868755",
     "source": "pont",
@@ -33097,7 +33097,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Quantum Kinetic Brown Beige",
     "sourceUrl": "https://pont.uz/product/24434478",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656453160",
     "source": "pont",
@@ -33122,7 +33122,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Resolution 9 White Yellow",
     "sourceUrl": "https://pont.uz/product/9268001",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1029538356",
     "source": "pont",
@@ -33165,7 +33165,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33215721",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-820579044",
     "source": "pont",
@@ -33190,7 +33190,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Tactic 12 White",
     "sourceUrl": "https://pont.uz/product/21042306",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-890905813",
     "source": "pont",
@@ -33223,7 +33223,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25142046",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618767133",
     "source": "pont",
@@ -33262,7 +33262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4041136",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618228583",
     "source": "pont",
@@ -33287,7 +33287,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 25",
     "sourceUrl": "https://pont.uz/product/3944572",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648593807",
     "source": "pont",
@@ -33314,7 +33314,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8202174",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603180790",
     "source": "pont",
@@ -33339,7 +33339,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Court Trail",
     "sourceUrl": "https://pont.uz/product/1510442",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618393374",
     "source": "pont",
@@ -33364,7 +33364,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 9",
     "sourceUrl": "https://pont.uz/product/3971943",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-830805550",
     "source": "pont",
@@ -33402,7 +33402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21558924",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1071A086-001",
     "source": "pont",
@@ -33503,7 +33503,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609433672",
     "source": "pont",
@@ -33532,7 +33532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2494174",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932458482",
     "source": "pont",
@@ -33572,7 +33572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27267565",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-879070659",
     "source": "pont",
@@ -33597,7 +33597,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Truck",
     "sourceUrl": "https://pont.uz/product/24447327",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634669951",
     "source": "pont",
@@ -33645,7 +33645,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6523506",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626066348",
     "source": "pont",
@@ -33693,7 +33693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5250974",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634548295",
     "source": "pont",
@@ -33736,7 +33736,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6504190",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-710628551",
     "source": "pont",
@@ -33761,7 +33761,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Above the Clouds x Asics GT-2160 Off White",
     "sourceUrl": "https://pont.uz/product/14142129",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601642007",
     "source": "pont",
@@ -33789,7 +33789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1245089",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606079869",
     "source": "pont",
@@ -33814,7 +33814,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Superion 5 Black Pink",
     "sourceUrl": "https://pont.uz/product/1947360",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601955472",
     "source": "pont",
@@ -33853,7 +33853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1299215",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644950417",
     "source": "pont",
@@ -33882,7 +33882,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7801567",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-653663437",
     "source": "pont",
@@ -33922,7 +33922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8943671",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-689703283",
     "source": "pont",
@@ -33966,7 +33966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12572446",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-791609477",
     "source": "pont",
@@ -33999,7 +33999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19046660",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615700168",
     "source": "pont",
@@ -34042,7 +34042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3488986",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612389276",
     "source": "pont",
@@ -34080,7 +34080,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2977096",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-877701979",
     "source": "pont",
@@ -34105,7 +34105,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Aaron 811",
     "sourceUrl": "https://pont.uz/product/24329263",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A095-301",
     "source": "pont",
@@ -34213,7 +34213,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-791858351",
     "source": "pont",
@@ -34259,7 +34259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19079795",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-692215358",
     "source": "pont",
@@ -34290,7 +34290,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12753876",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601954774",
     "source": "pont",
@@ -34315,7 +34315,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-100 TR",
     "sourceUrl": "https://pont.uz/product/1299149",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-722893752",
     "source": "pont",
@@ -34347,7 +34347,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14837645",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650481706",
     "source": "pont",
@@ -34372,7 +34372,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Quantum Kinetic Blue Yellow",
     "sourceUrl": "https://pont.uz/product/8440365",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610583746",
     "source": "pont",
@@ -34397,7 +34397,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Lyte 3 OG",
     "sourceUrl": "https://pont.uz/product/2702886",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788388677",
     "source": "pont",
@@ -34434,7 +34434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18877728",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1012B788-020",
     "source": "pont",
@@ -34509,7 +34509,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-844586786",
     "source": "pont",
@@ -34556,7 +34556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22365516",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-808134091",
     "source": "pont",
@@ -34588,7 +34588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20428335",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609242251",
     "source": "pont",
@@ -34618,7 +34618,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2457021",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-800476014",
     "source": "pont",
@@ -34647,7 +34647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19649592",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-793078813",
     "source": "pont",
@@ -34689,7 +34689,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19145246",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-783517456",
     "source": "pont",
@@ -34714,7 +34714,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8 SP",
     "sourceUrl": "https://pont.uz/product/18575159",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602417337",
     "source": "pont",
@@ -34757,7 +34757,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1382465",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605074900",
     "source": "pont",
@@ -34782,7 +34782,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 4",
     "sourceUrl": "https://pont.uz/product/1801292",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699297283",
     "source": "pont",
@@ -34807,7 +34807,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Metaspeed Edge Paris",
     "sourceUrl": "https://pont.uz/product/13370345",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-794112849",
     "source": "pont",
@@ -34832,7 +34832,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 10.1 Black",
     "sourceUrl": "https://pont.uz/product/19198961",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617965570",
     "source": "pont",
@@ -34871,7 +34871,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3895934",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-775724264",
     "source": "pont",
@@ -34915,7 +34915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18093557",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613265830",
     "source": "pont",
@@ -34940,7 +34940,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 9 Brown",
     "sourceUrl": "https://pont.uz/product/3122143",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634198762",
     "source": "pont",
@@ -34972,7 +34972,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6469487",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691516015",
     "source": "pont",
@@ -35010,7 +35010,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12727261",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-831108398",
     "source": "pont",
@@ -35057,7 +35057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21602928",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-657960081",
     "source": "pont",
@@ -35091,7 +35091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9443037",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B918-103",
     "source": "pont",
@@ -35196,7 +35196,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618226464",
     "source": "pont",
@@ -35238,7 +35238,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3944219",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-806501404",
     "source": "pont",
@@ -35263,7 +35263,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Venture 6 Black",
     "sourceUrl": "https://pont.uz/product/20003812",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617628066",
     "source": "pont",
@@ -35302,7 +35302,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833559",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602766047",
     "source": "pont",
@@ -35341,7 +35341,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1444446",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B004-020",
     "source": "pont",
@@ -35445,7 +35445,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603644621",
     "source": "pont",
@@ -35485,7 +35485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1583604",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601960484",
     "source": "pont",
@@ -35510,7 +35510,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Excite 8 Black White",
     "sourceUrl": "https://pont.uz/product/1300391",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797105732",
     "source": "pont",
@@ -35558,7 +35558,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19418274",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608121938",
     "source": "pont",
@@ -35583,7 +35583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 24",
     "sourceUrl": "https://pont.uz/product/2251459",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620253894",
     "source": "pont",
@@ -35631,7 +35631,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4283081",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613112640",
     "source": "pont",
@@ -35679,7 +35679,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3096479",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616045766",
     "source": "pont",
@@ -35707,7 +35707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3548156",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-684173953",
     "source": "pont",
@@ -35746,7 +35746,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12103925",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1203A315-100",
     "source": "pont",
@@ -35849,7 +35849,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-883333696",
     "source": "pont",
@@ -35898,7 +35898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24678785",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602026632",
     "source": "pont",
@@ -35923,7 +35923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Invade Nova Blue",
     "sourceUrl": "https://pont.uz/product/1310899",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649008476",
     "source": "pont",
@@ -35971,7 +35971,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8248102",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610380939",
     "source": "pont",
@@ -36001,7 +36001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2668832",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618720252",
     "source": "pont",
@@ -36026,7 +36026,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Lyte 5 Brown Black",
     "sourceUrl": "https://pont.uz/product/4032610",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618766557",
     "source": "pont",
@@ -36051,7 +36051,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 7 White",
     "sourceUrl": "https://pont.uz/product/4040989",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630504855",
     "source": "pont",
@@ -36076,7 +36076,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4",
     "sourceUrl": "https://pont.uz/product/5953031",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783582842",
     "source": "pont",
@@ -36112,7 +36112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18579591",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609969149",
     "source": "pont",
@@ -36141,7 +36141,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2596962",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-951766825",
     "source": "pont",
@@ -36189,7 +36189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28183280",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-718369329",
     "source": "pont",
@@ -36218,7 +36218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14601667",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-929021925",
     "source": "pont",
@@ -36260,7 +36260,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27104721",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-857889363",
     "source": "pont",
@@ -36293,7 +36293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23095831",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613175676",
     "source": "pont",
@@ -36332,7 +36332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3107655",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A095-252",
     "source": "pont",
@@ -36440,7 +36440,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-851002068",
     "source": "pont",
@@ -36475,7 +36475,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22732353",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1191A147-001",
     "source": "pont",
@@ -36595,7 +36595,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012B201-500",
     "source": "pont",
@@ -36696,7 +36696,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-H6E4N-0139",
     "source": "pont",
@@ -36784,7 +36784,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788910396",
     "source": "pont",
@@ -36809,7 +36809,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-GAME FF White Silver",
     "sourceUrl": "https://pont.uz/product/18913885",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783591460",
     "source": "pont",
@@ -36845,7 +36845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18580096",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1072A072-402",
     "source": "pont",
@@ -36947,7 +36947,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713156257",
     "source": "pont",
@@ -36991,7 +36991,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14298573",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610413825",
     "source": "pont",
@@ -37023,7 +37023,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2675211",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647703834",
     "source": "pont",
@@ -37059,7 +37059,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8114746",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-932434411",
     "source": "pont",
@@ -37100,7 +37100,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27267406",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707052219",
     "source": "pont",
@@ -37127,7 +37127,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13902447",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-690286750",
     "source": "pont",
@@ -37152,7 +37152,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 9 White Silver",
     "sourceUrl": "https://pont.uz/product/12622374",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-792474860",
     "source": "pont",
@@ -37183,7 +37183,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19113209",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-714584495",
     "source": "pont",
@@ -37208,7 +37208,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Quantum Kinetic Dark Sepia/Black",
     "sourceUrl": "https://pont.uz/product/14390985",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605132893",
     "source": "pont",
@@ -37255,7 +37255,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1810046",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-707024777",
     "source": "pont",
@@ -37291,7 +37291,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13900820",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620071777",
     "source": "pont",
@@ -37318,7 +37318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4263050",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609585278",
     "source": "pont",
@@ -37343,7 +37343,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Contend 1",
     "sourceUrl": "https://pont.uz/product/2524806",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-855914527",
     "source": "pont",
@@ -37384,7 +37384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23007678",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-791906781",
     "source": "pont",
@@ -37429,7 +37429,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19078861",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648337168",
     "source": "pont",
@@ -37476,7 +37476,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8175373",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-812755952",
     "source": "pont",
@@ -37516,7 +37516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20698613",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625526189",
     "source": "pont",
@@ -37550,7 +37550,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5161169",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611078558",
     "source": "pont",
@@ -37592,7 +37592,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2773384",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630368137",
     "source": "pont",
@@ -37619,7 +37619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5913485",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605902890",
     "source": "pont",
@@ -37644,7 +37644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Unpre Ars",
     "sourceUrl": "https://pont.uz/product/1921891",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630359010",
     "source": "pont",
@@ -37669,7 +37669,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Quantum Kinetic",
     "sourceUrl": "https://pont.uz/product/5913497",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620360330",
     "source": "pont",
@@ -37694,7 +37694,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Pulse 12",
     "sourceUrl": "https://pont.uz/product/4305387",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601941247",
     "source": "pont",
@@ -37721,7 +37721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1296557",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-690319021",
     "source": "pont",
@@ -37763,7 +37763,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12625148",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-890991584",
     "source": "pont",
@@ -37796,7 +37796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25129449",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609855622",
     "source": "pont",
@@ -37835,7 +37835,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2576015",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642920646",
     "source": "pont",
@@ -37860,7 +37860,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-NIMBUS 26",
     "sourceUrl": "https://pont.uz/product/7543982",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629923488",
     "source": "pont",
@@ -37891,7 +37891,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5851241",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957251132",
     "source": "pont",
@@ -37932,7 +37932,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27963534",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1011B486-008",
     "source": "pont",
@@ -38039,7 +38039,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-667399853",
     "source": "pont",
@@ -38071,7 +38071,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10781039",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-653663362",
     "source": "pont",
@@ -38106,7 +38106,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8943661",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639658991",
     "source": "pont",
@@ -38135,7 +38135,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7158186",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634604629",
     "source": "pont",
@@ -38181,7 +38181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6508651",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-624770257",
     "source": "pont",
@@ -38222,7 +38222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5027794",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618985796",
     "source": "pont",
@@ -38269,7 +38269,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4085649",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627826424",
     "source": "pont",
@@ -38294,7 +38294,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Hoop V15",
     "sourceUrl": "https://pont.uz/product/5544582",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626840732",
     "source": "pont",
@@ -38319,7 +38319,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-Nimbus 9",
     "sourceUrl": "https://pont.uz/product/5402070",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602434840",
     "source": "pont",
@@ -38360,7 +38360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1385258",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653639446",
     "source": "pont",
@@ -38387,7 +38387,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8941108",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602261674",
     "source": "pont",
@@ -38414,7 +38414,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1354266",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1023A009-500",
     "source": "pont",
@@ -38536,7 +38536,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611687308",
     "source": "pont",
@@ -38580,7 +38580,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2864517",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618102277",
     "source": "pont",
@@ -38626,7 +38626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3920593",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-772385970",
     "source": "pont",
@@ -38666,7 +38666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17894783",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616048868",
     "source": "pont",
@@ -38697,7 +38697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3548117",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-712566960",
     "source": "pont",
@@ -38738,7 +38738,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14250832",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619250400",
     "source": "pont",
@@ -38777,7 +38777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4132643",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1203A213-021",
     "source": "pont",
@@ -38892,7 +38892,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781620265",
     "source": "pont",
@@ -38927,7 +38927,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18461739",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-883463561",
     "source": "pont",
@@ -38952,7 +38952,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS MAGIC SPEED 4 Black",
     "sourceUrl": "https://pont.uz/product/24698560",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1029749477",
     "source": "pont",
@@ -39000,7 +39000,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33244953",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-356928589",
     "source": "pont",
@@ -39040,7 +39040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59489",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604481841",
     "source": "pont",
@@ -39065,7 +39065,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Gmbh x Asics Gel-Nandi 360 Pearl White",
     "sourceUrl": "https://pont.uz/product/1712987",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616333900",
     "source": "pont",
@@ -39090,7 +39090,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "8ON8 x Asics Gel-Spotlyte Low",
     "sourceUrl": "https://pont.uz/product/3599231",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657831265",
     "source": "pont",
@@ -39115,7 +39115,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ENNOY x Asics GEL-Nimbus 9",
     "sourceUrl": "https://pont.uz/product/9439957",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603663538",
     "source": "pont",
@@ -39157,7 +39157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1564368",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1059198443",
     "source": "pont",
@@ -39203,7 +39203,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35047313",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-915217989",
     "source": "pont",
@@ -39233,7 +39233,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26312218",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691407461",
     "source": "pont",
@@ -39266,7 +39266,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12716288",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626648374",
     "source": "pont",
@@ -39293,7 +39293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5347415",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602675855",
     "source": "pont",
@@ -39318,7 +39318,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ANDERSSON BELL x Asics Gel-1090 V1 White Yellow Orange",
     "sourceUrl": "https://pont.uz/product/1428906",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012B518-100",
     "source": "pont",
@@ -39410,7 +39410,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609796951",
     "source": "pont",
@@ -39435,7 +39435,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Flux 4",
     "sourceUrl": "https://pont.uz/product/2566661",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617487435",
     "source": "pont",
@@ -39478,7 +39478,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3810422",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-1042A268-960",
     "source": "pont",
@@ -39593,7 +39593,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605161399",
     "source": "pont",
@@ -39640,7 +39640,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1813787",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B359-021",
     "source": "pont",
@@ -39742,7 +39742,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-809278662",
     "source": "pont",
@@ -39769,7 +39769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20494283",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613992317",
     "source": "pont",
@@ -39796,7 +39796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3230288",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-905809035",
     "source": "pont",
@@ -39821,7 +39821,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V4 Silver Grey Red",
     "sourceUrl": "https://pont.uz/product/25880461",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621371815",
     "source": "pont",
@@ -39868,7 +39868,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461653",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600987090",
     "source": "pont",
@@ -39898,7 +39898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1142553",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-656889515",
     "source": "pont",
@@ -39933,7 +39933,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9308657",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-781071170",
     "source": "pont",
@@ -39958,7 +39958,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS MAGIC SPEED 4",
     "sourceUrl": "https://pont.uz/product/18413958",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609360201",
     "source": "pont",
@@ -39983,7 +39983,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Netburner",
     "sourceUrl": "https://pont.uz/product/2480162",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645365032",
     "source": "pont",
@@ -40012,7 +40012,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7846831",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1011B387-020",
     "source": "pont",
@@ -40107,7 +40107,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778558728",
     "source": "pont",
@@ -40154,7 +40154,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18234650",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612123236",
     "source": "pont",
@@ -40194,7 +40194,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2933513",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-706535941",
     "source": "pont",
@@ -40219,7 +40219,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana 8",
     "sourceUrl": "https://pont.uz/product/13871399",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621595700",
     "source": "pont",
@@ -40261,7 +40261,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4495112",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-713723627",
     "source": "pont",
@@ -40303,7 +40303,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14340658",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788406410",
     "source": "pont",
@@ -40328,7 +40328,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-RESOLUTION X",
     "sourceUrl": "https://pont.uz/product/18879477",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603268470",
     "source": "pont",
@@ -40366,7 +40366,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1525147",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-836766607",
     "source": "pont",
@@ -40399,7 +40399,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21908352",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612827272",
     "source": "pont",
@@ -40435,7 +40435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3049710",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618225340",
     "source": "pont",
@@ -40463,7 +40463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3944074",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-690323761",
     "source": "pont",
@@ -40511,7 +40511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12625535",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626343463",
     "source": "pont",
@@ -40538,7 +40538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5315835",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609617608",
     "source": "pont",
@@ -40578,7 +40578,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2531759",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-882982764",
     "source": "pont",
@@ -40603,7 +40603,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS SUPERBLAST 2 Light Blue",
     "sourceUrl": "https://pont.uz/product/24693411",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-874116274",
     "source": "pont",
@@ -40645,7 +40645,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24080694",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622878968",
     "source": "pont",
@@ -40687,7 +40687,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4705305",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650321958",
     "source": "pont",
@@ -40712,7 +40712,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GEL-NIMBUS 26",
     "sourceUrl": "https://pont.uz/product/8411888",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652575167",
     "source": "pont",
@@ -40737,7 +40737,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS FLYTEFOAM PROPEL",
     "sourceUrl": "https://pont.uz/product/8785110",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1012B506-401",
     "source": "pont",
@@ -40842,7 +40842,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1193A023-400",
     "source": "pont",
@@ -40956,7 +40956,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647200996",
     "source": "pont",
@@ -41005,7 +41005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8062040",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1201A635-001",
     "source": "pont",
@@ -41126,7 +41126,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604204070",
     "source": "pont",
@@ -41168,7 +41168,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1670164",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1011B780-002",
     "source": "pont",
@@ -41307,7 +41307,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-735669706",
     "source": "pont",
@@ -41332,7 +41332,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GELHOOP V16",
     "sourceUrl": "https://pont.uz/product/15616959",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600347586",
     "source": "pont",
@@ -41377,7 +41377,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1052190",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-644849629",
     "source": "pont",
@@ -41402,7 +41402,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Court FF 3 Novak",
     "sourceUrl": "https://pont.uz/product/7793856",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-904024440",
     "source": "pont",
@@ -41440,7 +41440,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25758426",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-811923392",
     "source": "pont",
@@ -41465,7 +41465,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2160 White Blue",
     "sourceUrl": "https://pont.uz/product/20644782",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607810378",
     "source": "pont",
@@ -41501,7 +41501,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2191298",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-704081061",
     "source": "pont",
@@ -41544,7 +41544,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13714321",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600286227",
     "source": "pont",
@@ -41569,7 +41569,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Lyte 3 OG",
     "sourceUrl": "https://pont.uz/product/1044054",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612620703",
     "source": "pont",
@@ -41604,7 +41604,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3018251",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643342852",
     "source": "pont",
@@ -41646,7 +41646,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7600999",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-791862972",
     "source": "pont",
@@ -41693,7 +41693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19081068",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653310310",
     "source": "pont",
@@ -41740,7 +41740,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8877862",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-888520710",
     "source": "pont",
@@ -41773,7 +41773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24991927",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628097404",
     "source": "pont",
@@ -41812,7 +41812,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5582336",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603180856",
     "source": "pont",
@@ -41840,7 +41840,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1510454",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-633469397",
     "source": "pont",
@@ -41865,7 +41865,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Kahana TR V2 Khaki",
     "sourceUrl": "https://pont.uz/product/6384077",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617245172",
     "source": "pont",
@@ -41896,7 +41896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3766771",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602417014",
     "source": "pont",
@@ -41921,7 +41921,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Hoop V13 Black",
     "sourceUrl": "https://pont.uz/product/1382397",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694526737",
     "source": "pont",
@@ -41968,7 +41968,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13031286",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-624936116",
     "source": "pont",
@@ -42008,7 +42008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5061366",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-761777432",
     "source": "pont",
@@ -42049,7 +42049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17274847",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-630357339",
     "source": "pont",
@@ -42081,7 +42081,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5913496",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-898913465",
     "source": "pont",
@@ -42106,7 +42106,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS JAPAN S",
     "sourceUrl": "https://pont.uz/product/25518755",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612175008",
     "source": "pont",
@@ -42137,7 +42137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2942286",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604326360",
     "source": "pont",
@@ -42164,7 +42164,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1688842",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-873321022",
     "source": "pont",
@@ -42204,7 +42204,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24056829",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-781549915",
     "source": "pont",
@@ -42235,7 +42235,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18457352",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1203A865-702",
     "source": "pont",
@@ -42369,7 +42369,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-882453181",
     "source": "pont",
@@ -42396,7 +42396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24629739",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615458246",
     "source": "pont",
@@ -42421,7 +42421,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Sc",
     "sourceUrl": "https://pont.uz/product/3444221",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1201A015-100",
     "source": "pont",
@@ -42511,7 +42511,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-824985829",
     "source": "pont",
@@ -42554,7 +42554,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20881745",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608421314",
     "source": "pont",
@@ -42581,7 +42581,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1185565",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-660158352",
     "source": "pont",
@@ -42618,7 +42618,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9727961",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-639166006",
     "source": "pont",
@@ -42643,7 +42643,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS Gel-Fuse White Green",
     "sourceUrl": "https://pont.uz/product/7097270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649115345",
     "source": "pont",
@@ -42668,7 +42668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "ASICS GT-2000 12",
     "sourceUrl": "https://pont.uz/product/8259237",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-459030980",
     "source": "pont",
@@ -42700,7 +42700,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76506",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601870983",
     "source": "pont",
@@ -42731,7 +42731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1283401",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600600045",
     "source": "pont",
@@ -42764,7 +42764,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1085617",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797160776",
     "source": "pont",
@@ -42796,7 +42796,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19418615",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-796626851",
     "source": "pont",
@@ -42829,5 +42829,5 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19384758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },
+  }
 ];

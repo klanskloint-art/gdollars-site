@@ -26,7 +26,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-G54993",
     "source": "pont",
@@ -57,7 +57,7 @@ window.__GD_FEED_CHUNK__ = [
       }
     },
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-686160339",
     "source": "pont",
@@ -86,7 +86,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-722429641",
     "source": "pont",
@@ -118,7 +118,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620333512",
     "source": "pont",
@@ -150,7 +150,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-EE7018",
     "source": "pont",
@@ -200,7 +200,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604321720",
     "source": "pont",
@@ -232,7 +232,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634155861",
     "source": "pont",
@@ -258,7 +258,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602653335",
     "source": "pont",
@@ -289,7 +289,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JS3003(Team17-灰棕粉S-Box)",
     "source": "pont",
@@ -315,7 +315,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas VL Court 2.0",
     "sourceUrl": "https://pont.uz/product/19207460",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602718233",
     "source": "pont",
@@ -347,7 +347,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729658044",
     "source": "pont",
@@ -376,7 +376,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618943622",
     "source": "pont",
@@ -407,7 +407,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602115100",
     "source": "pont",
@@ -441,7 +441,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601641914",
     "source": "pont",
@@ -473,7 +473,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614730371",
     "source": "pont",
@@ -505,7 +505,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610197371",
     "source": "pont",
@@ -536,7 +536,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608486336",
     "source": "pont",
@@ -568,7 +568,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652976552",
     "source": "pont",
@@ -598,7 +598,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-805129768",
     "source": "pont",
@@ -628,7 +628,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642284939",
     "source": "pont",
@@ -658,7 +658,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-747475370",
     "source": "pont",
@@ -684,7 +684,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-786140694",
     "source": "pont",
@@ -714,7 +714,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788806759",
     "source": "pont",
@@ -740,7 +740,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-670141601",
     "source": "pont",
@@ -766,7 +766,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620079384",
     "source": "pont",
@@ -795,7 +795,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-788981342",
     "source": "pont",
@@ -827,7 +827,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608902414",
     "source": "pont",
@@ -859,7 +859,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609252389",
     "source": "pont",
@@ -892,7 +892,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-ID6307",
     "source": "pont",
@@ -913,7 +913,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Adidas Supernova",
     "sourceUrl": "https://pont.uz/product/15016149",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-IP6980",
     "source": "pont",
@@ -943,7 +943,7 @@ window.__GD_FEED_CHUNK__ = [
       }
     },
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-616439733",
     "source": "pont",
@@ -975,7 +975,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-624924707",
     "source": "pont",
@@ -1007,7 +1007,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-643595237",
     "source": "pont",
@@ -1038,7 +1038,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609047378",
     "source": "pont",
@@ -1067,7 +1067,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616176439",
     "source": "pont",
@@ -1093,7 +1093,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619051227",
     "source": "pont",
@@ -1127,7 +1127,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616682431",
     "source": "pont",
@@ -1160,7 +1160,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-EG0951",
     "source": "pont",
@@ -1206,7 +1206,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610532596",
     "source": "pont",
@@ -1238,7 +1238,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616165422",
     "source": "pont",
@@ -1264,7 +1264,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602192501",
     "source": "pont",
@@ -1290,7 +1290,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606753150",
     "source": "pont",
@@ -1321,7 +1321,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604079550",
     "source": "pont",
@@ -1350,7 +1350,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615542007",
     "source": "pont",
@@ -1383,7 +1383,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-651402686",
     "source": "pont",
@@ -1415,7 +1415,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647014873",
     "source": "pont",
@@ -1445,7 +1445,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602356680",
     "source": "pont",
@@ -1475,7 +1475,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-711544280",
     "source": "pont",
@@ -1501,7 +1501,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612941133",
     "source": "pont",
@@ -1533,7 +1533,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615819841",
     "source": "pont",
@@ -1564,7 +1564,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-685140211",
     "source": "pont",
@@ -1595,7 +1595,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606439383",
     "source": "pont",
@@ -1626,7 +1626,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600779959",
     "source": "pont",
@@ -1657,7 +1657,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-JD5536",
     "source": "pont",
@@ -1678,7 +1678,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "adidas Originals",
     "sourceUrl": "https://pont.uz/product/13217750",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618230301",
     "source": "pont",
@@ -1711,7 +1711,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603699994",
     "source": "pont",
@@ -1756,7 +1756,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651048877",
     "source": "pont",
@@ -1801,7 +1801,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602814208",
     "source": "pont",
@@ -1853,7 +1853,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617504130",
     "source": "pont",
@@ -1898,7 +1898,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618540709",
     "source": "pont",
@@ -1948,7 +1948,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614691127",
     "source": "pont",
@@ -1993,7 +1993,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609907393",
     "source": "pont",
@@ -2037,7 +2037,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640735169",
     "source": "pont",
@@ -2083,7 +2083,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600314331",
     "source": "pont",
@@ -2129,7 +2129,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600986254",
     "source": "pont",
@@ -2178,7 +2178,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617959179",
     "source": "pont",
@@ -2218,7 +2218,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603407909",
     "source": "pont",
@@ -2269,7 +2269,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609391228",
     "source": "pont",
@@ -2313,7 +2313,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612332606",
     "source": "pont",
@@ -2361,7 +2361,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617658881",
     "source": "pont",
@@ -2412,7 +2412,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615665676",
     "source": "pont",
@@ -2444,7 +2444,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612827467",
     "source": "pont",
@@ -2494,7 +2494,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-706550600",
     "source": "pont",
@@ -2545,7 +2545,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6790-010",
     "source": "pont",
@@ -2565,7 +2565,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Logo Crossbody Bag Black",
     "sourceUrl": "https://pont.uz/product/4244116",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6787-011",
     "source": "pont",
@@ -2588,7 +2588,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Checkered Fabric Bucket Bag Black",
     "sourceUrl": "https://pont.uz/product/4195007",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600267297",
     "source": "pont",
@@ -2638,7 +2638,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-438822561",
     "source": "pont",
@@ -2679,7 +2679,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-704976776",
     "source": "pont",
@@ -2729,7 +2729,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636918907",
     "source": "pont",
@@ -2780,7 +2780,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-683931709",
     "source": "pont",
@@ -2826,7 +2826,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645148459",
     "source": "pont",
@@ -2873,7 +2873,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601001181",
     "source": "pont",
@@ -2899,7 +2899,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601895530",
     "source": "pont",
@@ -2948,7 +2948,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602816775",
     "source": "pont",
@@ -2997,7 +2997,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614447084",
     "source": "pont",
@@ -3037,7 +3037,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616247758",
     "source": "pont",
@@ -3088,7 +3088,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-682634541",
     "source": "pont",
@@ -3128,7 +3128,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638664493",
     "source": "pont",
@@ -3182,7 +3182,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640255149",
     "source": "pont",
@@ -3231,7 +3231,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606516082",
     "source": "pont",
@@ -3281,7 +3281,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613070329",
     "source": "pont",
@@ -3332,7 +3332,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635509518",
     "source": "pont",
@@ -3368,7 +3368,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605421712",
     "source": "pont",
@@ -3408,7 +3408,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-605434265",
     "source": "pont",
@@ -3457,7 +3457,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-706568588",
     "source": "pont",
@@ -3508,7 +3508,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621530829",
     "source": "pont",
@@ -3561,7 +3561,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640424414",
     "source": "pont",
@@ -3611,7 +3611,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604216407",
     "source": "pont",
@@ -3662,7 +3662,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601003170",
     "source": "pont",
@@ -3712,7 +3712,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-636882513",
     "source": "pont",
@@ -3763,7 +3763,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615890771",
     "source": "pont",
@@ -3795,7 +3795,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602821516",
     "source": "pont",
@@ -3841,7 +3841,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729604169",
     "source": "pont",
@@ -3883,7 +3883,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-606764079",
     "source": "pont",
@@ -3932,7 +3932,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612607369",
     "source": "pont",
@@ -3979,7 +3979,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613976267",
     "source": "pont",
@@ -4027,7 +4027,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611035882",
     "source": "pont",
@@ -4067,7 +4067,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602778865",
     "source": "pont",
@@ -4114,7 +4114,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615455681",
     "source": "pont",
@@ -4164,7 +4164,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-401190542",
     "source": "pont",
@@ -4214,7 +4214,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623737399",
     "source": "pont",
@@ -4261,7 +4261,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630137435",
     "source": "pont",
@@ -4307,7 +4307,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-896496335",
     "source": "pont",
@@ -4358,7 +4358,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-195438589",
     "source": "pont",
@@ -4409,7 +4409,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607609938",
     "source": "pont",
@@ -4441,7 +4441,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613037719",
     "source": "pont",
@@ -4492,7 +4492,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613691295",
     "source": "pont",
@@ -4535,7 +4535,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680830017",
     "source": "pont",
@@ -4582,7 +4582,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618391503",
     "source": "pont",
@@ -4629,7 +4629,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615507074",
     "source": "pont",
@@ -4655,7 +4655,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659410033",
     "source": "pont",
@@ -4689,7 +4689,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661224233",
     "source": "pont",
@@ -4740,7 +4740,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612771741",
     "source": "pont",
@@ -4780,7 +4780,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600386869",
     "source": "pont",
@@ -4820,7 +4820,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600218346",
     "source": "pont",
@@ -4858,7 +4858,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-707929657",
     "source": "pont",
@@ -4905,7 +4905,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615611767",
     "source": "pont",
@@ -4942,7 +4942,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601268429",
     "source": "pont",
@@ -4982,7 +4982,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612097660",
     "source": "pont",
@@ -5033,7 +5033,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617265426",
     "source": "pont",
@@ -5083,7 +5083,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643815077",
     "source": "pont",
@@ -5133,7 +5133,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602444337",
     "source": "pont",
@@ -5182,7 +5182,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-474324537",
     "source": "pont",
@@ -5230,7 +5230,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612097874",
     "source": "pont",
@@ -5275,7 +5275,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621509908",
     "source": "pont",
@@ -5315,7 +5315,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615412654",
     "source": "pont",
@@ -5359,7 +5359,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614512789",
     "source": "pont",
@@ -5410,7 +5410,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-652810615",
     "source": "pont",
@@ -5459,7 +5459,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638525258",
     "source": "pont",
@@ -5485,7 +5485,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-809178678",
     "source": "pont",
@@ -5529,7 +5529,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608407683",
     "source": "pont",
@@ -5577,7 +5577,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621575211",
     "source": "pont",
@@ -5625,7 +5625,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616863435",
     "source": "pont",
@@ -5651,7 +5651,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627222234",
     "source": "pont",
@@ -5690,7 +5690,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781573577",
     "source": "pont",
@@ -5716,7 +5716,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607822698",
     "source": "pont",
@@ -5767,7 +5767,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656396412",
     "source": "pont",
@@ -5816,7 +5816,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606263633",
     "source": "pont",
@@ -5862,7 +5862,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629395307",
     "source": "pont",
@@ -5906,7 +5906,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600186097",
     "source": "pont",
@@ -5953,7 +5953,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-671642982",
     "source": "pont",
@@ -5990,7 +5990,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612726122",
     "source": "pont",
@@ -6037,7 +6037,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621279682",
     "source": "pont",
@@ -6083,7 +6083,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617573947",
     "source": "pont",
@@ -6115,7 +6115,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-216240589",
     "source": "pont",
@@ -6161,7 +6161,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-770047169",
     "source": "pont",
@@ -6212,7 +6212,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-418704589",
     "source": "pont",
@@ -6261,7 +6261,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-705024139",
     "source": "pont",
@@ -6301,7 +6301,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618615491",
     "source": "pont",
@@ -6345,7 +6345,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601260783",
     "source": "pont",
@@ -6371,7 +6371,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653821568",
     "source": "pont",
@@ -6420,7 +6420,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611688443",
     "source": "pont",
@@ -6460,7 +6460,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619593260",
     "source": "pont",
@@ -6500,7 +6500,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602821272",
     "source": "pont",
@@ -6546,7 +6546,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621831190",
     "source": "pont",
@@ -6594,7 +6594,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617675597",
     "source": "pont",
@@ -6640,7 +6640,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630077766",
     "source": "pont",
@@ -6690,7 +6690,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604131449",
     "source": "pont",
@@ -6741,7 +6741,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603078410",
     "source": "pont",
@@ -6786,7 +6786,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627972868",
     "source": "pont",
@@ -6836,7 +6836,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618699424",
     "source": "pont",
@@ -6889,7 +6889,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601234650",
     "source": "pont",
@@ -6927,7 +6927,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643487063",
     "source": "pont",
@@ -6978,7 +6978,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625530935",
     "source": "pont",
@@ -7018,7 +7018,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613649284",
     "source": "pont",
@@ -7067,7 +7067,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633265422",
     "source": "pont",
@@ -7093,7 +7093,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627221013",
     "source": "pont",
@@ -7141,7 +7141,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616164134",
     "source": "pont",
@@ -7181,7 +7181,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620858659",
     "source": "pont",
@@ -7229,7 +7229,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602889972",
     "source": "pont",
@@ -7274,7 +7274,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617927036",
     "source": "pont",
@@ -7318,7 +7318,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611576009",
     "source": "pont",
@@ -7358,7 +7358,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607189423",
     "source": "pont",
@@ -7408,7 +7408,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615609783",
     "source": "pont",
@@ -7456,7 +7456,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601430761",
     "source": "pont",
@@ -7507,7 +7507,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-111918612",
     "source": "pont",
@@ -7542,7 +7542,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629073157",
     "source": "pont",
@@ -7587,7 +7587,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618702309",
     "source": "pont",
@@ -7628,7 +7628,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613203148",
     "source": "pont",
@@ -7654,7 +7654,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605170421",
     "source": "pont",
@@ -7703,7 +7703,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607982605",
     "source": "pont",
@@ -7743,7 +7743,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-131856589",
     "source": "pont",
@@ -7791,7 +7791,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600010877",
     "source": "pont",
@@ -7839,7 +7839,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600878343",
     "source": "pont",
@@ -7881,7 +7881,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609326477",
     "source": "pont",
@@ -7926,7 +7926,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628272136",
     "source": "pont",
@@ -7976,7 +7976,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617265651",
     "source": "pont",
@@ -8027,7 +8027,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628473690",
     "source": "pont",
@@ -8074,7 +8074,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-704968614",
     "source": "pont",
@@ -8115,7 +8115,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622714643",
     "source": "pont",
@@ -8153,7 +8153,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6787-070",
     "source": "pont",
@@ -8174,7 +8174,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Monogram",
     "sourceUrl": "https://pont.uz/product/13181909",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616147016",
     "source": "pont",
@@ -8210,7 +8210,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-671853163",
     "source": "pont",
@@ -8261,7 +8261,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622228802",
     "source": "pont",
@@ -8310,7 +8310,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636471572",
     "source": "pont",
@@ -8351,7 +8351,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619255404",
     "source": "pont",
@@ -8394,7 +8394,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-698215091",
     "source": "pont",
@@ -8438,7 +8438,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621521656",
     "source": "pont",
@@ -8484,7 +8484,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625295400",
     "source": "pont",
@@ -8534,7 +8534,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620411636",
     "source": "pont",
@@ -8584,7 +8584,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-656088450",
     "source": "pont",
@@ -8633,7 +8633,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-636444597",
     "source": "pont",
@@ -8684,7 +8684,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611135553",
     "source": "pont",
@@ -8729,7 +8729,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-119406589",
     "source": "pont",
@@ -8777,7 +8777,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617575581",
     "source": "pont",
@@ -8824,7 +8824,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614908385",
     "source": "pont",
@@ -8875,7 +8875,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680061833",
     "source": "pont",
@@ -8912,7 +8912,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603988508",
     "source": "pont",
@@ -8962,7 +8962,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615507103",
     "source": "pont",
@@ -8994,7 +8994,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619235178",
     "source": "pont",
@@ -9044,7 +9044,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622775813",
     "source": "pont",
@@ -9089,7 +9089,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614868635",
     "source": "pont",
@@ -9132,7 +9132,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626007138",
     "source": "pont",
@@ -9183,7 +9183,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-672605865",
     "source": "pont",
@@ -9209,7 +9209,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650100384",
     "source": "pont",
@@ -9244,7 +9244,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JD2413019AD-001",
     "source": "pont",
@@ -9268,7 +9268,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Chessboard Duffel Beige/Cream",
     "sourceUrl": "https://pont.uz/product/7449908",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-HA6466-011",
     "source": "pont",
@@ -9292,7 +9292,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Gym Bag Black",
     "sourceUrl": "https://pont.uz/product/1190747",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-747749160",
     "source": "pont",
@@ -9318,7 +9318,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641048749",
     "source": "pont",
@@ -9366,7 +9366,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-647204168",
     "source": "pont",
@@ -9417,7 +9417,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617760622",
     "source": "pont",
@@ -9463,7 +9463,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-605223478",
     "source": "pont",
@@ -9495,7 +9495,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638413667",
     "source": "pont",
@@ -9545,7 +9545,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614001009",
     "source": "pont",
@@ -9594,7 +9594,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612834812",
     "source": "pont",
@@ -9642,7 +9642,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-217140589",
     "source": "pont",
@@ -9690,7 +9690,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612301187",
     "source": "pont",
@@ -9730,7 +9730,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627695023",
     "source": "pont",
@@ -9779,7 +9779,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618817960",
     "source": "pont",
@@ -9819,7 +9819,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611135429",
     "source": "pont",
@@ -9863,7 +9863,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606687166",
     "source": "pont",
@@ -9906,7 +9906,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607831129",
     "source": "pont",
@@ -9947,7 +9947,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607150639",
     "source": "pont",
@@ -9998,7 +9998,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-683625212",
     "source": "pont",
@@ -10048,7 +10048,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608408056",
     "source": "pont",
@@ -10099,7 +10099,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604836090",
     "source": "pont",
@@ -10140,7 +10140,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603183576",
     "source": "pont",
@@ -10189,7 +10189,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619644883",
     "source": "pont",
@@ -10236,7 +10236,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618485009",
     "source": "pont",
@@ -10291,7 +10291,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609801138",
     "source": "pont",
@@ -10342,7 +10342,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623735025",
     "source": "pont",
@@ -10387,7 +10387,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616948333",
     "source": "pont",
@@ -10418,7 +10418,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672561970",
     "source": "pont",
@@ -10463,7 +10463,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604524219",
     "source": "pont",
@@ -10514,7 +10514,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640660264",
     "source": "pont",
@@ -10540,7 +10540,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623888806",
     "source": "pont",
@@ -10591,7 +10591,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623864154",
     "source": "pont",
@@ -10640,7 +10640,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617678232",
     "source": "pont",
@@ -10688,7 +10688,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-393384589",
     "source": "pont",
@@ -10733,7 +10733,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625531622",
     "source": "pont",
@@ -10779,7 +10779,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601129766",
     "source": "pont",
@@ -10824,7 +10824,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616565271",
     "source": "pont",
@@ -10875,7 +10875,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6787-625",
     "source": "pont",
@@ -10896,7 +10896,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Monogram Pink",
     "sourceUrl": "https://pont.uz/product/10981452",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607515656",
     "source": "pont",
@@ -10940,7 +10940,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614558190",
     "source": "pont",
@@ -10981,7 +10981,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612886095",
     "source": "pont",
@@ -11013,7 +11013,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612088916",
     "source": "pont",
@@ -11062,7 +11062,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620676207",
     "source": "pont",
@@ -11094,7 +11094,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640730344",
     "source": "pont",
@@ -11140,7 +11140,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601089582",
     "source": "pont",
@@ -11178,7 +11178,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619882169",
     "source": "pont",
@@ -11224,7 +11224,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628089436",
     "source": "pont",
@@ -11274,7 +11274,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614129052",
     "source": "pont",
@@ -11306,7 +11306,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621274619",
     "source": "pont",
@@ -11351,7 +11351,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614502544",
     "source": "pont",
@@ -11391,7 +11391,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614911266",
     "source": "pont",
@@ -11431,7 +11431,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610313478",
     "source": "pont",
@@ -11482,7 +11482,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-645309261",
     "source": "pont",
@@ -11528,7 +11528,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-684972389",
     "source": "pont",
@@ -11573,7 +11573,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-467772537",
     "source": "pont",
@@ -11618,7 +11618,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601217236",
     "source": "pont",
@@ -11656,7 +11656,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610508526",
     "source": "pont",
@@ -11696,7 +11696,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-698787696",
     "source": "pont",
@@ -11742,7 +11742,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629867023",
     "source": "pont",
@@ -11774,7 +11774,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602509913",
     "source": "pont",
@@ -11825,7 +11825,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613086241",
     "source": "pont",
@@ -11865,7 +11865,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634125753",
     "source": "pont",
@@ -11901,7 +11901,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615652598",
     "source": "pont",
@@ -11941,7 +11941,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-716063119",
     "source": "pont",
@@ -11985,7 +11985,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603918779",
     "source": "pont",
@@ -12030,7 +12030,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668861274",
     "source": "pont",
@@ -12081,7 +12081,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620296862",
     "source": "pont",
@@ -12131,7 +12131,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621164189",
     "source": "pont",
@@ -12161,7 +12161,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618659123",
     "source": "pont",
@@ -12210,7 +12210,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622713781",
     "source": "pont",
@@ -12237,7 +12237,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615098793",
     "source": "pont",
@@ -12277,7 +12277,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618429070",
     "source": "pont",
@@ -12323,7 +12323,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817784752",
     "source": "pont",
@@ -12374,7 +12374,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621261596",
     "source": "pont",
@@ -12421,7 +12421,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6787-010",
     "source": "pont",
@@ -12442,7 +12442,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Chessboard Jacquard Bag",
     "sourceUrl": "https://pont.uz/product/4210486",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654148840",
     "source": "pont",
@@ -12487,7 +12487,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613497666",
     "source": "pont",
@@ -12538,7 +12538,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651950435",
     "source": "pont",
@@ -12583,7 +12583,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-638624078",
     "source": "pont",
@@ -12634,7 +12634,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601045956",
     "source": "pont",
@@ -12684,7 +12684,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618390771",
     "source": "pont",
@@ -12730,7 +12730,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626278240",
     "source": "pont",
@@ -12766,7 +12766,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615413244",
     "source": "pont",
@@ -12811,7 +12811,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734099356",
     "source": "pont",
@@ -12858,7 +12858,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-615507034",
     "source": "pont",
@@ -12890,7 +12890,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600716428",
     "source": "pont",
@@ -12940,7 +12940,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612103801",
     "source": "pont",
@@ -12995,7 +12995,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611087095",
     "source": "pont",
@@ -13045,7 +13045,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623881372",
     "source": "pont",
@@ -13095,7 +13095,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609068605",
     "source": "pont",
@@ -13139,7 +13139,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608985580",
     "source": "pont",
@@ -13171,7 +13171,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-813292625",
     "source": "pont",
@@ -13212,7 +13212,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601450253",
     "source": "pont",
@@ -13262,7 +13262,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608516246",
     "source": "pont",
@@ -13311,7 +13311,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627048206",
     "source": "pont",
@@ -13362,7 +13362,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603450109",
     "source": "pont",
@@ -13408,7 +13408,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623878881",
     "source": "pont",
@@ -13448,7 +13448,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612308790",
     "source": "pont",
@@ -13488,7 +13488,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606565872",
     "source": "pont",
@@ -13535,7 +13535,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616926370",
     "source": "pont",
@@ -13576,7 +13576,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618699686",
     "source": "pont",
@@ -13622,7 +13622,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605791005",
     "source": "pont",
@@ -13654,7 +13654,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610780654",
     "source": "pont",
@@ -13705,7 +13705,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610312858",
     "source": "pont",
@@ -13748,7 +13748,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610366115",
     "source": "pont",
@@ -13788,7 +13788,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619567033",
     "source": "pont",
@@ -13835,7 +13835,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-694732714",
     "source": "pont",
@@ -13870,7 +13870,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626059308",
     "source": "pont",
@@ -13917,7 +13917,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611864422",
     "source": "pont",
@@ -13964,7 +13964,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617927567",
     "source": "pont",
@@ -14011,7 +14011,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-HA5507-013",
     "source": "pont",
@@ -14031,7 +14031,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan сумки (арт. HA5507-013)",
     "sourceUrl": "https://pont.uz/product/1628502",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608407659",
     "source": "pont",
@@ -14082,7 +14082,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618597102",
     "source": "pont",
@@ -14132,7 +14132,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614244268",
     "source": "pont",
@@ -14158,7 +14158,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631353169",
     "source": "pont",
@@ -14209,7 +14209,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616813361",
     "source": "pont",
@@ -14253,7 +14253,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617539661",
     "source": "pont",
@@ -14296,7 +14296,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604064723",
     "source": "pont",
@@ -14341,7 +14341,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636458493",
     "source": "pont",
@@ -14384,7 +14384,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601038682",
     "source": "pont",
@@ -14431,7 +14431,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619172006",
     "source": "pont",
@@ -14478,7 +14478,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-747751894",
     "source": "pont",
@@ -14504,7 +14504,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628281869",
     "source": "pont",
@@ -14544,7 +14544,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617348209",
     "source": "pont",
@@ -14591,7 +14591,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601744532",
     "source": "pont",
@@ -14638,7 +14638,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600153332",
     "source": "pont",
@@ -14689,7 +14689,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609636936",
     "source": "pont",
@@ -14736,7 +14736,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625583051",
     "source": "pont",
@@ -14784,7 +14784,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-637109087",
     "source": "pont",
@@ -14832,7 +14832,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619461275",
     "source": "pont",
@@ -14880,7 +14880,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618547522",
     "source": "pont",
@@ -14919,7 +14919,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615891230",
     "source": "pont",
@@ -14951,7 +14951,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-228216589",
     "source": "pont",
@@ -14996,7 +14996,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600717322",
     "source": "pont",
@@ -15046,7 +15046,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612098127",
     "source": "pont",
@@ -15095,7 +15095,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-684401114",
     "source": "pont",
@@ -15149,7 +15149,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-235926589",
     "source": "pont",
@@ -15194,7 +15194,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615794400",
     "source": "pont",
@@ -15224,7 +15224,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729577364",
     "source": "pont",
@@ -15258,7 +15258,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601036857",
     "source": "pont",
@@ -15303,7 +15303,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605273709",
     "source": "pont",
@@ -15350,7 +15350,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DX4397-200",
     "source": "pont",
@@ -15482,7 +15482,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614105911",
     "source": "pont",
@@ -15526,7 +15526,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616583240",
     "source": "pont",
@@ -15573,7 +15573,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644109523",
     "source": "pont",
@@ -15608,7 +15608,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614780814",
     "source": "pont",
@@ -15658,7 +15658,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-617288703",
     "source": "pont",
@@ -15706,7 +15706,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606491499",
     "source": "pont",
@@ -15753,7 +15753,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614000516",
     "source": "pont",
@@ -15802,7 +15802,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618615954",
     "source": "pont",
@@ -15852,7 +15852,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612099001",
     "source": "pont",
@@ -15893,7 +15893,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-683764572",
     "source": "pont",
@@ -15942,7 +15942,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609838798",
     "source": "pont",
@@ -15991,7 +15991,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-771108239",
     "source": "pont",
@@ -16041,7 +16041,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636505337",
     "source": "pont",
@@ -16090,7 +16090,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601130870",
     "source": "pont",
@@ -16132,7 +16132,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602490135",
     "source": "pont",
@@ -16164,7 +16164,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615790103",
     "source": "pont",
@@ -16196,7 +16196,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-132798589",
     "source": "pont",
@@ -16242,7 +16242,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614448205",
     "source": "pont",
@@ -16287,7 +16287,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610280093",
     "source": "pont",
@@ -16330,7 +16330,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602686357",
     "source": "pont",
@@ -16375,7 +16375,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616905621",
     "source": "pont",
@@ -16418,7 +16418,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612589048",
     "source": "pont",
@@ -16465,7 +16465,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618425749",
     "source": "pont",
@@ -16512,7 +16512,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620500583",
     "source": "pont",
@@ -16562,7 +16562,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631935416",
     "source": "pont",
@@ -16605,7 +16605,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-DR3088-485",
     "source": "pont",
@@ -16666,7 +16666,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602129086",
     "source": "pont",
@@ -16711,7 +16711,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617168532",
     "source": "pont",
@@ -16752,7 +16752,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-766161689",
     "source": "pont",
@@ -16778,7 +16778,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644473208",
     "source": "pont",
@@ -16827,7 +16827,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651490358",
     "source": "pont",
@@ -16872,7 +16872,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628849554",
     "source": "pont",
@@ -16921,7 +16921,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633355492",
     "source": "pont",
@@ -16968,7 +16968,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-612950559",
     "source": "pont",
@@ -17014,7 +17014,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608071832",
     "source": "pont",
@@ -17062,7 +17062,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601399311",
     "source": "pont",
@@ -17112,7 +17112,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-790428036",
     "source": "pont",
@@ -17152,7 +17152,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621592111",
     "source": "pont",
@@ -17199,7 +17199,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617573820",
     "source": "pont",
@@ -17231,7 +17231,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-438060607",
     "source": "pont",
@@ -17257,7 +17257,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617575405",
     "source": "pont",
@@ -17289,7 +17289,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640462507",
     "source": "pont",
@@ -17335,7 +17335,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639609302",
     "source": "pont",
@@ -17385,7 +17385,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603935978",
     "source": "pont",
@@ -17436,7 +17436,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654309143",
     "source": "pont",
@@ -17468,7 +17468,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-756629723",
     "source": "pont",
@@ -17510,7 +17510,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-621120223",
     "source": "pont",
@@ -17550,7 +17550,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627986127",
     "source": "pont",
@@ -17594,7 +17594,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-142980542",
     "source": "pont",
@@ -17644,7 +17644,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-633503105",
     "source": "pont",
@@ -17684,7 +17684,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621046357",
     "source": "pont",
@@ -17732,7 +17732,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-671641354",
     "source": "pont",
@@ -17773,7 +17773,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-147180589",
     "source": "pont",
@@ -17819,7 +17819,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617717346",
     "source": "pont",
@@ -17851,7 +17851,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618784221",
     "source": "pont",
@@ -17893,7 +17893,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-459414589",
     "source": "pont",
@@ -17934,7 +17934,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611699761",
     "source": "pont",
@@ -17979,7 +17979,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6790-070",
     "source": "pont",
@@ -18001,7 +18001,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Crossbody Bag Dark Smoke Grey",
     "sourceUrl": "https://pont.uz/product/7450420",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600561007",
     "source": "pont",
@@ -18027,7 +18027,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602349535",
     "source": "pont",
@@ -18073,7 +18073,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-668259679",
     "source": "pont",
@@ -18099,7 +18099,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634121471",
     "source": "pont",
@@ -18150,7 +18150,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-674305559",
     "source": "pont",
@@ -18190,7 +18190,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-768328792",
     "source": "pont",
@@ -18241,7 +18241,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625563023",
     "source": "pont",
@@ -18288,7 +18288,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633005065",
     "source": "pont",
@@ -18319,7 +18319,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610656386",
     "source": "pont",
@@ -18360,7 +18360,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-638383967",
     "source": "pont",
@@ -18406,7 +18406,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600248361",
     "source": "pont",
@@ -18454,7 +18454,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680873422",
     "source": "pont",
@@ -18500,7 +18500,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734893597",
     "source": "pont",
@@ -18526,7 +18526,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600171081",
     "source": "pont",
@@ -18573,7 +18573,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644130547",
     "source": "pont",
@@ -18622,7 +18622,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-666160874",
     "source": "pont",
@@ -18658,7 +18658,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-708274800",
     "source": "pont",
@@ -18693,7 +18693,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616247208",
     "source": "pont",
@@ -18733,7 +18733,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602597435",
     "source": "pont",
@@ -18775,7 +18775,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613011182",
     "source": "pont",
@@ -18820,7 +18820,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738722497",
     "source": "pont",
@@ -18855,7 +18855,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-713980441",
     "source": "pont",
@@ -18889,7 +18889,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610874201",
     "source": "pont",
@@ -18928,7 +18928,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604025770",
     "source": "pont",
@@ -18974,7 +18974,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617265879",
     "source": "pont",
@@ -19014,7 +19014,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606482143",
     "source": "pont",
@@ -19061,7 +19061,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605282660",
     "source": "pont",
@@ -19101,7 +19101,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-404256561",
     "source": "pont",
@@ -19152,7 +19152,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-231690565",
     "source": "pont",
@@ -19198,7 +19198,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606310485",
     "source": "pont",
@@ -19249,7 +19249,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616906405",
     "source": "pont",
@@ -19291,7 +19291,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607199743",
     "source": "pont",
@@ -19334,7 +19334,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601319474",
     "source": "pont",
@@ -19384,7 +19384,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609191238",
     "source": "pont",
@@ -19428,7 +19428,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-671179018",
     "source": "pont",
@@ -19463,7 +19463,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627485821",
     "source": "pont",
@@ -19515,7 +19515,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-659406054",
     "source": "pont",
@@ -19561,7 +19561,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607609874",
     "source": "pont",
@@ -19593,7 +19593,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601498468",
     "source": "pont",
@@ -19644,7 +19644,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616412443",
     "source": "pont",
@@ -19676,7 +19676,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610819436",
     "source": "pont",
@@ -19720,7 +19720,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694506818",
     "source": "pont",
@@ -19760,7 +19760,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-662315479",
     "source": "pont",
@@ -19786,7 +19786,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610079019",
     "source": "pont",
@@ -19829,7 +19829,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696159571",
     "source": "pont",
@@ -19864,7 +19864,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-809386539",
     "source": "pont",
@@ -19901,7 +19901,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624611093",
     "source": "pont",
@@ -19948,7 +19948,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-623891176",
     "source": "pont",
@@ -19997,7 +19997,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-229326589",
     "source": "pont",
@@ -20045,7 +20045,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-437148537",
     "source": "pont",
@@ -20087,7 +20087,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-769965505",
     "source": "pont",
@@ -20136,7 +20136,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-606006217",
     "source": "pont",
@@ -20185,7 +20185,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619550649",
     "source": "pont",
@@ -20230,7 +20230,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609667609",
     "source": "pont",
@@ -20280,7 +20280,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600428968",
     "source": "pont",
@@ -20320,7 +20320,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634130733",
     "source": "pont",
@@ -20364,7 +20364,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615792025",
     "source": "pont",
@@ -20390,7 +20390,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625578841",
     "source": "pont",
@@ -20439,7 +20439,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611687612",
     "source": "pont",
@@ -20487,7 +20487,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638140383",
     "source": "pont",
@@ -20538,7 +20538,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616238895",
     "source": "pont",
@@ -20586,7 +20586,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619848148",
     "source": "pont",
@@ -20618,7 +20618,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600068682",
     "source": "pont",
@@ -20652,7 +20652,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609375556",
     "source": "pont",
@@ -20699,7 +20699,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609085076",
     "source": "pont",
@@ -20741,7 +20741,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601990551",
     "source": "pont",
@@ -20785,7 +20785,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601635393",
     "source": "pont",
@@ -20827,7 +20827,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-649542671",
     "source": "pont",
@@ -20867,7 +20867,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601409427",
     "source": "pont",
@@ -20907,7 +20907,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-366642561",
     "source": "pont",
@@ -20957,7 +20957,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637808301",
     "source": "pont",
@@ -21006,7 +21006,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617091529",
     "source": "pont",
@@ -21053,7 +21053,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-706503171",
     "source": "pont",
@@ -21105,7 +21105,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606299207",
     "source": "pont",
@@ -21149,7 +21149,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617927219",
     "source": "pont",
@@ -21189,7 +21189,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627153896",
     "source": "pont",
@@ -21236,7 +21236,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612074372",
     "source": "pont",
@@ -21277,7 +21277,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620824623",
     "source": "pont",
@@ -21325,7 +21325,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612693520",
     "source": "pont",
@@ -21369,7 +21369,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-171624589",
     "source": "pont",
@@ -21415,7 +21415,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604837164",
     "source": "pont",
@@ -21458,7 +21458,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616401731",
     "source": "pont",
@@ -21490,7 +21490,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600249818",
     "source": "pont",
@@ -21537,7 +21537,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-617538974",
     "source": "pont",
@@ -21587,7 +21587,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610073278",
     "source": "pont",
@@ -21631,7 +21631,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617574760",
     "source": "pont",
@@ -21657,7 +21657,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-471924589",
     "source": "pont",
@@ -21708,7 +21708,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617108013",
     "source": "pont",
@@ -21753,7 +21753,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616549428",
     "source": "pont",
@@ -21793,7 +21793,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608335227",
     "source": "pont",
@@ -21825,7 +21825,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611840287",
     "source": "pont",
@@ -21875,7 +21875,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616085065",
     "source": "pont",
@@ -21922,7 +21922,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604275048",
     "source": "pont",
@@ -21967,7 +21967,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601751131",
     "source": "pont",
@@ -22013,7 +22013,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643867210",
     "source": "pont",
@@ -22064,7 +22064,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604524016",
     "source": "pont",
@@ -22112,7 +22112,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632597538",
     "source": "pont",
@@ -22153,7 +22153,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612804045",
     "source": "pont",
@@ -22195,7 +22195,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600337918",
     "source": "pont",
@@ -22245,7 +22245,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623530999",
     "source": "pont",
@@ -22296,7 +22296,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617195885",
     "source": "pont",
@@ -22343,7 +22343,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627152706",
     "source": "pont",
@@ -22383,7 +22383,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637560208",
     "source": "pont",
@@ -22421,7 +22421,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-237762537",
     "source": "pont",
@@ -22466,7 +22466,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-690976764",
     "source": "pont",
@@ -22506,7 +22506,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600034958",
     "source": "pont",
@@ -22551,7 +22551,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632135294",
     "source": "pont",
@@ -22599,7 +22599,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629311672",
     "source": "pont",
@@ -22630,7 +22630,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-331206589",
     "source": "pont",
@@ -22669,7 +22669,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616810401",
     "source": "pont",
@@ -22719,7 +22719,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625465392",
     "source": "pont",
@@ -22763,7 +22763,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611699351",
     "source": "pont",
@@ -22810,7 +22810,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-448194589",
     "source": "pont",
@@ -22851,7 +22851,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627708352",
     "source": "pont",
@@ -22877,7 +22877,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610261823",
     "source": "pont",
@@ -22922,7 +22922,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606792765",
     "source": "pont",
@@ -22962,7 +22962,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611086742",
     "source": "pont",
@@ -23003,7 +23003,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-757037198",
     "source": "pont",
@@ -23036,7 +23036,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645291896",
     "source": "pont",
@@ -23077,7 +23077,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-965044334",
     "source": "pont",
@@ -23122,7 +23122,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619644641",
     "source": "pont",
@@ -23168,7 +23168,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643509347",
     "source": "pont",
@@ -23219,7 +23219,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600322214",
     "source": "pont",
@@ -23266,7 +23266,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602317187",
     "source": "pont",
@@ -23311,7 +23311,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608441924",
     "source": "pont",
@@ -23337,7 +23337,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620817175",
     "source": "pont",
@@ -23388,7 +23388,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617969810",
     "source": "pont",
@@ -23439,7 +23439,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626333096",
     "source": "pont",
@@ -23486,7 +23486,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621924924",
     "source": "pont",
@@ -23533,7 +23533,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-747731060",
     "source": "pont",
@@ -23580,7 +23580,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607511811",
     "source": "pont",
@@ -23624,7 +23624,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612885151",
     "source": "pont",
@@ -23665,7 +23665,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619661415",
     "source": "pont",
@@ -23714,7 +23714,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607174115",
     "source": "pont",
@@ -23759,7 +23759,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602976955",
     "source": "pont",
@@ -23785,7 +23785,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612035369",
     "source": "pont",
@@ -23830,7 +23830,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652498606",
     "source": "pont",
@@ -23856,7 +23856,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631236987",
     "source": "pont",
@@ -23904,7 +23904,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615077628",
     "source": "pont",
@@ -23951,7 +23951,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609899343",
     "source": "pont",
@@ -23989,7 +23989,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-765344929",
     "source": "pont",
@@ -24037,7 +24037,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651504576",
     "source": "pont",
@@ -24081,7 +24081,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609436453",
     "source": "pont",
@@ -24129,7 +24129,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652499649",
     "source": "pont",
@@ -24171,7 +24171,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-688812510",
     "source": "pont",
@@ -24221,7 +24221,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-734229801",
     "source": "pont",
@@ -24257,7 +24257,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657234244",
     "source": "pont",
@@ -24304,7 +24304,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600099605",
     "source": "pont",
@@ -24353,7 +24353,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606755626",
     "source": "pont",
@@ -24385,7 +24385,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612853833",
     "source": "pont",
@@ -24417,7 +24417,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602441429",
     "source": "pont",
@@ -24459,7 +24459,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601684957",
     "source": "pont",
@@ -24510,7 +24510,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601352952",
     "source": "pont",
@@ -24553,7 +24553,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-314040537",
     "source": "pont",
@@ -24598,7 +24598,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-809415324",
     "source": "pont",
@@ -24624,7 +24624,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622783038",
     "source": "pont",
@@ -24672,7 +24672,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606747177",
     "source": "pont",
@@ -24712,7 +24712,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606491096",
     "source": "pont",
@@ -24762,7 +24762,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-620078601",
     "source": "pont",
@@ -24810,7 +24810,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611687546",
     "source": "pont",
@@ -24861,7 +24861,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-662316622",
     "source": "pont",
@@ -24912,7 +24912,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621415884",
     "source": "pont",
@@ -24952,7 +24952,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613535286",
     "source": "pont",
@@ -24995,7 +24995,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-623528903",
     "source": "pont",
@@ -25046,7 +25046,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615677324",
     "source": "pont",
@@ -25089,7 +25089,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700299013",
     "source": "pont",
@@ -25144,7 +25144,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-681497087",
     "source": "pont",
@@ -25179,7 +25179,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602832940",
     "source": "pont",
@@ -25224,7 +25224,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608445499",
     "source": "pont",
@@ -25270,7 +25270,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618495596",
     "source": "pont",
@@ -25302,7 +25302,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-801400628",
     "source": "pont",
@@ -25328,7 +25328,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615510366",
     "source": "pont",
@@ -25360,7 +25360,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611177463",
     "source": "pont",
@@ -25408,7 +25408,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-349710589",
     "source": "pont",
@@ -25458,7 +25458,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625561549",
     "source": "pont",
@@ -25505,7 +25505,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-671270776",
     "source": "pont",
@@ -25548,7 +25548,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610304127",
     "source": "pont",
@@ -25589,7 +25589,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655983756",
     "source": "pont",
@@ -25618,7 +25618,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605834877",
     "source": "pont",
@@ -25661,7 +25661,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604175003",
     "source": "pont",
@@ -25706,7 +25706,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618205195",
     "source": "pont",
@@ -25751,7 +25751,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-470850589",
     "source": "pont",
@@ -25802,7 +25802,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600466210",
     "source": "pont",
@@ -25853,7 +25853,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621495292",
     "source": "pont",
@@ -25904,7 +25904,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614498093",
     "source": "pont",
@@ -25930,7 +25930,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-961896248",
     "source": "pont",
@@ -25983,7 +25983,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610318789",
     "source": "pont",
@@ -26015,7 +26015,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1026677740",
     "source": "pont",
@@ -26055,7 +26055,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628508947",
     "source": "pont",
@@ -26098,7 +26098,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644168346",
     "source": "pont",
@@ -26149,7 +26149,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600864651",
     "source": "pont",
@@ -26199,7 +26199,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608217656",
     "source": "pont",
@@ -26243,7 +26243,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624844383",
     "source": "pont",
@@ -26289,7 +26289,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620621917",
     "source": "pont",
@@ -26334,7 +26334,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-714387244",
     "source": "pont",
@@ -26374,7 +26374,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616722721",
     "source": "pont",
@@ -26414,7 +26414,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653308005",
     "source": "pont",
@@ -26464,7 +26464,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612918133",
     "source": "pont",
@@ -26510,7 +26510,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616558723",
     "source": "pont",
@@ -26559,7 +26559,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-463050589",
     "source": "pont",
@@ -26609,7 +26609,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609907888",
     "source": "pont",
@@ -26656,7 +26656,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611460285",
     "source": "pont",
@@ -26707,7 +26707,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600038157",
     "source": "pont",
@@ -26752,7 +26752,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-109146589",
     "source": "pont",
@@ -26793,7 +26793,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651149765",
     "source": "pont",
@@ -26843,7 +26843,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601320345",
     "source": "pont",
@@ -26869,7 +26869,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651925489",
     "source": "pont",
@@ -26909,7 +26909,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600042719",
     "source": "pont",
@@ -26935,7 +26935,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601330967",
     "source": "pont",
@@ -26975,7 +26975,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668430968",
     "source": "pont",
@@ -27001,7 +27001,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602060570",
     "source": "pont",
@@ -27046,7 +27046,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612602128",
     "source": "pont",
@@ -27093,7 +27093,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628464984",
     "source": "pont",
@@ -27140,7 +27140,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605647868",
     "source": "pont",
@@ -27188,7 +27188,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611172229",
     "source": "pont",
@@ -27232,7 +27232,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609845714",
     "source": "pont",
@@ -27281,7 +27281,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609511319",
     "source": "pont",
@@ -27325,7 +27325,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-164550592",
     "source": "pont",
@@ -27371,7 +27371,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634686823",
     "source": "pont",
@@ -27403,7 +27403,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623594536",
     "source": "pont",
@@ -27429,7 +27429,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620800668",
     "source": "pont",
@@ -27482,7 +27482,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634509968",
     "source": "pont",
@@ -27514,7 +27514,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628814372",
     "source": "pont",
@@ -27565,7 +27565,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601565707",
     "source": "pont",
@@ -27610,7 +27610,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618393204",
     "source": "pont",
@@ -27660,7 +27660,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650460894",
     "source": "pont",
@@ -27686,7 +27686,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620660408",
     "source": "pont",
@@ -27731,7 +27731,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718406051",
     "source": "pont",
@@ -27766,7 +27766,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-834210854",
     "source": "pont",
@@ -27816,7 +27816,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605417757",
     "source": "pont",
@@ -27856,7 +27856,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618428951",
     "source": "pont",
@@ -27902,7 +27902,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626396946",
     "source": "pont",
@@ -27953,7 +27953,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602898203",
     "source": "pont",
@@ -27985,7 +27985,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682990157",
     "source": "pont",
@@ -28025,7 +28025,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616565788",
     "source": "pont",
@@ -28068,7 +28068,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615411878",
     "source": "pont",
@@ -28110,7 +28110,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-837434938",
     "source": "pont",
@@ -28160,7 +28160,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601450359",
     "source": "pont",
@@ -28203,7 +28203,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-399108589",
     "source": "pont",
@@ -28251,7 +28251,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601920391",
     "source": "pont",
@@ -28291,7 +28291,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600451152",
     "source": "pont",
@@ -28333,7 +28333,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-476310589",
     "source": "pont",
@@ -28384,7 +28384,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618016940",
     "source": "pont",
@@ -28426,7 +28426,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609778759",
     "source": "pont",
@@ -28473,7 +28473,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-DN3687-100",
     "source": "pont",
@@ -28614,7 +28614,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-754214922",
     "source": "pont",
@@ -28665,7 +28665,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-634511166",
     "source": "pont",
@@ -28697,7 +28697,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616890947",
     "source": "pont",
@@ -28746,7 +28746,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604618376",
     "source": "pont",
@@ -28793,7 +28793,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628282698",
     "source": "pont",
@@ -28842,7 +28842,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639171586",
     "source": "pont",
@@ -28892,7 +28892,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602356486",
     "source": "pont",
@@ -28942,7 +28942,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613663125",
     "source": "pont",
@@ -28991,7 +28991,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608665638",
     "source": "pont",
@@ -29041,7 +29041,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-730583468",
     "source": "pont",
@@ -29084,7 +29084,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612689468",
     "source": "pont",
@@ -29128,7 +29128,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616505644",
     "source": "pont",
@@ -29168,7 +29168,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-721540255",
     "source": "pont",
@@ -29215,7 +29215,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652662045",
     "source": "pont",
@@ -29265,7 +29265,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633534527",
     "source": "pont",
@@ -29297,7 +29297,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615407418",
     "source": "pont",
@@ -29336,7 +29336,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-608407645",
     "source": "pont",
@@ -29380,7 +29380,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616860753",
     "source": "pont",
@@ -29423,7 +29423,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601837361",
     "source": "pont",
@@ -29471,7 +29471,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630793847",
     "source": "pont",
@@ -29516,7 +29516,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616905906",
     "source": "pont",
@@ -29564,7 +29564,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-473034537",
     "source": "pont",
@@ -29611,7 +29611,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-66372589",
     "source": "pont",
@@ -29656,7 +29656,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-75906589",
     "source": "pont",
@@ -29704,7 +29704,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604151648",
     "source": "pont",
@@ -29754,7 +29754,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-681066653",
     "source": "pont",
@@ -29801,7 +29801,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DV6965-010",
     "source": "pont",
@@ -29861,7 +29861,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-769155401",
     "source": "pont",
@@ -29904,7 +29904,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-647460571",
     "source": "pont",
@@ -29953,7 +29953,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614581436",
     "source": "pont",
@@ -29995,7 +29995,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600031176",
     "source": "pont",
@@ -30043,7 +30043,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608178522",
     "source": "pont",
@@ -30083,7 +30083,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621907000",
     "source": "pont",
@@ -30128,7 +30128,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600017459",
     "source": "pont",
@@ -30170,7 +30170,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702422255",
     "source": "pont",
@@ -30214,7 +30214,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601602511",
     "source": "pont",
@@ -30254,7 +30254,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-748786260",
     "source": "pont",
@@ -30304,7 +30304,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618280758",
     "source": "pont",
@@ -30344,7 +30344,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613029351",
     "source": "pont",
@@ -30389,7 +30389,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611713449",
     "source": "pont",
@@ -30437,7 +30437,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602381632",
     "source": "pont",
@@ -30483,7 +30483,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602332472",
     "source": "pont",
@@ -30530,7 +30530,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602045216",
     "source": "pont",
@@ -30576,7 +30576,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651291099",
     "source": "pont",
@@ -30627,7 +30627,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-142062589",
     "source": "pont",
@@ -30676,7 +30676,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605011934",
     "source": "pont",
@@ -30708,7 +30708,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604275542",
     "source": "pont",
@@ -30757,7 +30757,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600113958",
     "source": "pont",
@@ -30808,7 +30808,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JD2133038GS-001",
     "source": "pont",
@@ -30829,7 +30829,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan сумки (арт. JD2133038GS-001)",
     "sourceUrl": "https://pont.uz/product/1777637",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-833332307",
     "source": "pont",
@@ -30870,7 +30870,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600695122",
     "source": "pont",
@@ -30916,7 +30916,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-783745023",
     "source": "pont",
@@ -30951,7 +30951,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601469976",
     "source": "pont",
@@ -30998,7 +30998,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637379833",
     "source": "pont",
@@ -31049,7 +31049,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644166312",
     "source": "pont",
@@ -31093,7 +31093,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614554140",
     "source": "pont",
@@ -31134,7 +31134,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616661293",
     "source": "pont",
@@ -31166,7 +31166,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608169458",
     "source": "pont",
@@ -31217,7 +31217,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-610302966",
     "source": "pont",
@@ -31260,7 +31260,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611770426",
     "source": "pont",
@@ -31301,7 +31301,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-834442423",
     "source": "pont",
@@ -31343,7 +31343,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614071224",
     "source": "pont",
@@ -31386,7 +31386,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613044221",
     "source": "pont",
@@ -31433,7 +31433,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608408743",
     "source": "pont",
@@ -31484,7 +31484,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623876873",
     "source": "pont",
@@ -31530,7 +31530,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-477846537",
     "source": "pont",
@@ -31579,7 +31579,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-704546319",
     "source": "pont",
@@ -31616,7 +31616,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-308760589",
     "source": "pont",
@@ -31663,7 +31663,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-833730491",
     "source": "pont",
@@ -31704,7 +31704,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6807-010",
     "source": "pont",
@@ -31726,7 +31726,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Backpack Black",
     "sourceUrl": "https://pont.uz/product/4231602",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634154621",
     "source": "pont",
@@ -31752,7 +31752,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601397736",
     "source": "pont",
@@ -31792,7 +31792,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602332361",
     "source": "pont",
@@ -31841,7 +31841,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-706599186",
     "source": "pont",
@@ -31879,7 +31879,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612162353",
     "source": "pont",
@@ -31926,7 +31926,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609765740",
     "source": "pont",
@@ -31971,7 +31971,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617575294",
     "source": "pont",
@@ -32003,7 +32003,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-482538537",
     "source": "pont",
@@ -32048,7 +32048,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604677514",
     "source": "pont",
@@ -32097,7 +32097,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600199165",
     "source": "pont",
@@ -32137,7 +32137,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627475722",
     "source": "pont",
@@ -32188,7 +32188,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-385800537",
     "source": "pont",
@@ -32235,7 +32235,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608657196",
     "source": "pont",
@@ -32284,7 +32284,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601003526",
     "source": "pont",
@@ -32327,7 +32327,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619124766",
     "source": "pont",
@@ -32353,7 +32353,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617323305",
     "source": "pont",
@@ -32399,7 +32399,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ1212-106",
     "source": "pont",
@@ -32531,7 +32531,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603502247",
     "source": "pont",
@@ -32574,7 +32574,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-616621118",
     "source": "pont",
@@ -32624,7 +32624,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600886740",
     "source": "pont",
@@ -32673,7 +32673,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626359489",
     "source": "pont",
@@ -32705,7 +32705,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617384465",
     "source": "pont",
@@ -32747,7 +32747,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600134452",
     "source": "pont",
@@ -32797,7 +32797,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631540749",
     "source": "pont",
@@ -32846,7 +32846,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-773981412",
     "source": "pont",
@@ -32887,7 +32887,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-704564032",
     "source": "pont",
@@ -32935,7 +32935,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633325163",
     "source": "pont",
@@ -32984,7 +32984,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618750157",
     "source": "pont",
@@ -33030,7 +33030,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615653414",
     "source": "pont",
@@ -33057,7 +33057,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616174218",
     "source": "pont",
@@ -33089,7 +33089,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618017293",
     "source": "pont",
@@ -33134,7 +33134,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616218066",
     "source": "pont",
@@ -33182,7 +33182,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611079825",
     "source": "pont",
@@ -33231,7 +33231,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-798356743",
     "source": "pont",
@@ -33276,7 +33276,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1015082360",
     "source": "pont",
@@ -33330,7 +33330,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611108386",
     "source": "pont",
@@ -33377,7 +33377,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-842143302",
     "source": "pont",
@@ -33415,7 +33415,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615073000",
     "source": "pont",
@@ -33465,7 +33465,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-713891960",
     "source": "pont",
@@ -33516,7 +33516,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601673154",
     "source": "pont",
@@ -33556,7 +33556,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-645584593",
     "source": "pont",
@@ -33587,7 +33587,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633595510",
     "source": "pont",
@@ -33613,7 +33613,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604824163",
     "source": "pont",
@@ -33645,7 +33645,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615890998",
     "source": "pont",
@@ -33677,7 +33677,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609559800",
     "source": "pont",
@@ -33724,7 +33724,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602805379",
     "source": "pont",
@@ -33764,7 +33764,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607610215",
     "source": "pont",
@@ -33790,7 +33790,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636770212",
     "source": "pont",
@@ -33822,7 +33822,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613619919",
     "source": "pont",
@@ -33862,7 +33862,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-656367659",
     "source": "pont",
@@ -33906,7 +33906,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-671858505",
     "source": "pont",
@@ -33957,7 +33957,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607136567",
     "source": "pont",
@@ -33989,7 +33989,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-286164542",
     "source": "pont",
@@ -34039,7 +34039,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615116969",
     "source": "pont",
@@ -34088,7 +34088,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-657841325",
     "source": "pont",
@@ -34139,7 +34139,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609286083",
     "source": "pont",
@@ -34171,7 +34171,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-766100095",
     "source": "pont",
@@ -34212,7 +34212,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615414031",
     "source": "pont",
@@ -34256,7 +34256,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611605899",
     "source": "pont",
@@ -34296,7 +34296,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600355555",
     "source": "pont",
@@ -34342,7 +34342,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607242563",
     "source": "pont",
@@ -34384,7 +34384,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601112969",
     "source": "pont",
@@ -34425,7 +34425,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606664570",
     "source": "pont",
@@ -34474,7 +34474,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-640712910",
     "source": "pont",
@@ -34515,7 +34515,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-961910847",
     "source": "pont",
@@ -34564,7 +34564,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622515936",
     "source": "pont",
@@ -34611,7 +34611,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611849047",
     "source": "pont",
@@ -34655,7 +34655,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600148713",
     "source": "pont",
@@ -34688,7 +34688,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639113865",
     "source": "pont",
@@ -34728,7 +34728,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619072029",
     "source": "pont",
@@ -34765,7 +34765,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608403186",
     "source": "pont",
@@ -34809,7 +34809,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600992664",
     "source": "pont",
@@ -34860,7 +34860,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616852616",
     "source": "pont",
@@ -34900,7 +34900,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-780248050",
     "source": "pont",
@@ -34951,7 +34951,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-702434109",
     "source": "pont",
@@ -34993,7 +34993,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618423867",
     "source": "pont",
@@ -35041,7 +35041,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623902647",
     "source": "pont",
@@ -35079,7 +35079,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613044338",
     "source": "pont",
@@ -35117,7 +35117,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-366648561",
     "source": "pont",
@@ -35167,7 +35167,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644365107",
     "source": "pont",
@@ -35211,7 +35211,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-785683370",
     "source": "pont",
@@ -35259,7 +35259,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682218748",
     "source": "pont",
@@ -35285,7 +35285,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630752543",
     "source": "pont",
@@ -35330,7 +35330,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-HF1867-070",
     "source": "pont",
@@ -35351,7 +35351,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Classic Travel Bag Dark Smoke Grey",
     "sourceUrl": "https://pont.uz/product/8930489",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650054308",
     "source": "pont",
@@ -35377,7 +35377,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601460897",
     "source": "pont",
@@ -35422,7 +35422,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651570860",
     "source": "pont",
@@ -35467,7 +35467,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634540343",
     "source": "pont",
@@ -35493,7 +35493,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602356452",
     "source": "pont",
@@ -35539,7 +35539,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627594791",
     "source": "pont",
@@ -35582,7 +35582,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-662289009",
     "source": "pont",
@@ -35617,7 +35617,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637215470",
     "source": "pont",
@@ -35649,7 +35649,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-395916589",
     "source": "pont",
@@ -35698,7 +35698,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800178713",
     "source": "pont",
@@ -35748,7 +35748,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662404916",
     "source": "pont",
@@ -35786,7 +35786,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661643718",
     "source": "pont",
@@ -35817,7 +35817,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600272646",
     "source": "pont",
@@ -35857,7 +35857,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652081565",
     "source": "pont",
@@ -35900,7 +35900,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-640712051",
     "source": "pont",
@@ -35940,7 +35940,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-727609201",
     "source": "pont",
@@ -35966,7 +35966,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FJ6784-687",
     "source": "pont",
@@ -35987,7 +35987,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Backpack China Red",
     "sourceUrl": "https://pont.uz/product/4598012",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653592745",
     "source": "pont",
@@ -36036,7 +36036,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626924311",
     "source": "pont",
@@ -36085,7 +36085,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-709616947",
     "source": "pont",
@@ -36130,7 +36130,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-472770537",
     "source": "pont",
@@ -36175,7 +36175,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-CK1257-010",
     "source": "pont",
@@ -36193,7 +36193,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Beanie Black",
     "sourceUrl": "https://pont.uz/product/74746",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612093034",
     "source": "pont",
@@ -36238,7 +36238,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608176279",
     "source": "pont",
@@ -36285,7 +36285,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614438435",
     "source": "pont",
@@ -36328,7 +36328,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-186582589",
     "source": "pont",
@@ -36377,7 +36377,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797098851",
     "source": "pont",
@@ -36403,7 +36403,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619211178",
     "source": "pont",
@@ -36448,7 +36448,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605835484",
     "source": "pont",
@@ -36495,7 +36495,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-783734164",
     "source": "pont",
@@ -36535,7 +36535,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-747755918",
     "source": "pont",
@@ -36561,7 +36561,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643024173",
     "source": "pont",
@@ -36606,7 +36606,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672489192",
     "source": "pont",
@@ -36651,7 +36651,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632042310",
     "source": "pont",
@@ -36683,7 +36683,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-JD2223019GS-002",
     "source": "pont",
@@ -36704,7 +36704,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Backpack Mineral Grey",
     "sourceUrl": "https://pont.uz/product/2956311",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611840057",
     "source": "pont",
@@ -36749,7 +36749,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618723491",
     "source": "pont",
@@ -36789,7 +36789,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-703484475",
     "source": "pont",
@@ -36827,7 +36827,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608176645",
     "source": "pont",
@@ -36877,7 +36877,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611531548",
     "source": "pont",
@@ -36928,7 +36928,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-793659933",
     "source": "pont",
@@ -36954,7 +36954,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611342083",
     "source": "pont",
@@ -37004,7 +37004,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-684646529",
     "source": "pont",
@@ -37055,7 +37055,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609414572",
     "source": "pont",
@@ -37105,7 +37105,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609528108",
     "source": "pont",
@@ -37150,7 +37150,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-395880537",
     "source": "pont",
@@ -37201,7 +37201,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615993707",
     "source": "pont",
@@ -37250,7 +37250,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-668685263",
     "source": "pont",
@@ -37276,7 +37276,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601768029",
     "source": "pont",
@@ -37323,7 +37323,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607609703",
     "source": "pont",
@@ -37355,7 +37355,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FB7308-340",
     "source": "pont",
@@ -37385,7 +37385,7 @@ window.__GD_FEED_CHUNK__ = [
       }
     },
     "sizePriceMode": "shared_public_price"
-  },,
+  },
   {
     "id": "pont-616380619",
     "source": "pont",
@@ -37413,7 +37413,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607721647",
     "source": "pont",
@@ -37446,7 +37446,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610492474",
     "source": "pont",
@@ -37486,7 +37486,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617740910",
     "source": "pont",
@@ -37536,7 +37536,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-FB1757-011",
     "source": "pont",
@@ -37557,7 +37557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan сумки (арт. FB1757-011)",
     "sourceUrl": "https://pont.uz/product/3555267",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637711317",
     "source": "pont",
@@ -37602,7 +37602,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-793628729",
     "source": "pont",
@@ -37641,7 +37641,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618628907",
     "source": "pont",
@@ -37673,7 +37673,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602145624",
     "source": "pont",
@@ -37718,7 +37718,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603957468",
     "source": "pont",
@@ -37764,7 +37764,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623886959",
     "source": "pont",
@@ -37814,7 +37814,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606814502",
     "source": "pont",
@@ -37859,7 +37859,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613465676",
     "source": "pont",
@@ -37906,7 +37906,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-651139936",
     "source": "pont",
@@ -37942,7 +37942,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645349844",
     "source": "pont",
@@ -37973,7 +37973,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600021833",
     "source": "pont",
@@ -38024,7 +38024,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797782404",
     "source": "pont",
@@ -38063,7 +38063,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625219808",
     "source": "pont",
@@ -38103,7 +38103,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602971093",
     "source": "pont",
@@ -38143,7 +38143,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653829491",
     "source": "pont",
@@ -38190,7 +38190,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618260529",
     "source": "pont",
@@ -38231,7 +38231,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606180832",
     "source": "pont",
@@ -38257,7 +38257,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672515985",
     "source": "pont",
@@ -38307,7 +38307,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-834441838",
     "source": "pont",
@@ -38357,7 +38357,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-285726537",
     "source": "pont",
@@ -38402,7 +38402,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611596237",
     "source": "pont",
@@ -38445,7 +38445,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618403116",
     "source": "pont",
@@ -38492,7 +38492,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634717220",
     "source": "pont",
@@ -38547,7 +38547,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-704982681",
     "source": "pont",
@@ -38587,7 +38587,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-65418542",
     "source": "pont",
@@ -38635,7 +38635,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-739487952",
     "source": "pont",
@@ -38668,7 +38668,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607855091",
     "source": "pont",
@@ -38694,7 +38694,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702384283",
     "source": "pont",
@@ -38743,7 +38743,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611739791",
     "source": "pont",
@@ -38788,7 +38788,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710345872",
     "source": "pont",
@@ -38824,7 +38824,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616279038",
     "source": "pont",
@@ -38856,7 +38856,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797453702",
     "source": "pont",
@@ -38901,7 +38901,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608408721",
     "source": "pont",
@@ -38945,7 +38945,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-701377217",
     "source": "pont",
@@ -38979,7 +38979,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604360650",
     "source": "pont",
@@ -39022,7 +39022,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636098231",
     "source": "pont",
@@ -39071,7 +39071,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618514599",
     "source": "pont",
@@ -39119,7 +39119,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-696458776",
     "source": "pont",
@@ -39165,7 +39165,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601833902",
     "source": "pont",
@@ -39202,7 +39202,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615080406",
     "source": "pont",
@@ -39249,7 +39249,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-690463092",
     "source": "pont",
@@ -39275,7 +39275,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617370067",
     "source": "pont",
@@ -39307,7 +39307,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600103727",
     "source": "pont",
@@ -39353,7 +39353,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601750689",
     "source": "pont",
@@ -39385,7 +39385,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614499692",
     "source": "pont",
@@ -39425,7 +39425,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-822372079",
     "source": "pont",
@@ -39451,7 +39451,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613660764",
     "source": "pont",
@@ -39493,7 +39493,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-687908790",
     "source": "pont",
@@ -39536,7 +39536,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618126290",
     "source": "pont",
@@ -39568,7 +39568,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1224613",
     "source": "pont",
@@ -39608,7 +39608,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-603386761",
     "source": "pont",
@@ -39650,7 +39650,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611716562",
     "source": "pont",
@@ -39693,7 +39693,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609075421",
     "source": "pont",
@@ -39743,7 +39743,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617736881",
     "source": "pont",
@@ -39793,7 +39793,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-660093352",
     "source": "pont",
@@ -39839,7 +39839,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717398519",
     "source": "pont",
@@ -39883,7 +39883,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622204961",
     "source": "pont",
@@ -39915,7 +39915,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609755096",
     "source": "pont",
@@ -39958,7 +39958,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639188503",
     "source": "pont",
@@ -39992,7 +39992,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-142596589",
     "source": "pont",
@@ -40038,7 +40038,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600021845",
     "source": "pont",
@@ -40081,7 +40081,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600425853",
     "source": "pont",
@@ -40127,7 +40127,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621579877",
     "source": "pont",
@@ -40178,7 +40178,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-671843640",
     "source": "pont",
@@ -40221,7 +40221,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601239159",
     "source": "pont",
@@ -40266,7 +40266,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617776413",
     "source": "pont",
@@ -40302,7 +40302,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608403156",
     "source": "pont",
@@ -40343,7 +40343,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-766152288",
     "source": "pont",
@@ -40392,7 +40392,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-846736556",
     "source": "pont",
@@ -40432,7 +40432,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-750382433",
     "source": "pont",
@@ -40473,7 +40473,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619689037",
     "source": "pont",
@@ -40505,7 +40505,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600021821",
     "source": "pont",
@@ -40553,7 +40553,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614498966",
     "source": "pont",
@@ -40598,7 +40598,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-864087728",
     "source": "pont",
@@ -40641,7 +40641,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-716056013",
     "source": "pont",
@@ -40692,7 +40692,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601251659",
     "source": "pont",
@@ -40724,7 +40724,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617782779",
     "source": "pont",
@@ -40766,7 +40766,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615363574",
     "source": "pont",
@@ -40805,7 +40805,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618429955",
     "source": "pont",
@@ -40848,7 +40848,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-452160589",
     "source": "pont",
@@ -40894,7 +40894,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600084810",
     "source": "pont",
@@ -40926,7 +40926,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627000004",
     "source": "pont",
@@ -40969,7 +40969,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602169173",
     "source": "pont",
@@ -41016,7 +41016,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628182731",
     "source": "pont",
@@ -41063,7 +41063,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618223105",
     "source": "pont",
@@ -41110,7 +41110,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-710947262",
     "source": "pont",
@@ -41160,7 +41160,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617574458",
     "source": "pont",
@@ -41192,7 +41192,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600751042",
     "source": "pont",
@@ -41242,7 +41242,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-5730626",
     "source": "pont",
@@ -41282,7 +41282,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-608202455",
     "source": "pont",
@@ -41323,7 +41323,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615589615",
     "source": "pont",
@@ -41363,7 +41363,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-FD7040-010",
     "source": "pont",
@@ -41386,7 +41386,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Jordan Travel Bag Black",
     "sourceUrl": "https://pont.uz/product/5635765",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-945699085",
     "source": "pont",
@@ -41412,7 +41412,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628231456",
     "source": "pont",
@@ -41461,7 +41461,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-823075521",
     "source": "pont",
@@ -41501,7 +41501,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617690056",
     "source": "pont",
@@ -41541,7 +41541,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-710346637",
     "source": "pont",
@@ -41573,7 +41573,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603935395",
     "source": "pont",
@@ -41623,7 +41623,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-178398544",
     "source": "pont",
@@ -41672,7 +41672,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-672167443",
     "source": "pont",
@@ -41718,7 +41718,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616636427",
     "source": "pont",
@@ -41750,7 +41750,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614959805",
     "source": "pont",
@@ -41776,7 +41776,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625468605",
     "source": "pont",
@@ -41802,7 +41802,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603408260",
     "source": "pont",
@@ -41843,7 +41843,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625541560",
     "source": "pont",
@@ -41889,7 +41889,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621541773",
     "source": "pont",
@@ -41929,7 +41929,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610011982",
     "source": "pont",
@@ -41976,7 +41976,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625936769",
     "source": "pont",
@@ -42024,7 +42024,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612286187",
     "source": "pont",
@@ -42051,7 +42051,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610286313",
     "source": "pont",
@@ -42091,7 +42091,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-749950251",
     "source": "pont",
@@ -42117,7 +42117,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614959576",
     "source": "pont",
@@ -42143,7 +42143,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-178962592",
     "source": "pont",
@@ -42169,7 +42169,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623317877",
     "source": "pont",
@@ -42202,7 +42202,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618802272",
     "source": "pont",
@@ -42245,7 +42245,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621543400",
     "source": "pont",
@@ -42290,7 +42290,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602785000",
     "source": "pont",
@@ -42335,7 +42335,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-DQ8422-300",
     "source": "pont",
@@ -42455,7 +42455,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604083332",
     "source": "pont",
@@ -42510,5 +42510,5 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },
+  }
 ];

@@ -39,7 +39,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3156933",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627155794",
     "source": "pont",
@@ -75,7 +75,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5450428",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615039429",
     "source": "pont",
@@ -114,7 +114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3384213",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738366401",
     "source": "pont",
@@ -149,7 +149,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15788000",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615001863",
     "source": "pont",
@@ -181,7 +181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3377499",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600774155",
     "source": "pont",
@@ -213,7 +213,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1109454",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A285AF13",
     "source": "pont",
@@ -310,7 +310,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605909104",
     "source": "pont",
@@ -345,7 +345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1922691",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687087711",
     "source": "pont",
@@ -381,7 +381,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12378989",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607950491",
     "source": "pont",
@@ -406,7 +406,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka Wheat",
     "sourceUrl": "https://pont.uz/product/2218969",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623664337",
     "source": "pont",
@@ -443,7 +443,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4822489",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600662289",
     "source": "pont",
@@ -472,7 +472,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1093848",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618578741",
     "source": "pont",
@@ -500,7 +500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4006689",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617710282",
     "source": "pont",
@@ -540,7 +540,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3848795",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629693059",
     "source": "pont",
@@ -569,7 +569,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5814976",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606273901",
     "source": "pont",
@@ -600,7 +600,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1975619",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719329308",
     "source": "pont",
@@ -632,7 +632,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14654291",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620633498",
     "source": "pont",
@@ -657,7 +657,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "CLOT x Timberland Future73",
     "sourceUrl": "https://pont.uz/product/4347778",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601124362",
     "source": "pont",
@@ -694,7 +694,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1163116",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-784829718",
     "source": "pont",
@@ -725,7 +725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18653620",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601868804",
     "source": "pont",
@@ -763,7 +763,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1282998",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601950735",
     "source": "pont",
@@ -788,7 +788,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium",
     "sourceUrl": "https://pont.uz/product/1294149",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600631568",
     "source": "pont",
@@ -822,7 +822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1089825",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600827454",
     "source": "pont",
@@ -850,7 +850,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1117133",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5PSGW",
     "source": "pont",
@@ -936,7 +936,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608811603",
     "source": "pont",
@@ -974,7 +974,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2385725",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-37042W",
     "source": "pont",
@@ -1054,7 +1054,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-723293397",
     "source": "pont",
@@ -1094,7 +1094,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14868651",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610788391",
     "source": "pont",
@@ -1119,7 +1119,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland LogoT",
     "sourceUrl": "https://pont.uz/product/2733206",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606053778",
     "source": "pont",
@@ -1155,7 +1155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1943970",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-717829619",
     "source": "pont",
@@ -1190,7 +1190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14573176",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602219584",
     "source": "pont",
@@ -1226,7 +1226,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1346280",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605808551",
     "source": "pont",
@@ -1253,7 +1253,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1906259",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607360079",
     "source": "pont",
@@ -1284,7 +1284,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2112893",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-786848625",
     "source": "pont",
@@ -1319,7 +1319,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18774579",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605562498",
     "source": "pont",
@@ -1344,7 +1344,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 6 Inch Rust",
     "sourceUrl": "https://pont.uz/product/1873519",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613859843",
     "source": "pont",
@@ -1372,7 +1372,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3213472",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-760001438",
     "source": "pont",
@@ -1397,7 +1397,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Cortina Valley Beige",
     "sourceUrl": "https://pont.uz/product/17168006",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606092760",
     "source": "pont",
@@ -1432,7 +1432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1949414",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603460063",
     "source": "pont",
@@ -1463,7 +1463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1556193",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-729098788",
     "source": "pont",
@@ -1499,7 +1499,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15190016",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A1S7G",
     "source": "pont",
@@ -1558,7 +1558,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-754887974",
     "source": "pont",
@@ -1583,7 +1583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium Brown",
     "sourceUrl": "https://pont.uz/product/16856178",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600690624",
     "source": "pont",
@@ -1617,7 +1617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1097619",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960671870",
     "source": "pont",
@@ -1653,7 +1653,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28663541",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629843024",
     "source": "pont",
@@ -1689,7 +1689,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5838576",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633211901",
     "source": "pont",
@@ -1723,7 +1723,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6356597",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-23399M",
     "source": "pont",
@@ -1813,7 +1813,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613003853",
     "source": "pont",
@@ -1844,7 +1844,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3081197",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613693605",
     "source": "pont",
@@ -1869,7 +1869,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Sky 6 Inch",
     "sourceUrl": "https://pont.uz/product/3181781",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612997639",
     "source": "pont",
@@ -1903,7 +1903,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3078871",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-631272703",
     "source": "pont",
@@ -1941,7 +1941,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4639372",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-634013782",
     "source": "pont",
@@ -1978,7 +1978,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6447179",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645271129",
     "source": "pont",
@@ -2015,7 +2015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7821735",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609289942",
     "source": "pont",
@@ -2053,7 +2053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2466856",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-TB0A2NRWW071",
     "source": "pont",
@@ -2194,7 +2194,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-731228887",
     "source": "pont",
@@ -2229,7 +2229,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15339002",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600614767",
     "source": "pont",
@@ -2254,7 +2254,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka",
     "sourceUrl": "https://pont.uz/product/1087636",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600838414",
     "source": "pont",
@@ -2279,7 +2279,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Bradstreet Chukka",
     "sourceUrl": "https://pont.uz/product/1118511",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5NB9W",
     "source": "pont",
@@ -2360,7 +2360,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741267244",
     "source": "pont",
@@ -2388,7 +2388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15972616",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-895740956",
     "source": "pont",
@@ -2417,7 +2417,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25388121",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600587560",
     "source": "pont",
@@ -2442,7 +2442,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Ashwood",
     "sourceUrl": "https://pont.uz/product/1084009",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644782709",
     "source": "pont",
@@ -2480,7 +2480,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7786433",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-967263220",
     "source": "pont",
@@ -2516,7 +2516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29124860",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-629841042",
     "source": "pont",
@@ -2553,7 +2553,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5838333",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655602721",
     "source": "pont",
@@ -2593,7 +2593,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9172903",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610122871",
     "source": "pont",
@@ -2628,7 +2628,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2622229",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741346910",
     "source": "pont",
@@ -2664,7 +2664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15978501",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644808425",
     "source": "pont",
@@ -2694,7 +2694,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7788501",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-741832196",
     "source": "pont",
@@ -2731,7 +2731,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16011332",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A2JFQL77",
     "source": "pont",
@@ -2828,7 +2828,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617868175",
     "source": "pont",
@@ -2860,7 +2860,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3875995",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609293095",
     "source": "pont",
@@ -2898,7 +2898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2468218",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613975017",
     "source": "pont",
@@ -2923,7 +2923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Heritage",
     "sourceUrl": "https://pont.uz/product/3228609",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614588932",
     "source": "pont",
@@ -2948,7 +2948,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Scar Ridge 3in1 Parka",
     "sourceUrl": "https://pont.uz/product/3315857",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TDWGF0009801M",
     "source": "pont",
@@ -2966,7 +2966,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Carrigan",
     "sourceUrl": "https://pont.uz/product/4689531",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631086372",
     "source": "pont",
@@ -2994,7 +2994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6047169",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600661063",
     "source": "pont",
@@ -3019,7 +3019,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Waterville",
     "sourceUrl": "https://pont.uz/product/1093655",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614203591",
     "source": "pont",
@@ -3048,7 +3048,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3271415",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A415N201",
     "source": "pont",
@@ -3130,7 +3130,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799852782",
     "source": "pont",
@@ -3163,7 +3163,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19601487",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609440524",
     "source": "pont",
@@ -3195,7 +3195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2496710",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600587554",
     "source": "pont",
@@ -3220,7 +3220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Ashwood Wheat",
     "sourceUrl": "https://pont.uz/product/1084008",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-756879738",
     "source": "pont",
@@ -3256,7 +3256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16989833",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614264820",
     "source": "pont",
@@ -3289,7 +3289,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3278843",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619158255",
     "source": "pont",
@@ -3314,7 +3314,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Polo Shirt Black",
     "sourceUrl": "https://pont.uz/product/4117541",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629812811",
     "source": "pont",
@@ -3350,7 +3350,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5832830",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600868349",
     "source": "pont",
@@ -3385,7 +3385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1123193",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-719824166",
     "source": "pont",
@@ -3410,7 +3410,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Motion Scramble Beige",
     "sourceUrl": "https://pont.uz/product/14670763",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613542544",
     "source": "pont",
@@ -3443,7 +3443,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3157844",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621220286",
     "source": "pont",
@@ -3468,7 +3468,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Supaway",
     "sourceUrl": "https://pont.uz/product/4439509",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631069913",
     "source": "pont",
@@ -3503,7 +3503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6045715",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-728880808",
     "source": "pont",
@@ -3535,7 +3535,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15178890",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A41MW-El2",
     "source": "pont",
@@ -3610,7 +3610,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613003932",
     "source": "pont",
@@ -3643,7 +3643,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3081245",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607848606",
     "source": "pont",
@@ -3677,7 +3677,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2199593",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A29SU-P47",
     "source": "pont",
@@ -3736,7 +3736,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-25077214",
     "source": "pont",
@@ -3827,7 +3827,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604829408",
     "source": "pont",
@@ -3861,7 +3861,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1763450",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-765687630",
     "source": "pont",
@@ -3886,7 +3886,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 3 Eye Classic Lug Brown",
     "sourceUrl": "https://pont.uz/product/17488093",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604825042",
     "source": "pont",
@@ -3911,7 +3911,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland рубашка (арт. A2EMS-001)",
     "sourceUrl": "https://pont.uz/product/1762907",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633116431",
     "source": "pont",
@@ -3942,7 +3942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6345698",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-973973185",
     "source": "pont",
@@ -3980,7 +3980,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29595446",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-629540738",
     "source": "pont",
@@ -4005,7 +4005,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A69S9-001)",
     "sourceUrl": "https://pont.uz/product/5793560",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-754550735",
     "source": "pont",
@@ -4040,7 +4040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16844557",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-731194560",
     "source": "pont",
@@ -4071,7 +4071,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15336338",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-717043553",
     "source": "pont",
@@ -4102,7 +4102,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14512679",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-733326968",
     "source": "pont",
@@ -4137,7 +4137,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15469303",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610641381",
     "source": "pont",
@@ -4165,7 +4165,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2712064",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644785607",
     "source": "pont",
@@ -4198,7 +4198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7786659",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-719239941",
     "source": "pont",
@@ -4223,7 +4223,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium Pink",
     "sourceUrl": "https://pont.uz/product/14650189",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A4216",
     "source": "pont",
@@ -4298,7 +4298,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781918693",
     "source": "pont",
@@ -4323,7 +4323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Willmington Waterproof",
     "sourceUrl": "https://pont.uz/product/18478179",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-920309177",
     "source": "pont",
@@ -4352,7 +4352,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26598462",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604863248",
     "source": "pont",
@@ -4382,7 +4382,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1769971",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TB091566231",
     "source": "pont",
@@ -4472,7 +4472,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A28YY-N92",
     "source": "pont",
@@ -4527,7 +4527,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600920040",
     "source": "pont",
@@ -4561,7 +4561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1131585",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A696H-U31",
     "source": "pont",
@@ -4626,7 +4626,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634918077",
     "source": "pont",
@@ -4651,7 +4651,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2HGJ-001)",
     "sourceUrl": "https://pont.uz/product/6551295",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613731754",
     "source": "pont",
@@ -4683,7 +4683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3188054",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637968616",
     "source": "pont",
@@ -4716,7 +4716,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6931909",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-718659277",
     "source": "pont",
@@ -4754,7 +4754,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14619699",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634067131",
     "source": "pont",
@@ -4791,7 +4791,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6451695",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-709775371",
     "source": "pont",
@@ -4826,7 +4826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14080594",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5YJS",
     "source": "pont",
@@ -4901,7 +4901,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2JX3CH7",
     "source": "pont",
@@ -4975,7 +4975,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-862777920",
     "source": "pont",
@@ -5000,7 +5000,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Motion Dune",
     "sourceUrl": "https://pont.uz/product/23450130",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-756822199",
     "source": "pont",
@@ -5025,7 +5025,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland PREMIUM",
     "sourceUrl": "https://pont.uz/product/16986236",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606079138",
     "source": "pont",
@@ -5050,7 +5050,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Redwood Falls Rust",
     "sourceUrl": "https://pont.uz/product/1947204",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2HVC050",
     "source": "pont",
@@ -5120,7 +5120,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624975920",
     "source": "pont",
@@ -5145,7 +5145,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A695W-302)",
     "sourceUrl": "https://pont.uz/product/5068386",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-683477698",
     "source": "pont",
@@ -5180,7 +5180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12057696",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609709998",
     "source": "pont",
@@ -5217,7 +5217,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2549600",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-786783359",
     "source": "pont",
@@ -5251,7 +5251,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18770269",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635310832",
     "source": "pont",
@@ -5279,7 +5279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6595176",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600827473",
     "source": "pont",
@@ -5310,7 +5310,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1117136",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A6P8S-B23",
     "source": "pont",
@@ -5366,7 +5366,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611292086",
     "source": "pont",
@@ -5404,7 +5404,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2804507",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613974314",
     "source": "pont",
@@ -5429,7 +5429,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Lincoln Peak Gore-Tex",
     "sourceUrl": "https://pont.uz/product/3228539",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-709759876",
     "source": "pont",
@@ -5461,7 +5461,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14079580",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-702858188",
     "source": "pont",
@@ -5500,7 +5500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13631435",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2HYS143",
     "source": "pont",
@@ -5585,7 +5585,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-675303242",
     "source": "pont",
@@ -5616,7 +5616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11403044",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605301447",
     "source": "pont",
@@ -5641,7 +5641,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2D9A-AS3)",
     "sourceUrl": "https://pont.uz/product/1833552",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741297213",
     "source": "pont",
@@ -5676,7 +5676,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15974381",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-733480153",
     "source": "pont",
@@ -5711,7 +5711,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15479401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629844367",
     "source": "pont",
@@ -5746,7 +5746,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5839006",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A6A98M",
     "source": "pont",
@@ -5825,7 +5825,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613853621",
     "source": "pont",
@@ -5853,7 +5853,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3211633",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-740625662",
     "source": "pont",
@@ -5885,7 +5885,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15931140",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635315612",
     "source": "pont",
@@ -5914,7 +5914,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6595653",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5MAR901",
     "source": "pont",
@@ -6011,7 +6011,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611205297",
     "source": "pont",
@@ -6042,7 +6042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2790046",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601453588",
     "source": "pont",
@@ -6080,7 +6080,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1213563",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-721617566",
     "source": "pont",
@@ -6115,7 +6115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14766762",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-792335264",
     "source": "pont",
@@ -6148,7 +6148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19103769",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-800781402",
     "source": "pont",
@@ -6183,7 +6183,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19671142",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804088545",
     "source": "pont",
@@ -6208,7 +6208,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Motion Access",
     "sourceUrl": "https://pont.uz/product/19866015",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719344867",
     "source": "pont",
@@ -6240,7 +6240,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14655283",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-801956093",
     "source": "pont",
@@ -6265,7 +6265,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion 6 Light Brown",
     "sourceUrl": "https://pont.uz/product/19738428",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5USHF13",
     "source": "pont",
@@ -6361,7 +6361,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606474240",
     "source": "pont",
@@ -6390,7 +6390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2005587",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609382580",
     "source": "pont",
@@ -6428,7 +6428,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2485213",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609620179",
     "source": "pont",
@@ -6462,7 +6462,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2532074",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615591186",
     "source": "pont",
@@ -6498,7 +6498,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3470155",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-648264949",
     "source": "pont",
@@ -6523,7 +6523,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A5PWJ-EH3)",
     "sourceUrl": "https://pont.uz/product/8169542",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651507185",
     "source": "pont",
@@ -6558,7 +6558,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8557865",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2GDD001",
     "source": "pont",
@@ -6646,7 +6646,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610670156",
     "source": "pont",
@@ -6671,7 +6671,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Lincoln Peak",
     "sourceUrl": "https://pont.uz/product/2716440",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634698838",
     "source": "pont",
@@ -6707,7 +6707,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6527160",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613541113",
     "source": "pont",
@@ -6732,7 +6732,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 6 Inch Black",
     "sourceUrl": "https://pont.uz/product/3157579",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602476205",
     "source": "pont",
@@ -6761,7 +6761,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1392796",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633118645",
     "source": "pont",
@@ -6797,7 +6797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6346038",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617136251",
     "source": "pont",
@@ -6834,7 +6834,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3744579",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657975181",
     "source": "pont",
@@ -6864,7 +6864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9458885",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2R51",
     "source": "pont",
@@ -6961,7 +6961,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629038738",
     "source": "pont",
@@ -6989,7 +6989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5722102",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TB0A2P6WEIU",
     "source": "pont",
@@ -7114,7 +7114,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699785893",
     "source": "pont",
@@ -7143,7 +7143,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13393834",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-719255180",
     "source": "pont",
@@ -7170,7 +7170,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14650989",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A4187EVV/米色",
     "source": "pont",
@@ -7244,7 +7244,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600689441",
     "source": "pont",
@@ -7269,7 +7269,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Redwood Falls",
     "sourceUrl": "https://pont.uz/product/1097487",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5YYB",
     "source": "pont",
@@ -7352,7 +7352,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645271085",
     "source": "pont",
@@ -7392,7 +7392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7835712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607101069",
     "source": "pont",
@@ -7432,7 +7432,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2079487",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651505740",
     "source": "pont",
@@ -7465,7 +7465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8557312",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719808691",
     "source": "pont",
@@ -7490,7 +7490,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Motion Scramble",
     "sourceUrl": "https://pont.uz/product/14670085",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626205655",
     "source": "pont",
@@ -7526,7 +7526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5271377",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-786836026",
     "source": "pont",
@@ -7560,7 +7560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18773654",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617482280",
     "source": "pont",
@@ -7588,7 +7588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3808704",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602782111",
     "source": "pont",
@@ -7618,7 +7618,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1424603",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957295512",
     "source": "pont",
@@ -7651,7 +7651,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28461097",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-702862809",
     "source": "pont",
@@ -7687,7 +7687,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13631791",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A66K7",
     "source": "pont",
@@ -7764,7 +7764,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627420264",
     "source": "pont",
@@ -7789,7 +7789,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Waterville",
     "sourceUrl": "https://pont.uz/product/5492674",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2KH6W",
     "source": "pont",
@@ -7871,7 +7871,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-719830503",
     "source": "pont",
@@ -7905,7 +7905,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14671015",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632445974",
     "source": "pont",
@@ -7936,7 +7936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6261743",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1YFF-433",
     "source": "pont",
@@ -7991,7 +7991,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629839230",
     "source": "pont",
@@ -8024,7 +8024,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5838133",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602052183",
     "source": "pont",
@@ -8060,7 +8060,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1315315",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10001W",
     "source": "pont",
@@ -8155,7 +8155,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A44JU",
     "source": "pont",
@@ -8246,7 +8246,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600725887",
     "source": "pont",
@@ -8274,7 +8274,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1102445",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613693450",
     "source": "pont",
@@ -8304,7 +8304,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3181776",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-771447707",
     "source": "pont",
@@ -8340,7 +8340,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17842592",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A44SSW",
     "source": "pont",
@@ -8427,7 +8427,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702813517",
     "source": "pont",
@@ -8463,7 +8463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13627808",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1FLIW",
     "source": "pont",
@@ -8534,7 +8534,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629845461",
     "source": "pont",
@@ -8569,7 +8569,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5839157",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607359393",
     "source": "pont",
@@ -8594,7 +8594,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A22EG-BZ7)",
     "sourceUrl": "https://pont.uz/product/2112804",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-731239890",
     "source": "pont",
@@ -8629,7 +8629,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15340320",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604858726",
     "source": "pont",
@@ -8657,7 +8657,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1767784",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606273740",
     "source": "pont",
@@ -8688,7 +8688,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1975600",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605245985",
     "source": "pont",
@@ -8724,7 +8724,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1825173",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-801054678",
     "source": "pont",
@@ -8749,7 +8749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Britton Square Brown",
     "sourceUrl": "https://pont.uz/product/19687031",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655830197",
     "source": "pont",
@@ -8781,7 +8781,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9199619",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-795130513",
     "source": "pont",
@@ -8815,7 +8815,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19304928",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600917009",
     "source": "pont",
@@ -8847,7 +8847,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1131149",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-805964809",
     "source": "pont",
@@ -8883,7 +8883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19826780",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604828878",
     "source": "pont",
@@ -8912,7 +8912,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1763366",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612833933",
     "source": "pont",
@@ -8937,7 +8937,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland x CLOT",
     "sourceUrl": "https://pont.uz/product/3050554",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600814064",
     "source": "pont",
@@ -8962,7 +8962,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 6 Inch Wheat",
     "sourceUrl": "https://pont.uz/product/1115212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6B3T-DP1",
     "source": "pont",
@@ -9022,7 +9022,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741384769",
     "source": "pont",
@@ -9049,7 +9049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15981972",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625343003",
     "source": "pont",
@@ -9080,7 +9080,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5130009",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5RE8-001",
     "source": "pont",
@@ -9140,7 +9140,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607491019",
     "source": "pont",
@@ -9165,7 +9165,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A43P2-BM3)",
     "sourceUrl": "https://pont.uz/product/2135148",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601241254",
     "source": "pont",
@@ -9190,7 +9190,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2CDH-001)",
     "sourceUrl": "https://pont.uz/product/1178179",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606350612",
     "source": "pont",
@@ -9220,7 +9220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1987463",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619681420",
     "source": "pont",
@@ -9258,7 +9258,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4202237",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620436597",
     "source": "pont",
@@ -9285,7 +9285,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4317819",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-750928015",
     "source": "pont",
@@ -9322,7 +9322,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16598312",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A448C-U31",
     "source": "pont",
@@ -9387,7 +9387,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614198219",
     "source": "pont",
@@ -9416,7 +9416,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3270145",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-814506018",
     "source": "pont",
@@ -9441,7 +9441,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Heritage",
     "sourceUrl": "https://pont.uz/product/20781516",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1018099463",
     "source": "pont",
@@ -9466,7 +9466,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Thisisneverthat x Timberland 3-Eye Classic Rug",
     "sourceUrl": "https://pont.uz/product/32484223",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-740584287",
     "source": "pont",
@@ -9501,7 +9501,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15928702",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A4395001",
     "source": "pont",
@@ -9561,7 +9561,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652847049",
     "source": "pont",
@@ -9598,7 +9598,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8828853",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602181500",
     "source": "pont",
@@ -9623,7 +9623,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka Dark Brown",
     "sourceUrl": "https://pont.uz/product/1336644",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1SES030",
     "source": "pont",
@@ -9704,7 +9704,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663884736",
     "source": "pont",
@@ -9736,7 +9736,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10520712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607481400",
     "source": "pont",
@@ -9764,7 +9764,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2133910",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-800839799",
     "source": "pont",
@@ -9799,7 +9799,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19675029",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A274Q",
     "source": "pont",
@@ -9864,7 +9864,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2AXT-CU0",
     "source": "pont",
@@ -9918,7 +9918,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A43VN231",
     "source": "pont",
@@ -10000,7 +10000,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613550551",
     "source": "pont",
@@ -10036,7 +10036,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3158942",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718894163",
     "source": "pont",
@@ -10068,7 +10068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14630413",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-949304149",
     "source": "pont",
@@ -10093,7 +10093,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Redwood Edge",
     "sourceUrl": "https://pont.uz/product/28068993",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655134086",
     "source": "pont",
@@ -10118,7 +10118,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion",
     "sourceUrl": "https://pont.uz/product/9123423",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614451876",
     "source": "pont",
@@ -10150,7 +10150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3299401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-72066827",
     "source": "pont",
@@ -10245,7 +10245,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638203072",
     "source": "pont",
@@ -10281,7 +10281,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6955003",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632511979",
     "source": "pont",
@@ -10317,7 +10317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6270229",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A6D1DM",
     "source": "pont",
@@ -10415,7 +10415,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-941018147",
     "source": "pont",
@@ -10446,7 +10446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27653386",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-755918483",
     "source": "pont",
@@ -10481,7 +10481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16933604",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-791863371",
     "source": "pont",
@@ -10510,7 +10510,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19081098",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-18094W(TeamA-御林军)",
     "source": "pont",
@@ -10581,7 +10581,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2MBUW",
     "source": "pont",
@@ -10652,7 +10652,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-961501981",
     "source": "pont",
@@ -10680,7 +10680,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28772139",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-719800562",
     "source": "pont",
@@ -10711,7 +10711,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14669713",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614890306",
     "source": "pont",
@@ -10736,7 +10736,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A5RFG-001)",
     "sourceUrl": "https://pont.uz/product/3348236",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-708174369",
     "source": "pont",
@@ -10761,7 +10761,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion Beige",
     "sourceUrl": "https://pont.uz/product/13978668",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-708181654",
     "source": "pont",
@@ -10797,7 +10797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13979078",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A5W2R",
     "source": "pont",
@@ -10877,7 +10877,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TDWGA9011303",
     "source": "pont",
@@ -10901,7 +10901,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Carrigan",
     "sourceUrl": "https://pont.uz/product/32794458",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653366271",
     "source": "pont",
@@ -10926,7 +10926,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion 6",
     "sourceUrl": "https://pont.uz/product/8899233",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2JGH",
     "source": "pont",
@@ -11012,7 +11012,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702798772",
     "source": "pont",
@@ -11039,7 +11039,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13626910",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2NERV13",
     "source": "pont",
@@ -11125,7 +11125,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607524196",
     "source": "pont",
@@ -11157,7 +11157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2138712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617946212",
     "source": "pont",
@@ -11190,7 +11190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3892400",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633973907",
     "source": "pont",
@@ -11215,7 +11215,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2N68-723)",
     "sourceUrl": "https://pont.uz/product/6441326",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702839900",
     "source": "pont",
@@ -11251,7 +11251,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13629688",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-823967195",
     "source": "pont",
@@ -11276,7 +11276,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Britton Light Brown",
     "sourceUrl": "https://pont.uz/product/21129980",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601869511",
     "source": "pont",
@@ -11307,7 +11307,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1283096",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5XVY231",
     "source": "pont",
@@ -11393,7 +11393,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-942705048",
     "source": "pont",
@@ -11425,7 +11425,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27778318",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606474322",
     "source": "pont",
@@ -11457,7 +11457,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2005597",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-998078144",
     "source": "pont",
@@ -11489,7 +11489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/31201986",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A2PDQ-EJD",
     "source": "pont",
@@ -11595,7 +11595,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606634239",
     "source": "pont",
@@ -11626,7 +11626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2025428",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700829387",
     "source": "pont",
@@ -11660,7 +11660,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13485996",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A245F-001",
     "source": "pont",
@@ -11721,7 +11721,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A41QK231",
     "source": "pont",
@@ -11806,7 +11806,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601869723",
     "source": "pont",
@@ -11844,7 +11844,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1283113",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-605645581",
     "source": "pont",
@@ -11869,7 +11869,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Waterville",
     "sourceUrl": "https://pont.uz/product/1885593",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TDWGF0041204",
     "source": "pont",
@@ -11891,7 +11891,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Bernardston Quartz Watch",
     "sourceUrl": "https://pont.uz/product/17916615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606319803",
     "source": "pont",
@@ -11922,7 +11922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1982335",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2CBG089",
     "source": "pont",
@@ -11979,7 +11979,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5RPE-001",
     "source": "pont",
@@ -11999,7 +11999,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Sport Life Vest Black",
     "sourceUrl": "https://pont.uz/product/18478198",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601981241",
     "source": "pont",
@@ -12024,7 +12024,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka Waterproof",
     "sourceUrl": "https://pont.uz/product/1292730",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-916933348",
     "source": "pont",
@@ -12062,7 +12062,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26463909",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746221968",
     "source": "pont",
@@ -12098,7 +12098,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16309568",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601362956",
     "source": "pont",
@@ -12129,7 +12129,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198194",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A42XR-BH7",
     "source": "pont",
@@ -12181,7 +12181,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607448823",
     "source": "pont",
@@ -12208,7 +12208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2128193",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602114465",
     "source": "pont",
@@ -12243,7 +12243,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1326264",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A2KCUV24",
     "source": "pont",
@@ -12314,7 +12314,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630517222",
     "source": "pont",
@@ -12345,7 +12345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5954134",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-958945858",
     "source": "pont",
@@ -12379,7 +12379,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28570409",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-744170182",
     "source": "pont",
@@ -12404,7 +12404,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A5M6P243)",
     "sourceUrl": "https://pont.uz/product/16168081",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618379718",
     "source": "pont",
@@ -12429,7 +12429,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland LogoT",
     "sourceUrl": "https://pont.uz/product/3969861",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2GQQW",
     "source": "pont",
@@ -12519,7 +12519,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615038041",
     "source": "pont",
@@ -12556,7 +12556,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3384113",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626881994",
     "source": "pont",
@@ -12587,7 +12587,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5407546",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A22EG-001",
     "source": "pont",
@@ -12645,7 +12645,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-664718956",
     "source": "pont",
@@ -12670,7 +12670,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland рубашка (арт. A42GU-001)",
     "sourceUrl": "https://pont.uz/product/10599109",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682371293",
     "source": "pont",
@@ -12706,7 +12706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11969881",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-941839683",
     "source": "pont",
@@ -12736,7 +12736,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27695478",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600715550",
     "source": "pont",
@@ -12764,7 +12764,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1100967",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600604643",
     "source": "pont",
@@ -12791,7 +12791,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1086212",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626621604",
     "source": "pont",
@@ -12824,7 +12824,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5364156",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-651499700",
     "source": "pont",
@@ -12861,7 +12861,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8556627",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A2N48EP2",
     "source": "pont",
@@ -12985,7 +12985,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627311569",
     "source": "pont",
@@ -13021,7 +13021,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5475193",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605383066",
     "source": "pont",
@@ -13055,7 +13055,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1847232",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637254243",
     "source": "pont",
@@ -13087,7 +13087,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6795215",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2MT6001",
     "source": "pont",
@@ -13170,7 +13170,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609797913",
     "source": "pont",
@@ -13195,7 +13195,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Ray City EK",
     "sourceUrl": "https://pont.uz/product/2566839",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602053344",
     "source": "pont",
@@ -13227,7 +13227,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1315489",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601990817",
     "source": "pont",
@@ -13257,7 +13257,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1304643",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618534739",
     "source": "pont",
@@ -13294,7 +13294,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3999602",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-836596243",
     "source": "pont",
@@ -13326,7 +13326,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21897581",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961934539",
     "source": "pont",
@@ -13355,7 +13355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28780841",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606478421",
     "source": "pont",
@@ -13386,7 +13386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2006070",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625468038",
     "source": "pont",
@@ -13418,7 +13418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5151943",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A27TP231(Team79-锈蚀迷境)",
     "source": "pont",
@@ -13500,7 +13500,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A22SW-P47",
     "source": "pont",
@@ -13553,7 +13553,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607482342",
     "source": "pont",
@@ -13580,7 +13580,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2134016",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-630370466",
     "source": "pont",
@@ -13617,7 +13617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5932980",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601863829",
     "source": "pont",
@@ -13642,7 +13642,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 6 Inch Black",
     "sourceUrl": "https://pont.uz/product/1282343",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741377317",
     "source": "pont",
@@ -13669,7 +13669,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15981267",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-853701523",
     "source": "pont",
@@ -13694,7 +13694,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Chukka Yellow",
     "sourceUrl": "https://pont.uz/product/22467336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-839906543",
     "source": "pont",
@@ -13725,7 +13725,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22023419",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605787015",
     "source": "pont",
@@ -13750,7 +13750,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2G9P-033)",
     "sourceUrl": "https://pont.uz/product/1905269",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-965499361",
     "source": "pont",
@@ -13787,7 +13787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29007567",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630281769",
     "source": "pont",
@@ -13820,7 +13820,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5921008",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-658904212",
     "source": "pont",
@@ -13848,7 +13848,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9575650",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-719239588",
     "source": "pont",
@@ -13880,7 +13880,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14650158",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-739168008",
     "source": "pont",
@@ -13907,7 +13907,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15837631",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-838942861",
     "source": "pont",
@@ -13936,7 +13936,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21868146",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-754591778",
     "source": "pont",
@@ -13971,7 +13971,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16847605",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-890519353",
     "source": "pont",
@@ -14001,7 +14001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25102968",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601023110",
     "source": "pont",
@@ -14026,7 +14026,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2C84-001)",
     "sourceUrl": "https://pont.uz/product/1146518",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2G9G-BH7",
     "source": "pont",
@@ -14088,7 +14088,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618509814",
     "source": "pont",
@@ -14125,7 +14125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3995113",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-649546995",
     "source": "pont",
@@ -14159,7 +14159,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8303402",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-740615589",
     "source": "pont",
@@ -14184,7 +14184,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Britton Road",
     "sourceUrl": "https://pont.uz/product/15930874",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645764819",
     "source": "pont",
@@ -14219,7 +14219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7895168",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A27TP231(Team691-荒野之境)",
     "source": "pont",
@@ -14295,7 +14295,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620635297",
     "source": "pont",
@@ -14323,7 +14323,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4348283",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644278814",
     "source": "pont",
@@ -14361,7 +14361,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7722277",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629703293",
     "source": "pont",
@@ -14388,7 +14388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5817066",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-724749939",
     "source": "pont",
@@ -14415,7 +14415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14933416",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-803509689",
     "source": "pont",
@@ -14440,7 +14440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Motion 6",
     "sourceUrl": "https://pont.uz/product/19828213",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804727871",
     "source": "pont",
@@ -14465,7 +14465,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion 6 Brown",
     "sourceUrl": "https://pont.uz/product/19904029",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-857910310",
     "source": "pont",
@@ -14490,7 +14490,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Tokyo Design Collective Polo Shirt Navy",
     "sourceUrl": "https://pont.uz/product/23083304",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2M3HBK0",
     "source": "pont",
@@ -14545,7 +14545,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6758",
     "source": "pont",
@@ -14619,7 +14619,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621590403",
     "source": "pont",
@@ -14644,7 +14644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A1NDO-M87)",
     "sourceUrl": "https://pont.uz/product/4490785",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702923756",
     "source": "pont",
@@ -14675,7 +14675,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13635485",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959531241",
     "source": "pont",
@@ -14700,7 +14700,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium",
     "sourceUrl": "https://pont.uz/product/28623364",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A62FH-001",
     "source": "pont",
@@ -14759,7 +14759,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2BAQZ16",
     "source": "pont",
@@ -14820,7 +14820,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620633048",
     "source": "pont",
@@ -14848,7 +14848,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4347724",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1014536136",
     "source": "pont",
@@ -14877,7 +14877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32215103",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-965499339",
     "source": "pont",
@@ -14914,7 +14914,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29019227",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629384740",
     "source": "pont",
@@ -14949,7 +14949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5772939",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655604093",
     "source": "pont",
@@ -14989,7 +14989,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9172900",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-822529737",
     "source": "pont",
@@ -15022,7 +15022,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21094740",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604401979",
     "source": "pont",
@@ -15053,7 +15053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1700486",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605358613",
     "source": "pont",
@@ -15084,7 +15084,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1843466",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2DVY-433",
     "source": "pont",
@@ -15143,7 +15143,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6R9F-P47",
     "source": "pont",
@@ -15202,7 +15202,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A22UH-CA0",
     "source": "pont",
@@ -15260,7 +15260,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607354171",
     "source": "pont",
@@ -15285,7 +15285,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2AEB-W74)",
     "sourceUrl": "https://pont.uz/product/2112041",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608645635",
     "source": "pont",
@@ -15317,7 +15317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2354363",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-781922826",
     "source": "pont",
@@ -15342,7 +15342,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A44RG-302)",
     "sourceUrl": "https://pont.uz/product/18478135",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-788837292",
     "source": "pont",
@@ -15375,7 +15375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18901851",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-804721335",
     "source": "pont",
@@ -15406,7 +15406,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19904307",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600724924",
     "source": "pont",
@@ -15438,7 +15438,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1102318",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602257347",
     "source": "pont",
@@ -15470,7 +15470,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1353164",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615546701",
     "source": "pont",
@@ -15498,7 +15498,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3461782",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626658538",
     "source": "pont",
@@ -15530,7 +15530,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5370404",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A2EHH001",
     "source": "pont",
@@ -15620,7 +15620,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TDWGB0011601",
     "source": "pont",
@@ -15638,7 +15638,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland BERNAR TDWGB0011601",
     "sourceUrl": "https://pont.uz/product/4689525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645561575",
     "source": "pont",
@@ -15666,7 +15666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7869234",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603556201",
     "source": "pont",
@@ -15693,7 +15693,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1570256",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618379719",
     "source": "pont",
@@ -15718,7 +15718,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland T",
     "sourceUrl": "https://pont.uz/product/3969860",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655899426",
     "source": "pont",
@@ -15743,7 +15743,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A66FQ-522)",
     "sourceUrl": "https://pont.uz/product/9206437",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604619415",
     "source": "pont",
@@ -15768,7 +15768,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Killington",
     "sourceUrl": "https://pont.uz/product/1735451",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607043549",
     "source": "pont",
@@ -15797,7 +15797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2077007",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613693665",
     "source": "pont",
@@ -15825,7 +15825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3181783",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A6163001",
     "source": "pont",
@@ -15916,7 +15916,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630517141",
     "source": "pont",
@@ -15944,7 +15944,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5954121",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A44YF754",
     "source": "pont",
@@ -16059,7 +16059,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613280237",
     "source": "pont",
@@ -16091,7 +16091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3123875",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600555171",
     "source": "pont",
@@ -16122,7 +16122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1079542",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606464177",
     "source": "pont",
@@ -16157,7 +16157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2004363",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A43P2-001",
     "source": "pont",
@@ -16219,7 +16219,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655600022",
     "source": "pont",
@@ -16259,7 +16259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9172902",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-730540567",
     "source": "pont",
@@ -16295,7 +16295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15288335",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800718693",
     "source": "pont",
@@ -16332,7 +16332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19665940",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-947635536",
     "source": "pont",
@@ -16363,7 +16363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28000667",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5RRMW",
     "source": "pont",
@@ -16438,7 +16438,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-916232460",
     "source": "pont",
@@ -16473,7 +16473,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26422846",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5MCC231",
     "source": "pont",
@@ -16554,7 +16554,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-704413201",
     "source": "pont",
@@ -16582,7 +16582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13732129",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2D2ZAR9",
     "source": "pont",
@@ -16667,7 +16667,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604017890",
     "source": "pont",
@@ -16699,7 +16699,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1642790",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607359789",
     "source": "pont",
@@ -16730,7 +16730,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2112858",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607376300",
     "source": "pont",
@@ -16759,7 +16759,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2116159",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615309699",
     "source": "pont",
@@ -16791,7 +16791,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3418119",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1NEV-037",
     "source": "pont",
@@ -16844,7 +16844,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631394285",
     "source": "pont",
@@ -16882,7 +16882,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6088093",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636709376",
     "source": "pont",
@@ -16921,7 +16921,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6773432",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-TB0A6G57U311",
     "source": "pont",
@@ -16939,7 +16939,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Floral Print Cap Brown",
     "sourceUrl": "https://pont.uz/product/15789856",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-917029071",
     "source": "pont",
@@ -16975,7 +16975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26446344",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A22A2-001",
     "source": "pont",
@@ -17037,7 +17037,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616042799",
     "source": "pont",
@@ -17068,7 +17068,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3548101",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626902591",
     "source": "pont",
@@ -17101,7 +17101,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5409466",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630151421",
     "source": "pont",
@@ -17136,7 +17136,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5875243",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-631825662",
     "source": "pont",
@@ -17163,7 +17163,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6155607",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-816101314",
     "source": "pont",
@@ -17191,7 +17191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20830046",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604036541",
     "source": "pont",
@@ -17220,7 +17220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1645469",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608063954",
     "source": "pont",
@@ -17248,7 +17248,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2239343",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608592853",
     "source": "pont",
@@ -17280,7 +17280,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2345310",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A294W-D98",
     "source": "pont",
@@ -17341,7 +17341,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618911805",
     "source": "pont",
@@ -17378,7 +17378,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4069483",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-635127952",
     "source": "pont",
@@ -17403,7 +17403,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland рубашка (арт. A6JNS-001)",
     "sourceUrl": "https://pont.uz/product/6571663",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663579187",
     "source": "pont",
@@ -17436,7 +17436,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10492251",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601364412",
     "source": "pont",
@@ -17467,7 +17467,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198211",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607360712",
     "source": "pont",
@@ -17498,7 +17498,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2113016",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609488684",
     "source": "pont",
@@ -17530,7 +17530,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2504858",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621134209",
     "source": "pont",
@@ -17561,7 +17561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4428040",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602015937",
     "source": "pont",
@@ -17592,7 +17592,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1309207",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2G8JW",
     "source": "pont",
@@ -17657,7 +17657,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605289442",
     "source": "pont",
@@ -17682,7 +17682,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Madbury",
     "sourceUrl": "https://pont.uz/product/1833168",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608649365",
     "source": "pont",
@@ -17707,7 +17707,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Oxford Shirt White",
     "sourceUrl": "https://pont.uz/product/2355748",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2CATW",
     "source": "pont",
@@ -17778,7 +17778,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2F45-V04",
     "source": "pont",
@@ -17832,7 +17832,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-648958171",
     "source": "pont",
@@ -17860,7 +17860,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8240387",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-656267442",
     "source": "pont",
@@ -17892,7 +17892,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9246271",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A64YW",
     "source": "pont",
@@ -17966,7 +17966,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-814393601",
     "source": "pont",
@@ -17991,7 +17991,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Stone Street Chukka",
     "sourceUrl": "https://pont.uz/product/20769586",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602377251",
     "source": "pont",
@@ -18018,7 +18018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1375251",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2CMNA58",
     "source": "pont",
@@ -18091,7 +18091,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615305790",
     "source": "pont",
@@ -18120,7 +18120,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3418186",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-656290134",
     "source": "pont",
@@ -18147,7 +18147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9248406",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-960466630",
     "source": "pont",
@@ -18184,7 +18184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28673027",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-630472396",
     "source": "pont",
@@ -18220,7 +18220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5946209",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2EZ2-001",
     "source": "pont",
@@ -18273,7 +18273,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-945732781",
     "source": "pont",
@@ -18311,7 +18311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27899617",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-958936417",
     "source": "pont",
@@ -18343,7 +18343,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28593443",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-961919308",
     "source": "pont",
@@ -18368,7 +18368,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland FW25",
     "sourceUrl": "https://pont.uz/product/28768728",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-971570844",
     "source": "pont",
@@ -18393,7 +18393,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Premium 6 Inch Green",
     "sourceUrl": "https://pont.uz/product/29329265",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652539712",
     "source": "pont",
@@ -18431,7 +18431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8779002",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-608601767",
     "source": "pont",
@@ -18459,7 +18459,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2346811",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-738966874",
     "source": "pont",
@@ -18484,7 +18484,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A4512073)",
     "sourceUrl": "https://pont.uz/product/15826021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-00031-10000SXFBZ",
     "source": "pont",
@@ -18568,7 +18568,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-960943341",
     "source": "pont",
@@ -18593,7 +18593,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland GreenStride Motion 6",
     "sourceUrl": "https://pont.uz/product/28702167",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632042815",
     "source": "pont",
@@ -18622,7 +18622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6194448",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601921249",
     "source": "pont",
@@ -18649,7 +18649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1292491",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-746235273",
     "source": "pont",
@@ -18686,7 +18686,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16309436",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-758721748",
     "source": "pont",
@@ -18722,7 +18722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17093370",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-774316323",
     "source": "pont",
@@ -18751,7 +18751,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17993493",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-955907628",
     "source": "pont",
@@ -18776,7 +18776,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Greenstride Motion 6",
     "sourceUrl": "https://pont.uz/product/28396990",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644255254",
     "source": "pont",
@@ -18814,7 +18814,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7720298",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-751543849",
     "source": "pont",
@@ -18846,7 +18846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16637302",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-754696536",
     "source": "pont",
@@ -18881,7 +18881,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16855638",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-785104863",
     "source": "pont",
@@ -18913,7 +18913,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18667035",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935834610",
     "source": "pont",
@@ -18938,7 +18938,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Britton Road Lace Up",
     "sourceUrl": "https://pont.uz/product/27435093",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-948722627",
     "source": "pont",
@@ -18974,7 +18974,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28048143",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600675957",
     "source": "pont",
@@ -18999,7 +18999,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2CD5-001)",
     "sourceUrl": "https://pont.uz/product/1095721",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600879881",
     "source": "pont",
@@ -19026,7 +19026,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1124895",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606055293",
     "source": "pont",
@@ -19057,7 +19057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1944126",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606349223",
     "source": "pont",
@@ -19089,7 +19089,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1987320",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630284145",
     "source": "pont",
@@ -19123,7 +19123,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5921329",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-718938274",
     "source": "pont",
@@ -19156,7 +19156,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14632524",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-730777045",
     "source": "pont",
@@ -19184,7 +19184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15305737",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-738309988",
     "source": "pont",
@@ -19209,7 +19209,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A69F2888)",
     "sourceUrl": "https://pont.uz/product/15784327",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604835465",
     "source": "pont",
@@ -19234,7 +19234,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Roll Top",
     "sourceUrl": "https://pont.uz/product/1741767",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605063751",
     "source": "pont",
@@ -19262,7 +19262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1795445",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614607442",
     "source": "pont",
@@ -19294,7 +19294,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3317818",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729238859",
     "source": "pont",
@@ -19332,7 +19332,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15200507",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738738339",
     "source": "pont",
@@ -19357,7 +19357,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A69F2001)",
     "sourceUrl": "https://pont.uz/product/15812432",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-760162291",
     "source": "pont",
@@ -19384,7 +19384,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17180776",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TDWGF0056102",
     "source": "pont",
@@ -19405,7 +19405,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Harbour",
     "sourceUrl": "https://pont.uz/product/18015678",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-786676068",
     "source": "pont",
@@ -19438,7 +19438,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18763544",
     "gender": "women",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-787692982",
     "source": "pont",
@@ -19472,7 +19472,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18833627",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-939414617",
     "source": "pont",
@@ -19502,7 +19502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27589771",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-959278579",
     "source": "pont",
@@ -19536,7 +19536,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28584745",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1048281294",
     "source": "pont",
@@ -19568,7 +19568,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34392209",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1NDQ-A58",
     "source": "pont",
@@ -19624,7 +19624,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2JT6W",
     "source": "pont",
@@ -19685,7 +19685,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613693537",
     "source": "pont",
@@ -19710,7 +19710,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Sky 6 Inch",
     "sourceUrl": "https://pont.uz/product/3181780",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A66W7",
     "source": "pont",
@@ -19812,7 +19812,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641751937",
     "source": "pont",
@@ -19842,7 +19842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7405763",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-949192141",
     "source": "pont",
@@ -19867,7 +19867,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Redwood Edge",
     "sourceUrl": "https://pont.uz/product/28057189",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600661089",
     "source": "pont",
@@ -19898,7 +19898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1093661",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608557218",
     "source": "pont",
@@ -19931,7 +19931,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2336880",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6G5S-J60",
     "source": "pont",
@@ -19991,7 +19991,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634444286",
     "source": "pont",
@@ -20017,7 +20017,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6493635",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-645388099",
     "source": "pont",
@@ -20051,7 +20051,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7849178",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602619860",
     "source": "pont",
@@ -20083,7 +20083,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1417671",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2KECW",
     "source": "pont",
@@ -20155,7 +20155,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A448C-001",
     "source": "pont",
@@ -20221,7 +20221,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618753882",
     "source": "pont",
@@ -20253,7 +20253,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4037397",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1LRG-037",
     "source": "pont",
@@ -20308,7 +20308,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628535137",
     "source": "pont",
@@ -20339,7 +20339,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5646791",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644283974",
     "source": "pont",
@@ -20375,7 +20375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7722688",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-730821880",
     "source": "pont",
@@ -20403,7 +20403,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15309275",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-779393907",
     "source": "pont",
@@ -20428,7 +20428,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland PREMIUM",
     "sourceUrl": "https://pont.uz/product/18298792",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787210641",
     "source": "pont",
@@ -20460,7 +20460,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18802467",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2B51001",
     "source": "pont",
@@ -20521,7 +20521,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A22E7001",
     "source": "pont",
@@ -20575,7 +20575,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604603750",
     "source": "pont",
@@ -20603,7 +20603,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1732617",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2M26269",
     "source": "pont",
@@ -20673,7 +20673,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2G36-001",
     "source": "pont",
@@ -20730,7 +20730,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608649392",
     "source": "pont",
@@ -20758,7 +20758,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2355752",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610853752",
     "source": "pont",
@@ -20783,7 +20783,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Lincoln Peak",
     "sourceUrl": "https://pont.uz/product/2742033",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612987758",
     "source": "pont",
@@ -20808,7 +20808,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland рубашка (арт. A69JD-CY2)",
     "sourceUrl": "https://pont.uz/product/3076984",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619297594",
     "source": "pont",
@@ -20840,7 +20840,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4139517",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TDWGF2201101",
     "source": "pont",
@@ -20866,7 +20866,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Henniker II",
     "sourceUrl": "https://pont.uz/product/4689631",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A66UB",
     "source": "pont",
@@ -20950,7 +20950,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629839124",
     "source": "pont",
@@ -20975,7 +20975,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2MW4-302)",
     "sourceUrl": "https://pont.uz/product/5838119",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645315628",
     "source": "pont",
@@ -21003,7 +21003,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7841568",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-800794181",
     "source": "pont",
@@ -21040,7 +21040,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19671959",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-958927617",
     "source": "pont",
@@ -21075,7 +21075,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28564598",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602152638",
     "source": "pont",
@@ -21107,7 +21107,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1334293",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A22GN-CD1",
     "source": "pont",
@@ -21163,7 +21163,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606358155",
     "source": "pont",
@@ -21195,7 +21195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1988506",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613976985",
     "source": "pont",
@@ -21225,7 +21225,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3228750",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614605442",
     "source": "pont",
@@ -21255,7 +21255,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3317463",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618523659",
     "source": "pont",
@@ -21292,7 +21292,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3998121",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618911959",
     "source": "pont",
@@ -21329,7 +21329,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4069512",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653507879",
     "source": "pont",
@@ -21361,7 +21361,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8921804",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655135100",
     "source": "pont",
@@ -21397,7 +21397,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9123601",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6BZW-EM5",
     "source": "pont",
@@ -21482,7 +21482,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729874501",
     "source": "pont",
@@ -21515,7 +21515,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15242510",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-803486599",
     "source": "pont",
@@ -21551,7 +21551,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19828465",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935528801",
     "source": "pont",
@@ -21576,7 +21576,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Rowan Way 6 Brown",
     "sourceUrl": "https://pont.uz/product/27373780",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-965564415",
     "source": "pont",
@@ -21614,7 +21614,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29025672",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A29S9433",
     "source": "pont",
@@ -21669,7 +21669,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600878445",
     "source": "pont",
@@ -21704,7 +21704,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1124661",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-601018797",
     "source": "pont",
@@ -21733,7 +21733,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1147808",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603758952",
     "source": "pont",
@@ -21762,7 +21762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1601833",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614040500",
     "source": "pont",
@@ -21789,7 +21789,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3238465",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A67JF-S47",
     "source": "pont",
@@ -21875,7 +21875,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632403925",
     "source": "pont",
@@ -21900,7 +21900,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2MTV-433)",
     "sourceUrl": "https://pont.uz/product/6258290",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634917729",
     "source": "pont",
@@ -21925,7 +21925,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2HGJ-590)",
     "sourceUrl": "https://pont.uz/product/6551261",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653508679",
     "source": "pont",
@@ -21953,7 +21953,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8921879",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-719792311",
     "source": "pont",
@@ -21985,7 +21985,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14669345",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-738589251",
     "source": "pont",
@@ -22013,7 +22013,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15805364",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-748172933",
     "source": "pont",
@@ -22038,7 +22038,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Plaid Collar Shirt",
     "sourceUrl": "https://pont.uz/product/16442031",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-888499407",
     "source": "pont",
@@ -22070,7 +22070,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21648697",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-890125851",
     "source": "pont",
@@ -22095,7 +22095,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Heritage",
     "sourceUrl": "https://pont.uz/product/25130570",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-972190975",
     "source": "pont",
@@ -22127,7 +22127,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29465899",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1013727305",
     "source": "pont",
@@ -22161,7 +22161,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32177942",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1023055963",
     "source": "pont",
@@ -22197,7 +22197,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32820109",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1Z3D-W84",
     "source": "pont",
@@ -22251,7 +22251,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601813621",
     "source": "pont",
@@ -22279,7 +22279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1272990",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2D7GW",
     "source": "pont",
@@ -22343,7 +22343,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604688868",
     "source": "pont",
@@ -22375,7 +22375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1742116",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2G9G-U31",
     "source": "pont",
@@ -22435,7 +22435,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609065610",
     "source": "pont",
@@ -22463,7 +22463,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2427852",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615622883",
     "source": "pont",
@@ -22495,7 +22495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3476445",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631398708",
     "source": "pont",
@@ -22520,7 +22520,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2J5B-P47)",
     "sourceUrl": "https://pont.uz/product/6088671",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5PVA-A58",
     "source": "pont",
@@ -22581,7 +22581,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6R6N-433",
     "source": "pont",
@@ -22639,7 +22639,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640952627",
     "source": "pont",
@@ -22664,7 +22664,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland GS Edge BT WP",
     "sourceUrl": "https://pont.uz/product/7308119",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643285978",
     "source": "pont",
@@ -22697,7 +22697,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7605657",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644343315",
     "source": "pont",
@@ -22729,7 +22729,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7729830",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-652550877",
     "source": "pont",
@@ -22762,7 +22762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8780715",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655628272",
     "source": "pont",
@@ -22793,7 +22793,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9172874",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-664718051",
     "source": "pont",
@@ -22825,7 +22825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10599039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A695WEFL",
     "source": "pont",
@@ -22885,7 +22885,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-739539341",
     "source": "pont",
@@ -22916,7 +22916,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15864192",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2PBB-ER3",
     "source": "pont",
@@ -22986,7 +22986,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-749045400",
     "source": "pont",
@@ -23017,7 +23017,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16485196",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-990539172",
     "source": "pont",
@@ -23049,7 +23049,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30721161",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1043318451",
     "source": "pont",
@@ -23086,7 +23086,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34102060",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-715125869",
     "source": "pont",
@@ -23118,7 +23118,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14419493",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601363515",
     "source": "pont",
@@ -23150,7 +23150,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198173",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602023445",
     "source": "pont",
@@ -23175,7 +23175,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Madbury",
     "sourceUrl": "https://pont.uz/product/1289016",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2AEB-001",
     "source": "pont",
@@ -23224,7 +23224,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2CN5-001",
     "source": "pont",
@@ -23280,7 +23280,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601990466",
     "source": "pont",
@@ -23307,7 +23307,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1304600",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2D1N-834",
     "source": "pont",
@@ -23391,7 +23391,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A24YG050",
     "source": "pont",
@@ -23471,7 +23471,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605640079",
     "source": "pont",
@@ -23498,7 +23498,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1884448",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606738472",
     "source": "pont",
@@ -23529,7 +23529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2040839",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2JB8P47",
     "source": "pont",
@@ -23550,7 +23550,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Crossbody Bag Wheat",
     "sourceUrl": "https://pont.uz/product/2043525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A23PN-CD0",
     "source": "pont",
@@ -23609,7 +23609,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611909967",
     "source": "pont",
@@ -23637,7 +23637,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2897307",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TDWGB2201402",
     "source": "pont",
@@ -23657,7 +23657,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland BREAKHEART TDWGB2201402",
     "sourceUrl": "https://pont.uz/product/4348319",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624946026",
     "source": "pont",
@@ -23682,7 +23682,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A6JFH-001)",
     "sourceUrl": "https://pont.uz/product/5063237",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630517209",
     "source": "pont",
@@ -23707,7 +23707,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A696H-EE2)",
     "sourceUrl": "https://pont.uz/product/5954131",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642236616",
     "source": "pont",
@@ -23744,7 +23744,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7471644",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-644901310",
     "source": "pont",
@@ -23775,7 +23775,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7797249",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-646962118",
     "source": "pont",
@@ -23804,7 +23804,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8033918",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-655826458",
     "source": "pont",
@@ -23836,7 +23836,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9198819",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-749050021",
     "source": "pont",
@@ -23867,7 +23867,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16485488",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-891180568",
     "source": "pont",
@@ -23892,7 +23892,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Motion 6",
     "sourceUrl": "https://pont.uz/product/25172485",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-903018709",
     "source": "pont",
@@ -23917,7 +23917,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Fleece Lined Pant",
     "sourceUrl": "https://pont.uz/product/25716563",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-923642891",
     "source": "pont",
@@ -23942,7 +23942,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Classic Copper",
     "sourceUrl": "https://pont.uz/product/26741716",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-944828594",
     "source": "pont",
@@ -23968,7 +23968,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27880388",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-951190240",
     "source": "pont",
@@ -23994,7 +23994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28165416",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-957187525",
     "source": "pont",
@@ -24019,7 +24019,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Stone Street",
     "sourceUrl": "https://pont.uz/product/28429918",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-963830818",
     "source": "pont",
@@ -24048,7 +24048,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28873129",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1044940378",
     "source": "pont",
@@ -24080,7 +24080,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34195452",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600672320",
     "source": "pont",
@@ -24107,7 +24107,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1095326",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A41AEW",
     "source": "pont",
@@ -24200,7 +24200,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A24YY-433",
     "source": "pont",
@@ -24258,7 +24258,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A43P2-BZ4",
     "source": "pont",
@@ -24320,7 +24320,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609710039",
     "source": "pont",
@@ -24349,7 +24349,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2549626",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A6941-001",
     "source": "pont",
@@ -24410,7 +24410,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5PG8W",
     "source": "pont",
@@ -24502,7 +24502,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639621166",
     "source": "pont",
@@ -24534,7 +24534,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7147937",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-718842015",
     "source": "pont",
@@ -24561,7 +24561,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14626013",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-719277582",
     "source": "pont",
@@ -24586,7 +24586,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Roxie Lane",
     "sourceUrl": "https://pont.uz/product/14652201",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761391773",
     "source": "pont",
@@ -24617,7 +24617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17252107",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-787519883",
     "source": "pont",
@@ -24642,7 +24642,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Garment Dye Oxford Fatigue Pant",
     "sourceUrl": "https://pont.uz/product/18825178",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-789032088",
     "source": "pont",
@@ -24674,7 +24674,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18913891",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-789305487",
     "source": "pont",
@@ -24706,7 +24706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18942938",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-828590678",
     "source": "pont",
@@ -24735,7 +24735,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21380172",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A61Z9",
     "source": "pont",
@@ -24753,7 +24753,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Logo Cap Brown Red",
     "sourceUrl": "https://pont.uz/product/21647752",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-842735614",
     "source": "pont",
@@ -24784,7 +24784,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22205560",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TDWGM0055302",
     "source": "pont",
@@ -24803,7 +24803,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Bergeron",
     "sourceUrl": "https://pont.uz/product/24202909",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6EH9",
     "source": "pont",
@@ -24826,7 +24826,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 1.5L Logo Crossbody Bag Black",
     "sourceUrl": "https://pont.uz/product/25006088",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A66JT",
     "source": "pont",
@@ -24844,7 +24844,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Logo Cotton Cap Black",
     "sourceUrl": "https://pont.uz/product/25233994",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-939452360",
     "source": "pont",
@@ -24874,7 +24874,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27614185",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-940898257",
     "source": "pont",
@@ -24899,7 +24899,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Futuremade Studio x Timberland ALL THE DIRTY WORK",
     "sourceUrl": "https://pont.uz/product/27637668",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-967311431",
     "source": "pont",
@@ -24924,7 +24924,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. 0YH6MDH5)",
     "sourceUrl": "https://pont.uz/product/29125410",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1053823469",
     "source": "pont",
@@ -24952,7 +24952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34746513",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1086221418",
     "source": "pont",
@@ -24986,7 +24986,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42554038",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A5TYUW",
     "source": "pont",
@@ -25057,7 +25057,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601363282",
     "source": "pont",
@@ -25089,7 +25089,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198199",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601990628",
     "source": "pont",
@@ -25114,7 +25114,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2D7Z-BU5)",
     "sourceUrl": "https://pont.uz/product/1304616",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602014673",
     "source": "pont",
@@ -25139,7 +25139,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A29Q2-590)",
     "sourceUrl": "https://pont.uz/product/1309074",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603231323",
     "source": "pont",
@@ -25166,7 +25166,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1518960",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A4392-001",
     "source": "pont",
@@ -25228,7 +25228,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A69M9-001",
     "source": "pont",
@@ -25290,7 +25290,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615324014",
     "source": "pont",
@@ -25319,7 +25319,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3423146",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618911948",
     "source": "pont",
@@ -25357,7 +25357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4069509",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620437184",
     "source": "pont",
@@ -25385,7 +25385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4317879",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626171568",
     "source": "pont",
@@ -25418,7 +25418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5266012",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A2E2C-ED6",
     "source": "pont",
@@ -25476,7 +25476,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650718707",
     "source": "pont",
@@ -25506,7 +25506,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8466650",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650730272",
     "source": "pont",
@@ -25536,7 +25536,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8466653",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654050094",
     "source": "pont",
@@ -25568,7 +25568,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8983509",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655827563",
     "source": "pont",
@@ -25600,7 +25600,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9198977",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657977465",
     "source": "pont",
@@ -25633,7 +25633,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9459062",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-676688547",
     "source": "pont",
@@ -25666,7 +25666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11525832",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-678879007",
     "source": "pont",
@@ -25701,7 +25701,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11687279",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5ZA7-929",
     "source": "pont",
@@ -25751,7 +25751,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-725153000",
     "source": "pont",
@@ -25780,7 +25780,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14968236",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-802793468",
     "source": "pont",
@@ -25811,7 +25811,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19785186",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-890357056",
     "source": "pont",
@@ -25841,7 +25841,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25137846",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2Q1XEH3",
     "source": "pont",
@@ -25858,7 +25858,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Tree Logo Cotton Baseball Cap Light Wheat",
     "sourceUrl": "https://pont.uz/product/27897972",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-945764470",
     "source": "pont",
@@ -25890,7 +25890,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27917099",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-946416230",
     "source": "pont",
@@ -25921,7 +25921,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27946323",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-991491623",
     "source": "pont",
@@ -25953,7 +25953,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30804096",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600537811",
     "source": "pont",
@@ -25984,7 +25984,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1077098",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601363619",
     "source": "pont",
@@ -26015,7 +26015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1198195",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602181717",
     "source": "pont",
@@ -26053,7 +26053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1336634",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-A2D5F-BK9",
     "source": "pont",
@@ -26113,7 +26113,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603532754",
     "source": "pont",
@@ -26138,7 +26138,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Brooklyn Low Grey",
     "sourceUrl": "https://pont.uz/product/1566410",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607492093",
     "source": "pont",
@@ -26167,7 +26167,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2135272",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607971885",
     "source": "pont",
@@ -26198,7 +26198,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2221679",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608578431",
     "source": "pont",
@@ -26230,7 +26230,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2342248",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609431988",
     "source": "pont",
@@ -26262,7 +26262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2493758",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609702882",
     "source": "pont",
@@ -26293,7 +26293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2548371",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A5NNV327",
     "source": "pont",
@@ -26367,7 +26367,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618679388",
     "source": "pont",
@@ -26399,7 +26399,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4025401",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TDWJF2001801",
     "source": "pont",
@@ -26418,7 +26418,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland SHERBROOK 46 TDWJF2001801",
     "sourceUrl": "https://pont.uz/product/4348415",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6N39-A58",
     "source": "pont",
@@ -26474,7 +26474,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A619D-392",
     "source": "pont",
@@ -26534,7 +26534,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632172414",
     "source": "pont",
@@ -26565,7 +26565,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6199755",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635438548",
     "source": "pont",
@@ -26597,7 +26597,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6612933",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641754452",
     "source": "pont",
@@ -26629,7 +26629,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7405723",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644800437",
     "source": "pont",
@@ -26662,7 +26662,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7787782",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A5SWQP56",
     "source": "pont",
@@ -26681,7 +26681,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 30L Backpack",
     "sourceUrl": "https://pont.uz/product/8904418",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-656231527",
     "source": "pont",
@@ -26713,7 +26713,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9241158",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661125916",
     "source": "pont",
@@ -26745,7 +26745,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9946893",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661267882",
     "source": "pont",
@@ -26776,7 +26776,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9976766",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663839841",
     "source": "pont",
@@ -26808,7 +26808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10517340",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-725169175",
     "source": "pont",
@@ -26833,7 +26833,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A6687-001)",
     "sourceUrl": "https://pont.uz/product/14968854",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-TB0A6G57ERQ1",
     "source": "pont",
@@ -26852,7 +26852,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Floral Cap Blue",
     "sourceUrl": "https://pont.uz/product/15789997",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-738722622",
     "source": "pont",
@@ -26883,7 +26883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15811134",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-750917664",
     "source": "pont",
@@ -26915,7 +26915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16597689",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-784661219",
     "source": "pont",
@@ -26940,7 +26940,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Washed Canvas Insulated",
     "sourceUrl": "https://pont.uz/product/18645119",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-802496390",
     "source": "pont",
@@ -26978,7 +26978,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19762327",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-804395973",
     "source": "pont",
@@ -27015,7 +27015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19886746",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-856336512",
     "source": "pont",
@@ -27043,7 +27043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22987134",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A66WFS76",
     "source": "pont",
@@ -27065,7 +27065,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland 1.5L Logo Waist Bag Black",
     "sourceUrl": "https://pont.uz/product/24387021",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A6Q3N-E34",
     "source": "pont",
@@ -27112,7 +27112,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-892326879",
     "source": "pont",
@@ -27144,7 +27144,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25197703",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-903523623",
     "source": "pont",
@@ -27175,7 +27175,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25726445",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-913233498",
     "source": "pont",
@@ -27207,7 +27207,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26205785",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-935544385",
     "source": "pont",
@@ -27239,7 +27239,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27379410",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-936770066",
     "source": "pont",
@@ -27272,7 +27272,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/27476822",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-TB0A6DVDEEQ1",
     "source": "pont",
@@ -27356,7 +27356,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615132126",
     "source": "pont",
@@ -27392,7 +27392,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3399043",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-965505553",
     "source": "pont",
@@ -27429,7 +27429,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28989806",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600554041",
     "source": "pont",
@@ -27454,7 +27454,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A2BYY001)",
     "sourceUrl": "https://pont.uz/product/1079413",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A1UQ9-G33",
     "source": "pont",
@@ -27507,7 +27507,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2AJCAK1",
     "source": "pont",
@@ -27562,7 +27562,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2D14-A58",
     "source": "pont",
@@ -27646,7 +27646,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602375057",
     "source": "pont",
@@ -27671,7 +27671,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A24YY-834)",
     "sourceUrl": "https://pont.uz/product/1374547",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603470664",
     "source": "pont",
@@ -27699,7 +27699,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1557941",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606738017",
     "source": "pont",
@@ -27728,7 +27728,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2040503",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2JB8001",
     "source": "pont",
@@ -27748,7 +27748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland Crossbody Bag Black",
     "sourceUrl": "https://pont.uz/product/2043492",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A42Q2-001",
     "source": "pont",
@@ -27806,7 +27806,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608645642",
     "source": "pont",
@@ -27838,7 +27838,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2354364",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A2K1ZCM1",
     "source": "pont",
@@ -27860,7 +27860,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland сумки (арт. A2K1ZCM1)",
     "sourceUrl": "https://pont.uz/product/2413916",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609440622",
     "source": "pont",
@@ -27885,7 +27885,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Timberland одежда (арт. A279H-590)",
     "sourceUrl": "https://pont.uz/product/2496726",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609520696",
     "source": "pont",
@@ -27913,7 +27913,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2510642",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A2ERT-590",
     "source": "pont",
@@ -27970,7 +27970,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609958475",
     "source": "pont",
@@ -28001,7 +28001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2595602",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613208813",
     "source": "pont",
@@ -28033,7 +28033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3114039",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-572336616-7",
     "source": "pont",
@@ -28108,7 +28108,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620489084",
     "source": "pont",
@@ -28133,7 +28133,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Big3 4.0",
     "sourceUrl": "https://pont.uz/product/4324173",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-829633479",
     "source": "pont",
@@ -28165,7 +28165,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21514146",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778064861",
     "source": "pont",
@@ -28201,7 +28201,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18217634",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-898543274",
     "source": "pont",
@@ -28232,7 +28232,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25522324",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-676746742",
     "source": "pont",
@@ -28261,7 +28261,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11023184",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-771898193",
     "source": "pont",
@@ -28298,7 +28298,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17869385",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654764222",
     "source": "pont",
@@ -28338,7 +28338,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9070202",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-572321103-10",
     "source": "pont",
@@ -28415,7 +28415,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655941218",
     "source": "pont",
@@ -28440,7 +28440,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 5.0 Jade Green",
     "sourceUrl": "https://pont.uz/product/9210094",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672259751",
     "source": "pont",
@@ -28471,7 +28471,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11188500",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-771814595",
     "source": "pont",
@@ -28496,7 +28496,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Joker 1",
     "sourceUrl": "https://pont.uz/product/17862782",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655938365",
     "source": "pont",
@@ -28521,7 +28521,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 5.0",
     "sourceUrl": "https://pont.uz/product/9209917",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647808297",
     "source": "pont",
@@ -28546,7 +28546,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Fei Ran 3 Dragon Year Edition",
     "sourceUrl": "https://pont.uz/product/8123426",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-844683492",
     "source": "pont",
@@ -28585,7 +28585,7 @@ window.__GD_FEED_CHUNK__ = [
       "47"
     ],
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778916019",
     "source": "pont",
@@ -28610,7 +28610,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Joker Denver",
     "sourceUrl": "https://pont.uz/product/18276345",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662448717",
     "source": "pont",
@@ -28642,7 +28642,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10201810",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606087360",
     "source": "pont",
@@ -28675,7 +28675,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1948470",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601685302",
     "source": "pont",
@@ -28708,7 +28708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1252725",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673407500",
     "source": "pont",
@@ -28735,7 +28735,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11285602",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-671295197",
     "source": "pont",
@@ -28760,7 +28760,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° DVD Team Blue White",
     "sourceUrl": "https://pont.uz/product/11121602",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-869911029",
     "source": "pont",
@@ -28785,7 +28785,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Joker 1 GT",
     "sourceUrl": "https://pont.uz/product/23868142",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-745638166",
     "source": "pont",
@@ -28817,7 +28817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16271646",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-695501302",
     "source": "pont",
@@ -28842,7 +28842,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 5.0 Pro",
     "sourceUrl": "https://pont.uz/product/13100809",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-799877745",
     "source": "pont",
@@ -28867,7 +28867,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Joker 1",
     "sourceUrl": "https://pont.uz/product/19606542",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-477564589",
     "source": "pont",
@@ -28898,7 +28898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/79595",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601685146",
     "source": "pont",
@@ -28923,7 +28923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG 1",
     "sourceUrl": "https://pont.uz/product/1252702",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672659737",
     "source": "pont",
@@ -28956,7 +28956,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11223069",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601403289",
     "source": "pont",
@@ -28987,7 +28987,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1204590",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624445878",
     "source": "pont",
@@ -29020,7 +29020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4956484",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602007882",
     "source": "pont",
@@ -29053,7 +29053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1307939",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654939772",
     "source": "pont",
@@ -29081,7 +29081,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9103316",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609646528",
     "source": "pont",
@@ -29113,7 +29113,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2537516",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-842386444",
     "source": "pont",
@@ -29148,7 +29148,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22165845",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647230916",
     "source": "pont",
@@ -29179,7 +29179,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8065719",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-678711407",
     "source": "pont",
@@ -29210,7 +29210,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11673886",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-672311103-2",
     "source": "pont",
@@ -29280,7 +29280,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-829632199",
     "source": "pont",
@@ -29305,7 +29305,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Joker 1 GT",
     "sourceUrl": "https://pont.uz/product/21520033",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662433139",
     "source": "pont",
@@ -29330,7 +29330,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG4 SE White Green",
     "sourceUrl": "https://pont.uz/product/10199175",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672046610B-1",
     "source": "pont",
@@ -29385,7 +29385,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-657322287",
     "source": "pont",
@@ -29410,7 +29410,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Fei Ran 3 Harmony Blue",
     "sourceUrl": "https://pont.uz/product/9380977",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672649862",
     "source": "pont",
@@ -29435,7 +29435,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Light Up 1 Jade Green",
     "sourceUrl": "https://pont.uz/product/11218661",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631314638",
     "source": "pont",
@@ -29460,7 +29460,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 PRO",
     "sourceUrl": "https://pont.uz/product/6078879",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-903852329",
     "source": "pont",
@@ -29493,7 +29493,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25722932",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-646385567",
     "source": "pont",
@@ -29531,7 +29531,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7971741",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-694443059",
     "source": "pont",
@@ -29559,7 +29559,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13024841",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619248669",
     "source": "pont",
@@ -29590,7 +29590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4132356",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-844622911",
     "source": "pont",
@@ -29618,7 +29618,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22342196",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607188214",
     "source": "pont",
@@ -29643,7 +29643,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG1 Pro Lux Rose Gold",
     "sourceUrl": "https://pont.uz/product/2092941",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615815309",
     "source": "pont",
@@ -29668,7 +29668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG潮拖 NFO",
     "sourceUrl": "https://pont.uz/product/3508761",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-777719822",
     "source": "pont",
@@ -29708,7 +29708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18197347",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600780567",
     "source": "pont",
@@ -29739,7 +29739,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1110361",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622045322",
     "source": "pont",
@@ -29770,7 +29770,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4565656",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608298320",
     "source": "pont",
@@ -29804,7 +29804,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2287105",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628977814",
     "source": "pont",
@@ -29842,7 +29842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5714495",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-682958769",
     "source": "pont",
@@ -29875,7 +29875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12017172",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-669850237",
     "source": "pont",
@@ -29906,7 +29906,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11002185",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-672331118-1",
     "source": "pont",
@@ -29971,7 +29971,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-694400047",
     "source": "pont",
@@ -29999,7 +29999,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13020542",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635705475",
     "source": "pont",
@@ -30033,7 +30033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6644970",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-636443805",
     "source": "pont",
@@ -30064,7 +30064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6741283",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609788037",
     "source": "pont",
@@ -30099,7 +30099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2564369",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-630588249",
     "source": "pont",
@@ -30124,7 +30124,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG2.0",
     "sourceUrl": "https://pont.uz/product/5962625",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623035916",
     "source": "pont",
@@ -30157,7 +30157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4728382",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-730337976",
     "source": "pont",
@@ -30187,7 +30187,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15274989",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-774230885",
     "source": "pont",
@@ -30212,7 +30212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° одежда (арт. 652440206F)",
     "sourceUrl": "https://pont.uz/product/17994542",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604038811",
     "source": "pont",
@@ -30245,7 +30245,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1645809",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-676605395",
     "source": "pont",
@@ -30270,7 +30270,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG 3",
     "sourceUrl": "https://pont.uz/product/11519160",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606087455",
     "source": "pont",
@@ -30299,7 +30299,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1948481",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672324828",
     "source": "pont",
@@ -30324,7 +30324,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 5.0",
     "sourceUrl": "https://pont.uz/product/11192908",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-686928245",
     "source": "pont",
@@ -30351,7 +30351,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12371000",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635406944",
     "source": "pont",
@@ -30376,7 +30376,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 PRO",
     "sourceUrl": "https://pont.uz/product/6608180",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615743760",
     "source": "pont",
@@ -30407,7 +30407,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3497405",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-670097203",
     "source": "pont",
@@ -30437,7 +30437,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11023192",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691512525",
     "source": "pont",
@@ -30470,7 +30470,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12726900",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-710259302",
     "source": "pont",
@@ -30502,7 +30502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14113582",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650682164",
     "source": "pont",
@@ -30534,7 +30534,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8463542",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672718595",
     "source": "pont",
@@ -30559,7 +30559,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 Future SpongeBob",
     "sourceUrl": "https://pont.uz/product/11230986",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-843776433",
     "source": "pont",
@@ -30584,7 +30584,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Feibiao Future 2.0",
     "sourceUrl": "https://pont.uz/product/22285754",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-844688309",
     "source": "pont",
@@ -30616,7 +30616,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22360437",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647895715",
     "source": "pont",
@@ -30649,7 +30649,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8131288",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619227181",
     "source": "pont",
@@ -30678,7 +30678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4128034",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672236152",
     "source": "pont",
@@ -30703,7 +30703,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG4 SOAR SE",
     "sourceUrl": "https://pont.uz/product/11187097",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-630362604",
     "source": "pont",
@@ -30728,7 +30728,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 Quick Pro",
     "sourceUrl": "https://pont.uz/product/5931529",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631314671",
     "source": "pont",
@@ -30765,7 +30765,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6078882",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-752085301",
     "source": "pont",
@@ -30806,7 +30806,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16678459",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608298576",
     "source": "pont",
@@ -30834,7 +30834,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2287202",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-710190907",
     "source": "pont",
@@ -30867,7 +30867,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14109917",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672280520",
     "source": "pont",
@@ -30895,7 +30895,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11189861",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-707849817",
     "source": "pont",
@@ -30925,7 +30925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13958146",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-829530560",
     "source": "pont",
@@ -30959,7 +30959,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21519256",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654576288",
     "source": "pont",
@@ -30984,7 +30984,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° 飚速Team Ice Blue",
     "sourceUrl": "https://pont.uz/product/9048102",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617751587",
     "source": "pont",
@@ -31018,7 +31018,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3856392",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661876195",
     "source": "pont",
@@ -31057,7 +31057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10054082",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622437179-1",
     "source": "pont",
@@ -31082,7 +31082,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Quartz Watch Black Dial",
     "sourceUrl": "https://pont.uz/product/12154054",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608322244",
     "source": "pont",
@@ -31114,7 +31114,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2291232",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-794316844",
     "source": "pont",
@@ -31139,7 +31139,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Fei Ran 4 Cupid",
     "sourceUrl": "https://pont.uz/product/19216916",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637137935",
     "source": "pont",
@@ -31167,7 +31167,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6821388",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-662438848",
     "source": "pont",
@@ -31192,7 +31192,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG4 SE Cyclamen Pink",
     "sourceUrl": "https://pont.uz/product/10200253",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673849749",
     "source": "pont",
@@ -31222,7 +31222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11324200",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-619227189",
     "source": "pont",
@@ -31249,7 +31249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4128039",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672321118-2",
     "source": "pont",
@@ -31329,7 +31329,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662503251",
     "source": "pont",
@@ -31361,7 +31361,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10210944",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691537321",
     "source": "pont",
@@ -31386,7 +31386,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Zen 6 Guitar God",
     "sourceUrl": "https://pont.uz/product/12729077",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729290439",
     "source": "pont",
@@ -31418,7 +31418,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15203891",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613439278",
     "source": "pont",
@@ -31449,7 +31449,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3142056",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635407019",
     "source": "pont",
@@ -31474,7 +31474,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 Quick Pro",
     "sourceUrl": "https://pont.uz/product/6608188",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643496101",
     "source": "pont",
@@ -31499,7 +31499,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Future 1.5",
     "sourceUrl": "https://pont.uz/product/7633927",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-829629685",
     "source": "pont",
@@ -31532,7 +31532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21508393",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-640299497",
     "source": "pont",
@@ -31557,7 +31557,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Big3 4.0 QUICK",
     "sourceUrl": "https://pont.uz/product/7230621",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643304359",
     "source": "pont",
@@ -31589,7 +31589,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7607530",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-655939705",
     "source": "pont",
@@ -31614,7 +31614,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 5.0",
     "sourceUrl": "https://pont.uz/product/9209997",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643494820",
     "source": "pont",
@@ -31639,7 +31639,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Future 1.5",
     "sourceUrl": "https://pont.uz/product/7633709",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673008709",
     "source": "pont",
@@ -31672,7 +31672,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11253104",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601024279",
     "source": "pont",
@@ -31703,7 +31703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1148434",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623308108",
     "source": "pont",
@@ -31735,7 +31735,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4772151",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601146003",
     "source": "pont",
@@ -31762,7 +31762,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1165717",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627295555",
     "source": "pont",
@@ -31793,7 +31793,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5473037",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-751162111",
     "source": "pont",
@@ -31825,7 +31825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16612307",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672136611-5",
     "source": "pont",
@@ -31884,7 +31884,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614409257",
     "source": "pont",
@@ -31909,7 +31909,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG 2",
     "sourceUrl": "https://pont.uz/product/3293566",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601909239",
     "source": "pont",
@@ -31942,7 +31942,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1290337",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602388729",
     "source": "pont",
@@ -31973,7 +31973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377240",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609648455",
     "source": "pont",
@@ -32004,7 +32004,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2538362",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-641480253",
     "source": "pont",
@@ -32029,7 +32029,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° 3 M2 BE WATER",
     "sourceUrl": "https://pont.uz/product/7369754",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-778068920",
     "source": "pont",
@@ -32054,7 +32054,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Team Joker Champagne",
     "sourceUrl": "https://pont.uz/product/18217882",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-829588317",
     "source": "pont",
@@ -32088,7 +32088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21490063",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-775123185",
     "source": "pont",
@@ -32127,7 +32127,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18049706",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635711320",
     "source": "pont",
@@ -32161,7 +32161,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6645514",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637139116",
     "source": "pont",
@@ -32188,7 +32188,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6821565",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-695626704",
     "source": "pont",
@@ -32222,7 +32222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13109058",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601146022",
     "source": "pont",
@@ -32256,7 +32256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1165719",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622425046",
     "source": "pont",
@@ -32282,7 +32282,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Outdoor Cycling Gloves",
     "sourceUrl": "https://pont.uz/product/10689774",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-745633511",
     "source": "pont",
@@ -32307,7 +32307,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG 5",
     "sourceUrl": "https://pont.uz/product/16271229",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654563078",
     "source": "pont",
@@ -32344,7 +32344,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9046649",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-662426724",
     "source": "pont",
@@ -32375,7 +32375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10198342",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-685145026",
     "source": "pont",
@@ -32400,7 +32400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Feibiao Future 1.5 SpongeBob",
     "sourceUrl": "https://pont.uz/product/12183022",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673397465",
     "source": "pont",
@@ -32433,7 +32433,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11284538",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691522179",
     "source": "pont",
@@ -32458,7 +32458,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Zen 6 Retro Yellow",
     "sourceUrl": "https://pont.uz/product/12727819",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619227220",
     "source": "pont",
@@ -32486,7 +32486,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4128040",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-750445062",
     "source": "pont",
@@ -32517,7 +32517,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16568033",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-737047514",
     "source": "pont",
@@ -32548,7 +32548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15694374",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817345687",
     "source": "pont",
@@ -32578,7 +32578,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20872969",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-638516970",
     "source": "pont",
@@ -32609,7 +32609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7021642",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639966101",
     "source": "pont",
@@ -32643,7 +32643,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7187979",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-745623376",
     "source": "pont",
@@ -32668,7 +32668,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG5",
     "sourceUrl": "https://pont.uz/product/16270278",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672341104-4",
     "source": "pont",
@@ -32738,7 +32738,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654567406",
     "source": "pont",
@@ -32775,7 +32775,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9047038",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672432202F-5",
     "source": "pont",
@@ -32870,7 +32870,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601128949",
     "source": "pont",
@@ -32895,7 +32895,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° NFO Minions Collaboration",
     "sourceUrl": "https://pont.uz/product/1163695",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628977846",
     "source": "pont",
@@ -32920,7 +32920,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG4 Guitar God",
     "sourceUrl": "https://pont.uz/product/5714498",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613367742",
     "source": "pont",
@@ -32949,7 +32949,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3130138",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635406967",
     "source": "pont",
@@ -32974,7 +32974,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 Quick Pro Orange",
     "sourceUrl": "https://pont.uz/product/6608176",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643322483",
     "source": "pont",
@@ -33006,7 +33006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7609409",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643481657",
     "source": "pont",
@@ -33031,7 +33031,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Fei Ran 3 White Purple",
     "sourceUrl": "https://pont.uz/product/7631895",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-691527437",
     "source": "pont",
@@ -33063,7 +33063,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12728297",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-572422204隐形灰/烟灰",
     "source": "pont",
@@ -33121,7 +33121,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-750550493",
     "source": "pont",
@@ -33155,7 +33155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16575490",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602733627",
     "source": "pont",
@@ -33184,7 +33184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1438810",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608625607",
     "source": "pont",
@@ -33216,7 +33216,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2351204",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637103387",
     "source": "pont",
@@ -33241,7 +33241,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG 4 SOAR White Glacier Blue",
     "sourceUrl": "https://pont.uz/product/6816381",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647227219",
     "source": "pont",
@@ -33266,7 +33266,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° баскетбол (арт. 672411111-1)",
     "sourceUrl": "https://pont.uz/product/8065334",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654729268",
     "source": "pont",
@@ -33293,7 +33293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9066540",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-572411104-7",
     "source": "pont",
@@ -33358,7 +33358,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-664632169",
     "source": "pont",
@@ -33389,7 +33389,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10590882",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-778110356",
     "source": "pont",
@@ -33414,7 +33414,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Biao Su 4 PRO Aurora",
     "sourceUrl": "https://pont.uz/product/18221492",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620489120",
     "source": "pont",
@@ -33439,7 +33439,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° DVD1",
     "sourceUrl": "https://pont.uz/product/4324162",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665360702",
     "source": "pont",
@@ -33472,7 +33472,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10643051",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-733909480",
     "source": "pont",
@@ -33503,7 +33503,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15473850",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-742017344",
     "source": "pont",
@@ -33532,7 +33532,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16025779",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622517241",
     "source": "pont",
@@ -33558,7 +33558,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° часы (арт. 622517241)",
     "sourceUrl": "https://pont.uz/product/17883191",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-750050991",
     "source": "pont",
@@ -33592,7 +33592,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16540963",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610098490",
     "source": "pont",
@@ -33621,7 +33621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2618762",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672336710烟灰/锌铁灰",
     "source": "pont",
@@ -33686,7 +33686,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-638140009",
     "source": "pont",
@@ -33711,7 +33711,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Oasis 2.5",
     "sourceUrl": "https://pont.uz/product/6948972",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-640982376",
     "source": "pont",
@@ -33736,7 +33736,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° бег (арт. 572342203燕麦奶/萤光亮深红)",
     "sourceUrl": "https://pont.uz/product/7309956",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672321181",
     "source": "pont",
@@ -33765,7 +33765,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11192653",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-682941302",
     "source": "pont",
@@ -33790,7 +33790,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° 禅 TEAM",
     "sourceUrl": "https://pont.uz/product/12015802",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600763656",
     "source": "pont",
@@ -33821,7 +33821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1107862",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602043522",
     "source": "pont",
@@ -33852,7 +33852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1313785",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612978727",
     "source": "pont",
@@ -33883,7 +33883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3075037",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626205425",
     "source": "pont",
@@ -33908,7 +33908,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 PRO",
     "sourceUrl": "https://pont.uz/product/5271349",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653496508",
     "source": "pont",
@@ -33938,7 +33938,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8919926",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-682421125-1",
     "source": "pont",
@@ -33988,7 +33988,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-683314025",
     "source": "pont",
@@ -34016,7 +34016,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12045559",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-713221863",
     "source": "pont",
@@ -34043,7 +34043,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14303602",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-765456316",
     "source": "pont",
@@ -34074,7 +34074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17477531",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-829630482",
     "source": "pont",
@@ -34099,7 +34099,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Joker 1 GT Champagne",
     "sourceUrl": "https://pont.uz/product/21513910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601013732",
     "source": "pont",
@@ -34130,7 +34130,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1147174",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601992630",
     "source": "pont",
@@ -34155,7 +34155,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG1 Pro White Red Blue",
     "sourceUrl": "https://pont.uz/product/1305487",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624888497",
     "source": "pont",
@@ -34180,7 +34180,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Fei Ran ET",
     "sourceUrl": "https://pont.uz/product/5053416",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662711847",
     "source": "pont",
@@ -34216,7 +34216,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10320591",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-695457939",
     "source": "pont",
@@ -34241,7 +34241,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Big3 Team 2.0",
     "sourceUrl": "https://pont.uz/product/13076158",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-779855832",
     "source": "pont",
@@ -34271,7 +34271,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18333654",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-816459528",
     "source": "pont",
@@ -34296,7 +34296,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Big3 1.0 Green",
     "sourceUrl": "https://pont.uz/product/20844585",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-477492607",
     "source": "pont",
@@ -34321,7 +34321,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 2.0",
     "sourceUrl": "https://pont.uz/product/79583",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602655439",
     "source": "pont",
@@ -34352,7 +34352,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1424359",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609203086",
     "source": "pont",
@@ -34383,7 +34383,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2451241",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610888759",
     "source": "pont",
@@ -34411,7 +34411,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2747010",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672231112-3",
     "source": "pont",
@@ -34471,7 +34471,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637134524",
     "source": "pont",
@@ -34499,7 +34499,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6820761",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637141679",
     "source": "pont",
@@ -34528,7 +34528,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6821793",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643301105",
     "source": "pont",
@@ -34562,7 +34562,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7607229",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-651619971",
     "source": "pont",
@@ -34587,7 +34587,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° DVD Team Obsidian Black",
     "sourceUrl": "https://pont.uz/product/8567073",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672411125-7",
     "source": "pont",
@@ -34657,7 +34657,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655940021",
     "source": "pont",
@@ -34692,7 +34692,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9210017",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-669690624",
     "source": "pont",
@@ -34717,7 +34717,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Lifestyle Series",
     "sourceUrl": "https://pont.uz/product/10991045",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-703404707",
     "source": "pont",
@@ -34742,7 +34742,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 5.0 Quick PRO",
     "sourceUrl": "https://pont.uz/product/13668639",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600703520",
     "source": "pont",
@@ -34767,7 +34767,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Ji Jia Zhan Ba",
     "sourceUrl": "https://pont.uz/product/1099262",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601016345",
     "source": "pont",
@@ -34794,7 +34794,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1147487",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601056050",
     "source": "pont",
@@ -34825,7 +34825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1153143",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602388583",
     "source": "pont",
@@ -34854,7 +34854,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1377221",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608544150",
     "source": "pont",
@@ -34883,7 +34883,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2334582",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-572226768灰绿",
     "source": "pont",
@@ -34938,7 +34938,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-582221118-3",
     "source": "pont",
@@ -34998,7 +34998,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626158421",
     "source": "pont",
@@ -35023,7 +35023,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 Quick Pro Photon Grey",
     "sourceUrl": "https://pont.uz/product/5263948",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-655646996",
     "source": "pont",
@@ -35048,7 +35048,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° DVD2 SE2",
     "sourceUrl": "https://pont.uz/product/9179771",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672411122-3",
     "source": "pont",
@@ -35118,7 +35118,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-572421114燕麦奶/烟灰",
     "source": "pont",
@@ -35183,7 +35183,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761118294",
     "source": "pont",
@@ -35214,7 +35214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17236980",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-672021107-1",
     "source": "pont",
@@ -35269,7 +35269,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600903321",
     "source": "pont",
@@ -35294,7 +35294,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° тренировки (арт. 582024406-6)",
     "sourceUrl": "https://pont.uz/product/1128868",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682031115-3",
     "source": "pont",
@@ -35348,7 +35348,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-572132217黑橙",
     "source": "pont",
@@ -35406,7 +35406,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609649146",
     "source": "pont",
@@ -35437,7 +35437,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2538813",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613573491",
     "source": "pont",
@@ -35466,7 +35466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3162822",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-672331118-3",
     "source": "pont",
@@ -35526,7 +35526,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636380677",
     "source": "pont",
@@ -35558,7 +35558,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6732777",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-646382134",
     "source": "pont",
@@ -35583,7 +35583,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 PRO",
     "sourceUrl": "https://pont.uz/product/7971521",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654767028",
     "source": "pont",
@@ -35615,7 +35615,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9070470",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-663701974",
     "source": "pont",
@@ -35651,7 +35651,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10505049",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-720945206",
     "source": "pont",
@@ -35676,7 +35676,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Centauri 2",
     "sourceUrl": "https://pont.uz/product/14727197",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-673554057",
     "source": "pont",
@@ -35708,7 +35708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11298965",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-682956737",
     "source": "pont",
@@ -35741,7 +35741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12016971",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-617214977",
     "source": "pont",
@@ -35773,7 +35773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3760102",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637420310",
     "source": "pont",
@@ -35798,7 +35798,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° одежда (арт. 632344302)",
     "sourceUrl": "https://pont.uz/product/6849159",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-813667530",
     "source": "pont",
@@ -35830,7 +35830,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20747435",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-765058389",
     "source": "pont",
@@ -35863,7 +35863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17453358",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608745652",
     "source": "pont",
@@ -35892,7 +35892,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2373969",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609646457",
     "source": "pont",
@@ -35922,7 +35922,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2537511",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-695575354",
     "source": "pont",
@@ -35954,7 +35954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13105690",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-801434759",
     "source": "pont",
@@ -35985,7 +35985,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19714600",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-803146574",
     "source": "pont",
@@ -36016,7 +36016,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19813856",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622517201-1",
     "source": "pont",
@@ -36038,7 +36038,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Gym Bag Black",
     "sourceUrl": "https://pont.uz/product/22805554",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616158643",
     "source": "pont",
@@ -36063,7 +36063,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° бег (арт. 682312203羽毛白迷迭紫)",
     "sourceUrl": "https://pont.uz/product/3567183",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602806146",
     "source": "pont",
@@ -36094,7 +36094,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1450645",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609646627",
     "source": "pont",
@@ -36127,7 +36127,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2537526",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615958950",
     "source": "pont",
@@ -36161,7 +36161,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3532136",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-632815052",
     "source": "pont",
@@ -36195,7 +36195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6308897",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-690513513",
     "source": "pont",
@@ -36220,7 +36220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° AG",
     "sourceUrl": "https://pont.uz/product/12639633",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-702776540",
     "source": "pont",
@@ -36252,7 +36252,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13624768",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611958935",
     "source": "pont",
@@ -36283,7 +36283,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2905296",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-710244806",
     "source": "pont",
@@ -36314,7 +36314,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14112415",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-751774789",
     "source": "pont",
@@ -36344,7 +36344,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16650213",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-803122281",
     "source": "pont",
@@ -36375,7 +36375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19812225",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622537917",
     "source": "pont",
@@ -36397,7 +36397,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° Classic Square Quartz Watch",
     "sourceUrl": "https://pont.uz/product/25807082",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616023005",
     "source": "pont",
@@ -36428,7 +36428,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3544854",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639962670",
     "source": "pont",
@@ -36459,7 +36459,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7187720",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642477738",
     "source": "pont",
@@ -36484,7 +36484,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° MIRO",
     "sourceUrl": "https://pont.uz/product/7501990",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644387474",
     "source": "pont",
@@ -36511,7 +36511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7659041",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-654408676",
     "source": "pont",
@@ -36536,7 +36536,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° BIG3 4.0 PRO Glacier Blue",
     "sourceUrl": "https://pont.uz/product/9023842",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662701918",
     "source": "pont",
@@ -36561,7 +36561,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "361° GOEY",
     "sourceUrl": "https://pont.uz/product/10318966",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-761115701",
     "source": "pont",
@@ -36592,7 +36592,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17236872",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-785007843",
     "source": "pont",
@@ -36623,7 +36623,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18660556",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-682016772-4",
     "source": "pont",
@@ -36683,7 +36683,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601119683",
     "source": "pont",
@@ -36714,7 +36714,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1162689",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623607794",
     "source": "pont",
@@ -36744,7 +36744,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4818272",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636547139",
     "source": "pont",
@@ -36776,7 +36776,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6753502",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642244598",
     "source": "pont",
@@ -36808,7 +36808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7472366",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-647311749",
     "source": "pont",
@@ -36839,7 +36839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8070987",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-652540201",
     "source": "pont",
@@ -36870,7 +36870,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8779082",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-763497622",
     "source": "pont",
@@ -36901,7 +36901,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17358619",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-794898409",
     "source": "pont",
@@ -36932,5 +36932,5 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19288929",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },
+  }
 ];

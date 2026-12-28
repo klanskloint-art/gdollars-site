@@ -47,7 +47,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2948082",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601959486",
     "source": "pont",
@@ -85,7 +85,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1300224",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A01389",
     "source": "pont",
@@ -211,7 +211,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-260046534",
     "source": "pont",
@@ -256,7 +256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43342",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614279287",
     "source": "pont",
@@ -303,7 +303,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3280476",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617734548",
     "source": "pont",
@@ -350,7 +350,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3853969",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-624372551",
     "source": "pont",
@@ -390,7 +390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4947067",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612744544",
     "source": "pont",
@@ -435,7 +435,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3036944",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650233023",
     "source": "pont",
@@ -460,7 +460,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Black White",
     "sourceUrl": "https://pont.uz/product/8409152",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609186748",
     "source": "pont",
@@ -485,7 +485,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Renew Chuck Taylor All Star High",
     "sourceUrl": "https://pont.uz/product/2448407",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-643984832",
     "source": "pont",
@@ -533,7 +533,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7682742",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627325997",
     "source": "pont",
@@ -577,7 +577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5477344",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601054433",
     "source": "pont",
@@ -622,7 +622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1152840",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-958032255",
     "source": "pont",
@@ -658,7 +658,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28495992",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-93318534",
     "source": "pont",
@@ -703,7 +703,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15554",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604672604",
     "source": "pont",
@@ -745,7 +745,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1737630",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-661619381",
     "source": "pont",
@@ -770,7 +770,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Carhartt WIP x Converse Cons Chuck Taylor",
     "sourceUrl": "https://pont.uz/product/10023550",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617889355",
     "source": "pont",
@@ -816,7 +816,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3881808",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606530036",
     "source": "pont",
@@ -852,7 +852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2011284",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636334580",
     "source": "pont",
@@ -886,7 +886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6727528",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604565956",
     "source": "pont",
@@ -924,7 +924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1727000",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621234204",
     "source": "pont",
@@ -966,7 +966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4441643",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-649124891",
     "source": "pont",
@@ -1008,7 +1008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8260083",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-745492287",
     "source": "pont",
@@ -1035,7 +1035,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16260698",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-332388534",
     "source": "pont",
@@ -1065,7 +1065,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/55399",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610199326",
     "source": "pont",
@@ -1113,7 +1113,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2636384",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634402500",
     "source": "pont",
@@ -1138,7 +1138,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star Brown",
     "sourceUrl": "https://pont.uz/product/6491341",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-70056534",
     "source": "pont",
@@ -1187,7 +1187,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11677",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610486021",
     "source": "pont",
@@ -1232,7 +1232,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2685972",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610200741",
     "source": "pont",
@@ -1276,7 +1276,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2636612",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-213936534",
     "source": "pont",
@@ -1301,7 +1301,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Jack Purcell Black",
     "sourceUrl": "https://pont.uz/product/35657",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617521932",
     "source": "pont",
@@ -1349,7 +1349,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3816626",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-858410284",
     "source": "pont",
@@ -1388,7 +1388,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23124186",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-382290537",
     "source": "pont",
@@ -1431,7 +1431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/63716",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604146585",
     "source": "pont",
@@ -1474,7 +1474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1661761",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611026376",
     "source": "pont",
@@ -1517,7 +1517,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2766435",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644362404",
     "source": "pont",
@@ -1542,7 +1542,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Red",
     "sourceUrl": "https://pont.uz/product/7732479",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602757316",
     "source": "pont",
@@ -1567,7 +1567,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Kim Jones x Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/1443336",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612473653",
     "source": "pont",
@@ -1612,7 +1612,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2991808",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628760710",
     "source": "pont",
@@ -1647,7 +1647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5680417",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-693786189",
     "source": "pont",
@@ -1691,7 +1691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12968735",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610101107",
     "source": "pont",
@@ -1716,7 +1716,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/2619003",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606419895",
     "source": "pont",
@@ -1755,7 +1755,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1997351",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601520783",
     "source": "pont",
@@ -1798,7 +1798,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1224912",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610200421",
     "source": "pont",
@@ -1833,7 +1833,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2636588",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-633075071",
     "source": "pont",
@@ -1858,7 +1858,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Grey",
     "sourceUrl": "https://pont.uz/product/6339390",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606159528",
     "source": "pont",
@@ -1896,7 +1896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1958699",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644633202",
     "source": "pont",
@@ -1929,7 +1929,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7766795",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612233379",
     "source": "pont",
@@ -1975,7 +1975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2951351",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603820924",
     "source": "pont",
@@ -2019,7 +2019,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1611306",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602066063",
     "source": "pont",
@@ -2064,7 +2064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1317712",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-160158542",
     "source": "pont",
@@ -2093,7 +2093,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26694",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A03275C",
     "source": "pont",
@@ -2219,7 +2219,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601507685",
     "source": "pont",
@@ -2262,7 +2262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1222920",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613997633",
     "source": "pont",
@@ -2287,7 +2287,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star CX HI Grey",
     "sourceUrl": "https://pont.uz/product/3232046",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-77154534",
     "source": "pont",
@@ -2312,7 +2312,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star Chuck Taylor Classic Colors Navy",
     "sourceUrl": "https://pont.uz/product/12860",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605927462",
     "source": "pont",
@@ -2356,7 +2356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1925147",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616320166",
     "source": "pont",
@@ -2401,7 +2401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3596787",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-333186534",
     "source": "pont",
@@ -2431,7 +2431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/55532",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-685451027",
     "source": "pont",
@@ -2456,7 +2456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Rick Owens DRKSHDW x Converse Chuck 70 Brown",
     "sourceUrl": "https://pont.uz/product/12205692",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617627315",
     "source": "pont",
@@ -2494,7 +2494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833470",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600492151",
     "source": "pont",
@@ -2528,7 +2528,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1071196",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612238209",
     "source": "pont",
@@ -2573,7 +2573,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2952550",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609160571",
     "source": "pont",
@@ -2611,7 +2611,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2444035",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600466788",
     "source": "pont",
@@ -2655,7 +2655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1067798",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-172488C",
     "source": "pont",
@@ -2777,7 +2777,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-265590534",
     "source": "pont",
@@ -2821,7 +2821,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44266",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603642029",
     "source": "pont",
@@ -2869,7 +2869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1583431",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616446136",
     "source": "pont",
@@ -2913,7 +2913,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3618433",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601107051",
     "source": "pont",
@@ -2957,7 +2957,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1160875",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601389343",
     "source": "pont",
@@ -2982,7 +2982,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse одежда (арт. 10006837-A05)",
     "sourceUrl": "https://pont.uz/product/1201813",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634361261",
     "source": "pont",
@@ -3007,7 +3007,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Black",
     "sourceUrl": "https://pont.uz/product/6487670",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10023825001",
     "source": "pont",
@@ -3027,7 +3027,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse сумка (арт. 10023825001)",
     "sourceUrl": "https://pont.uz/product/3005685",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601219822",
     "source": "pont",
@@ -3071,7 +3071,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1178060",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-687660380",
     "source": "pont",
@@ -3115,7 +3115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12436247",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600481014",
     "source": "pont",
@@ -3160,7 +3160,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1069711",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619792399",
     "source": "pont",
@@ -3208,7 +3208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4219513",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-10020538-A01",
     "source": "pont",
@@ -3228,7 +3228,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Backpack Black",
     "sourceUrl": "https://pont.uz/product/1252453",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605071876",
     "source": "pont",
@@ -3273,7 +3273,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1800950",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-333168534",
     "source": "pont",
@@ -3298,7 +3298,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Desert Storm Leather High Top",
     "sourceUrl": "https://pont.uz/product/55529",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-261498542",
     "source": "pont",
@@ -3323,7 +3323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Low Top Off White",
     "sourceUrl": "https://pont.uz/product/43584",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609160598",
     "source": "pont",
@@ -3358,7 +3358,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2444042",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-425460534",
     "source": "pont",
@@ -3402,7 +3402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/70911",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614280028",
     "source": "pont",
@@ -3446,7 +3446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3280537",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-838408856",
     "source": "pont",
@@ -3471,7 +3471,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "RICK OWENS x Converse DRKSHDW TURBOWPN Black",
     "sourceUrl": "https://pont.uz/product/21981615",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610318692",
     "source": "pont",
@@ -3519,7 +3519,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2658674",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615453202",
     "source": "pont",
@@ -3564,7 +3564,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443581",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619701396",
     "source": "pont",
@@ -3609,7 +3609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4202144",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A02411C",
     "source": "pont",
@@ -3749,7 +3749,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A00875C",
     "source": "pont",
@@ -3870,7 +3870,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617797781",
     "source": "pont",
@@ -3915,7 +3915,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3865581",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604507635",
     "source": "pont",
@@ -3960,7 +3960,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1716491",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623024206",
     "source": "pont",
@@ -3985,7 +3985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Marquis Nautical",
     "sourceUrl": "https://pont.uz/product/4726731",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604080086",
     "source": "pont",
@@ -4029,7 +4029,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1652015",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610569357",
     "source": "pont",
@@ -4054,7 +4054,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Blue",
     "sourceUrl": "https://pont.uz/product/2700838",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632519812",
     "source": "pont",
@@ -4099,7 +4099,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6271361",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632998652",
     "source": "pont",
@@ -4132,7 +4132,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6331321",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606419651",
     "source": "pont",
@@ -4176,7 +4176,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1997332",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610254533",
     "source": "pont",
@@ -4208,7 +4208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2647606",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603889476",
     "source": "pont",
@@ -4256,7 +4256,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1622603",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600993910",
     "source": "pont",
@@ -4293,7 +4293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1143633",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609122528",
     "source": "pont",
@@ -4327,7 +4327,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2437450",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-193620534",
     "source": "pont",
@@ -4370,7 +4370,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32271",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601341334",
     "source": "pont",
@@ -4415,7 +4415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1195166",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608912499",
     "source": "pont",
@@ -4447,7 +4447,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2400698",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601520709",
     "source": "pont",
@@ -4494,7 +4494,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1224905",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618566826",
     "source": "pont",
@@ -4538,7 +4538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4005121",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600190865",
     "source": "pont",
@@ -4586,7 +4586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1030818",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618888337",
     "source": "pont",
@@ -4611,7 +4611,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Lift Beige",
     "sourceUrl": "https://pont.uz/product/4063042",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608658869",
     "source": "pont",
@@ -4656,7 +4656,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2357610",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-10020533-A06",
     "source": "pont",
@@ -4678,7 +4678,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Backpack White",
     "sourceUrl": "https://pont.uz/product/3100270",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614952739",
     "source": "pont",
@@ -4723,7 +4723,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3369036",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607097887",
     "source": "pont",
@@ -4748,7 +4748,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star Chuck Taylor Hi Light Grey Khaki",
     "sourceUrl": "https://pont.uz/product/2079089",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624932950",
     "source": "pont",
@@ -4795,7 +4795,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5060261",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602156630",
     "source": "pont",
@@ -4832,7 +4832,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1335545",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-648590799",
     "source": "pont",
@@ -4875,7 +4875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8201905",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-697665262",
     "source": "pont",
@@ -4909,7 +4909,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13272512",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621190821",
     "source": "pont",
@@ -4955,7 +4955,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4431602",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614278992",
     "source": "pont",
@@ -5003,7 +5003,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3280465",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10025477-A01",
     "source": "pont",
@@ -5023,7 +5023,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse GO 2 Backpack White",
     "sourceUrl": "https://pont.uz/product/5460505",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-958058588",
     "source": "pont",
@@ -5048,7 +5048,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse SHAI 001 Brown",
     "sourceUrl": "https://pont.uz/product/28520873",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600282762",
     "source": "pont",
@@ -5073,7 +5073,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A COLD WALL x Converse Lugged Hi Grey",
     "sourceUrl": "https://pont.uz/product/1043609",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621443545",
     "source": "pont",
@@ -5118,7 +5118,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4471444",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A01089C",
     "source": "pont",
@@ -5244,7 +5244,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606419419",
     "source": "pont",
@@ -5288,7 +5288,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1997307",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621367285",
     "source": "pont",
@@ -5318,7 +5318,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461263",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618010371",
     "source": "pont",
@@ -5365,7 +5365,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3904971",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-354282534",
     "source": "pont",
@@ -5409,7 +5409,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/59048",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604516391",
     "source": "pont",
@@ -5434,7 +5434,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Utility 1970s",
     "sourceUrl": "https://pont.uz/product/1717638",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-745341857",
     "source": "pont",
@@ -5475,7 +5475,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16249966",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609026436",
     "source": "pont",
@@ -5523,7 +5523,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2419924",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617515777",
     "source": "pont",
@@ -5571,7 +5571,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3815782",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-682791025",
     "source": "pont",
@@ -5614,7 +5614,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12004353",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644910224",
     "source": "pont",
@@ -5647,7 +5647,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7797259",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600464226",
     "source": "pont",
@@ -5683,7 +5683,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1067456",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601224062",
     "source": "pont",
@@ -5727,7 +5727,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1178536",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617286305",
     "source": "pont",
@@ -5752,7 +5752,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse одежда (арт. 10023798-A02)",
     "sourceUrl": "https://pont.uz/product/3772176",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-195006612",
     "source": "pont",
@@ -5799,7 +5799,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32502",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-602163596",
     "source": "pont",
@@ -5836,7 +5836,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1336429",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611803512",
     "source": "pont",
@@ -5869,7 +5869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2881774",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605071925",
     "source": "pont",
@@ -5894,7 +5894,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Black",
     "sourceUrl": "https://pont.uz/product/1800954",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601711332",
     "source": "pont",
@@ -5924,7 +5924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1256817",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608560114",
     "source": "pont",
@@ -5949,7 +5949,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High Top Grey Purple",
     "sourceUrl": "https://pont.uz/product/2337511",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-223326534",
     "source": "pont",
@@ -5995,7 +5995,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37222",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601520580",
     "source": "pont",
@@ -6026,7 +6026,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1224894",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617160243",
     "source": "pont",
@@ -6074,7 +6074,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3750287",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601872173",
     "source": "pont",
@@ -6118,7 +6118,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1283545",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615737087",
     "source": "pont",
@@ -6165,7 +6165,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3496070",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-80142542",
     "source": "pont",
@@ -6190,7 +6190,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Hi Hello Kitty Pink",
     "sourceUrl": "https://pont.uz/product/13358",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609160884",
     "source": "pont",
@@ -6227,7 +6227,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2444090",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-59814534",
     "source": "pont",
@@ -6275,7 +6275,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9970",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617480341",
     "source": "pont",
@@ -6315,7 +6315,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3806358",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604146472",
     "source": "pont",
@@ -6360,7 +6360,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1661699",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608660723",
     "source": "pont",
@@ -6404,7 +6404,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2358027",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-636408240",
     "source": "pont",
@@ -6454,7 +6454,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6736407",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602367384",
     "source": "pont",
@@ -6485,7 +6485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1373238",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-709899804",
     "source": "pont",
@@ -6517,7 +6517,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14086940",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-733663109",
     "source": "pont",
@@ -6546,7 +6546,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15493501",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608912012",
     "source": "pont",
@@ -6591,7 +6591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2400458",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-89790544",
     "source": "pont",
@@ -6634,7 +6634,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14966",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-259932534",
     "source": "pont",
@@ -6674,7 +6674,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43323",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1029378880",
     "source": "pont",
@@ -6706,7 +6706,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33204492",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607099121",
     "source": "pont",
@@ -6751,7 +6751,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2079230",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601477227",
     "source": "pont",
@@ -6776,7 +6776,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Brain Dead x Converse 1970s",
     "sourceUrl": "https://pont.uz/product/1217373",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614261574",
     "source": "pont",
@@ -6806,7 +6806,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3278726",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-154008534",
     "source": "pont",
@@ -6845,7 +6845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25669",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600746228",
     "source": "pont",
@@ -6891,7 +6891,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1105352",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-782837577",
     "source": "pont",
@@ -6916,7 +6916,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor High Top Black",
     "sourceUrl": "https://pont.uz/product/18519943",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-160908534",
     "source": "pont",
@@ -6959,7 +6959,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/26819",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611143630",
     "source": "pont",
@@ -6984,7 +6984,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star CX Marbled High Top",
     "sourceUrl": "https://pont.uz/product/2781887",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-468012534",
     "source": "pont",
@@ -7023,7 +7023,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/78003",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606197283",
     "source": "pont",
@@ -7054,7 +7054,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1963892",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612233088",
     "source": "pont",
@@ -7085,7 +7085,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2951202",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634408946",
     "source": "pont",
@@ -7115,7 +7115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6491959",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10020533-A01",
     "source": "pont",
@@ -7137,7 +7137,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse GO 2 Black",
     "sourceUrl": "https://pont.uz/product/1132114",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610581994",
     "source": "pont",
@@ -7162,7 +7162,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s",
     "sourceUrl": "https://pont.uz/product/2702537",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-263622537",
     "source": "pont",
@@ -7201,7 +7201,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43938",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606302089",
     "source": "pont",
@@ -7245,7 +7245,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1976845",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614981338",
     "source": "pont",
@@ -7270,7 +7270,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Off-White",
     "sourceUrl": "https://pont.uz/product/3373498",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1273738037",
     "source": "pont",
@@ -7297,7 +7297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6695219",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601458186",
     "source": "pont",
@@ -7341,7 +7341,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1213985",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-209064534",
     "source": "pont",
@@ -7387,7 +7387,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34845",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604248751",
     "source": "pont",
@@ -7412,7 +7412,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star \"Cozy Granola\"",
     "sourceUrl": "https://pont.uz/product/1677525",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-817571545",
     "source": "pont",
@@ -7437,7 +7437,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 EIGHT%",
     "sourceUrl": "https://pont.uz/product/20874627",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647122369",
     "source": "pont",
@@ -7474,7 +7474,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8053209",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612658533",
     "source": "pont",
@@ -7518,7 +7518,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3024318",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-628693211",
     "source": "pont",
@@ -7546,7 +7546,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5671546",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626933907",
     "source": "pont",
@@ -7579,7 +7579,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5415430",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-170466C",
     "source": "pont",
@@ -7710,7 +7710,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600053981",
     "source": "pont",
@@ -7748,7 +7748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1008573",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601462394",
     "source": "pont",
@@ -7777,7 +7777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1214812",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602659611",
     "source": "pont",
@@ -7802,7 +7802,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse EL Distrito 2.0 Black",
     "sourceUrl": "https://pont.uz/product/1425276",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606211841",
     "source": "pont",
@@ -7827,7 +7827,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Khaki Brown",
     "sourceUrl": "https://pont.uz/product/1966751",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607317229",
     "source": "pont",
@@ -7861,7 +7861,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2105736",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-977592365",
     "source": "pont",
@@ -7886,7 +7886,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Coca-Cola x Converse Chuck 70 High Red",
     "sourceUrl": "https://pont.uz/product/29824054",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-687663023",
     "source": "pont",
@@ -7930,7 +7930,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12436492",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615593351",
     "source": "pont",
@@ -7962,7 +7962,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3470661",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601803040",
     "source": "pont",
@@ -8006,7 +8006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1272141",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600308145",
     "source": "pont",
@@ -8044,7 +8044,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1047249",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601117004",
     "source": "pont",
@@ -8077,7 +8077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1162399",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615681107",
     "source": "pont",
@@ -8125,7 +8125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3485400",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617796597",
     "source": "pont",
@@ -8170,7 +8170,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3865373",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602782438",
     "source": "pont",
@@ -8208,7 +8208,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1446850",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606160180",
     "source": "pont",
@@ -8252,7 +8252,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1958791",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-266772534",
     "source": "pont",
@@ -8277,7 +8277,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High Top Burgundy",
     "sourceUrl": "https://pont.uz/product/44463",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609349367",
     "source": "pont",
@@ -8320,7 +8320,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2478193",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611106491",
     "source": "pont",
@@ -8358,7 +8358,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2776321",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618435756",
     "source": "pont",
@@ -8405,7 +8405,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3981723",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644347816",
     "source": "pont",
@@ -8444,7 +8444,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7727168",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621039133",
     "source": "pont",
@@ -8493,7 +8493,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4404837",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601959498",
     "source": "pont",
@@ -8529,7 +8529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1300229",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617899803",
     "source": "pont",
@@ -8574,7 +8574,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3884526",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-611106627",
     "source": "pont",
@@ -8619,7 +8619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2776327",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-625511869",
     "source": "pont",
@@ -8664,7 +8664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5159644",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-312396560",
     "source": "pont",
@@ -8708,7 +8708,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/52067",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-10021138-A01",
     "source": "pont",
@@ -8731,7 +8731,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Backpack Black",
     "sourceUrl": "https://pont.uz/product/1279714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-619329785",
     "source": "pont",
@@ -8776,7 +8776,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4144423",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-780217669",
     "source": "pont",
@@ -8820,7 +8820,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18356336",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617390713",
     "source": "pont",
@@ -8852,7 +8852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3791627",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603183918",
     "source": "pont",
@@ -8898,7 +8898,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1511050",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616381810",
     "source": "pont",
@@ -8923,7 +8923,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Stussy x Converse Chuck Taylor All Star 1970s Blue",
     "sourceUrl": "https://pont.uz/product/3608092",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-450102537",
     "source": "pont",
@@ -8948,7 +8948,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse ERX 260 Yellow",
     "sourceUrl": "https://pont.uz/product/75018",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604207126",
     "source": "pont",
@@ -8993,7 +8993,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1670503",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613119249",
     "source": "pont",
@@ -9036,7 +9036,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3098184",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-CV2213004PS-002",
     "source": "pont",
@@ -9055,7 +9055,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Backpack",
     "sourceUrl": "https://pont.uz/product/3902824",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604585840",
     "source": "pont",
@@ -9080,7 +9080,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Rick Owens DRKSHDW x Converse Turbodrk Chuck 70 OX",
     "sourceUrl": "https://pont.uz/product/1729534",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-142434534",
     "source": "pont",
@@ -9120,7 +9120,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23740",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-416844534",
     "source": "pont",
@@ -9155,7 +9155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/69475",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611742544",
     "source": "pont",
@@ -9203,7 +9203,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2872401",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604464888",
     "source": "pont",
@@ -9234,7 +9234,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1710214",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600027965",
     "source": "pont",
@@ -9282,7 +9282,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1004562",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612251986",
     "source": "pont",
@@ -9330,7 +9330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2954519",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A08095C",
     "source": "pont",
@@ -9492,7 +9492,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608659247",
     "source": "pont",
@@ -9537,7 +9537,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2357702",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612544833",
     "source": "pont",
@@ -9568,7 +9568,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3004502",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601109786",
     "source": "pont",
@@ -9612,7 +9612,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1161350",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600059572",
     "source": "pont",
@@ -9637,7 +9637,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star Low White",
     "sourceUrl": "https://pont.uz/product/1009366",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601773570",
     "source": "pont",
@@ -9662,7 +9662,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Black",
     "sourceUrl": "https://pont.uz/product/1267322",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601240469",
     "source": "pont",
@@ -9687,7 +9687,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck",
     "sourceUrl": "https://pont.uz/product/1176586",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-438636534",
     "source": "pont",
@@ -9735,7 +9735,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/73107",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-262098534",
     "source": "pont",
@@ -9783,7 +9783,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43684",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-636409134",
     "source": "pont",
@@ -9825,7 +9825,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6736473",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1046379618",
     "source": "pont",
@@ -9863,7 +9863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34279297",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-739408803",
     "source": "pont",
@@ -9902,7 +9902,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15854637",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A05361C",
     "source": "pont",
@@ -10042,7 +10042,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610319102",
     "source": "pont",
@@ -10087,7 +10087,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2658704",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-1029191434",
     "source": "pont",
@@ -10112,7 +10112,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor SEASONAL",
     "sourceUrl": "https://pont.uz/product/33204614",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644341590",
     "source": "pont",
@@ -10141,7 +10141,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7727174",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601173972",
     "source": "pont",
@@ -10179,7 +10179,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1170080",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-231096534",
     "source": "pont",
@@ -10223,7 +10223,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38517",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600929565",
     "source": "pont",
@@ -10248,7 +10248,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Bosey MC Olive",
     "sourceUrl": "https://pont.uz/product/1133258",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632723974",
     "source": "pont",
@@ -10284,7 +10284,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6284999",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601068712",
     "source": "pont",
@@ -10327,7 +10327,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1154853",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601056643",
     "source": "pont",
@@ -10355,7 +10355,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1153237",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607903041",
     "source": "pont",
@@ -10401,7 +10401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2209701",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-627682114",
     "source": "pont",
@@ -10447,7 +10447,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5520856",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-616473780",
     "source": "pont",
@@ -10485,7 +10485,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3623349",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600565334",
     "source": "pont",
@@ -10510,7 +10510,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "FENG CHEN WANG x Converse Jack Purcell Mid Black Grey",
     "sourceUrl": "https://pont.uz/product/1081005",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-654750445",
     "source": "pont",
@@ -10535,7 +10535,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Academy Pro",
     "sourceUrl": "https://pont.uz/product/9063479",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603641928",
     "source": "pont",
@@ -10580,7 +10580,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1583422",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612059471",
     "source": "pont",
@@ -10625,7 +10625,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2922656",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603642312",
     "source": "pont",
@@ -10650,7 +10650,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "CDG Play x Converse 1970s",
     "sourceUrl": "https://pont.uz/product/1583466",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622983371",
     "source": "pont",
@@ -10686,7 +10686,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4721193",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602523922",
     "source": "pont",
@@ -10711,7 +10711,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Light Grey Green",
     "sourceUrl": "https://pont.uz/product/1401544",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609046141",
     "source": "pont",
@@ -10740,7 +10740,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2423870",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-171696542",
     "source": "pont",
@@ -10765,7 +10765,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top White",
     "sourceUrl": "https://pont.uz/product/28617",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605927567",
     "source": "pont",
@@ -10809,7 +10809,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1925161",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-608055778",
     "source": "pont",
@@ -10840,7 +10840,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2237738",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605951242",
     "source": "pont",
@@ -10884,7 +10884,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1927924",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-840774363",
     "source": "pont",
@@ -10928,7 +10928,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22119461",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629004308",
     "source": "pont",
@@ -10973,7 +10973,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5717984",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-230988534",
     "source": "pont",
@@ -11001,7 +11001,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38499",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611912851",
     "source": "pont",
@@ -11042,7 +11042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2899086",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-744835346",
     "source": "pont",
@@ -11078,7 +11078,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16203006",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609372859",
     "source": "pont",
@@ -11125,7 +11125,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2482762",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604081316",
     "source": "pont",
@@ -11150,7 +11150,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golf Le Fleur x Converse 1970s Chuck Taylor All Star \"Flames\"",
     "sourceUrl": "https://pont.uz/product/1652198",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601111409",
     "source": "pont",
@@ -11180,7 +11180,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1161557",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-747245768",
     "source": "pont",
@@ -11205,7 +11205,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Red",
     "sourceUrl": "https://pont.uz/product/16390913",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-138306559",
     "source": "pont",
@@ -11249,7 +11249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23052",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618265698",
     "source": "pont",
@@ -11274,7 +11274,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Black",
     "sourceUrl": "https://pont.uz/product/3950455",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615904265",
     "source": "pont",
@@ -11306,7 +11306,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3523151",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620332039",
     "source": "pont",
@@ -11344,7 +11344,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4299507",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600289369",
     "source": "pont",
@@ -11371,7 +11371,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1044457",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635406551",
     "source": "pont",
@@ -11401,7 +11401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6602286",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600393446",
     "source": "pont",
@@ -11431,7 +11431,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1058291",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615479118",
     "source": "pont",
@@ -11456,7 +11456,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse FW22 Black Shirt",
     "sourceUrl": "https://pont.uz/product/3448690",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608672558",
     "source": "pont",
@@ -11481,7 +11481,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Grey",
     "sourceUrl": "https://pont.uz/product/2360109",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610098709",
     "source": "pont",
@@ -11526,7 +11526,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2618773",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600827603",
     "source": "pont",
@@ -11553,7 +11553,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1117155",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-843371019",
     "source": "pont",
@@ -11590,7 +11590,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22265592",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602155899",
     "source": "pont",
@@ -11615,7 +11615,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Bandulu x Converse Cons Pro Leather",
     "sourceUrl": "https://pont.uz/product/1335376",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615599003",
     "source": "pont",
@@ -11653,7 +11653,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3471988",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-614786520",
     "source": "pont",
@@ -11696,7 +11696,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3344918",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600965531",
     "source": "pont",
@@ -11724,7 +11724,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1139084",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600190922",
     "source": "pont",
@@ -11749,7 +11749,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Dark Green",
     "sourceUrl": "https://pont.uz/product/1030830",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609883755",
     "source": "pont",
@@ -11783,7 +11783,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2581640",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-283728534",
     "source": "pont",
@@ -11826,7 +11826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/47289",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612682724",
     "source": "pont",
@@ -11859,7 +11859,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3027256",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601100864",
     "source": "pont",
@@ -11890,7 +11890,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1159873",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601215428",
     "source": "pont",
@@ -11935,7 +11935,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1176545",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635123402",
     "source": "pont",
@@ -11962,7 +11962,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6571293",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602201964",
     "source": "pont",
@@ -12005,7 +12005,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1344078",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-97422534",
     "source": "pont",
@@ -12030,7 +12030,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor Low White",
     "sourceUrl": "https://pont.uz/product/16238",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-672812077",
     "source": "pont",
@@ -12055,7 +12055,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Legacy Black White",
     "sourceUrl": "https://pont.uz/product/11236824",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617733699",
     "source": "pont",
@@ -12102,7 +12102,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3852506",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601487013",
     "source": "pont",
@@ -12146,7 +12146,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1219023",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601366339",
     "source": "pont",
@@ -12191,7 +12191,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1199031",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-741357956",
     "source": "pont",
@@ -12222,7 +12222,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15979159",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620331484",
     "source": "pont",
@@ -12267,7 +12267,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4299476",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-A03499C",
     "source": "pont",
@@ -12387,7 +12387,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620210884",
     "source": "pont",
@@ -12417,7 +12417,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4281490",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-663813536",
     "source": "pont",
@@ -12449,7 +12449,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10515453",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-401736542",
     "source": "pont",
@@ -12493,7 +12493,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/66957",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607103314",
     "source": "pont",
@@ -12525,7 +12525,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2079834",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601982892",
     "source": "pont",
@@ -12550,7 +12550,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Black Red",
     "sourceUrl": "https://pont.uz/product/1303719",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631784579",
     "source": "pont",
@@ -12575,7 +12575,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Pro Blaze",
     "sourceUrl": "https://pont.uz/product/6149711",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617625978",
     "source": "pont",
@@ -12622,7 +12622,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833310",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-269184534",
     "source": "pont",
@@ -12666,7 +12666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44865",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A06141C",
     "source": "pont",
@@ -12756,7 +12756,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600673954",
     "source": "pont",
@@ -12781,7 +12781,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star CX Ox Black Orange",
     "sourceUrl": "https://pont.uz/product/1095498",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607022269",
     "source": "pont",
@@ -12806,7 +12806,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star High Blue Grey",
     "sourceUrl": "https://pont.uz/product/2072889",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615454343",
     "source": "pont",
@@ -12831,7 +12831,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s",
     "sourceUrl": "https://pont.uz/product/3443654",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617733305",
     "source": "pont",
@@ -12864,7 +12864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3852260",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A01588C",
     "source": "pont",
@@ -12985,7 +12985,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610082382",
     "source": "pont",
@@ -13015,7 +13015,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2615782",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610485642",
     "source": "pont",
@@ -13054,7 +13054,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2685933",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601766407",
     "source": "pont",
@@ -13102,7 +13102,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1266362",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-457536542",
     "source": "pont",
@@ -13129,7 +13129,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76257",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-416622534",
     "source": "pont",
@@ -13176,7 +13176,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/69438",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-614356247",
     "source": "pont",
@@ -13201,7 +13201,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s High Top Grey",
     "sourceUrl": "https://pont.uz/product/3287303",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-264732534",
     "source": "pont",
@@ -13235,7 +13235,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44123",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615405698",
     "source": "pont",
@@ -13260,7 +13260,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s White",
     "sourceUrl": "https://pont.uz/product/3436177",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-59880565",
     "source": "pont",
@@ -13285,7 +13285,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 70 High Top Nude Pink",
     "sourceUrl": "https://pont.uz/product/9981",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634357927",
     "source": "pont",
@@ -13310,7 +13310,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Light Brown",
     "sourceUrl": "https://pont.uz/product/6487400",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611881021",
     "source": "pont",
@@ -13341,7 +13341,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2893287",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-149208544",
     "source": "pont",
@@ -13385,7 +13385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24869",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610052885",
     "source": "pont",
@@ -13421,7 +13421,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2609667",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-112128534",
     "source": "pont",
@@ -13466,7 +13466,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18689",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601160775",
     "source": "pont",
@@ -13510,7 +13510,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1167894",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-632720459",
     "source": "pont",
@@ -13538,7 +13538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6295449",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600188415",
     "source": "pont",
@@ -13582,7 +13582,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1030397",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644362468",
     "source": "pont",
@@ -13625,7 +13625,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7732487",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605209572",
     "source": "pont",
@@ -13670,7 +13670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1819979",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615399844",
     "source": "pont",
@@ -13695,7 +13695,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Pro Blue",
     "sourceUrl": "https://pont.uz/product/3435325",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600061032",
     "source": "pont",
@@ -13720,7 +13720,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star CX High Top White Orange",
     "sourceUrl": "https://pont.uz/product/1009546",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-173124544",
     "source": "pont",
@@ -13748,7 +13748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28855",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621362164",
     "source": "pont",
@@ -13786,7 +13786,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4460721",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-747401189",
     "source": "pont",
@@ -13817,7 +13817,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16400823",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601109347",
     "source": "pont",
@@ -13842,7 +13842,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star High Top Black",
     "sourceUrl": "https://pont.uz/product/1161254",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605414895",
     "source": "pont",
@@ -13867,7 +13867,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star Lugged Winter 2.0 High Top",
     "sourceUrl": "https://pont.uz/product/1852266",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-213930534",
     "source": "pont",
@@ -13909,7 +13909,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/35656",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-159746C",
     "source": "pont",
@@ -14024,7 +14024,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-893586563",
     "source": "pont",
@@ -14060,7 +14060,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/24818035",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613118290",
     "source": "pont",
@@ -14108,7 +14108,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3098010",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-662287186",
     "source": "pont",
@@ -14142,7 +14142,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10179265",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602018723",
     "source": "pont",
@@ -14190,7 +14190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1309817",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-457746559",
     "source": "pont",
@@ -14220,7 +14220,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76292",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10023062-A04",
     "source": "pont",
@@ -14314,7 +14314,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-631198437",
     "source": "pont",
@@ -14363,7 +14363,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6063587",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-490596544",
     "source": "pont",
@@ -14390,7 +14390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/81767",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600151199",
     "source": "pont",
@@ -14415,7 +14415,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Summer Getaway",
     "sourceUrl": "https://pont.uz/product/1025035",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604273478",
     "source": "pont",
@@ -14459,7 +14459,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1680450",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-327540534",
     "source": "pont",
@@ -14484,7 +14484,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor 1970s Batman 80th Anniversary",
     "sourceUrl": "https://pont.uz/product/54591",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603353496",
     "source": "pont",
@@ -14529,7 +14529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1539031",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615724652",
     "source": "pont",
@@ -14560,7 +14560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3493054",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603901834",
     "source": "pont",
@@ -14605,7 +14605,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1624252",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600857156",
     "source": "pont",
@@ -14635,7 +14635,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1121593",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644528214",
     "source": "pont",
@@ -14671,7 +14671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7756806",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626234241",
     "source": "pont",
@@ -14696,7 +14696,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star High Top Brown",
     "sourceUrl": "https://pont.uz/product/5277578",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609876103",
     "source": "pont",
@@ -14721,7 +14721,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Tri-Panel Reveal Green",
     "sourceUrl": "https://pont.uz/product/2579931",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-263628542",
     "source": "pont",
@@ -14746,7 +14746,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "NEIGHBORHOOD x Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/43939",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620985512",
     "source": "pont",
@@ -14777,7 +14777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4393413",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-639351464",
     "source": "pont",
@@ -14804,7 +14804,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7117875",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600035476",
     "source": "pont",
@@ -14829,7 +14829,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 High 'Sunblocked - Black' 167668C обладает следующими особенностями: - Верх из прочного холщового материала обеспечивает классический вид и долговечность. - Вставка OrthoLite для подушки обеспечивает оптимальный комфорт. - Дизайн вдохновлён винтажными элементами, такими как середина подошвы цвета \"egret\", орнаментальные швы и высокая резиновая боковая стенка. - Иконический нашивка на лодыжке Chuck Taylor и винтажная лицензионная табличка All Star. - Предназначены для широкой аудитории, ценящей творчество, самовыражение и индивидуальность.",
     "sourceUrl": "https://pont.uz/product/1005775",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-641599270",
     "source": "pont",
@@ -14860,7 +14860,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7386012",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601116914",
     "source": "pont",
@@ -14885,7 +14885,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Feng Chen Wang x Converse Chuck Taylor All Star 2-in-1 1970s White Orange",
     "sourceUrl": "https://pont.uz/product/1162388",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-812149435",
     "source": "pont",
@@ -14923,7 +14923,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/20640491",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A00785C",
     "source": "pont",
@@ -15039,7 +15039,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A04523C",
     "source": "pont",
@@ -15159,7 +15159,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609000586",
     "source": "pont",
@@ -15189,7 +15189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2415070",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600296149",
     "source": "pont",
@@ -15230,7 +15230,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1045354",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-167663C",
     "source": "pont",
@@ -15351,7 +15351,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608683548",
     "source": "pont",
@@ -15396,7 +15396,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362122",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-644660622",
     "source": "pont",
@@ -15424,7 +15424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7770293",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606867198",
     "source": "pont",
@@ -15458,7 +15458,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2060037",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605778419",
     "source": "pont",
@@ -15490,7 +15490,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1900816",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-636352814",
     "source": "pont",
@@ -15515,7 +15515,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Orange White",
     "sourceUrl": "https://pont.uz/product/6729509",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-262188534",
     "source": "pont",
@@ -15540,7 +15540,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor Low Top",
     "sourceUrl": "https://pont.uz/product/43699",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600216492",
     "source": "pont",
@@ -15579,7 +15579,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1034525",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-354906542",
     "source": "pont",
@@ -15604,7 +15604,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "GOLF le FLEUR* x Converse Gianno White Green",
     "sourceUrl": "https://pont.uz/product/59152",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615478233",
     "source": "pont",
@@ -15634,7 +15634,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3448076",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-735855125",
     "source": "pont",
@@ -15659,7 +15659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Weapon Green",
     "sourceUrl": "https://pont.uz/product/15616797",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-171220C",
     "source": "pont",
@@ -15775,7 +15775,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600611680",
     "source": "pont",
@@ -15814,7 +15814,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1087195",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622155754",
     "source": "pont",
@@ -15846,7 +15846,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4584024",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609619995",
     "source": "pont",
@@ -15877,7 +15877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2532046",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601230549",
     "source": "pont",
@@ -15925,7 +15925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1179066",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-665253447",
     "source": "pont",
@@ -15950,7 +15950,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 High Top Black Stripe",
     "sourceUrl": "https://pont.uz/product/10631942",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608659458",
     "source": "pont",
@@ -15994,7 +15994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2357751",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-167269C",
     "source": "pont",
@@ -16114,7 +16114,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611204401",
     "source": "pont",
@@ -16158,7 +16158,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2790622",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617621744",
     "source": "pont",
@@ -16195,7 +16195,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3832709",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1010714027",
     "source": "pont",
@@ -16220,7 +16220,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Stranger Things x Converse Chuck 70 Gray",
     "sourceUrl": "https://pont.uz/product/31981840",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-644345519",
     "source": "pont",
@@ -16245,7 +16245,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 High Top Pink",
     "sourceUrl": "https://pont.uz/product/7727176",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618449474",
     "source": "pont",
@@ -16270,7 +16270,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Pro",
     "sourceUrl": "https://pont.uz/product/3983863",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601173765",
     "source": "pont",
@@ -16297,7 +16297,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1170060",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608632943",
     "source": "pont",
@@ -16342,7 +16342,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2352295",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601111760",
     "source": "pont",
@@ -16386,7 +16386,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1161599",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616176158",
     "source": "pont",
@@ -16413,7 +16413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3570472",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604248691",
     "source": "pont",
@@ -16456,7 +16456,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1677521",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609077005",
     "source": "pont",
@@ -16484,7 +16484,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2429390",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620922750",
     "source": "pont",
@@ -16529,7 +16529,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4387909",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-691588855",
     "source": "pont",
@@ -16554,7 +16554,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor",
     "sourceUrl": "https://pont.uz/product/12733660",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610186013",
     "source": "pont",
@@ -16600,7 +16600,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2633562",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-499284544",
     "source": "pont",
@@ -16625,7 +16625,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "THE SOLOIST x Converse Disrupt CX White",
     "sourceUrl": "https://pont.uz/product/83215",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-832413510",
     "source": "pont",
@@ -16650,7 +16650,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor Seasonal Blue",
     "sourceUrl": "https://pont.uz/product/21647857",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601008434",
     "source": "pont",
@@ -16675,7 +16675,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s",
     "sourceUrl": "https://pont.uz/product/1146183",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645714709",
     "source": "pont",
@@ -16722,7 +16722,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7885008",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-605698674",
     "source": "pont",
@@ -16747,7 +16747,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Paria FARZANEH x Converse Cons Pro Leather X2 Tech",
     "sourceUrl": "https://pont.uz/product/1892375",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610249960",
     "source": "pont",
@@ -16784,7 +16784,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2646476",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600565400",
     "source": "pont",
@@ -16818,7 +16818,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1081014",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617518779",
     "source": "pont",
@@ -16864,7 +16864,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3816414",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600530504",
     "source": "pont",
@@ -16896,7 +16896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1076085",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-867966213",
     "source": "pont",
@@ -16921,7 +16921,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Coach Jogger Forest Shade Green",
     "sourceUrl": "https://pont.uz/product/23770559",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-567695C",
     "source": "pont",
@@ -17011,7 +17011,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601358512",
     "source": "pont",
@@ -17039,7 +17039,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1197921",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615599100",
     "source": "pont",
@@ -17064,7 +17064,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Pro Corduroy Green Pink",
     "sourceUrl": "https://pont.uz/product/3471999",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610535276",
     "source": "pont",
@@ -17089,7 +17089,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Hike Moss Green",
     "sourceUrl": "https://pont.uz/product/2694944",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-698392246",
     "source": "pont",
@@ -17118,7 +17118,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13309376",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-209082534",
     "source": "pont",
@@ -17162,7 +17162,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34848",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612417462",
     "source": "pont",
@@ -17207,7 +17207,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2982169",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-310290534",
     "source": "pont",
@@ -17232,7 +17232,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Blocked Camo Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/51716",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600220914",
     "source": "pont",
@@ -17276,7 +17276,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1035110",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-637209856",
     "source": "pont",
@@ -17315,7 +17315,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6827580",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612424145",
     "source": "pont",
@@ -17343,7 +17343,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2982269",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-621374884",
     "source": "pont",
@@ -17376,7 +17376,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4461908",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625506227",
     "source": "pont",
@@ -17415,7 +17415,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5159009",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609255281",
     "source": "pont",
@@ -17442,7 +17442,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2460119",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601775919",
     "source": "pont",
@@ -17481,7 +17481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1267660",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609875705",
     "source": "pont",
@@ -17511,7 +17511,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2579848",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616713543",
     "source": "pont",
@@ -17536,7 +17536,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse одежда (арт. 10023062-A01)",
     "sourceUrl": "https://pont.uz/product/2232619",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609558061",
     "source": "pont",
@@ -17580,7 +17580,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2517758",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602785603",
     "source": "pont",
@@ -17609,7 +17609,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1447199",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1029378545",
     "source": "pont",
@@ -17634,7 +17634,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor SEASONAL",
     "sourceUrl": "https://pont.uz/product/33212714",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626569760",
     "source": "pont",
@@ -17659,7 +17659,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Plus Retro Egglet",
     "sourceUrl": "https://pont.uz/product/5357022",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615806456",
     "source": "pont",
@@ -17705,7 +17705,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3507182",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-613277613",
     "source": "pont",
@@ -17737,7 +17737,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3123477",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601086032",
     "source": "pont",
@@ -17770,7 +17770,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1157701",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-660702958",
     "source": "pont",
@@ -17801,7 +17801,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9865586",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625513335",
     "source": "pont",
@@ -17842,7 +17842,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5159817",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620570860",
     "source": "pont",
@@ -17875,7 +17875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4337663",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609245831",
     "source": "pont",
@@ -17920,7 +17920,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2457351",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606159817",
     "source": "pont",
@@ -17945,7 +17945,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star CX Grey Green",
     "sourceUrl": "https://pont.uz/product/1958750",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608559308",
     "source": "pont",
@@ -17990,7 +17990,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2337408",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621660775",
     "source": "pont",
@@ -18032,7 +18032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4505232",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-618546463",
     "source": "pont",
@@ -18066,7 +18066,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4002292",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606677686",
     "source": "pont",
@@ -18091,7 +18091,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "UNDEFEATED x Converse 1970s Teal",
     "sourceUrl": "https://pont.uz/product/2030946",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609255231",
     "source": "pont",
@@ -18119,7 +18119,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2460115",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603352229",
     "source": "pont",
@@ -18144,7 +18144,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Rainbow",
     "sourceUrl": "https://pont.uz/product/1538538",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-199542534",
     "source": "pont",
@@ -18171,7 +18171,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33258",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-59886534",
     "source": "pont",
@@ -18218,7 +18218,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9982",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-194334534",
     "source": "pont",
@@ -18257,7 +18257,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/32390",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612572903",
     "source": "pont",
@@ -18290,7 +18290,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3009728",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-226680534",
     "source": "pont",
@@ -18323,7 +18323,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37781",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-450144559",
     "source": "pont",
@@ -18368,7 +18368,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/75025",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603836503",
     "source": "pont",
@@ -18412,7 +18412,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1613714",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602367984",
     "source": "pont",
@@ -18458,7 +18458,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1373302",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-692560230",
     "source": "pont",
@@ -18500,7 +18500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12806417",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-571874C",
     "source": "pont",
@@ -18597,7 +18597,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-172669C",
     "source": "pont",
@@ -18727,7 +18727,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612221184",
     "source": "pont",
@@ -18752,7 +18752,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Pale Pink",
     "sourceUrl": "https://pont.uz/product/2949163",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601766422",
     "source": "pont",
@@ -18788,7 +18788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1266365",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-625511554",
     "source": "pont",
@@ -18813,7 +18813,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 High Top White Gradient",
     "sourceUrl": "https://pont.uz/product/5159630",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628542328",
     "source": "pont",
@@ -18844,7 +18844,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5647808",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10020533-A03",
     "source": "pont",
@@ -18868,7 +18868,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Backpack Red",
     "sourceUrl": "https://pont.uz/product/1201810",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613350191",
     "source": "pont",
@@ -18896,7 +18896,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3127806",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606505764",
     "source": "pont",
@@ -18924,7 +18924,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2008572",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601675378",
     "source": "pont",
@@ -18967,7 +18967,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1251405",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600061002",
     "source": "pont",
@@ -19006,7 +19006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1009542",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-265086542",
     "source": "pont",
@@ -19044,7 +19044,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/44182",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-258282534",
     "source": "pont",
@@ -19089,7 +19089,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43048",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602019032",
     "source": "pont",
@@ -19114,7 +19114,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 70s",
     "sourceUrl": "https://pont.uz/product/1309868",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615592994",
     "source": "pont",
@@ -19147,7 +19147,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3470353",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10023813-A01",
     "source": "pont",
@@ -19167,7 +19167,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Logo Backpack",
     "sourceUrl": "https://pont.uz/product/3196244",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601215772",
     "source": "pont",
@@ -19199,7 +19199,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1176623",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-669802064",
     "source": "pont",
@@ -19224,7 +19224,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Hike Grey",
     "sourceUrl": "https://pont.uz/product/10988635",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604015458",
     "source": "pont",
@@ -19249,7 +19249,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Louie Lopez Pro Carbon Black",
     "sourceUrl": "https://pont.uz/product/1642188",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693775046",
     "source": "pont",
@@ -19274,7 +19274,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Sketch Blue",
     "sourceUrl": "https://pont.uz/product/12967445",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616227000",
     "source": "pont",
@@ -19303,7 +19303,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3580431",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-623032468",
     "source": "pont",
@@ -19330,7 +19330,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4727984",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-650006891",
     "source": "pont",
@@ -19359,7 +19359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8378667",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974805249",
     "source": "pont",
@@ -19402,7 +19402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29644408",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-290154534",
     "source": "pont",
@@ -19445,7 +19445,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/48360",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600769034",
     "source": "pont",
@@ -19491,7 +19491,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1108713",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635127846",
     "source": "pont",
@@ -19516,7 +19516,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Black Zip",
     "sourceUrl": "https://pont.uz/product/6571657",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-606419337",
     "source": "pont",
@@ -19541,7 +19541,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Future Utility",
     "sourceUrl": "https://pont.uz/product/1997296",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613125600",
     "source": "pont",
@@ -19572,7 +19572,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3099497",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-387930534",
     "source": "pont",
@@ -19597,7 +19597,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High \"Seek Peace\"",
     "sourceUrl": "https://pont.uz/product/64656",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609877135",
     "source": "pont",
@@ -19622,7 +19622,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Weapon CX",
     "sourceUrl": "https://pont.uz/product/2580440",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-801199231",
     "source": "pont",
@@ -19647,7 +19647,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Shai Gilgeous-Alexander x Converse SHAI 001",
     "sourceUrl": "https://pont.uz/product/19697216",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-353688589",
     "source": "pont",
@@ -19678,7 +19678,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/58949",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-620923593",
     "source": "pont",
@@ -19703,7 +19703,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse High Top Purple White",
     "sourceUrl": "https://pont.uz/product/4387910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-629519203",
     "source": "pont",
@@ -19748,7 +19748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3816708",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-626570553",
     "source": "pont",
@@ -19783,7 +19783,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5357120",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-787916916",
     "source": "pont",
@@ -19826,7 +19826,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18844638",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600291756",
     "source": "pont",
@@ -19863,7 +19863,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1044715",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-62748544",
     "source": "pont",
@@ -19888,7 +19888,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "OFF-WHITE x Converse Chuck Taylor All Star Hi \"The Ten\"",
     "sourceUrl": "https://pont.uz/product/10459",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600301581",
     "source": "pont",
@@ -19913,7 +19913,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Cx Blue Purple",
     "sourceUrl": "https://pont.uz/product/1046263",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-1028923858",
     "source": "pont",
@@ -19954,7 +19954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/33204578",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622806799",
     "source": "pont",
@@ -19979,7 +19979,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Jack Purcell Black",
     "sourceUrl": "https://pont.uz/product/4684166",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-746851363",
     "source": "pont",
@@ -20004,7 +20004,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse одежда (арт. 10004603-A06)",
     "sourceUrl": "https://pont.uz/product/16362893",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616216984",
     "source": "pont",
@@ -20033,7 +20033,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3578473",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-113874534",
     "source": "pont",
@@ -20058,7 +20058,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Classic White",
     "sourceUrl": "https://pont.uz/product/18980",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634144003",
     "source": "pont",
@@ -20091,7 +20091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6459842",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600996587",
     "source": "pont",
@@ -20116,7 +20116,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Red",
     "sourceUrl": "https://pont.uz/product/1144092",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601577010",
     "source": "pont",
@@ -20141,7 +20141,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Paria Fsrzaneh x Converse Cons Pro Leather",
     "sourceUrl": "https://pont.uz/product/1234357",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-312474542",
     "source": "pont",
@@ -20168,7 +20168,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/52080",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615455815",
     "source": "pont",
@@ -20197,7 +20197,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443896",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644365614",
     "source": "pont",
@@ -20238,7 +20238,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7727167",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-616319840",
     "source": "pont",
@@ -20266,7 +20266,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3596752",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600853668",
     "source": "pont",
@@ -20293,7 +20293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1121068",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-639143070",
     "source": "pont",
@@ -20321,7 +20321,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7094459",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-498108612",
     "source": "pont",
@@ -20348,7 +20348,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/83019",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601825186",
     "source": "pont",
@@ -20379,7 +20379,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1276344",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617159803",
     "source": "pont",
@@ -20404,7 +20404,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Fucking Awesome x Converse Louie Lopez Mid",
     "sourceUrl": "https://pont.uz/product/3749946",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601000273",
     "source": "pont",
@@ -20438,7 +20438,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144669",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-839968741",
     "source": "pont",
@@ -20463,7 +20463,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "KENZO x Converse Chuck Taylor Hana Leopard Sweet Corn",
     "sourceUrl": "https://pont.uz/product/22079251",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10026806-A01",
     "source": "pont",
@@ -20524,7 +20524,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-458160560",
     "source": "pont",
@@ -20549,7 +20549,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star High Top Camo",
     "sourceUrl": "https://pont.uz/product/76361",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600065335",
     "source": "pont",
@@ -20576,7 +20576,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1010180",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612743831",
     "source": "pont",
@@ -20621,7 +20621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3036839",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-671190607",
     "source": "pont",
@@ -20655,7 +20655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11113147",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612089918",
     "source": "pont",
@@ -20691,7 +20691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2927916",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-150249C",
     "source": "pont",
@@ -20816,7 +20816,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-661227480",
     "source": "pont",
@@ -20841,7 +20841,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Legacy CX White",
     "sourceUrl": "https://pont.uz/product/9970124",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-621195128",
     "source": "pont",
@@ -20866,7 +20866,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s",
     "sourceUrl": "https://pont.uz/product/4429824",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-748324771",
     "source": "pont",
@@ -20891,7 +20891,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Gore-Tex",
     "sourceUrl": "https://pont.uz/product/16449124",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-164301C",
     "source": "pont",
@@ -21005,7 +21005,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-824079249",
     "source": "pont",
@@ -21042,7 +21042,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21208291",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609246058",
     "source": "pont",
@@ -21067,7 +21067,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Hike Motion Light Purple",
     "sourceUrl": "https://pont.uz/product/2457369",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-169438C",
     "source": "pont",
@@ -21187,7 +21187,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610358627",
     "source": "pont",
@@ -21212,7 +21212,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Redux",
     "sourceUrl": "https://pont.uz/product/2665354",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650287811",
     "source": "pont",
@@ -21241,7 +21241,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8416524",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603868663",
     "source": "pont",
@@ -21286,7 +21286,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1619138",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-638457694",
     "source": "pont",
@@ -21331,7 +21331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7011724",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10027968-A01",
     "source": "pont",
@@ -21350,7 +21350,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Quilting Backpack",
     "sourceUrl": "https://pont.uz/product/16348398",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600745735",
     "source": "pont",
@@ -21378,7 +21378,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1105288",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604207058",
     "source": "pont",
@@ -21413,7 +21413,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1670498",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617623004",
     "source": "pont",
@@ -21458,7 +21458,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833035",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-208950534",
     "source": "pont",
@@ -21500,7 +21500,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34826",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-191856534",
     "source": "pont",
@@ -21544,7 +21544,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/31977",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601770193",
     "source": "pont",
@@ -21591,7 +21591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1266922",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-229050534",
     "source": "pont",
@@ -21616,7 +21616,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Renew Matcha Green",
     "sourceUrl": "https://pont.uz/product/38176",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602618907",
     "source": "pont",
@@ -21641,7 +21641,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor Slide Low Top Black",
     "sourceUrl": "https://pont.uz/product/1417560",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600825097",
     "source": "pont",
@@ -21672,7 +21672,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1116804",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-628282673",
     "source": "pont",
@@ -21697,7 +21697,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A-COLD-WALL* x Converse Chuck 70 Ox",
     "sourceUrl": "https://pont.uz/product/5610454",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611535750",
     "source": "pont",
@@ -21740,7 +21740,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2840257",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608680198",
     "source": "pont",
@@ -21773,7 +21773,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2360376",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600993974",
     "source": "pont",
@@ -21806,7 +21806,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1143641",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605744391",
     "source": "pont",
@@ -21850,7 +21850,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1898594",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602810101",
     "source": "pont",
@@ -21877,7 +21877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1451117",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602342779",
     "source": "pont",
@@ -21904,7 +21904,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1369592",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-790991745",
     "source": "pont",
@@ -21952,7 +21952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19025143",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-646428814",
     "source": "pont",
@@ -21977,7 +21977,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Pink",
     "sourceUrl": "https://pont.uz/product/7975539",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600928938",
     "source": "pont",
@@ -22002,7 +22002,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Leather White",
     "sourceUrl": "https://pont.uz/product/1133188",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729180642",
     "source": "pont",
@@ -22046,7 +22046,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15195923",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-572393C",
     "source": "pont",
@@ -22140,7 +22140,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A00789C",
     "source": "pont",
@@ -22266,7 +22266,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608973122",
     "source": "pont",
@@ -22291,7 +22291,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/2409901",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609076687",
     "source": "pont",
@@ -22316,7 +22316,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Sunny Floral",
     "sourceUrl": "https://pont.uz/product/2429359",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601766534",
     "source": "pont",
@@ -22341,7 +22341,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star High Top Black",
     "sourceUrl": "https://pont.uz/product/1266375",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-448428534",
     "source": "pont",
@@ -22373,7 +22373,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74739",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606505318",
     "source": "pont",
@@ -22402,7 +22402,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2008524",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600497525",
     "source": "pont",
@@ -22434,7 +22434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1071842",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618513725",
     "source": "pont",
@@ -22481,7 +22481,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3996188",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609045893",
     "source": "pont",
@@ -22518,7 +22518,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2423840",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601495423",
     "source": "pont",
@@ -22552,7 +22552,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1220428",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626934797",
     "source": "pont",
@@ -22577,7 +22577,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Plus",
     "sourceUrl": "https://pont.uz/product/5415556",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626218829",
     "source": "pont",
@@ -22602,7 +22602,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Pink",
     "sourceUrl": "https://pont.uz/product/5274744",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-700199695",
     "source": "pont",
@@ -22636,7 +22636,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13432138",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-194952534",
     "source": "pont",
@@ -22661,7 +22661,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Lucky Star HI Black",
     "sourceUrl": "https://pont.uz/product/32493",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-135514F",
     "source": "pont",
@@ -22783,7 +22783,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-259872560",
     "source": "pont",
@@ -22808,7 +22808,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Leather Low Top Black",
     "sourceUrl": "https://pont.uz/product/43313",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635024970",
     "source": "pont",
@@ -22840,7 +22840,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6565132",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10026940-A01",
     "source": "pont",
@@ -22900,7 +22900,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601215293",
     "source": "pont",
@@ -22929,7 +22929,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1176531",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603868456",
     "source": "pont",
@@ -22967,7 +22967,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1619110",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-645853230",
     "source": "pont",
@@ -23008,7 +23008,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7903913",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618666076",
     "source": "pont",
@@ -23041,7 +23041,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4023024",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601711319",
     "source": "pont",
@@ -23066,7 +23066,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/1256816",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-610082511",
     "source": "pont",
@@ -23091,7 +23091,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Taylor All Star Lemon Yellow",
     "sourceUrl": "https://pont.uz/product/2615788",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602787563",
     "source": "pont",
@@ -23136,7 +23136,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1447483",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-312624534",
     "source": "pont",
@@ -23161,7 +23161,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Black White",
     "sourceUrl": "https://pont.uz/product/52105",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-293028534",
     "source": "pont",
@@ -23186,7 +23186,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golf Le Fleur x Converse 1970s Blue",
     "sourceUrl": "https://pont.uz/product/48839",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604028685",
     "source": "pont",
@@ -23216,7 +23216,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1644450",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618306792",
     "source": "pont",
@@ -23241,7 +23241,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star High Top Grey",
     "sourceUrl": "https://pont.uz/product/3956760",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613789943",
     "source": "pont",
@@ -23274,7 +23274,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3196766",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617796341",
     "source": "pont",
@@ -23312,7 +23312,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3865264",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-170004534",
     "source": "pont",
@@ -23356,7 +23356,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/28335",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-626108763",
     "source": "pont",
@@ -23385,7 +23385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5256523",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-974766662",
     "source": "pont",
@@ -23427,7 +23427,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29638541",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611915132",
     "source": "pont",
@@ -23465,7 +23465,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2899244",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-679600646",
     "source": "pont",
@@ -23508,7 +23508,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11748827",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600231247",
     "source": "pont",
@@ -23538,7 +23538,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1036291",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-741361641",
     "source": "pont",
@@ -23568,7 +23568,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15979462",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-108402534",
     "source": "pont",
@@ -23602,7 +23602,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18068",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600151167",
     "source": "pont",
@@ -23627,7 +23627,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Black White",
     "sourceUrl": "https://pont.uz/product/1025031",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-166216C",
     "source": "pont",
@@ -23752,7 +23752,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605836955",
     "source": "pont",
@@ -23793,7 +23793,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1912660",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-698690594",
     "source": "pont",
@@ -23824,7 +23824,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13327197",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-650264680",
     "source": "pont",
@@ -23849,7 +23849,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 AT-CX Brown",
     "sourceUrl": "https://pont.uz/product/8413602",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800738969",
     "source": "pont",
@@ -23874,7 +23874,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor",
     "sourceUrl": "https://pont.uz/product/19667920",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-86226534",
     "source": "pont",
@@ -23918,7 +23918,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/14372",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-642792130",
     "source": "pont",
@@ -23966,7 +23966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7536617",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627777506",
     "source": "pont",
@@ -23994,7 +23994,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5539742",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-691588879",
     "source": "pont",
@@ -24035,7 +24035,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12733663",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612445217",
     "source": "pont",
@@ -24064,7 +24064,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2987217",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618008856",
     "source": "pont",
@@ -24109,7 +24109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3904760",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-653721666",
     "source": "pont",
@@ -24134,7 +24134,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A-COLD-WALL* x Converse Weapon",
     "sourceUrl": "https://pont.uz/product/8949376",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600964373",
     "source": "pont",
@@ -24179,7 +24179,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1138940",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604027821",
     "source": "pont",
@@ -24219,7 +24219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1644363",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-994418465",
     "source": "pont",
@@ -24246,7 +24246,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30960397",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600146352",
     "source": "pont",
@@ -24271,7 +24271,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Psychedelic Hoops Chuck Black White",
     "sourceUrl": "https://pont.uz/product/1024425",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665422861",
     "source": "pont",
@@ -24317,7 +24317,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10538778",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601109868",
     "source": "pont",
@@ -24342,7 +24342,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/1161370",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-222882534",
     "source": "pont",
@@ -24385,7 +24385,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/37148",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610420317",
     "source": "pont",
@@ -24410,7 +24410,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Utility Brown",
     "sourceUrl": "https://pont.uz/product/2676152",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-452418542",
     "source": "pont",
@@ -24455,7 +24455,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/75404",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-457194542",
     "source": "pont",
@@ -24501,7 +24501,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76200",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610100956",
     "source": "pont",
@@ -24528,7 +24528,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2618986",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611862407",
     "source": "pont",
@@ -24563,7 +24563,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2890943",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637375360",
     "source": "pont",
@@ -24588,7 +24588,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Cruise",
     "sourceUrl": "https://pont.uz/product/6789363",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-71724534",
     "source": "pont",
@@ -24619,7 +24619,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11955",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-664864557",
     "source": "pont",
@@ -24652,7 +24652,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10608237",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618663621",
     "source": "pont",
@@ -24677,7 +24677,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Green",
     "sourceUrl": "https://pont.uz/product/4022327",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-255882534",
     "source": "pont",
@@ -24716,7 +24716,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42648",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601223680",
     "source": "pont",
@@ -24741,7 +24741,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Cx Red",
     "sourceUrl": "https://pont.uz/product/1178509",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-569722C",
     "source": "pont",
@@ -24836,7 +24836,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601108938",
     "source": "pont",
@@ -24861,7 +24861,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Brown",
     "sourceUrl": "https://pont.uz/product/1161150",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614351347",
     "source": "pont",
@@ -24890,7 +24890,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3286434",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-365520534",
     "source": "pont",
@@ -24915,7 +24915,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Black Yellow",
     "sourceUrl": "https://pont.uz/product/60921",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614943764",
     "source": "pont",
@@ -24948,7 +24948,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3367015",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A00472C",
     "source": "pont",
@@ -25089,7 +25089,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633663830",
     "source": "pont",
@@ -25121,7 +25121,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6407177",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-898904753",
     "source": "pont",
@@ -25166,7 +25166,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25486994",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-791050425",
     "source": "pont",
@@ -25212,7 +25212,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19027400",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617798208",
     "source": "pont",
@@ -25257,7 +25257,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3865631",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-740457967",
     "source": "pont",
@@ -25282,7 +25282,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s",
     "sourceUrl": "https://pont.uz/product/15918883",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626670533",
     "source": "pont",
@@ -25311,7 +25311,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5373164",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604187198",
     "source": "pont",
@@ -25338,7 +25338,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1668008",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-842687968",
     "source": "pont",
@@ -25375,7 +25375,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/22239988",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-629132505",
     "source": "pont",
@@ -25400,7 +25400,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 AT-CX",
     "sourceUrl": "https://pont.uz/product/5736316",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-213888534",
     "source": "pont",
@@ -25425,7 +25425,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Jack Purcell White",
     "sourceUrl": "https://pont.uz/product/35649",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-426264534",
     "source": "pont",
@@ -25450,7 +25450,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star High Top Black",
     "sourceUrl": "https://pont.uz/product/71045",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-620505129",
     "source": "pont",
@@ -25487,7 +25487,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4324857",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626005705",
     "source": "pont",
@@ -25533,7 +25533,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5232238",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-793295264",
     "source": "pont",
@@ -25549,7 +25549,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Scared Cat Backpack",
     "sourceUrl": "https://pont.uz/product/19158123",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699754578",
     "source": "pont",
@@ -25583,7 +25583,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13400263",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-262116534",
     "source": "pont",
@@ -25629,7 +25629,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43687",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604013556",
     "source": "pont",
@@ -25657,7 +25657,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1641927",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611100028",
     "source": "pont",
@@ -25682,7 +25682,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Pro Beige",
     "sourceUrl": "https://pont.uz/product/2775422",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-632533938",
     "source": "pont",
@@ -25707,7 +25707,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Run Star Legacy Brown",
     "sourceUrl": "https://pont.uz/product/6273416",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609143938",
     "source": "pont",
@@ -25741,7 +25741,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2441396",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601319078",
     "source": "pont",
@@ -25766,7 +25766,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 High \"Seam Tape - Serenity\"",
     "sourceUrl": "https://pont.uz/product/1191481",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603897007",
     "source": "pont",
@@ -25791,7 +25791,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Carbon Black",
     "sourceUrl": "https://pont.uz/product/1623548",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-628551302",
     "source": "pont",
@@ -25816,7 +25816,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Bosey Deep Green",
     "sourceUrl": "https://pont.uz/product/5649577",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607991378",
     "source": "pont",
@@ -25852,7 +25852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2226528",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615456655",
     "source": "pont",
@@ -25877,7 +25877,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Black",
     "sourceUrl": "https://pont.uz/product/3444008",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A06105C",
     "source": "pont",
@@ -26003,7 +26003,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642656587",
     "source": "pont",
@@ -26032,7 +26032,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7523791",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601066583",
     "source": "pont",
@@ -26060,7 +26060,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1154446",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601068653",
     "source": "pont",
@@ -26091,7 +26091,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1154846",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617760070",
     "source": "pont",
@@ -26138,7 +26138,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3858600",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-181698589",
     "source": "pont",
@@ -26163,7 +26163,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "CDG Play x Converse Chuck Taylor All Star 70 Ox White Black",
     "sourceUrl": "https://pont.uz/product/30284",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617788402",
     "source": "pont",
@@ -26190,7 +26190,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3864080",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600071645",
     "source": "pont",
@@ -26215,7 +26215,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 1970s Black Grey",
     "sourceUrl": "https://pont.uz/product/1011254",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-10017344-A03",
     "source": "pont",
@@ -26272,7 +26272,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612817369",
     "source": "pont",
@@ -26306,7 +26306,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3048512",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-692595660",
     "source": "pont",
@@ -26331,7 +26331,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 High Top Black White",
     "sourceUrl": "https://pont.uz/product/12809386",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604507763",
     "source": "pont",
@@ -26359,7 +26359,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1716506",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601160720",
     "source": "pont",
@@ -26384,7 +26384,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golf le Fleur x Converse Gianno Green",
     "sourceUrl": "https://pont.uz/product/1167885",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-258408544",
     "source": "pont",
@@ -26409,7 +26409,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Platform Clean Leather High Top White Black",
     "sourceUrl": "https://pont.uz/product/43069",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601903406",
     "source": "pont",
@@ -26440,7 +26440,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1289290",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-618699481",
     "source": "pont",
@@ -26489,7 +26489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4029332",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601247641",
     "source": "pont",
@@ -26528,7 +26528,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1180701",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610419666",
     "source": "pont",
@@ -26558,7 +26558,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2675840",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615454271",
     "source": "pont",
@@ -26598,7 +26598,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3443653",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601520511",
     "source": "pont",
@@ -26636,7 +26636,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1224887",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-632758552",
     "source": "pont",
@@ -26666,7 +26666,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6301037",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600024150",
     "source": "pont",
@@ -26709,7 +26709,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1003844",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600287029",
     "source": "pont",
@@ -26734,7 +26734,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor 1970s Silver",
     "sourceUrl": "https://pont.uz/product/1044149",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601109585",
     "source": "pont",
@@ -26778,7 +26778,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1161302",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604549762",
     "source": "pont",
@@ -26822,7 +26822,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1723440",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601711408",
     "source": "pont",
@@ -26869,7 +26869,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1254431",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-613246082",
     "source": "pont",
@@ -26894,7 +26894,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Polo Shirt Black",
     "sourceUrl": "https://pont.uz/product/3118482",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-744818537",
     "source": "pont",
@@ -26925,7 +26925,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16203131",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608685587",
     "source": "pont",
@@ -26952,7 +26952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2362503",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-896813102",
     "source": "pont",
@@ -26990,7 +26990,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25417702",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606570062",
     "source": "pont",
@@ -27020,7 +27020,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2016263",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600137937",
     "source": "pont",
@@ -27048,7 +27048,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1023135",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-611742580",
     "source": "pont",
@@ -27073,7 +27073,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Navy",
     "sourceUrl": "https://pont.uz/product/2872424",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-317190534",
     "source": "pont",
@@ -27098,7 +27098,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck High Top Orange White",
     "sourceUrl": "https://pont.uz/product/52866",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623256417",
     "source": "pont",
@@ -27123,7 +27123,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Pride",
     "sourceUrl": "https://pont.uz/product/4764610",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-168037C",
     "source": "pont",
@@ -27249,7 +27249,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613945548",
     "source": "pont",
@@ -27278,7 +27278,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3226380",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-753082106",
     "source": "pont",
@@ -27303,7 +27303,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "GOLF le FLEUR* x Converse Chuck 70 Blue",
     "sourceUrl": "https://pont.uz/product/16152585",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-800733916",
     "source": "pont",
@@ -27338,7 +27338,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19667398",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636047268",
     "source": "pont",
@@ -27363,7 +27363,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 De Luxe Earth Brown",
     "sourceUrl": "https://pont.uz/product/6688343",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612546396",
     "source": "pont",
@@ -27391,7 +27391,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3004701",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612087702",
     "source": "pont",
@@ -27416,7 +27416,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star High White",
     "sourceUrl": "https://pont.uz/product/2927720",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-167830C",
     "source": "pont",
@@ -27542,7 +27542,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611803870",
     "source": "pont",
@@ -27588,7 +27588,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2881891",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-1086848392",
     "source": "pont",
@@ -27626,7 +27626,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42692331",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613921651",
     "source": "pont",
@@ -27655,7 +27655,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3224306",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600497466",
     "source": "pont",
@@ -27680,7 +27680,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Military Green Black",
     "sourceUrl": "https://pont.uz/product/1071838",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A00474C",
     "source": "pont",
@@ -27801,7 +27801,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617627567",
     "source": "pont",
@@ -27839,7 +27839,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3833513",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617644217",
     "source": "pont",
@@ -27877,7 +27877,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3836057",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615455272",
     "source": "pont",
@@ -27902,7 +27902,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s",
     "sourceUrl": "https://pont.uz/product/3443830",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608683057",
     "source": "pont",
@@ -27927,7 +27927,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High Top Green Blue",
     "sourceUrl": "https://pont.uz/product/2362018",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639350975",
     "source": "pont",
@@ -27954,7 +27954,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7117804",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-147498607",
     "source": "pont",
@@ -27979,7 +27979,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s All Star Chuck Taylor Ox Light Pink",
     "sourceUrl": "https://pont.uz/product/24584",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-969255198",
     "source": "pont",
@@ -28006,7 +28006,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/29235442",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-702673736",
     "source": "pont",
@@ -28048,7 +28048,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13616473",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615771164",
     "source": "pont",
@@ -28076,7 +28076,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3497815",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-141156542",
     "source": "pont",
@@ -28109,7 +28109,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23527",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-209028534",
     "source": "pont",
@@ -28141,7 +28141,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34839",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-603547501",
     "source": "pont",
@@ -28184,7 +28184,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1569144",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-647124202",
     "source": "pont",
@@ -28221,7 +28221,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8053345",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-694711288",
     "source": "pont",
@@ -28263,7 +28263,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13044460",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601139386",
     "source": "pont",
@@ -28288,7 +28288,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Down Parka Black",
     "sourceUrl": "https://pont.uz/product/1159674",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608682563",
     "source": "pont",
@@ -28316,7 +28316,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2361943",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A00853C",
     "source": "pont",
@@ -28442,7 +28442,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-216162534",
     "source": "pont",
@@ -28478,7 +28478,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36028",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615909638",
     "source": "pont",
@@ -28503,7 +28503,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse одежда (арт. 10021971-A01)",
     "sourceUrl": "https://pont.uz/product/3519743",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-316770537",
     "source": "pont",
@@ -28542,7 +28542,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/52796",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-729187855",
     "source": "pont",
@@ -28586,7 +28586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15196387",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-334188534",
     "source": "pont",
@@ -28617,7 +28617,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/55699",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-162068C",
     "source": "pont",
@@ -28752,7 +28752,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-316128557",
     "source": "pont",
@@ -28779,7 +28779,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/52689",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-155742557",
     "source": "pont",
@@ -28811,7 +28811,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25958",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-257610589",
     "source": "pont",
@@ -28854,7 +28854,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42936",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-416598537",
     "source": "pont",
@@ -28887,7 +28887,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/69434",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610182525",
     "source": "pont",
@@ -28912,7 +28912,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Blue Brown",
     "sourceUrl": "https://pont.uz/product/2632943",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608069818",
     "source": "pont",
@@ -28937,7 +28937,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star \"Poké Ball\"",
     "sourceUrl": "https://pont.uz/product/2240374",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-262716557",
     "source": "pont",
@@ -28966,7 +28966,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43787",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-644348921",
     "source": "pont",
@@ -28991,7 +28991,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Brown",
     "sourceUrl": "https://pont.uz/product/7727163",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A03536C",
     "source": "pont",
@@ -29124,7 +29124,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-637676491",
     "source": "pont",
@@ -29157,7 +29157,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6876592",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-693359595",
     "source": "pont",
@@ -29189,7 +29189,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/12889749",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-81384534",
     "source": "pont",
@@ -29214,7 +29214,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Ox Grey Green",
     "sourceUrl": "https://pont.uz/product/13565",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-625507586",
     "source": "pont",
@@ -29250,7 +29250,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5159132",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-457854534",
     "source": "pont",
@@ -29279,7 +29279,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76310",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-302826559",
     "source": "pont",
@@ -29308,7 +29308,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/50472",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-416220534",
     "source": "pont",
@@ -29345,7 +29345,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/69371",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-824047070",
     "source": "pont",
@@ -29390,7 +29390,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21201247",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-382302534",
     "source": "pont",
@@ -29415,7 +29415,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "A$AP x Converse Jack Purcell Chukka Mid Red",
     "sourceUrl": "https://pont.uz/product/63718",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-611005170",
     "source": "pont",
@@ -29457,7 +29457,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2763270",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-420102567",
     "source": "pont",
@@ -29482,7 +29482,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Hi",
     "sourceUrl": "https://pont.uz/product/70018",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-642842731",
     "source": "pont",
@@ -29521,7 +29521,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7539888",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-700378796",
     "source": "pont",
@@ -29548,7 +29548,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13446379",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643979829",
     "source": "pont",
@@ -29573,7 +29573,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse High Top Blue",
     "sourceUrl": "https://pont.uz/product/7682741",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-276324544",
     "source": "pont",
@@ -29603,7 +29603,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/46055",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-572562C",
     "source": "pont",
@@ -29695,7 +29695,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-169259C",
     "source": "pont",
@@ -29822,7 +29822,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-259884534",
     "source": "pont",
@@ -29852,7 +29852,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43315",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-327606534",
     "source": "pont",
@@ -29881,7 +29881,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/54602",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637545114",
     "source": "pont",
@@ -29908,7 +29908,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6851129",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-788089897",
     "source": "pont",
@@ -29938,7 +29938,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/18844031",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-300012542",
     "source": "pont",
@@ -29969,7 +29969,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/50003",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601000307",
     "source": "pont",
@@ -29998,7 +29998,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1144673",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601213174",
     "source": "pont",
@@ -30027,7 +30027,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1176267",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-746131510",
     "source": "pont",
@@ -30052,7 +30052,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Brown",
     "sourceUrl": "https://pont.uz/product/16306241",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-141222544",
     "source": "pont",
@@ -30077,7 +30077,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Golf Le Fleur x Converse One Star Black Grey",
     "sourceUrl": "https://pont.uz/product/23538",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-466542534",
     "source": "pont",
@@ -30117,7 +30117,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/77758",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612423503",
     "source": "pont",
@@ -30142,7 +30142,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/2983340",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-797392814",
     "source": "pont",
@@ -30167,7 +30167,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star",
     "sourceUrl": "https://pont.uz/product/19449241",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612947464",
     "source": "pont",
@@ -30192,7 +30192,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Star Player 76 White Red",
     "sourceUrl": "https://pont.uz/product/3069984",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-622320872",
     "source": "pont",
@@ -30235,7 +30235,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4611246",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-604643811",
     "source": "pont",
@@ -30262,7 +30262,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1734866",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-263610542",
     "source": "pont",
@@ -30293,7 +30293,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/43936",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-702750068",
     "source": "pont",
@@ -30337,7 +30337,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13598837",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603183980",
     "source": "pont",
@@ -30365,7 +30365,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1511055",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-749705339",
     "source": "pont",
@@ -30390,7 +30390,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Heritage Color Suede Black",
     "sourceUrl": "https://pont.uz/product/16519281",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-304416534",
     "source": "pont",
@@ -30434,7 +30434,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/50737",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600856847",
     "source": "pont",
@@ -30459,7 +30459,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Gore-Tex",
     "sourceUrl": "https://pont.uz/product/1121556",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663182114",
     "source": "pont",
@@ -30499,7 +30499,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10443340",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609501607",
     "source": "pont",
@@ -30535,7 +30535,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2507246",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626504277",
     "source": "pont",
@@ -30560,7 +30560,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top White Black",
     "sourceUrl": "https://pont.uz/product/5345401",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-726477223",
     "source": "pont",
@@ -30591,7 +30591,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15040361",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602227874",
     "source": "pont",
@@ -30616,7 +30616,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star Hi Black",
     "sourceUrl": "https://pont.uz/product/1348446",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-183594534",
     "source": "pont",
@@ -30661,7 +30661,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30600",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-282768544",
     "source": "pont",
@@ -30686,7 +30686,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Low White",
     "sourceUrl": "https://pont.uz/product/47129",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602388762",
     "source": "pont",
@@ -30728,7 +30728,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1374032",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-13740557",
     "source": "pont",
@@ -30760,7 +30760,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2291",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-252876534",
     "source": "pont",
@@ -30797,7 +30797,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/42147",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618530671",
     "source": "pont",
@@ -30827,7 +30827,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3996332",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-600284685",
     "source": "pont",
@@ -30867,7 +30867,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1043853",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609558548",
     "source": "pont",
@@ -30913,7 +30913,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2517976",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-615905226",
     "source": "pont",
@@ -30940,7 +30940,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3519895",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-222996534",
     "source": "pont",
@@ -30965,7 +30965,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star BB Prototype CX Chuck Taylor Hi Top Burgundy",
     "sourceUrl": "https://pont.uz/product/37167",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600674135",
     "source": "pont",
@@ -30990,7 +30990,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor Ox White Orange",
     "sourceUrl": "https://pont.uz/product/1095518",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-780239526",
     "source": "pont",
@@ -31015,7 +31015,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse All Star Lift White Purple",
     "sourceUrl": "https://pont.uz/product/18356663",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-80328534",
     "source": "pont",
@@ -31057,7 +31057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13389",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-601766560",
     "source": "pont",
@@ -31082,7 +31082,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star CX Black Green",
     "sourceUrl": "https://pont.uz/product/1266378",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-499296542",
     "source": "pont",
@@ -31112,7 +31112,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/83217",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-604302584",
     "source": "pont",
@@ -31155,7 +31155,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1685955",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-229026534",
     "source": "pont",
@@ -31192,7 +31192,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/38172",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-635125574",
     "source": "pont",
@@ -31225,7 +31225,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6571503",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602263340",
     "source": "pont",
@@ -31259,7 +31259,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1354549",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-608658662",
     "source": "pont",
@@ -31295,7 +31295,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2357562",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610101300",
     "source": "pont",
@@ -31331,7 +31331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2619033",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-618166609",
     "source": "pont",
@@ -31356,7 +31356,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Blue Brown",
     "sourceUrl": "https://pont.uz/product/3932212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699748626",
     "source": "pont",
@@ -31381,7 +31381,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse As-1 Pro White",
     "sourceUrl": "https://pont.uz/product/13399882",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633085929",
     "source": "pont",
@@ -31412,7 +31412,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6341371",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-631099236",
     "source": "pont",
@@ -31443,7 +31443,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6016661",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602756879",
     "source": "pont",
@@ -31472,7 +31472,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1443281",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-163337C",
     "source": "pont",
@@ -31594,7 +31594,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613118522",
     "source": "pont",
@@ -31619,7 +31619,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/3098059",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-616030765",
     "source": "pont",
@@ -31644,7 +31644,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Lift Yellow",
     "sourceUrl": "https://pont.uz/product/3546235",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-798815851",
     "source": "pont",
@@ -31686,7 +31686,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19538070",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621991892",
     "source": "pont",
@@ -31714,7 +31714,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4556619",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-626652127",
     "source": "pont",
@@ -31745,7 +31745,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5352522",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-661230488",
     "source": "pont",
@@ -31787,7 +31787,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9970476",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-204294534",
     "source": "pont",
@@ -31824,7 +31824,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/34050",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600341528",
     "source": "pont",
@@ -31855,7 +31855,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1051496",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-419706542",
     "source": "pont",
@@ -31880,7 +31880,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s High Top Red",
     "sourceUrl": "https://pont.uz/product/69952",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617520713",
     "source": "pont",
@@ -31905,7 +31905,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse One Star Pro Grey",
     "sourceUrl": "https://pont.uz/product/3816514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600468211",
     "source": "pont",
@@ -31935,7 +31935,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1067980",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606194654",
     "source": "pont",
@@ -31960,7 +31960,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Utility Orange",
     "sourceUrl": "https://pont.uz/product/1963594",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-680449923",
     "source": "pont",
@@ -31985,7 +31985,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High Brown",
     "sourceUrl": "https://pont.uz/product/11823055",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-A03739C",
     "source": "pont",
@@ -32082,7 +32082,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-665423188",
     "source": "pont",
@@ -32126,7 +32126,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10538740",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-601766340",
     "source": "pont",
@@ -32151,7 +32151,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Chuck Taylor All Star",
     "sourceUrl": "https://pont.uz/product/1266354",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601769325",
     "source": "pont",
@@ -32185,7 +32185,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1266838",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615732565",
     "source": "pont",
@@ -32214,7 +32214,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3494845",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-667231523",
     "source": "pont",
@@ -32242,7 +32242,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10778300",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-747250396",
     "source": "pont",
@@ -32273,7 +32273,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16391114",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602534238",
     "source": "pont",
@@ -32298,7 +32298,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s chuck taylor all star",
     "sourceUrl": "https://pont.uz/product/1403088",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603128123",
     "source": "pont",
@@ -32323,7 +32323,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor High Top Ocean Blue",
     "sourceUrl": "https://pont.uz/product/1500212",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617663139",
     "source": "pont",
@@ -32368,7 +32368,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3838916",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600303074",
     "source": "pont",
@@ -32393,7 +32393,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Low Pale Pink",
     "sourceUrl": "https://pont.uz/product/1046479",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612817797",
     "source": "pont",
@@ -32418,7 +32418,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s Purple",
     "sourceUrl": "https://pont.uz/product/3048623",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612818116",
     "source": "pont",
@@ -32452,7 +32452,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3048658",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-A11966C",
     "source": "pont",
@@ -32571,7 +32571,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602519925",
     "source": "pont",
@@ -32607,7 +32607,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1396684",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-602857648",
     "source": "pont",
@@ -32632,7 +32632,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star 1970s",
     "sourceUrl": "https://pont.uz/product/1459265",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601111461",
     "source": "pont",
@@ -32657,7 +32657,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star Bosey Blue",
     "sourceUrl": "https://pont.uz/product/1161562",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612703975",
     "source": "pont",
@@ -32687,7 +32687,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3030191",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-610403664",
     "source": "pont",
@@ -32721,7 +32721,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2673099",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612725167",
     "source": "pont",
@@ -32748,7 +32748,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3032144",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-282348557",
     "source": "pont",
@@ -32781,7 +32781,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/47059",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-670749757",
     "source": "pont",
@@ -32808,7 +32808,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11076937",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-236862534",
     "source": "pont",
@@ -32851,7 +32851,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/39478",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-10008479-A01",
     "source": "pont",
@@ -32869,7 +32869,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse аксессуары (арт. 10008479-A01)",
     "sourceUrl": "https://pont.uz/product/1028711",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-187992534",
     "source": "pont",
@@ -32894,7 +32894,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High Top White Red",
     "sourceUrl": "https://pont.uz/product/31333",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-626007054",
     "source": "pont",
@@ -32919,7 +32919,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck 70 Plus Retro Egglet",
     "sourceUrl": "https://pont.uz/product/5232231",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-699751494",
     "source": "pont",
@@ -32961,7 +32961,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13400067",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-824017409",
     "source": "pont",
@@ -32986,7 +32986,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Silver",
     "sourceUrl": "https://pont.uz/product/21224797",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634417204",
     "source": "pont",
@@ -33011,7 +33011,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s Brown",
     "sourceUrl": "https://pont.uz/product/6492647",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-609620092",
     "source": "pont",
@@ -33036,7 +33036,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse 1970s \"Snake\"",
     "sourceUrl": "https://pont.uz/product/2532065",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-820981006",
     "source": "pont",
@@ -33076,7 +33076,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/21086561",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-868147263",
     "source": "pont",
@@ -33115,7 +33115,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/23719559",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-273180534",
     "source": "pont",
@@ -33145,7 +33145,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/45531",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-634468463",
     "source": "pont",
@@ -33181,7 +33181,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6499455",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-181632544",
     "source": "pont",
@@ -33211,7 +33211,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30273",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615593653",
     "source": "pont",
@@ -33236,7 +33236,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse одежда (арт. 10023755-A02)",
     "sourceUrl": "https://pont.uz/product/3470658",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612090007",
     "source": "pont",
@@ -33261,7 +33261,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse Chuck Taylor All Star High Top Black",
     "sourceUrl": "https://pont.uz/product/2927924",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-365190537",
     "source": "pont",
@@ -33286,7 +33286,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Converse ERX 260",
     "sourceUrl": "https://pont.uz/product/60866",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-601450152",
     "source": "pont",
@@ -33313,7 +33313,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1213213",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-637086828",
     "source": "pont",
@@ -33357,7 +33357,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6814559",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-182382534",
     "source": "pont",
@@ -33401,7 +33401,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30398",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-52242523",
     "source": "pont",
@@ -33446,7 +33446,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8708",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-70074523",
     "source": "pont",
@@ -33489,7 +33489,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11680",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-625934480",
     "source": "pont",
@@ -33533,7 +33533,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5229122",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-653212832",
     "source": "pont",
@@ -33577,7 +33577,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8867417",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-52236523",
     "source": "pont",
@@ -33624,7 +33624,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8707",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-639148280",
     "source": "pont",
@@ -33671,7 +33671,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7095052",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-619575093",
     "source": "pont",
@@ -33715,7 +33715,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4182834",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-654075114",
     "source": "pont",
@@ -33759,7 +33759,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8989191",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-682005894",
     "source": "pont",
@@ -33784,7 +33784,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Green",
     "sourceUrl": "https://pont.uz/product/11942024",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-634764609",
     "source": "pont",
@@ -33831,7 +33831,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6534933",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602427167",
     "source": "pont",
@@ -33875,7 +33875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1384009",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622640117",
     "source": "pont",
@@ -33900,7 +33900,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Classics Black",
     "sourceUrl": "https://pont.uz/product/4669461",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-154302534",
     "source": "pont",
@@ -33943,7 +33943,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/25718",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-458874565",
     "source": "pont",
@@ -33979,7 +33979,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76480",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-635895947",
     "source": "pont",
@@ -34022,7 +34022,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6614441",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5I111KP",
     "source": "pont",
@@ -34145,7 +34145,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-64800523",
     "source": "pont",
@@ -34192,7 +34192,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10801",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-631255110",
     "source": "pont",
@@ -34237,7 +34237,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6071728",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-624943515",
     "source": "pont",
@@ -34282,7 +34282,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5050985",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN000CTMRUX",
     "source": "pont",
@@ -34382,7 +34382,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607391874",
     "source": "pont",
@@ -34425,7 +34425,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2118635",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-801396777",
     "source": "pont",
@@ -34459,7 +34459,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/19712420",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622116277",
     "source": "pont",
@@ -34502,7 +34502,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4576159",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-604878098",
     "source": "pont",
@@ -34545,7 +34545,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1771997",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-809246573",
     "source": "pont",
@@ -34570,7 +34570,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Super Lowpro",
     "sourceUrl": "https://pont.uz/product/20494127",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-617852433",
     "source": "pont",
@@ -34615,7 +34615,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3875233",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-655400622",
     "source": "pont",
@@ -34658,7 +34658,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/9150275",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-613890734",
     "source": "pont",
@@ -34691,7 +34691,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3220408",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612303696",
     "source": "pont",
@@ -34734,7 +34734,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2962959",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-605692498",
     "source": "pont",
@@ -34777,7 +34777,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1891819",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-763489907",
     "source": "pont",
@@ -34802,7 +34802,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Red White",
     "sourceUrl": "https://pont.uz/product/17358412",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-627400575",
     "source": "pont",
@@ -34845,7 +34845,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5489064",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-654078302",
     "source": "pont",
@@ -34875,7 +34875,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8989420",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-182886523",
     "source": "pont",
@@ -34919,7 +34919,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30482",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-617968580",
     "source": "pont",
@@ -34962,7 +34962,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3896796",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650321407",
     "source": "pont",
@@ -35009,7 +35009,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8420476",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-624313171",
     "source": "pont",
@@ -35053,7 +35053,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4923713",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-650262818",
     "source": "pont",
@@ -35078,7 +35078,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Green",
     "sourceUrl": "https://pont.uz/product/8413457",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-64782523",
     "source": "pont",
@@ -35103,7 +35103,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Slip-On Classic Black White",
     "sourceUrl": "https://pont.uz/product/10798",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-666949826",
     "source": "pont",
@@ -35133,7 +35133,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10757706",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617979839",
     "source": "pont",
@@ -35176,7 +35176,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3899669",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-609640028",
     "source": "pont",
@@ -35219,7 +35219,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2536689",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-78096523",
     "source": "pont",
@@ -35263,7 +35263,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/13017",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0009QCCCZ",
     "source": "pont",
@@ -35388,7 +35388,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-226290534",
     "source": "pont",
@@ -35413,7 +35413,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Authentic Black White",
     "sourceUrl": "https://pont.uz/product/37716",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623545221",
     "source": "pont",
@@ -35451,7 +35451,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4807368",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-612881434",
     "source": "pont",
@@ -35495,7 +35495,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3058866",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-183516523",
     "source": "pont",
@@ -35542,7 +35542,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/30587",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600256842",
     "source": "pont",
@@ -35586,7 +35586,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1039909",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-738391950",
     "source": "pont",
@@ -35611,7 +35611,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Grey White",
     "sourceUrl": "https://pont.uz/product/15791053",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5KI1Y28",
     "source": "pont",
@@ -35633,7 +35633,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Checkerboard Backpack",
     "sourceUrl": "https://pont.uz/product/2354707",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-729729645",
     "source": "pont",
@@ -35670,7 +35670,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15233146",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-606136192",
     "source": "pont",
@@ -35714,7 +35714,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1955990",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602427185",
     "source": "pont",
@@ -35739,7 +35739,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool",
     "sourceUrl": "https://pont.uz/product/1384010",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-614441588",
     "source": "pont",
@@ -35769,7 +35769,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3298308",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-613567773",
     "source": "pont",
@@ -35794,7 +35794,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Style 136 Decon Vr3",
     "sourceUrl": "https://pont.uz/product/3161081",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600169059",
     "source": "pont",
@@ -35828,7 +35828,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1027497",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615294744",
     "source": "pont",
@@ -35871,7 +35871,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3419002",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-636275262",
     "source": "pont",
@@ -35896,7 +35896,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool White Brown",
     "sourceUrl": "https://pont.uz/product/6720699",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-623204617",
     "source": "pont",
@@ -35931,7 +35931,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4756027",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-617341558",
     "source": "pont",
@@ -35975,7 +35975,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3783919",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-738415535",
     "source": "pont",
@@ -36014,7 +36014,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15792711",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622640175",
     "source": "pont",
@@ -36057,7 +36057,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4669464",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-681360363",
     "source": "pont",
@@ -36088,7 +36088,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/11889354",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-765014272",
     "source": "pont",
@@ -36122,7 +36122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/17450928",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-636362087",
     "source": "pont",
@@ -36156,7 +36156,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6730879",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-662684341",
     "source": "pont",
@@ -36181,7 +36181,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Imran Potato x Vans Knu Skool LX Blue White",
     "sourceUrl": "https://pont.uz/product/10315749",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5I1127I",
     "source": "pont",
@@ -36301,7 +36301,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-607026450",
     "source": "pont",
@@ -36331,7 +36331,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2073493",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-661637627",
     "source": "pont",
@@ -36356,7 +36356,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Black Red",
     "sourceUrl": "https://pont.uz/product/10025659",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-64806534",
     "source": "pont",
@@ -36381,7 +36381,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black",
     "sourceUrl": "https://pont.uz/product/10802",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-237978523",
     "source": "pont",
@@ -36424,7 +36424,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/39664",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0005UF6QU",
     "source": "pont",
@@ -36544,7 +36544,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-612430682",
     "source": "pont",
@@ -36578,7 +36578,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2984393",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-630918559",
     "source": "pont",
@@ -36621,7 +36621,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6017531",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-600597300",
     "source": "pont",
@@ -36664,7 +36664,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1085194",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603975569",
     "source": "pont",
@@ -36695,7 +36695,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1634725",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-615906797",
     "source": "pont",
@@ -36739,7 +36739,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3523403",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-612915692",
     "source": "pont",
@@ -36782,7 +36782,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3065197",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN000DZ3NVY",
     "source": "pont",
@@ -36900,7 +36900,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-613534535",
     "source": "pont",
@@ -36944,7 +36944,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3156201",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-622376155",
     "source": "pont",
@@ -36986,7 +36986,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4620815",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-804398748",
     "source": "pont",
@@ -37011,7 +37011,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Black Red",
     "sourceUrl": "https://pont.uz/product/19886910",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-405564565",
     "source": "pont",
@@ -37054,7 +37054,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/67595",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-633611129",
     "source": "pont",
@@ -37098,7 +37098,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6399878",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-623373642",
     "source": "pont",
@@ -37141,7 +37141,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4781498",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-667162578",
     "source": "pont",
@@ -37166,7 +37166,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Skate Rowley Black Grey",
     "sourceUrl": "https://pont.uz/product/10772673",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-608943452",
     "source": "pont",
@@ -37209,7 +37209,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2406215",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-649439100",
     "source": "pont",
@@ -37244,7 +37244,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/8292778",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-64812523",
     "source": "pont",
@@ -37290,7 +37290,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10803",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639149147",
     "source": "pont",
@@ -37319,7 +37319,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7095139",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-697994973",
     "source": "pont",
@@ -37344,7 +37344,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Pink White",
     "sourceUrl": "https://pont.uz/product/13295407",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-603525924",
     "source": "pont",
@@ -37387,7 +37387,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1565443",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-603490058",
     "source": "pont",
@@ -37430,7 +37430,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1560581",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-606005351",
     "source": "pont",
@@ -37473,7 +37473,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1935963",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-607573394",
     "source": "pont",
@@ -37516,7 +37516,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2149149",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-448866523",
     "source": "pont",
@@ -37560,7 +37560,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/74812",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-458952565",
     "source": "pont",
@@ -37596,7 +37596,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/76493",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-627435616",
     "source": "pont",
@@ -37639,7 +37639,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/5494379",
     "sizePriceMode": "exact_variant",
     "gender": "men"
-  },,
+  },
   {
     "id": "pont-618545603",
     "source": "pont",
@@ -37682,7 +37682,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3987622",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-772889683",
     "source": "pont",
@@ -37707,7 +37707,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool 36",
     "sourceUrl": "https://pont.uz/product/17921162",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-635090557",
     "source": "pont",
@@ -37752,7 +37752,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/6569267",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0009QSBP7",
     "source": "pont",
@@ -37887,7 +37887,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN000H4XBA5",
     "source": "pont",
@@ -37908,7 +37908,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Old Skool Backpack",
     "sourceUrl": "https://pont.uz/product/7776514",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-602258991",
     "source": "pont",
@@ -37952,7 +37952,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1353309",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-754697835",
     "source": "pont",
@@ -37991,7 +37991,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/16855708",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-605971093",
     "source": "pont",
@@ -38034,7 +38034,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1931185",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-602021984",
     "source": "pont",
@@ -38077,7 +38077,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1309420",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-621137947",
     "source": "pont",
@@ -38122,7 +38122,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4428618",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-639822547",
     "source": "pont",
@@ -38169,7 +38169,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7167526",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-737391086",
     "source": "pont",
@@ -38202,7 +38202,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/15709532",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-622374414",
     "source": "pont",
@@ -38249,7 +38249,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/4620719",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5FCCORA",
     "source": "pont",
@@ -38376,7 +38376,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-298206523",
     "source": "pont",
@@ -38419,7 +38419,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/49702",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-600956885",
     "source": "pont",
@@ -38456,7 +38456,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/1137731",
     "sizePriceMode": "exact_variant",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-663430376",
     "source": "pont",
@@ -38484,7 +38484,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10476474",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-609246650",
     "source": "pont",
@@ -38527,7 +38527,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2457416",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-VN0A5KRF8EE",
     "source": "pont",
@@ -38642,7 +38642,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-VN0A5I11COI",
     "source": "pont",
@@ -38757,7 +38757,7 @@ window.__GD_FEED_CHUNK__ = [
     },
     "sizePriceMode": "shared_public_price",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-662364779",
     "source": "pont",
@@ -38788,7 +38788,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/10124003",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-607466035",
     "source": "pont",
@@ -38831,7 +38831,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2131137",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-762229261",
     "source": "pont",
@@ -38856,7 +38856,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Black White",
     "sourceUrl": "https://pont.uz/product/17289756",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-645012710",
     "source": "pont",
@@ -38886,7 +38886,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/7806051",
     "gender": "unisex",
     "sizePriceMode": "exact_variant"
-  },,
+  },
   {
     "id": "pont-643516448",
     "source": "pont",
@@ -38911,7 +38911,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans Knu Skool Beige",
     "sourceUrl": "https://pont.uz/product/7636078",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-600003615",
     "source": "pont",
@@ -38936,7 +38936,7 @@ window.__GD_FEED_CHUNK__ = [
     "description": "Vans SK8 Checkerboard Tapered Pink",
     "sourceUrl": "https://pont.uz/product/1000440",
     "gender": "unisex"
-  },,
+  },
   {
     "id": "pont-615909024",
     "source": "pont",
@@ -38980,7 +38980,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/3523698",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-610668492",
     "source": "pont",
@@ -39024,7 +39024,7 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/2716139",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },,
+  },
   {
     "id": "pont-220854542",
     "source": "pont",
@@ -39071,5 +39071,5 @@ window.__GD_FEED_CHUNK__ = [
     "sourceUrl": "https://pont.uz/product/36810",
     "sizePriceMode": "exact_variant",
     "gender": "women"
-  },
+  }
 ];
