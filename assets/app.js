@@ -474,7 +474,7 @@
   const state = {
     lang: storage.get("gd_lang", "ru") === "en" ? "en" : "ru",
     cart: Array.isArray(savedCart) ? savedCart.filter(l => l && byId[l.id] && l.qty > 0) : [],
-    filters: { cat: "all", gender: storage.get("gd_catalog_gender", "men") === "women" ? "women" : "men", brand: "all", sort: "popular", q: "", color: "all", size: "all", price: "all", tier: "all" },
+    filters: { cat: "all", gender: ["men", "women", "all"].includes(storage.get("gd_catalog_gender", "men")) ? storage.get("gd_catalog_gender", "men") : "men", brand: "all", sort: "popular", q: "", color: "all", size: "all", price: "all", tier: "all" },
     sizes: {},
     draft: null,
     order: null,
@@ -2323,6 +2323,13 @@
       (!(Number(f.maxAmount) > 0) || p.price <= Number(f.maxAmount)) &&
       (f.tier === "all" || (f.tier === "premium") === PREMIUM.has(p.brand)) &&
       (!q || matchesQuery(p)));
+    // If the selected audience has no products in this category, avoid a dead-end empty page.
+    // Fall back to the category's available assortment and remember that fallback across reloads.
+    if (!list.length && f.gender !== "all") {
+      f.gender = "all";
+      storage.set("gd_catalog_gender", "all");
+      return filtered();
+    }
     const lacks = (p, tag) => (p.tags.includes(tag) ? 0 : 1);
     const sorters = {
       popular: (a, b) => vividFirst(a, b),
