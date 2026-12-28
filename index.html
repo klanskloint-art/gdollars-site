@@ -17,15 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/styles.css?v=476">
 <link rel="stylesheet" href="assets/snowfall.css?v=6">
-<style>
-#entry-splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#fff;opacity:1;visibility:visible;transition:opacity .22s ease,visibility .22s ease}
-#entry-splash.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-#entry-splash .entry-mark{width:clamp(150px,42vw,190px);height:auto;display:block;shape-rendering:geometricPrecision;text-rendering:geometricPrecision}
-#entry-splash .entry-loader{position:absolute;left:50%;bottom:max(64px,calc(env(safe-area-inset-bottom) + 28px));transform:translateX(-50%);width:48%;max-width:210px;height:5px;border:1px solid #cfcfcf;border-radius:99px;background:#e5e5e5;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12)}
-#entry-splash .entry-loader:after{content:"";display:block;width:42%;height:100%;background:#111;border-radius:99px;animation:entry-progress .85s ease-in-out infinite alternate}
-@keyframes entry-progress{from{transform:translateX(0)}to{transform:translateX(138%)}} 
-@media(prefers-reduced-motion:reduce){#entry-splash .entry-loader:after{animation:none;width:60%}}
-</style>
+
 
 <style id="avenue-final-layout-fix">
 /* Last-loaded hard override: desktop/tablet footwear brands centered and white cart. */
@@ -746,28 +738,14 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
 </style>
 </head>
 <body>
-<div id="entry-splash" aria-label="M&CO — загрузка" role="status">
-<svg class="entry-mark" viewBox="0 0 512 220" role="img" aria-label="M&CO"><text x="256" y="166" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="188" font-weight="700" letter-spacing="-7" fill="#000000">M&amp;CO</text></svg>
-<div class="entry-loader"></div></div>
 <div id="app"></div>
-<script>
-(function(){
- var splash=document.getElementById("entry-splash"), root=document.getElementById("app"), done=false;
- // Show the M&CO splash once per app session only. Pull-to-refresh/reloads must never show it again.
- try { if(sessionStorage.getItem("mco-entry-splash-seen")==="1"){splash&&splash.remove();return;} sessionStorage.setItem("mco-entry-splash-seen","1"); } catch(e) { try { var nav=performance.getEntriesByType("navigation")[0]; if(nav&&nav.type==="reload"){splash&&splash.remove();return;} } catch(x) {} }
- function hide(){if(done)return;done=true;splash&&splash.classList.add("is-hidden");setTimeout(function(){splash&&splash.remove()},260)}
- if(root&&window.MutationObserver){var mo=new MutationObserver(function(){if(root.querySelector("#main")){mo.disconnect();requestAnimationFrame(function(){requestAnimationFrame(hide)})}});mo.observe(root,{childList:true,subtree:true})}
- window.addEventListener("error",function(e){if(e&&e.message)hide()},true);
- window.addEventListener("unhandledrejection",hide);
- setTimeout(hide,12000);
-})();
-</script>
+
 <script>
 (function () {
   function showError(message) {
     var root = document.getElementById("app");
     if (!root) return;
-    root.innerHTML = '<main style="font:16px/1.5 Arial,sans-serif;padding:28px;color:#111;background:#fff;min-height:80vh"><h2 style="margin:0 0 12px">M&amp;CO</h2><p style="font-weight:700">Не удалось запустить приложение</p><pre style="white-space:pre-wrap;background:#f4f4f4;padding:14px;border-radius:10px;font-size:13px"></pre><p>Сделайте скриншот этого сообщения.</p></main>';
+    root.innerHTML = '<main style="font:16px/1.5 Arial,sans-serif;padding:28px;color:#111;background:#fff;min-height:80vh"><h2 style="margin:0 0 12px">AVENUE GLOBAL</h2><p style="font-weight:700">Не удалось запустить приложение</p><pre style="white-space:pre-wrap;background:#f4f4f4;padding:14px;border-radius:10px;font-size:13px"></pre><p>Сделайте скриншот этого сообщения.</p></main>';
     root.querySelector("pre").textContent = String(message || "Неизвестная ошибка");
   }
   window.addEventListener("error", function (e) {
