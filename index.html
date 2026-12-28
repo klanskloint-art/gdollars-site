@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Madison &amp; Co — каталог одежды, обуви и аксессуаров мировых брендов. Цены в сумах, оплата Click и Payme.">
-<link rel="manifest" href="manifest.webmanifest?v=10">
-<link rel="apple-touch-icon" href="icons/avenue-avatar.svg?v=11">
+<link rel="manifest" href="manifest.webmanifest?v=11">
+<link rel="apple-touch-icon" href="icons/avenue-avatar.svg?v=12">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Madison &amp; Co">
 <meta property="og:title" content="Madison &amp; Co">
@@ -775,7 +775,7 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
 <script defer src="assets/i18n.js?v=188"></script>
 <script defer src="assets/art.js?v=187"></script>
 <script defer src="assets/poparce.js?v=188"></script>
-<script defer src="assets/app.js?v=382"></script>
+<script defer src="assets/app.js?v=383"></script>
 <script>
 (function () {
   var started = false;
@@ -783,7 +783,7 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
     if (started) return;
     started = true;
     var feed = document.createElement("script");
-    feed.src = "data/feed.js?v=201";
+    feed.src = "data/feed.js?v=202";
     feed.async = true;
     feed.onload = function () {
       if (window.__avenueAppendFeed && window.GD_FEED) {
@@ -792,12 +792,15 @@ html body #app section.pont-listing .pont-listing-gswitch .seg button[aria-press
     };
     document.body.appendChild(feed);
   }
-  if (document.readyState === "complete") {
-    setTimeout(loadImportedCatalog, 1200);
+  function scheduleCatalogLoad() {
+    requestAnimationFrame(function () {
+      setTimeout(loadImportedCatalog, 250);
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", scheduleCatalogLoad, { once: true });
   } else {
-    window.addEventListener("load", function () {
-      setTimeout(loadImportedCatalog, 1200);
-    }, { once: true });
+    scheduleCatalogLoad();
   }
 })();
 </script>
