@@ -14750,3 +14750,12 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .ab-category-grid .card .card-link{display:flex!important;flex-direction:column!important;align-items:flex-start!important}
 #app .ab-category-grid .card .card-original{position:static!important;display:inline-flex!important;order:5!important;align-self:flex-start!important;margin:14px 0 0!important;padding:5px 10px!important;background:#fff!important;color:#2563eb!important;border-radius:999px!important;box-shadow:0 1px 5px #00000012!important}
 #app .ab-category-grid .card .card-original-check{width:24px!important;height:24px!important;min-width:24px!important;border-radius:50%!important;background:#246fe5!important;color:#fff!important}
+
+/* Final order correction: Original must follow brand, title and price in home cards. */
+#app .ab-category-grid > .card > .card-link > .card-original {
+  order:4!important; position:static!important; inset:auto!important;
+  align-self:flex-start!important; margin:8px 12px 10px!important;
+}
+@media(max-width:760px){
+ #app .ab-category-grid > .card > .card-link > .card-original { margin:7px 9px 9px!important; }
+}
