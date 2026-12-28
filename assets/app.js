@@ -1110,6 +1110,12 @@
       if (hash === "home") hash = "catalog";
     }
     const previousRoute = state.route || "";
+    // Entering/reloading the catalogue must not inherit hidden search-page
+    // filters (department, sizes, brands or query) from an earlier visit.
+    if ((hash === "catalog" || hash.startsWith("catalog-")) &&
+        !(previousRoute === "catalog" || previousRoute.startsWith("catalog-"))) {
+      state.sf = null;
+    }
     if (hash.startsWith("p-") && !previousRoute.startsWith("p-")) {
       productReturnScrollY = window.scrollY || document.documentElement.scrollTop || 0;
       restoreProductScroll = false;
