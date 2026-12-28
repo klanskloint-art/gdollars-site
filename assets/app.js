@@ -174,8 +174,8 @@
           p.sizePrices = {};
           p.pontVerifiedCount = 0;
         }
-        p.pontVariantsLoaded = false;
-        p.pontVariantError = false;
+        p.pontVariantsLoaded = !!(pontOverride && Array.isArray(pontOverride.variants) && pontOverride.variants.some(v => v && v.verified === true && Number(v.price) > 0));
+        p.pontVariantError = !p.pontVariantsLoaded;
         delete p.oldPrice;
         delete p.salePct;
       }
@@ -184,11 +184,11 @@
     .filter(p => {
       // Temporarily hide PONT products until a real positive public price is available.
       if (p.source === "pont" && !(Number(p.price) > 0)) {
-        console.warn("[AVENUE GLOBAL] Temporarily hidden PONT product without a valid price:", p.id);
+        console.warn("[Madison & Co] Temporarily hidden PONT product without a valid price:", p.id);
         return false;
       }
       if (!(Number(p.price) > 0)) {
-        console.warn("[AVENUE GLOBAL] Temporarily hidden product without a positive price:", p.id);
+        console.warn("[Madison & Co] Temporarily hidden product without a positive price:", p.id);
         return false;
       }
       return true;
@@ -697,7 +697,7 @@
 
   const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#D5D5D5">MC</text></svg>';
   function logoHtml() {
-    return `<span class="logo-word">${esc(CFG.brand || "AVENUE GLOBAL")}</span>`;
+    return `<span class="logo-word">${esc(CFG.brand || "Madison & Co")}</span>`;
   }
 
   const ICON_HEART = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 20.3c-.3 0-.6-.1-.8-.3C7.6 17 3 13.4 3 9.1 3 6.3 5.1 4.2 7.7 4.2c1.8 0 3.3.9 4.3 2.4 1-1.5 2.5-2.4 4.3-2.4 2.6 0 4.7 2.1 4.7 4.9 0 4.3-4.6 7.9-8.2 10.9-.2.2-.5.3-.8.3Z"/></svg>';
@@ -1274,7 +1274,7 @@
     // Avoid showing the fallback catalogue while the full PONT feed is still loading.
     if (!window.__avenueFeedReady) {
       return {
-        html: '<section class="ab-home-loading" aria-live="polite"><div class="ab-home-loading-mark"></div><p>Загружаем каталог AVENUE GLOBAL…</p></section>',
+        html: '<section class="ab-home-loading" aria-live="polite"><div class="ab-home-loading-mark"></div><p>Загружаем каталог Madison & Co…</p></section>',
         title: "",
         mount() {}
       };
@@ -3549,12 +3549,12 @@
       html: `<section class="wrap page prof">
         <div class="page-head"><h1>${state.lang === "ru" ? "Мой профиль" : "My profile"}</h1></div>
         ${profTabs("settings")}
-        <p class="prof-lead">${state.lang === "ru" ? "Ваша личная информация и всё необходимое для покупок в AVENUE GLOBAL." : "Your personal information and everything you need at AVENUE GLOBAL."}</p>
+        <p class="prof-lead">${state.lang === "ru" ? "Ваша личная информация и всё необходимое для покупок в Madison & Co." : "Your personal information and everything you need at Madison & Co."}</p>
         ${logged ? `        <div class="pcard">
           <div class="pcard-top"><h2>${state.lang === "ru" ? "Профиль" : "Profile"}</h2><button type="button" class="pedit" id="profEditBtn">${state.lang === "ru" ? "Редактировать" : "Edit profile"}</button></div>
           <div class="pwho">
             <span class="pav${initials ? " has" : ""}${pr.photo ? " ph" : ""}" aria-hidden="true">${pr.photo ? `<img src="${esc(pr.photo)}" alt="">` : initials ? esc(initials) : ""}</span>
-            <span class="pwho-t"><b>${esc(pr.name || (pr.tg ? "@" + pr.tg : t("prof_guest")))}</b><span>${state.lang === "ru" ? "Добро пожаловать в AVENUE GLOBAL" : "Welcome to AVENUE GLOBAL"}</span></span>
+            <span class="pwho-t"><b>${esc(pr.name || (pr.tg ? "@" + pr.tg : t("prof_guest")))}</b><span>${state.lang === "ru" ? "Добро пожаловать в Madison & Co" : "Welcome to Madison & Co"}</span></span>
           </div>
           <dl class="prows" id="profRows">
             <div><dt>${t("f_name")}</dt><dd>${esc(pr.name || "—")}</dd></div>
@@ -3894,7 +3894,7 @@
     return {
       title: "Панель администрации",
       html: `<section class="wrap page admin-dashboard">
-        <div class="admin-hero"><div><span class="admin-eyebrow">AVENUE GLOBAL · CONTROL CENTER</span><h1>Панель администрации</h1><p>Управление магазином и обзор показателей</p></div><span class="admin-secure">OWNER ACCESS</span></div>
+        <div class="admin-hero"><div><span class="admin-eyebrow">Madison & Co · CONTROL CENTER</span><h1>Панель администрации</h1><p>Управление магазином и обзор показателей</p></div><span class="admin-secure">OWNER ACCESS</span></div>
         <div class="admin-section-head"><h2>Обзор магазина</h2><span>Текущие данные</span></div>
         <div class="adm-metrics">
           <article class="adm-metric"><span>Заказы</span><strong>${orders.length}</strong><small>Всего заказов</small></article>
@@ -4734,7 +4734,7 @@
       const pp = byId[el.dataset.id], pv = priceAt(pp, el.dataset.size);
       if (!pp) return;
       state.sizes[el.dataset.id] = el.dataset.size;
-      $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+      $(".size, .sz") && $(".size, .sz").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
       if (pv > 0) {
         const pe = $("#pdpPrice");
         if (pe) { pe.innerHTML = priceMarkup(pp, el.dataset.size, pv); pe.classList.remove("pop"); void pe.offsetWidth; pe.classList.add("pop"); }
@@ -4965,7 +4965,7 @@
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) { const b = $("#appbar"); if (b) b.hidden = true; }
   // Keep a versioned storefront cache; update it without deleting the active catalogue on every visit.
   if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    navigator.serviceWorker.register("sw.js?v=21", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
+    navigator.serviceWorker.register("sw.js?v=22", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
   }
   document.addEventListener("wheel", e => {
     const n = e.target.closest && e.target.closest(".hdr-links");
