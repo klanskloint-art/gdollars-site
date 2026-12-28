@@ -36,4 +36,5 @@ jobs:
             exit 0
           fi
           git commit -m "Update Android app launcher icons"
+          git pull --rebase origin main
           git push
