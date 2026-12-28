@@ -142,7 +142,7 @@
     return p.category;
   }
   const PRODUCTS = POIZON_ITEMS.concat(PZCAT).concat(BASE_ITEMS).concat(window.GD_FEED || []).map(applyPP).map(p => Object.assign({}, p, { brand: inferCatalogBrand(p), gender: p.gender || (p.source === "pont" ? "unisex" : p.gender), category: (window.GD_FEED_CATEGORY_OVERRIDES || {})[p.id] || accSub(Object.assign({}, p, { category: inferCatalogCategory(p) })) }))
-    .filter(p => !/^unknown$/i.test(String(p.brand || "").trim()))
+    .filter(p => !/^unk(?:n)?own$/i.test(String(p.brand || "").trim()))
     .map((p, i) => Object.assign({}, p, {
       price: p.source === "pont" && typeof p.basePrice === "number" ? (String(p.currency || "UZS").toUpperCase() === "UZS" ? p.basePrice : Math.ceil((p.basePrice * ((CFG.rates || {})[String(p.currency).toUpperCase()] || 0)) / CFG.roundTo) * CFG.roundTo || null) : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny))),
       order: i, tags: p.tags || [], images: p.images || [], sizes: p.sizes && p.sizes.length ? p.sizes : (p.source === "pont" ? [] : ["One size"])
@@ -217,7 +217,7 @@
             gender: p.gender || (p.source === "pont" ? "unisex" : p.gender),
             category: (window.GD_FEED_CATEGORY_OVERRIDES || {})[p.id] || accSub(Object.assign({}, p, { category: inferCatalogCategory(p) }))
           });
-          if (/^unknown$/i.test(String(p.brand || "").trim())) continue;
+          if (/^unk(?:n)?own$/i.test(String(p.brand || "").trim())) continue;
           const price = p.source === "pont" && typeof p.basePrice === "number"
             ? (String(p.currency || "UZS").toUpperCase() === "UZS" ? p.basePrice : Math.ceil((p.basePrice * ((CFG.rates || {})[String(p.currency).toUpperCase()] || 0)) / CFG.roundTo) * CFG.roundTo || null)
             : (officialBased(p) || (typeof p.basePrice === "number" ? retailPrice(p.category, p.basePrice, p.currency) : retailPrice(p.category, p.dewuCny)));
