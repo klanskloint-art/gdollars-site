@@ -1,6 +1,7 @@
 // Madison & Co storefront service worker.
-const CACHE = "mco-v111";
+const CACHE = "mco-v112";
 const PREFIX = "mco-v";
+const LEGACY_PREFIXES = ["avenue-", "madison-", "gdollars-"];
 
 self.addEventListener("install", event => {
   self.skipWaiting();
@@ -9,7 +10,7 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(key => key.startsWith(PREFIX) && key !== CACHE).map(key => caches.delete(key)));
+    await Promise.all(keys.filter(key => (key.startsWith(PREFIX) && key !== CACHE) || LEGACY_PREFIXES.some(prefix => key.toLowerCase().startsWith(prefix))).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
