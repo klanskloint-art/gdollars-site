@@ -4972,7 +4972,7 @@
   if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) { const b = $("#appbar"); if (b) b.hidden = true; }
   // Keep a versioned storefront cache; update it without deleting the active catalogue on every visit.
   if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    navigator.serviceWorker.register("sw.js?v=22", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
+    navigator.serviceWorker.register("sw.js?v=23", { updateViaCache: "none" }).then(reg => reg.update()).catch(() => {});
   }
   document.addEventListener("wheel", e => {
     const n = e.target.closest && e.target.closest(".hdr-links");
