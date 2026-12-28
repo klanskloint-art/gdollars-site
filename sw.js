@@ -10,6 +10,19 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
+    const nextCache = await caches.open(CACHE);
+    // Carry the previously cached 36 MB feed into the new release cache before
+    // removing the old cache, so the catalogue can still appear immediately.
+    for (const key of keys.filter(name => name.startsWith(PREFIX) && name !== CACHE)) {
+      const oldCache = await caches.open(key);
+      const requests = await oldCache.keys();
+      for (const request of requests) {
+        if (/(?:^|\\/)data\\/feed\\.js(?:\\?|$)/i.test(new URL(request.url).pathname + new URL(request.url).search)) {
+          const response = await oldCache.match(request);
+          if (response && !(await nextCache.match(request))) await nextCache.put(request, response);
+        }
+      }
+    }
     await Promise.all(keys.filter(key => (key.startsWith(PREFIX) && key !== CACHE) || LEGACY_PREFIXES.some(prefix => key.toLowerCase().startsWith(prefix))).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
