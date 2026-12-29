@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#ffffff"/>
-  <path d="M256 72 94 410h72l30-66h120l30 66h72L256 72Zm0 142 34 76h-68l34-76Z" fill="#111111"/>
-  <text x="256" y="474" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700" letter-spacing="5" fill="#111111">AVENUE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="M&CO">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <text x="256" y="286" text-anchor="middle" dominant-baseline="middle"
+        font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif"
+        font-size="126" font-weight="600" letter-spacing="-5"
+        fill="#111111">M&amp;CO</text>
 </svg>
