@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">M&amp;CO</title>
+  <desc id="desc">M&amp;CO black serif wordmark centered on a clean white background.</desc>
+  <rect width="1024" height="1024" fill="#ffffff"/>
+  <text x="512" y="512" text-anchor="middle" dominant-baseline="central"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="300" font-weight="600" letter-spacing="-7"
+        fill="#080808">M&amp;CO</text>
+</svg>
