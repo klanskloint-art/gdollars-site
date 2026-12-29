@@ -1115,11 +1115,10 @@
   function onRoute() {
     closeSearch();
     if (location.hash.startsWith("#tgAuthResult=")) { finishTelegramLogin(location.hash.slice(14)); return; }
-    let hash = decodeURIComponent(location.hash.slice(1)) || "catalog";
-    if (initialRoute) {
-      initialRoute = false;
-      if (hash === "home") hash = "catalog";
-    }
+    // Open the populated storefront on a fresh launch. The catalogue route
+    // can be empty while streamed product chunks are still arriving.
+    let hash = decodeURIComponent(location.hash.slice(1)) || "home";
+    if (initialRoute) initialRoute = false;
     const previousRoute = state.route || "";
     // Entering/reloading the catalogue must not inherit hidden search-page
     // filters (department, sizes, brands or query) from an earlier visit.
