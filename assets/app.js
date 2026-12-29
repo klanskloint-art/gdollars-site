@@ -1286,7 +1286,9 @@
     const hits = pool.filter(p => p.tags.includes("hit"));
     const fresh = pool.filter(p => p.tags.includes("new"));
     const heroItems = (hits.length >= 3 ? hits : pool).slice(0, 3);
-    const brands = Array.from(new Set(pool.map(p => p.brand).filter(brandAllowed))).sort((a, b) => a.localeCompare(b));
+    const featuredBrandNames = ["Lacoste", "Levi's", "Timberland", "Nike"];
+    const availableFeaturedBrands = featuredBrandNames.filter(name => PRODUCTS.some(p => p.brand === name));
+    const brands = Array.from(new Set(availableFeaturedBrands.concat(pool.map(p => p.brand).filter(brandAllowed)))).sort((a, b) => a.localeCompare(b));
     const cats = CATS.filter(c => pool.some(p => p.category === c));
     const spans = mosaicSpans(cats.length);
     const minPrice = c => Math.min.apply(null, pool.filter(p => p.category === c).map(p => p.price));
@@ -1391,7 +1393,7 @@
         <div class="ab-category-grid">${items.map(card).join("")}</div>
       </section>`;
     }).join("");
-    const brandPriority = ["Lacoste", "Levi's", "Timberland"];
+    const brandPriority = ["Lacoste", "Levi's", "Timberland", "Nike"];
     const brandOrder = brandPriority.concat(BRAND_RANK.filter(b => !brandPriority.includes(b)), brands.filter(b => !brandPriority.includes(b) && !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
     const brandTiles = brandOrder.filter(name => brands.includes(name) && !/^(unknown|неизвестно|undefined|null)$/i.test(String(name).trim()));
     const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
