@@ -4,7 +4,7 @@
   const CFG = window.GD_CONFIG;
   const I18N = window.GD_I18N;
   const art = window.GD_ART;
-  const CATS = ["shoes", "watches", "bags", "caps", "beanies", "eyewear", "belts", "luggage", "accessories", "hoodies", "tshirts", "pants", "shorts", "jackets", "coats", "beanies", "socks", "underwear", "bras"];
+  const CATS = ["shoes", "watches", "backpacks", "bags", "caps", "beanies", "eyewear", "belts", "luggage", "accessories", "hoodies", "tshirts", "pants", "shorts", "jackets", "coats", "beanies", "socks", "underwear", "bras"];
   const PONT_VARIANT_API = "https://avenue-pont-price-api.onrender.com";
   const PONT_VARIANT_CACHE_MS = 30 * 60 * 1000;
   const PONT_VARIANT_REQUESTS = new Map();
@@ -2346,7 +2346,7 @@
   function filtered() {
     const f = state.filters;
     const q = f.q.toLowerCase();
-    const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "очки": "glasses eyewear",
+    const aliases = { "шорты": "shorts", "шорт": "shorts", "футболка": "tshirt tee", "футболки": "tshirt tee", "худи": "hoodie sweatshirt", "куртка": "jacket", "куртки": "jacket", "кроссовки": "sneaker shoes", "кеды": "sneaker shoes", "брюки": "pants trousers", "джинсы": "jeans pants", "сумка": "bag", "сумки": "bag", "рюкзак": "backpack backpacks", "рюкзаки": "backpack backpacks", "очки": "glasses eyewear",
       "зеленый": "green", "зеленая": "green", "зеленое": "green", "зеленые": "green", "зелёный": "green", "зелёная": "green", "зелёное": "green", "зелёные": "green", "зеленого": "green", "зелёного": "green",
       "красный": "red", "красная": "red", "красное": "red", "красные": "red", "синий": "blue", "синяя": "blue", "синее": "blue", "синие": "blue", "голубой": "light blue", "голубая": "light blue", "черный": "black", "чёрный": "black", "белый": "white", "белая": "white", "розовый": "pink", "розовая": "pink", "желтый": "yellow", "жёлтый": "yellow", "оранжевый": "orange", "фиолетовый": "purple", "серый": "grey", "серебристый": "silver", "бежевый": "beige", "коричневый": "brown" };
     const norm = value => String(value || "").toLowerCase().replace(/ё/g, "е");
@@ -2406,7 +2406,7 @@
       // Shoe catalog: show the leading sneaker brands as quick filters.
       const shoeBrands = ["Adidas","Nike","Puma","New Balance","Calvin Klein","ASICS","Reebok","Converse","Vans","Jordan","Under Armour"];
       const isShoes = f.cat === "shoes";
-      const categoryOrder = ["jackets","hoodies","tshirts","shoes","pants","shorts","coats","socks","underwear","bras","bags","caps","watches"];
+      const categoryOrder = ["jackets","hoodies","tshirts","shoes","pants","shorts","coats","socks","underwear","bras","backpacks","bags","caps","watches"];
       const tiles = isShoes
         ? shoeBrands.map(name => {
             const product = PRODUCTS.find(p => p.category === "shoes" && p.brand && String(p.brand).toLowerCase().includes(name.toLowerCase()) && p.images && p.images.length);
