@@ -722,7 +722,7 @@
     else box.remove();
   }, true);
 
-  const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B0F0C"/><text x="20" y="26.5" text-anchor="middle" font-family="Unbounded, Arial Black, sans-serif" font-weight="800" font-size="15" letter-spacing="-0.6" fill="#D5D5D5">MC</text></svg>';
+  const LOGO_MARK = '';
   function logoHtml() {
     return `<span class="logo-word">${esc(CFG.brand || "Madison & Co")}</span>`;
   }
