@@ -1423,7 +1423,7 @@
     }).join("");
     // Stable homepage brand rail: keep the same first brands after refresh,
     // regardless of which product-feed chunks have arrived at render time.
-    const brandPriority = ["Nike", "Adidas", "New Balance", "Jordan", "Lacoste", "Levi's", "Timberland"];
+    const brandPriority = ["Lacoste", "Levi's", "Timberland", "Nike"];
     const brandOrder = brandPriority.concat(BRAND_RANK.filter(b => !brandPriority.includes(b)), brands.filter(b => !brandPriority.includes(b) && !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
     const brandTiles = brandOrder.filter((name, index) =>
       (brandPriority.includes(name) || brands.includes(name)) &&
