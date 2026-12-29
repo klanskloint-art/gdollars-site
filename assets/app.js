@@ -1422,9 +1422,14 @@
         <div class="ab-category-grid">${items.map(card).join("")}</div>
       </section>`;
     }).join("");
-    const brandPriority = ["Lacoste", "Levi's", "Timberland"];
+    // Stable homepage brand rail: keep the same first brands after refresh,
+    // regardless of which product-feed chunks have arrived at render time.
+    const brandPriority = ["Nike", "Adidas", "New Balance", "Jordan", "Lacoste", "Levi's", "Timberland"];
     const brandOrder = brandPriority.concat(BRAND_RANK.filter(b => !brandPriority.includes(b)), brands.filter(b => !brandPriority.includes(b) && !BRAND_RANK.includes(b)).sort((a,b) => a.localeCompare(b)));
-    const brandTiles = brandOrder.filter(name => brands.includes(name) && !/^(unknown|неизвестно|undefined|null)$/i.test(String(name).trim()));
+    const brandTiles = brandOrder.filter((name, index) =>
+      (brandPriority.includes(name) || brands.includes(name)) &&
+      !/^(unknown|неизвестно|undefined|null)$/i.test(String(name).trim())
+    );
     const brandsSection = brandTiles.length ? `<section class="ab-home-brands">
       <div class="ab-category-head"><h2>${L("Бренды","Brands")}</h2><a href="#brands">${L("Все","All")} <span>›</span></a></div>
       <div class="ab-home-brand-wrap"><div class="ab-home-brand-rail">${brandTiles.map((name, i) => `<a class="ab-home-brand" href="#brand-${encodeURIComponent(name)}">
