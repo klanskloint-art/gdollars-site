@@ -14613,3 +14613,13 @@ html body #app .hdr .logo { gap: 0 !important; }
 html body #app .hdr .logo .logo-word { display: inline !important; color: #111 !important; font-family: Georgia, "Times New Roman", serif !important; font-size: clamp(20px, 2.2vw, 27px) !important; font-weight: 700 !important; letter-spacing: -.045em !important; line-height: 1 !important; text-rendering: geometricPrecision !important; -webkit-font-smoothing: antialiased !important; }
 html body #app .hdr .logo .logo-mark { display: none !important; }
 @media (max-width: 640px) { html body #app .hdr .logo .logo-word { font-size: 22px !important; } }
+
+
+/* Madison mobile catalogue: keep search comfortably inset and narrower than the screen. */
+@media screen and (max-width:760px) {
+  html body #app section.pont-listing .pont-title-search { width:100%!important; box-sizing:border-box!important; }
+  html body #app section.pont-listing .pont-search { width:calc(100% - 44px)!important; max-width:620px!important; margin-left:auto!important; margin-right:auto!important; box-sizing:border-box!important; }
+}
+@media screen and (min-width:761px) {
+  html body #app section.pont-listing .pont-search { width:min(100%,620px)!important; margin-left:auto!important; margin-right:auto!important; box-sizing:border-box!important; }
+}
