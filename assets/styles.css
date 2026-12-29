@@ -14606,3 +14606,10 @@ html body #sizeGuideHelpModal .size-guide-help-return{display:flex!important;pos
 #app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .psz-row{flex:1 1 100%!important;order:3!important;width:100%!important;min-width:100%!important;flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;justify-content:flex-start!important}
 #app .pdp-pont-layout .pdp-pont-sizebar.is-expanded .pdp-size-more{margin-left:auto!important;order:2!important;transform:rotate(180deg)!important}
 #app .pdp-pont-layout .pont-size-retry{display:inline-flex!important;margin:6px 0 0 8px!important;padding:5px 10px!important;border:1px solid #d8d8d8!important;border-radius:999px!important;background:#fff!important;color:#333!important;font:inherit!important;font-size:12px!important}
+
+
+/* Release 2026-12-29: render the actual crisp text wordmark on every viewport. */
+html body #app .hdr .logo { gap: 0 !important; }
+html body #app .hdr .logo .logo-word { display: inline !important; color: #111 !important; font-family: Georgia, "Times New Roman", serif !important; font-size: clamp(20px, 2.2vw, 27px) !important; font-weight: 700 !important; letter-spacing: -.045em !important; line-height: 1 !important; text-rendering: geometricPrecision !important; -webkit-font-smoothing: antialiased !important; }
+html body #app .hdr .logo .logo-mark { display: none !important; }
+@media (max-width: 640px) { html body #app .hdr .logo .logo-word { font-size: 22px !important; } }
