@@ -1,5 +1,5 @@
 // Madison & Co storefront service worker.
-const CACHE = "madison-clean-v132";
+const CACHE = "madison-clean-v133";
 const PREFIX = "madison-clean-v";
 const LEGACY_PREFIXES = ["avenue-", "madison-", "gdollars-"];
 
@@ -61,19 +61,14 @@ self.addEventListener("fetch", event => {
     /\.(?:js|css)(?:\?|$)/i.test(url.pathname + url.search);
 
   if (freshFirst) {
-    event.respondWith((async () => {
+    // Network-first for HTML, scripts and styles: a cached release must never
+    // hide a newly deployed logo or application fix. Fall back only offline.
+    event.respondWith(refresh.catch(async () => {
       const cache = await cacheable;
-      const cached = await cache.match(request) ||
+      const fallback = await cache.match(request) ||
         (request.mode === "navigate" ? await cache.match(new URL("./", self.location).href) : null);
-      if (cached) {
-        event.waitUntil(refresh.catch(() => {}));
-        return cached;
-      }
-      return refresh.catch(async () => {
-        const fallback = await cache.match(request);
-        return fallback || Response.error();
-      });
-    })());
+      return fallback || Response.error();
+    }));
     return;
   }
 
